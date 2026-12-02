@@ -1,0 +1,1166 @@
+{
+  "art": {
+    "voice-record": "voice-record.webp",
+    "hero": "hero.webp",
+    "design": "design.webp",
+    "voice-icon": "voice-icon.webp",
+    "sherlock": "sherlock.webp",
+    "voice-poster": "voice-poster.webp",
+    "logo": "logo.webp",
+    "sherlock-icon": "sherlock-icon.webp",
+    "dev": "dev.webp",
+    "agents": "agents.webp",
+    "sherlock-globe": "sherlock-globe.webp",
+    "automation": "automation.webp",
+    "security": "security.webp",
+    "voice-trigger": "voice-trigger.webp",
+    "knowledge": "knowledge.webp"
+  },
+  "categories": [
+    {
+      "id": "development",
+      "name": {
+        "en": "Development & DevTools",
+        "ru": "Разработка и Dev-Tools"
+      },
+      "desc": {
+        "en": "IDEs, coding workflows, MCP",
+        "ru": "IDE, код, MCP"
+      },
+      "art": "dev",
+      "tools": [
+        "pencil"
+      ],
+      "route": "design-development"
+    },
+    {
+      "id": "agents",
+      "name": {
+        "en": "AI & agents",
+        "ru": "AI и агенты"
+      },
+      "desc": {
+        "en": "Skills, workflows, voice input",
+        "ru": "Навыки, сценарии, голос"
+      },
+      "art": "agents",
+      "tools": [
+        "voice",
+        "drama"
+      ],
+      "route": "creative-ai"
+    },
+    {
+      "id": "design",
+      "name": {
+        "en": "Design & creative",
+        "ru": "Дизайн и креатив"
+      },
+      "desc": {
+        "en": "UI/UX, video, storytelling",
+        "ru": "UI/UX, видео, контент"
+      },
+      "art": "design",
+      "tools": [
+        "pencil",
+        "drama"
+      ],
+      "route": "design-development"
+    },
+    {
+      "id": "automation",
+      "name": {
+        "en": "Automation & business",
+        "ru": "Автоматизация и бизнес"
+      },
+      "desc": {
+        "en": "Delivery, processes, integration",
+        "ru": "Внедрение, процессы, интеграции"
+      },
+      "art": "automation",
+      "tools": [
+        "fde"
+      ],
+      "route": "knowledge/implementation-methods"
+    },
+    {
+      "id": "knowledge",
+      "name": {
+        "en": "Knowledge & research",
+        "ru": "Знания и исследования"
+      },
+      "desc": {
+        "en": "Research, evidence, analysis",
+        "ru": "Наука, анализ, продуктивность"
+      },
+      "art": "knowledge",
+      "tools": [
+        "zotero",
+        "fde"
+      ],
+      "route": "knowledge"
+    },
+    {
+      "id": "security",
+      "name": {
+        "en": "Security & privacy",
+        "ru": "Безопасность и приватность"
+      },
+      "desc": {
+        "en": "Responsible public brand review",
+        "ru": "Цифровой след, проверка бренда"
+      },
+      "art": "security",
+      "tools": [
+        "sherlock"
+      ],
+      "route": "security"
+    }
+  ],
+  "products": [
+    {
+      "id": "voice",
+      "name": "E-Voice",
+      "art": "voice-icon",
+      "poster": "voice-poster",
+      "status": {
+        "en": "EVECTUM product",
+        "ru": "Продукт EVECTUM"
+      },
+      "meta": "1.1.5 · MIT",
+      "type": {
+        "en": "Offline dictation",
+        "ru": "Офлайн-диктовка"
+      },
+      "lead": {
+        "en": "Speak naturally. Keep working.",
+        "ru": "Говорите. Текст появится в приложении."
+      },
+      "desc": {
+        "en": "Local speech recognition for Windows, macOS and Linux. Put the cursor in your app, dictate and insert text without an internet connection.",
+        "ru": "Локальное распознавание речи для Windows, macOS и Linux. Установите курсор в приложении, продиктуйте и вставьте текст без интернета."
+      },
+      "repo": "https://github.com/moldset-mmc/e-voice",
+      "url": "https://moldset-mmc.github.io/e-voice/",
+      "evidence": {
+        "en": "Release documentation includes installation checks and offline WAV recognition. This is an illustrative UI, not a microphone test.",
+        "ru": "В документации релиза есть проверки установки и офлайн-распознавания WAV. Здесь иллюстрация интерфейса, а не проверка микрофона."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Triple-click",
+            "ru": "Тройной клик"
+          },
+          "desc": {
+            "en": "Optional Windows gesture: bring the floating microphone to the pointer.",
+            "ru": "Включённый жест Windows вызывает плавающий микрофон у курсора."
+          },
+          "kind": "voice-trigger"
+        },
+        {
+          "title": {
+            "en": "Speak",
+            "ru": "Диктуйте"
+          },
+          "desc": {
+            "en": "Start recording; speech is recognized locally.",
+            "ru": "Начните запись: речь распознаётся локально."
+          },
+          "kind": "voice-record"
+        },
+        {
+          "title": {
+            "en": "Insert text",
+            "ru": "Получите текст"
+          },
+          "desc": {
+            "en": "Stop recording; insert text at the cursor.",
+            "ru": "Остановите запись: текст вставляется у курсора."
+          },
+          "kind": "voice-output"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Download",
+            "ru": "Скачайте"
+          },
+          "desc": {
+            "en": "Choose the official package for your operating system.",
+            "ru": "Выберите официальный пакет для своей ОС."
+          },
+          "kind": "download"
+        },
+        {
+          "title": {
+            "en": "Allow access",
+            "ru": "Разрешите доступ"
+          },
+          "desc": {
+            "en": "Grant microphone access and required OS permissions.",
+            "ru": "Разрешите микрофон и необходимые системные разрешения."
+          },
+          "kind": "mic"
+        },
+        {
+          "title": {
+            "en": "Verify",
+            "ru": "Проверьте"
+          },
+          "desc": {
+            "en": "Dictate a short sentence into a text field.",
+            "ru": "Продиктуйте короткую фразу в текстовое поле."
+          },
+          "kind": "voice-output"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Enable gesture",
+            "ru": "Включите жест"
+          },
+          "desc": {
+            "en": "Enable the floating microphone and optional triple-click in Windows settings.",
+            "ru": "В настройках Windows включите плавающий микрофон и тройной клик."
+          },
+          "kind": "voice-trigger"
+        },
+        {
+          "title": {
+            "en": "Start / stop",
+            "ru": "Начать / завершить"
+          },
+          "desc": {
+            "en": "Use Ctrl + Alt + Space, or the floating microphone.",
+            "ru": "Ctrl + Alt + Space или плавающий микрофон."
+          },
+          "kind": "keyboard"
+        },
+        {
+          "title": {
+            "en": "Language",
+            "ru": "Язык"
+          },
+          "desc": {
+            "en": "Included GigaAM v3 recognizes English and Russian.",
+            "ru": "Встроенная GigaAM v3 распознаёт русский и английский."
+          },
+          "kind": "language"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Choose a field",
+            "ru": "Выберите поле"
+          },
+          "desc": {
+            "en": "Put the cursor in a document or message.",
+            "ru": "Установите курсор в документе или сообщении."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Dictate",
+            "ru": "Продиктуйте"
+          },
+          "desc": {
+            "en": "Say a short note, then stop recording.",
+            "ru": "Произнесите заметку и завершите запись."
+          },
+          "kind": "voice-record"
+        },
+        {
+          "title": {
+            "en": "Review",
+            "ru": "Проверьте"
+          },
+          "desc": {
+            "en": "Read and correct the inserted text.",
+            "ru": "Прочитайте и при необходимости исправьте вставленный текст."
+          },
+          "kind": "voice-output"
+        }
+      ]
+    },
+    {
+      "id": "sherlock",
+      "name": "Sherlock",
+      "art": "sherlock-icon",
+      "poster": "sherlock",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000002 · 0.16.2 · MIT",
+      "type": {
+        "en": "Digital footprint",
+        "ru": "Цифровой след"
+      },
+      "lead": {
+        "en": "Review your public brand footprint.",
+        "ru": "Проверьте публичный след своего бренда."
+      },
+      "desc": {
+        "en": "Open-source command-line software for identifying possible username matches on public platforms. Results require manual verification. Use only within an authorized scope.",
+        "ru": "Инструмент с открытым кодом для выявления возможных совпадений имён на публичных площадках. Используйте только в разрешённой области и проверяйте результаты вручную."
+      },
+      "repo": "https://github.com/sherlock-project/sherlock",
+      "route": "security/digital-footprint/sherlock",
+      "evidence": {
+        "en": "Source snapshot and documentation reviewed. Runtime not tested by the Hub. No search is executed on this website.",
+        "ru": "Исходники и документация изучены. Практический запуск в Hub не проверен. Сайт не выполняет поиск."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Define scope",
+            "ru": "Область проверки"
+          },
+          "desc": {
+            "en": "Use an approved list of your organization’s public brand names.",
+            "ru": "Используйте согласованный список публичных имён организации."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Review sources",
+            "ru": "Публичные источники"
+          },
+          "desc": {
+            "en": "Possible matches are leads, not identity or ownership proof.",
+            "ru": "Возможные совпадения — повод для проверки, не доказательство владения."
+          },
+          "kind": "network"
+        },
+        {
+          "title": {
+            "en": "Verify results",
+            "ru": "Проверьте результат"
+          },
+          "desc": {
+            "en": "Manually verify ownership against official records.",
+            "ru": "Сопоставьте находки с официальными данными."
+          },
+          "kind": "report"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Read source",
+            "ru": "Изучите источник"
+          },
+          "desc": {
+            "en": "Review the official installation guide and supported release.",
+            "ru": "Изучите официальную инструкцию и версию."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Isolate",
+            "ru": "Изолируйте среду"
+          },
+          "desc": {
+            "en": "Use a dedicated Python environment.",
+            "ru": "Используйте отдельную среду Python."
+          },
+          "kind": "terminal"
+        },
+        {
+          "title": {
+            "en": "Verify version",
+            "ru": "Проверьте версию"
+          },
+          "desc": {
+            "en": "Read the help and version before using it.",
+            "ru": "До запуска проверьте версию и справку."
+          },
+          "kind": "report"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Permission",
+            "ru": "Разрешение"
+          },
+          "desc": {
+            "en": "Define your organization’s authorized scope.",
+            "ru": "Определите разрешённую область организации."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Minimize",
+            "ru": "Минимизируйте"
+          },
+          "desc": {
+            "en": "Review only necessary public information.",
+            "ru": "Проверяйте только необходимые публичные сведения."
+          },
+          "kind": "network"
+        },
+        {
+          "title": {
+            "en": "Evidence",
+            "ru": "Доказательства"
+          },
+          "desc": {
+            "en": "Do not infer identity from a username.",
+            "ru": "Не устанавливайте личность по совпадению имени."
+          },
+          "kind": "report"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Brand inventory",
+            "ru": "Реестр бренда"
+          },
+          "desc": {
+            "en": "Start from your own official account references.",
+            "ru": "Начните с собственных официальных аккаунтов."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Compare",
+            "ru": "Сопоставьте"
+          },
+          "desc": {
+            "en": "Check the available references manually.",
+            "ru": "Сопоставьте доступные ссылки вручную."
+          },
+          "kind": "network"
+        },
+        {
+          "title": {
+            "en": "Review report",
+            "ru": "Проверенный отчёт"
+          },
+          "desc": {
+            "en": "Record verified, uncertain and unavailable references separately.",
+            "ru": "Разделите подтверждённые, сомнительные и недоступные ссылки."
+          },
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "pencil",
+      "name": "Pencil MCP",
+      "art": "design",
+      "poster": "dev",
+      "status": {
+        "en": "Under evaluation",
+        "ru": "На изучении"
+      },
+      "meta": "MCP · Design",
+      "type": {
+        "en": "Design-to-code integration",
+        "ru": "Интеграция дизайна"
+      },
+      "lead": {
+        "en": "Connect your design to coding agents.",
+        "ru": "Свяжите дизайн с агентом разработки."
+      },
+      "desc": {
+        "en": "Work with editable .pen design files and supported agent clients. Start with a disposable test document and inspect actual changes.",
+        "ru": "Работа с редактируемыми файлами .pen и совместимыми агентами. Начните с тестового макета и проверяйте реальные изменения."
+      },
+      "repo": "https://www.pen.dev/",
+      "route": "design-development/design-to-code/pencil",
+      "evidence": {
+        "en": "Evaluation candidate. Agent integration has not been fully verified here.",
+        "ru": "Кандидат на изучение. Интеграция с агентом полностью не проверена."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Open design",
+            "ru": "Откройте макет"
+          },
+          "desc": {
+            "en": "Prepare a dedicated editable .pen document.",
+            "ru": "Подготовьте отдельный редактируемый .pen."
+          },
+          "kind": "canvas"
+        },
+        {
+          "title": {
+            "en": "Connect agent",
+            "ru": "Подключите агента"
+          },
+          "desc": {
+            "en": "Share the intended design context through MCP.",
+            "ru": "Передайте нужный контекст через MCP."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Review implementation",
+            "ru": "Проверьте реализацию"
+          },
+          "desc": {
+            "en": "Compare actual layers and resulting code with the design.",
+            "ru": "Сравните слои и код с проверенным макетом."
+          },
+          "kind": "code"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install Pencil",
+            "ru": "Установите Pencil"
+          },
+          "desc": {
+            "en": "Use the official installation instructions.",
+            "ru": "Используйте официальный установщик."
+          },
+          "kind": "download"
+        },
+        {
+          "title": {
+            "en": "Open .pen",
+            "ru": "Откройте .pen"
+          },
+          "desc": {
+            "en": "Create a separate test document.",
+            "ru": "Создайте отдельный тестовый документ."
+          },
+          "kind": "canvas"
+        },
+        {
+          "title": {
+            "en": "Check MCP",
+            "ru": "Проверьте MCP"
+          },
+          "desc": {
+            "en": "Confirm your compatible client discovers the active document.",
+            "ru": "Проверьте доступ к открытому документу из совместимого клиента."
+          },
+          "kind": "connect"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Select document",
+            "ru": "Выберите документ"
+          },
+          "desc": {
+            "en": "Confirm the active file.",
+            "ru": "Сверьте активный файл."
+          },
+          "kind": "canvas"
+        },
+        {
+          "title": {
+            "en": "Bound the task",
+            "ru": "Ограничьте задачу"
+          },
+          "desc": {
+            "en": "Ask for a small, explicit component change.",
+            "ru": "Задайте небольшое изменение компонента."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Inspect",
+            "ru": "Проверьте"
+          },
+          "desc": {
+            "en": "Review the result before changing production.",
+            "ru": "Проверьте результат до работы с основным макетом."
+          },
+          "kind": "report"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Describe a button",
+            "ru": "Опишите кнопку"
+          },
+          "desc": {
+            "en": "Use a test file and specify dimensions and label.",
+            "ru": "Укажите размеры и текст кнопки в тестовом файле."
+          },
+          "kind": "canvas"
+        },
+        {
+          "title": {
+            "en": "Make a change",
+            "ru": "Внесите изменение"
+          },
+          "desc": {
+            "en": "Use the connected agent to edit the test document.",
+            "ru": "Попросите агента изменить тестовый документ."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Check layers",
+            "ru": "Проверьте слои"
+          },
+          "desc": {
+            "en": "Inspect the actual button and compare it with the brief.",
+            "ru": "Проверьте реальную кнопку по заданию."
+          },
+          "kind": "code"
+        }
+      ]
+    },
+    {
+      "id": "drama",
+      "name": "Drama Skills",
+      "art": "agents",
+      "poster": "design",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000001 · MIT",
+      "type": {
+        "en": "Agent skill suite",
+        "ru": "Набор навыков агентов"
+      },
+      "lead": {
+        "en": "Build a repeatable video workflow.",
+        "ru": "От сценария к целостной визуальной истории."
+      },
+      "desc": {
+        "en": "A suite of 12 agent skills for AI video and video comics: writing, visual development, storyboards, prompts, production and review.",
+        "ru": "12 навыков для производства AI-видео и видеокомиксов: сценарий, визуальный дизайн, раскадровка, промпты, монтаж и проверка."
+      },
+      "repo": "https://github.com/zenstory-ai/drama-skills",
+      "route": "creative-ai/video-storytelling/drama-skills",
+      "evidence": {
+        "en": "Documentation reviewed; practical output quality and execution not independently tested.",
+        "ru": "Документация изучена. Качество и запуск на практике независимо не проверены."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Plan",
+            "ru": "Сценарий"
+          },
+          "desc": {
+            "en": "Define the message, duration and visual rules.",
+            "ru": "Определите сообщение, длительность и визуальные правила."
+          },
+          "kind": "script"
+        },
+        {
+          "title": {
+            "en": "Storyboard",
+            "ru": "Раскадровка"
+          },
+          "desc": {
+            "en": "Review shots and prompts before generation.",
+            "ru": "Проверьте кадры и промпты до генерации."
+          },
+          "kind": "storyboard"
+        },
+        {
+          "title": {
+            "en": "Produce",
+            "ru": "Производство"
+          },
+          "desc": {
+            "en": "Approve generation costs, edit and review.",
+            "ru": "Согласуйте расходы, смонтируйте и проверьте ролик."
+          },
+          "kind": "timeline"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Inspect skills",
+            "ru": "Изучите навыки"
+          },
+          "desc": {
+            "en": "Read the upstream English guide.",
+            "ru": "Прочитайте исходное руководство."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Test project",
+            "ru": "Тестовый проект"
+          },
+          "desc": {
+            "en": "Use a separate project with supported agent skills.",
+            "ru": "Используйте отдельный проект с поддержкой навыков."
+          },
+          "kind": "terminal"
+        },
+        {
+          "title": {
+            "en": "Check discovery",
+            "ru": "Проверьте доступ"
+          },
+          "desc": {
+            "en": "Confirm the agent recognizes the selected skills.",
+            "ru": "Убедитесь, что агент распознаёт нужные навыки."
+          },
+          "kind": "connect"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Define format",
+            "ru": "Формат"
+          },
+          "desc": {
+            "en": "Set duration, aspect ratio and audience.",
+            "ru": "Задайте длительность, формат и аудиторию."
+          },
+          "kind": "script"
+        },
+        {
+          "title": {
+            "en": "Visual continuity",
+            "ru": "Единый стиль"
+          },
+          "desc": {
+            "en": "Keep characters, objects and style consistent.",
+            "ru": "Сохраните единообразие персонажей, объектов и стиля."
+          },
+          "kind": "storyboard"
+        },
+        {
+          "title": {
+            "en": "Approve costs",
+            "ru": "Расходы"
+          },
+          "desc": {
+            "en": "Review external generation costs before use.",
+            "ru": "Согласуйте внешние расходы до генерации."
+          },
+          "kind": "report"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "20-second brief",
+            "ru": "Бриф на 20 секунд"
+          },
+          "desc": {
+            "en": "Describe a short vertical product explainer.",
+            "ru": "Опишите короткий вертикальный ролик."
+          },
+          "kind": "script"
+        },
+        {
+          "title": {
+            "en": "Five shots",
+            "ru": "Пять кадров"
+          },
+          "desc": {
+            "en": "Prepare a shot list and prompt drafts.",
+            "ru": "Подготовьте список кадров и черновики промптов."
+          },
+          "kind": "storyboard"
+        },
+        {
+          "title": {
+            "en": "Review plan",
+            "ru": "Проверьте план"
+          },
+          "desc": {
+            "en": "Review the production plan without calling paid APIs.",
+            "ru": "Проверьте план без вызова платных API."
+          },
+          "kind": "timeline"
+        }
+      ]
+    },
+    {
+      "id": "zotero",
+      "name": "LLM-for-Zotero",
+      "art": "knowledge",
+      "poster": "knowledge",
+      "status": {
+        "en": "Under evaluation",
+        "ru": "На изучении"
+      },
+      "meta": "AGPL-3.0 · Research",
+      "type": {
+        "en": "Research extension",
+        "ru": "Расширение для исследований"
+      },
+      "lead": {
+        "en": "Ask better questions of your research.",
+        "ru": "Работайте с исследованиями и первоисточниками."
+      },
+      "desc": {
+        "en": "A Zotero extension for model-assisted reading and research notes. Compare model answers with the original documents.",
+        "ru": "Расширение Zotero для чтения и исследовательских заметок с языковыми моделями. Сверяйте ответы с первоисточниками."
+      },
+      "repo": "https://github.com/yilewang/llm-for-zotero",
+      "route": "knowledge/research-assistants/llm-for-zotero",
+      "evidence": {
+        "en": "Evaluation candidate. Accuracy, data handling and comparative quality require testing.",
+        "ru": "Кандидат на изучение. Точность, работа с данными и качество требуют проверки."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Select a PDF",
+            "ru": "Выберите PDF"
+          },
+          "desc": {
+            "en": "Open a document you have permission to analyze.",
+            "ru": "Откройте документ, который разрешено анализировать."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Ask with evidence",
+            "ru": "Задайте вопрос"
+          },
+          "desc": {
+            "en": "Request a focused answer and references to supporting passages.",
+            "ru": "Попросите конкретный ответ со ссылками на фрагменты."
+          },
+          "kind": "research"
+        },
+        {
+          "title": {
+            "en": "Review notes",
+            "ru": "Проверьте заметки"
+          },
+          "desc": {
+            "en": "Read the cited passages; retain verified findings.",
+            "ru": "Прочитайте фрагменты и сохраните проверенные выводы."
+          },
+          "kind": "report"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install add-on",
+            "ru": "Установите расширение"
+          },
+          "desc": {
+            "en": "Choose a compatible release from the original project.",
+            "ru": "Выберите совместимый релиз оригинального проекта."
+          },
+          "kind": "download"
+        },
+        {
+          "title": {
+            "en": "Connect model",
+            "ru": "Подключите модель"
+          },
+          "desc": {
+            "en": "Check the documented provider, model and privacy conditions.",
+            "ru": "Проверьте провайдера, модель и приватность."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Test with PDF",
+            "ru": "Тест на PDF"
+          },
+          "desc": {
+            "en": "Start with a non-confidential document.",
+            "ru": "Начните с неконфиденциального документа."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Model",
+            "ru": "Модель"
+          },
+          "desc": {
+            "en": "Select a supported model backend.",
+            "ru": "Выберите поддерживаемый сервер модели."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Data access",
+            "ru": "Доступ к данным"
+          },
+          "desc": {
+            "en": "Confirm where document data is sent.",
+            "ru": "Проверьте, куда передаются данные документа."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Read only",
+            "ru": "Только чтение"
+          },
+          "desc": {
+            "en": "Start with read-only questions; approve writes separately.",
+            "ru": "Начните с вопросов на чтение; запись согласуйте отдельно."
+          },
+          "kind": "report"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Two papers",
+            "ru": "Две статьи"
+          },
+          "desc": {
+            "en": "Select two non-confidential research papers.",
+            "ru": "Выберите две неконфиденциальные статьи."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Compare methods",
+            "ru": "Сравните методы"
+          },
+          "desc": {
+            "en": "Ask for differences and source passages.",
+            "ru": "Попросите различия и фрагменты источников."
+          },
+          "kind": "research"
+        },
+        {
+          "title": {
+            "en": "Verify evidence",
+            "ru": "Сверьте доказательства"
+          },
+          "desc": {
+            "en": "Record only supported conclusions.",
+            "ru": "Сохраните только подтверждённые выводы."
+          },
+          "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "fde",
+      "name": "FDE — The Guidance Book",
+      "art": "automation",
+      "poster": "knowledge",
+      "status": {
+        "en": "Editorial review",
+        "ru": "Редакционный обзор"
+      },
+      "meta": "EH-000004 · Handbook",
+      "type": {
+        "en": "Implementation methodology",
+        "ru": "Методология внедрения"
+      },
+      "lead": {
+        "en": "From business problems to verified impact.",
+        "ru": "От задачи бизнеса к измеримому результату."
+      },
+      "desc": {
+        "en": "A professional handbook on Forward Deployed Engineering: understand customer problems, deploy useful solutions and verify outcomes. A methodology, not software to install.",
+        "ru": "Профессиональная книга о Forward Deployed Engineering: понимание задачи заказчика, внедрение решения и проверка эффекта. Методология, а не программа."
+      },
+      "repo": "https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer",
+      "route": "knowledge/implementation-methods/fde",
+      "evidence": {
+        "en": "Editorial review; the methodology and case studies have not been independently validated in a controlled pilot.",
+        "ru": "Редакционный обзор. Методология и кейсы независимо не проверены в контролируемом пилоте."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Understand",
+            "ru": "Поймите задачу"
+          },
+          "desc": {
+            "en": "Identify a bottleneck and define success criteria.",
+            "ru": "Найдите узкое место и задайте критерии успеха."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Deploy",
+            "ru": "Внедрите"
+          },
+          "desc": {
+            "en": "Validate a bounded scenario with the real users.",
+            "ru": "Проверьте небольшой сценарий с реальными пользователями."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Measure",
+            "ru": "Измерьте эффект"
+          },
+          "desc": {
+            "en": "Compare before and after using agreed metrics.",
+            "ru": "Сравните показатели до и после по согласованным метрикам."
+          },
+          "kind": "metrics"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Read handbook",
+            "ru": "Прочитайте книгу"
+          },
+          "desc": {
+            "en": "Use the original publication; respect author terms.",
+            "ru": "Используйте оригинальную публикацию и условия автора."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Choose a case",
+            "ru": "Выберите задачу"
+          },
+          "desc": {
+            "en": "Select an actual workflow in an organization.",
+            "ru": "Выберите реальный рабочий процесс организации."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Define evidence",
+            "ru": "Определите доказательства"
+          },
+          "desc": {
+            "en": "Specify what a successful result will mean.",
+            "ru": "Укажите, каким будет подтверждённый результат."
+          },
+          "kind": "report"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Scope",
+            "ru": "Область"
+          },
+          "desc": {
+            "en": "Select a small initial implementation.",
+            "ru": "Выберите небольшое первоначальное внедрение."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "People",
+            "ru": "Участники"
+          },
+          "desc": {
+            "en": "Identify process owners and real users.",
+            "ru": "Определите владельца процесса и пользователей."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Metrics",
+            "ru": "Показатели"
+          },
+          "desc": {
+            "en": "Agree on before/after metrics.",
+            "ru": "Согласуйте показатели до и после."
+          },
+          "kind": "metrics"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Bottleneck",
+            "ru": "Узкое место"
+          },
+          "desc": {
+            "en": "Describe a measurable repetitive workflow.",
+            "ru": "Опишите измеримый повторяющийся процесс."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Pilot",
+            "ru": "Пилот"
+          },
+          "desc": {
+            "en": "Deploy a limited authorized improvement.",
+            "ru": "Внедрите ограниченное согласованное улучшение."
+          },
+          "kind": "connect"
+        },
+        {
+          "title": {
+            "en": "Review impact",
+            "ru": "Проверьте эффект"
+          },
+          "desc": {
+            "en": "Compare the actual results with the baseline.",
+            "ru": "Сопоставьте реальные результаты с исходными показателями."
+          },
+          "kind": "metrics"
+        }
+      ]
+    }
+  ],
+  "icons": {
+    "grid": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1.5\"/>",
+    "layers": "<path d=\"m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5\"/>",
+    "book": "<path d=\"M12 7c-4-3-7-3-10-2v15c4-1 7-1 10 1 3-2 6-2 10-1V5c-3-1-6-1-10 2zm0 0v14\"/>",
+    "flask": "<path d=\"M9 3h6m-5 0v7L3 20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1l-7-10V3M7 15h10\"/>",
+    "rocket": "<path d=\"M12 17 7 12c3-6 7-9 14-9 0 7-3 11-9 14ZM7 12H3l-1 6 6-1m4 0v4l6-1v-4M14 10l3-3M3 21l4-4\"/>",
+    "search": "<circle cx=\"10.8\" cy=\"10.8\" r=\"6.5\"/><path d=\"m16 16 5 5\"/>",
+    "chev": "<path d=\"m9 18 6-6-6-6\"/>",
+    "down": "<path d=\"m6 9 6 6 6-6\"/>",
+    "arrow": "<path d=\"M3 12h17m-6-6 6 6-6 6\"/>",
+    "play": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m10 8 6 4-6 4z\"/>",
+    "pause": "<path d=\"M9 5v14m6-14v14\"/>",
+    "replay": "<path d=\"M4 11a8 8 0 1 1 2 6m-3-11v6h6\"/>",
+    "diamond": "<path d=\"M3 7 7 3h10l4 4-9 14zM3 7h18M7 3l5 18 5-18\"/>",
+    "bolt": "<path d=\"m13 2-10 12h8l-1 8 11-13h-8z\"/>",
+    "check": "<path d=\"m5 12 4 4 10-10\"/>",
+    "shield": "<path d=\"m12 3 9 4v5c0 5-9 9-9 9s-9-4-9-9V7z\"/><path d=\"m8 12 3 3 5-6\"/>",
+    "globe": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><ellipse cx=\"12\" cy=\"12\" rx=\"4\" ry=\"9\"/><path d=\"M3 12h18\"/>",
+    "file": "<path d=\"M6 3h8l5 5v13H6zM14 3v6h5M9 13h7m-7 4h7\"/>",
+    "mic": "<rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/><path d=\"M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8\"/>",
+    "code": "<path d=\"m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18\"/>",
+    "download": "<path d=\"M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5\"/>",
+    "github": "<path d=\"M9 19c-4 1-4-2-6-2m12 5v-4c0-1-.3-2-1-2.5 3-.3 6-1.5 6-6A4.7 4.7 0 0 0 19 6c.2-1 .1-2-.4-3-1.3 0-2.5.5-3.5 1.2a13 13 0 0 0-6 0C8 3.5 7 3 5.5 3 5 4 5 5 5 6a4.7 4.7 0 0 0-1 3.5c0 4.5 3 5.7 6 6-.6.5-1 1.5-1 2.5v4\"/>",
+    "close": "<path d=\"m6 6 12 12M6 18 18 6\"/>",
+    "settings": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3m0-14-3 3m-8 8-3 3\"/>",
+    "chart": "<path d=\"M3 21h18M6 18v-5m6 5V7m6 11V3\"/>",
+    "keyboard": "<rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M6 9h1m4 0h1m4 0h1M6 13h1m4 0h1m4 0h1M7 16h10\"/>",
+    "film": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 4v16m10-16v16M3 9h4m-4 6h4m10-6h4m-4 6h4\"/>",
+    "menu": "<path d=\"M3 6h18M3 12h18M3 18h18\"/>"
+  }
+}

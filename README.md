@@ -8,9 +8,15 @@ A considered, independent library of software, agent skills, developer tools and
 
 [Explore the library in English](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Открыть русскую версию](https://moldset-mmc.github.io/EVECTUM-Hub/ru/)
 
-<a href="https://moldset-mmc.github.io/EVECTUM-Hub/"><img src="docs/assets/hub-hero.webp" alt="EVECTUM Hub — precision glass, a curated digital library" width="1080"></a>
+<a href="https://moldset-mmc.github.io/EVECTUM-Hub/"><img src="docs/assets/dark/hero.webp" alt="EVECTUM Hub — Dark Interactive Edition, cinematic laptop illustration" width="1080"></a>
 
 </div>
+
+## Dark Interactive Edition
+
+Explore the live dashboard: six featured products and six directions, searchable product navigation, four explanatory modes per product, three simultaneous steps, and controllable playback. The E-Voice feature links to its official project site. The existing collection, subcollection and guide routes remain available. The animations are educational illustrations, not software execution.
+
+[English dashboard](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Русский дашборд](https://moldset-mmc.github.io/EVECTUM-Hub/ru/) · [All guides](https://moldset-mmc.github.io/EVECTUM-Hub/tools/)
 
 ## A library designed to be used
 
@@ -27,7 +33,7 @@ EVECTUM Hub is an editorial collection, not a directory of unchecked links. Ever
 
 Product pages combine original sources, a clear review status, explanatory workflows and practical guidance. Documentation reviews are distinguished from independently verified runtime tests. Evaluation candidates are clearly identified.
 
-<a href="https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/digital-footprint/sherlock/"><img src="docs/assets/sherlock-cover.webp" alt="Sherlock — conceptual artwork for responsible public brand review" width="460"></a>
+<a href="https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/digital-footprint/sherlock/"><img src="docs/assets/dark/sherlock.webp" alt="Sherlock — conceptual artwork for responsible public brand review" width="460"></a>
 
 **Featured guide:** [Sherlock](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/digital-footprint/sherlock/) · [Русский](https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/security/digital-footprint/sherlock/)
 
@@ -49,7 +55,7 @@ This is a static GitHub Pages site, generated from `catalog.public.json` into `d
 node scripts/build.mjs
 ```
 
-Serve `docs/` with any static HTTP server to review the site locally. Publish via the existing GitHub Pages configuration (`main`, `/docs`). See [PRODUCT.md](PRODUCT.md) and [DESIGN.md](DESIGN.md) for the product and design system. Keep the public catalog separate from non-public working materials. Preserve stable IDs and translations.
+The approved dashboard is rendered by `scripts/dark-home.mjs` from `scripts/dark-home-template.html` and `scripts/dark-home-data.json`. When extending the catalog, add the corresponding three-stage scenarios and artwork to that manifest; the build checks that every catalog product route is represented. Serve `docs/` with any static HTTP server to review the site locally. Publish via the existing GitHub Pages configuration (`main`, `/docs`). See [PRODUCT.md](PRODUCT.md) and [DESIGN.md](DESIGN.md) for the product and design system. Keep the public catalog separate from non-public working materials. Preserve stable IDs and translations.
 
 ## Русский
 
