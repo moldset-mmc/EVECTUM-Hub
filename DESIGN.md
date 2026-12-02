@@ -1,9 +1,15 @@
-# EVECTUM Hub visual system
+# EVECTUM Hub — visual system
 
-Direction: a considered, modern software library. The signature is a set of geometric collection plates and stacked folios representing the hierarchy of knowledge. Cool light paper, charcoal typography, subtle green emphasis, and restrained distinct hues in the four collection artworks. Self-hosted Golos Text with Cyrillic support. Generous editorial spacing, clear hierarchy, mobile-first behavior, native links, persistent language equivalents, visible keyboard focus and reduced-motion support. Collection cards and tool pages are distinct levels; no fake execution or test indicators.
+## Editorial direction
 
-CSS tokens in docs/assets/style.css. Impeccable craft principles applied manually; the native engine has not been run in this chat. Category/product illustrations are original SVG geometry, not upstream screenshots.
+Discover tools worth keeping. The public library uses a restrained light editorial surface and a cinematic photographic hero, with graphite, glass and carefully controlled teal accents. Use original, high-resolution imagery that expresses the real purpose of a tool; do not substitute weak procedural art or misleading screenshots. The first-screen library image and Sherlock cover in the approved visual edition are original 1536 × 1024 WebP assets. They are conceptual artwork, not tool screenshots.
 
-## Cinematic material edition
+## Structure and motion
 
-Replace flat pictorial covers with original rendered metallic and glass material studies, separated by collection. Use a dark cinematic introductory surface and a light reading surface. Each tool starts with a three-step illustrative walkthrough: inputs, process, reviewed output. Bounded automatic motion pauses offscreen or on request and is disabled under reduced-motion preferences; manual steps remain usable. The page then contains prerequisites, exact documented setup where appropriate, working process, example, troubleshooting, original sources and evidence status. The images are editorial material studies, not product screenshots. Do not imply software runs in this website. Impeccable craft-floor and animate methods applied manually; native detector not executed.
+English first, parallel Russian routes, genuine semantic controls, clear collection navigation and practical guides. The home page features the collection index and a product example with a real interactive workflow. The Sherlock guide uses a distinct visual scene for each step (authorized scope, possible matches, verified inventory), manual step selection, Play/Pause/Replay, four-second bounded steps, offscreen pause and reduced-motion support. The site does not run Sherlock or collect scan inputs. Other existing product routes and their editorial artwork remain intact pending individual visual reviews.
+
+## Design quality
+
+Use Golos Text, consistent spacing and tokenized colors. Match approved preview composition, not a low-resolution substitute. Every new/updated product presentation must follow the maintainer's Visual Director standard and the installed Impeccable design methodology: read the brief and craft floor, use purposeful motion, check desktop/mobile layout, inspect actual rendered interactions, and run the native detector when available. A manual review must be labeled as such. Do not claim a runtime test, a native detector result or independent validation without evidence.
+
+Keep generation reproducible in scripts/build.mjs. Shared CSS and JS live in docs/assets/. The English and Russian pages share the same information architecture.

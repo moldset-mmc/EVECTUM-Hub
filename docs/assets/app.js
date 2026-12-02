@@ -7,7 +7,7 @@ for(const root of document.querySelectorAll("[data-demo]")){
  root.classList.add("demo-ready");control.hidden=false;tabs.forEach(t=>t.hidden=false);
  const select=(index,animate=true)=>{active=Math.max(0,Math.min(index,panels.length-1));root.dataset.stage=String(active);panels.forEach((p,i)=>p.hidden=i!==active);tabs.forEach((t,i)=>t.setAttribute("aria-pressed",String(i===active)));track?.style.setProperty("--progress",String((active+1)/panels.length));if(animate&&!reduced.matches&&typeof panels[active].animate==="function"){panels[active].animate([{opacity:.35,transform:"translateY(7px)"},{opacity:1,transform:"translateY(0)"}],{duration:360,easing:"cubic-bezier(.16,1,.3,1)"});}};
  const pause=()=>{if(timer!==null)clearTimeout(timer);timer=null;playing=false;control.textContent=active===panels.length-1?control.dataset.replay:control.dataset.play;};
- const schedule=()=>{timer=setTimeout(()=>{if(active+1<panels.length){select(active+1);if(active+1===panels.length)pause();else schedule();}else pause();},3000);};
+ const schedule=()=>{timer=setTimeout(()=>{if(active+1<panels.length){select(active+1);if(active+1===panels.length)pause();else schedule();}else pause();},4000);};
  const play=(restart=false)=>{pause();if(restart||active===panels.length-1)select(0);playing=true;control.textContent=control.dataset.pause;schedule();};
  select(0,false);control.textContent=control.dataset.play;
  control.addEventListener("click",()=>playing?pause():play(active===panels.length-1));
