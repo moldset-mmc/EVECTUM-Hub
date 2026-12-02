@@ -116,6 +116,20 @@
           "tools": [
             "llm-for-zotero"
           ]
+        },
+        {
+          "slug": "implementation-methods",
+          "name": {
+            "en": "Implementation methodologies",
+            "ru": "Методологии внедрения"
+          },
+          "intro": {
+            "en": "Professional guides to delivering measurable value through technology.",
+            "ru": "Профессиональные руководства по внедрению технологий и измерению бизнес-результатов."
+          },
+          "tools": [
+            "fde"
+          ]
         }
       ]
     }
@@ -1045,6 +1059,235 @@
               "ru": "README и приватность"
             },
             "url": "https://github.com/yilewang/llm-for-zotero"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "fde",
+      "id": "EH-000004",
+      "art": "fde",
+      "name": "FDE — The Guidance Book",
+      "type": {
+        "en": "Professional handbook",
+        "ru": "Профессиональная книга"
+      },
+      "license": "Author's terms / Условия автора",
+      "version": "1.0.26 (PDF)",
+      "status": "documented",
+      "url": "https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer",
+      "docs": "https://fde4.ai/",
+      "lead": {
+        "en": "Turn technical capabilities into measurable customer value, from identifying the right problem to deployment, adoption and repeatable delivery.",
+        "ru": "Как превратить технологические возможности в измеримый результат для клиента: от выбора задачи до внедрения, сопровождения и масштабирования."
+      },
+      "summary": {
+        "en": "The handbook explores Forward Deployed Engineering: a role connecting software development, domain understanding and delivery inside a customer organization. The author examines the origins of the role, the full customer lifecycle and examples from technology companies. It is a working methodology, not software to install.",
+        "ru": "Книга посвящена FDE — инженеру, который соединяет разработку, понимание предметной области и внедрение у заказчика. Автор исследует происхождение роли, полный цикл работы с клиентом и примеры из технологических компаний. Это руководство по организации работы, а не приложение, которое нужно устанавливать."
+      },
+      "why": {
+        "en": "Recommended for study by delivery engineers, technology leaders and automation teams. Particularly relevant are problem selection before development, impact verification after launch and extraction of reusable solutions. This editorial assessment is not evidence of commercial effectiveness.",
+        "ru": "Рекомендуем для изучения руководителям технологических проектов, инженерам внедрения и командам автоматизации. Особенно полезна постановка задачи до разработки, проверка эффекта после запуска и выделение повторно используемых решений. Это экспертная рекомендация, не подтверждение коммерческой эффективности."
+      },
+      "features": {
+        "en": [
+          "Choose the right problem: Clarify the problem, its cost, data constraints and baseline metrics.",
+          "Earn customer trust: Agree on expectations, the scope of a pilot and acceptance criteria.",
+          "Activate deployment: Integrate a small working scenario, train users and check quality.",
+          "Protect ongoing value: Monitor adoption and address the reasons staff return to the old workflow.",
+          "Expand delivery: Discuss additional problems and support economics once the impact is proven.",
+          "Scale repeatable solutions: Extract common components while preserving each customer’s specific needs and confidentiality."
+        ],
+        "ru": [
+          "Выбрать правильную задачу: Уточнить проблему, её цену, ограничения данных и исходные показатели.",
+          "Завоевать доверие: Согласовать ожидания, границы пилота и критерии приёмки.",
+          "Запустить внедрение: Интегрировать небольшой рабочий сценарий, обучить пользователей и проверить качество.",
+          "Удержать ценность: Следить за использованием и устранять причины, по которым сотрудники возвращаются к старому процессу.",
+          "Расширить внедрение: После доказанного эффекта обсуждать новые задачи и экономику сопровождения.",
+          "Масштабировать: Выделять общие компоненты, сохраняя особенности и конфиденциальность каждого клиента."
+        ]
+      },
+      "start": {
+        "en": "Start with one bounded workflow rather than an entire enterprise transformation. The following scenario is an original EVECTUM example, not a case taken from the book.",
+        "ru": "Начните с одного ограниченного процесса, а не с полной автоматизации предприятия. Следующий сценарий — самостоятельный пример EVECTUM, а не готовый кейс из книги."
+      },
+      "limits": {
+        "en": "The original is free to read. The author permits noncommercial sharing with attribution; any commercial use of the materials requires prior written permission. The book is primarily in Chinese. EVECTUM has not independently checked every reported case or validated the methodology in a controlled pilot.",
+        "ru": "Оригинал доступен бесплатно. Автор разрешает чтение и некоммерческое распространение с указанием авторства и источника; любое коммерческое использование материалов требует предварительного письменного разрешения. Книга преимущественно на китайском. Независимая проверка всех 165 кейсов и практическая апробация методологии не выполнены."
+      },
+      "guide": {
+        "description": {
+          "en": "Start with one bounded workflow rather than an entire enterprise transformation. The following scenario is an original EVECTUM example, not a case taken from the book.",
+          "ru": "Начните с одного ограниченного процесса, а не с полной автоматизации предприятия. Следующий сценарий — самостоятельный пример EVECTUM, а не готовый кейс из книги."
+        },
+        "requirements": {
+          "en": [
+            "Access to the original handbook; no software installation.",
+            "One authorized, measurable pilot workflow."
+          ],
+          "ru": [
+            "Доступ к оригиналу книги; установка ПО не нужна.",
+            "Один согласованный процесс с измеримой приёмкой."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Read the original",
+              "ru": "Прочитайте оригинал"
+            },
+            "body": {
+              "en": "Read the introduction, problem selection and deployment chapters. Review the metrics and sources.",
+              "ru": "Изучите введение, главы о выборе задачи и внедрении, показатели и источники."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Choose the right problem",
+              "ru": "Выбрать правильную задачу"
+            },
+            "body": {
+              "en": "Clarify the problem, its cost, data constraints and baseline metrics.",
+              "ru": "Уточнить проблему, её цену, ограничения данных и исходные показатели."
+            }
+          },
+          {
+            "title": {
+              "en": "Earn customer trust",
+              "ru": "Завоевать доверие"
+            },
+            "body": {
+              "en": "Agree on expectations, the scope of a pilot and acceptance criteria.",
+              "ru": "Согласовать ожидания, границы пилота и критерии приёмки."
+            }
+          },
+          {
+            "title": {
+              "en": "Activate deployment",
+              "ru": "Запустить внедрение"
+            },
+            "body": {
+              "en": "Integrate a small working scenario, train users and check quality.",
+              "ru": "Интегрировать небольшой рабочий сценарий, обучить пользователей и проверить качество."
+            }
+          },
+          {
+            "title": {
+              "en": "Protect ongoing value",
+              "ru": "Удержать ценность"
+            },
+            "body": {
+              "en": "Monitor adoption and address the reasons staff return to the old workflow.",
+              "ru": "Следить за использованием и устранять причины, по которым сотрудники возвращаются к старому процессу."
+            }
+          },
+          {
+            "title": {
+              "en": "Expand delivery",
+              "ru": "Расширить внедрение"
+            },
+            "body": {
+              "en": "Discuss additional problems and support economics once the impact is proven.",
+              "ru": "После доказанного эффекта обсуждать новые задачи и экономику сопровождения."
+            }
+          },
+          {
+            "title": {
+              "en": "Scale repeatable solutions",
+              "ru": "Масштабировать"
+            },
+            "body": {
+              "en": "Extract common components while preserving each customer’s specific needs and confidentiality.",
+              "ru": "Выделять общие компоненты, сохраняя особенности и конфиденциальность каждого клиента."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Service intake pilot",
+            "ru": "Пилот приёма обращений"
+          },
+          "task": {
+            "en": "A service business loses incoming requests between phone calls, messaging and its CRM. With owner authorization, choose one channel. Verify request creation, assignment and delivery confirmation.",
+            "ru": "В сервисном предприятии входящие обращения теряются между телефоном, мессенджерами и CRM. С разрешения владельца выберите один канал. Проверьте создание обращения, назначение ответственного и подтверждение доставки."
+          },
+          "result": {
+            "en": "Compare captured request rate, response time and duplicates before and after. After validation, separate common integration components from client-specific settings and data.",
+            "ru": "Сравните долю зарегистрированных обращений, время реакции и число дублей до и после. После проверки отделите общие компоненты интеграции от конфигурации и данных клиента."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "Separate evidence from illustration",
+              "ru": "Отделяйте доказательства от иллюстраций"
+            },
+            "body": {
+              "en": "The original is free to read. The author permits noncommercial sharing with attribution; any commercial use of the materials requires prior written permission. The book is primarily in Chinese. EVECTUM has not independently checked every reported case or validated the methodology in a controlled pilot.",
+              "ru": "Оригинал доступен бесплатно. Автор разрешает чтение и некоммерческое распространение с указанием авторства и источника; любое коммерческое использование материалов требует предварительного письменного разрешения. Книга преимущественно на китайском. Независимая проверка всех 165 кейсов и практическая апробация методологии не выполнены."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Problem",
+              "ru": "Проблема"
+            },
+            "value": {
+              "en": "Understand the business",
+              "ru": "Понять бизнес"
+            },
+            "body": {
+              "en": "Identify a bottleneck, available data and success criteria.",
+              "ru": "Определить узкое место, доступность данных и критерии успеха."
+            }
+          },
+          {
+            "title": {
+              "en": "Deploy",
+              "ru": "Внедрение"
+            },
+            "value": {
+              "en": "Embed the solution",
+              "ru": "Встроить решение"
+            },
+            "body": {
+              "en": "Validate a small scenario within a real workflow, with the people who use it.",
+              "ru": "Проверить небольшой сценарий в реальном процессе, с участием сотрудников."
+            }
+          },
+          {
+            "title": {
+              "en": "Verify",
+              "ru": "Результат"
+            },
+            "value": {
+              "en": "Verify the impact",
+              "ru": "Подтвердить эффект"
+            },
+            "body": {
+              "en": "Compare before-and-after metrics and identify reusable components.",
+              "ru": "Сравнить показатели до и после. Выделить повторно используемые компоненты."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Original repository and contents",
+              "ru": "Оригинальный репозиторий и оглавление"
+            },
+            "url": "https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer"
+          },
+          {
+            "label": {
+              "en": "Official website",
+              "ru": "Официальный сайт"
+            },
+            "url": "https://fde4.ai/"
           }
         ]
       }

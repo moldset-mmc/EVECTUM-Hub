@@ -1,5 +1,6 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {dirname} from 'node:path';
+import {renderFdeCard} from './fde-card.mjs';
 const data=JSON.parse(readFileSync('catalog.public.json','utf8'));
 function build(d){
 const files={};const put=(p,c)=>files["docs/"+p]=c;
@@ -35,7 +36,7 @@ const cRoute=c=>`collections/${c.slug}/`;const sRoute=(c,s)=>`collections/${c.sl
 const label=(t)=>t.status==="documented"?u.sourceReviewed:u.candidate;
 const count=(n,sub=false)=>lang==="en"?`${n} ${sub?(n===1?"subcollection":"subcollections"):(n===1?"tool":"tools")}`:`${n} ${sub?(n===1?"подкаталог":n<5?"подкаталога":"подкаталогов"):(n===1?"инструмент":n<5?"инструмента":"инструментов")}`;
 function context(route){const path=L(route),prefix="../".repeat(path.split("/").filter(Boolean).length)||"./";return{path,prefix,href:r=>prefix+L(r),alt:r=>prefix+tr(lang==="en"?"ru":"en",r),asset:p=>prefix+"assets/"+p};}
-function artImg(ctx,k,loading="lazy"){const names={sherlock:"security",pencil:"design",drama:"creative",zotero:"knowledge"};return `<img src="${ctx.asset((names[k]||k)+".jpg")}" alt="" width="768" height="420" loading="${loading}" decoding="async">`;}
+function artImg(ctx,k,loading="lazy"){const names={sherlock:"security",pencil:"design",drama:"creative",zotero:"knowledge"};return `<img src="${ctx.asset(k==="fde"?"fde.svg":(names[k]||k)+".jpg")}" alt="" width="768" height="420" loading="${loading}" decoding="async">`;}
 function card(ctx,c,index=0){const n=c.subcollections.reduce((a,s)=>a+s.tools.length,0);return `<a class="collection-card" href="${ctx.href(cRoute(c))}" aria-label="${esc(u.openCollection+": "+tx(c.name))}"><div class="art-window">${artImg(ctx,c.art,index<2?"eager":"lazy")}</div><div class="collection-body"><div><span class="count">${esc(count(c.subcollections.length,true))} / ${esc(count(n))}</span><h3>${esc(tx(c.name))}</h3></div><span class="round-link">${arrow}</span><p>${esc(tx(c.intro))}</p></div></a>`;}
 function demo(ctx,t){
 const g=t.guide,local=x=>x[lang],en=lang==="en",map={sherlock:"security",pencil:"design",drama:"creative",zotero:"knowledge"},name=map[t.art]||t.art;
@@ -69,5 +70,6 @@ put("404.html",`<!doctype html><html lang="en"><meta charset="utf-8"><meta name=
 return {files,routes,all:all.map(i=>i.route)};
 }
 const result=build(data);
+if(data.tools.some(t=>t.slug==='fde')) for(const lang of data.languages){const route=(lang==='ru'?'ru/':'')+'collections/knowledge/implementation-methods/fde/';result.files['docs/'+route+'index.html']=renderFdeCard(lang,data.base);}
 for(const [path,content] of Object.entries(result.files)){mkdirSync(dirname(path),{recursive:true});writeFileSync(path,content);}
 console.log(`Generated ${result.routes.length} localized pages.`);
