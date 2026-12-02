@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "brand": "EVECTUM Hub",
+  "base": "https://moldset-mmc.github.io/EVECTUM-Hub/",
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "collections": [
+    {
+      "slug": "security",
+      "art": "security",
+      "name": {
+        "en": "Security & privacy",
+        "ru": "Безопасность и приватность"
+      },
+      "intro": {
+        "en": "Understand your digital exposure. Make better-informed security decisions.",
+        "ru": "Понимайте свои цифровые риски и принимайте обоснованные решения о безопасности."
+      },
+      "subcollections": [
+        {
+          "slug": "digital-footprint",
+          "name": {
+            "en": "Digital footprint",
+            "ru": "Цифровой след"
+          },
+          "intro": {
+            "en": "Tools for reviewing public brand presence and verifying potential matches.",
+            "ru": "Инструменты для проверки публичного присутствия бренда и подтверждения возможных совпадений."
+          },
+          "tools": [
+            "sherlock"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "design-development",
+      "art": "design",
+      "name": {
+        "en": "Design & development",
+        "ru": "Дизайн и разработка"
+      },
+      "intro": {
+        "en": "Connect thoughtful design with the tools that turn it into software.",
+        "ru": "От продуманного дизайна до инструментов, которые превращают его в программный продукт."
+      },
+      "subcollections": [
+        {
+          "slug": "design-to-code",
+          "name": {
+            "en": "Design to code",
+            "ru": "От дизайна к коду"
+          },
+          "intro": {
+            "en": "Explore practical ways to connect interface design and coding agents.",
+            "ru": "Практические способы связать дизайн интерфейсов и агентов программирования."
+          },
+          "tools": [
+            "pencil"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "creative-ai",
+      "art": "creative",
+      "name": {
+        "en": "Creative AI",
+        "ru": "Творческий ИИ"
+      },
+      "intro": {
+        "en": "Go from an idea to a structured visual story with useful creative workflows.",
+        "ru": "От идеи до целостной визуальной истории с помощью полезных творческих процессов."
+      },
+      "subcollections": [
+        {
+          "slug": "video-storytelling",
+          "name": {
+            "en": "Video & storytelling",
+            "ru": "Видео и визуальные истории"
+          },
+          "intro": {
+            "en": "Agent skills and workflows for scripts, scenes and video production.",
+            "ru": "Навыки агентов и процессы для сценариев, раскадровки и производства видео."
+          },
+          "tools": [
+            "drama-skills"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "knowledge",
+      "art": "knowledge",
+      "name": {
+        "en": "Knowledge & research",
+        "ru": "Знания и исследования"
+      },
+      "intro": {
+        "en": "Read, connect and question information without losing sight of its sources.",
+        "ru": "Читайте, связывайте и анализируйте информацию, сохраняя связь с первоисточниками."
+      },
+      "subcollections": [
+        {
+          "slug": "research-assistants",
+          "name": {
+            "en": "Research assistants",
+            "ru": "Помощники исследователя"
+          },
+          "intro": {
+            "en": "Discover ways to work with documents, evidence and research notes.",
+            "ru": "Инструменты для работы с документами, доказательствами и исследовательскими заметками."
+          },
+          "tools": [
+            "llm-for-zotero"
+          ]
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "slug": "sherlock",
+      "id": "EH-000002",
+      "art": "sherlock",
+      "name": "Sherlock",
+      "type": {
+        "en": "Command-line tool",
+        "ru": "Инструмент командной строки"
+      },
+      "license": "MIT",
+      "version": "0.16.2",
+      "status": "documented",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "docs": "https://sherlockproject.xyz/",
+      "lead": {
+        "en": "Review the public footprint of your own brand.",
+        "ru": "Проверьте публичный цифровой след собственного бренда."
+      },
+      "summary": {
+        "en": "An open-source tool that checks public username availability and returns possible profile matches across supported sites.",
+        "ru": "Инструмент с открытым исходным кодом, который проверяет публичные имена пользователей на поддерживаемых площадках и показывает возможные совпадения."
+      },
+      "why": {
+        "en": "Useful for reviewing where your organization appears online and building a list of findings for manual verification. A matching username alone does not prove identity or ownership.",
+        "ru": "Полезен для проверки присутствия организации в интернете и формирования списка результатов для ручной верификации. Совпадение имени не доказывает личность или принадлежность аккаунта."
+      },
+      "features": {
+        "en": [
+          "Checks selected supported public sites by username.",
+          "Exports findings in CSV or XLSX for further review.",
+          "Runs as a Python command-line application."
+        ],
+        "ru": [
+          "Проверяет имена пользователей на выбранных поддерживаемых публичных площадках.",
+          "Экспортирует результаты в CSV или XLSX для дальнейшей проверки.",
+          "Работает как приложение Python с командной строкой."
+        ]
+      },
+      "start": {
+        "en": "Read the official installation guide and review the license. Use an isolated Python environment, follow the platform's terms, and restrict checks to your own organization or authorized accounts.",
+        "ru": "Изучите официальное руководство по установке и лицензию. Используйте изолированное окружение Python, соблюдайте правила площадок и ограничивайте проверку своей организацией или авторизованными аккаунтами."
+      },
+      "limits": {
+        "en": "The catalog documents release 0.16.2. We have not verified live scanning or agent integration. False positives, unavailable sites and changes to website behavior can affect results.",
+        "ru": "В каталоге описан релиз 0.16.2. Работа сканирования и интеграция с агентами нами не проверены. Возможны ложные совпадения, недоступность площадок и изменения их поведения."
+      }
+    },
+    {
+      "slug": "pencil",
+      "art": "pencil",
+      "name": "Pencil MCP",
+      "type": {
+        "en": "Design integration",
+        "ru": "Интеграция дизайна"
+      },
+      "license": null,
+      "version": null,
+      "status": "candidate",
+      "url": "https://www.pen.dev/",
+      "docs": "https://docs.pen.dev/getting-started/installation",
+      "lead": {
+        "en": "Bring interface design closer to coding agents.",
+        "ru": "Свяжите дизайн интерфейсов с агентами разработки."
+      },
+      "summary": {
+        "en": "A design workflow using Pencil and MCP to help compatible coding agents work with design context.",
+        "ru": "Рабочий процесс с Pencil и MCP для передачи контекста дизайна совместимым агентам программирования."
+      },
+      "why": {
+        "en": "A promising direction for moving from a visual design to implementation while keeping the design intent visible.",
+        "ru": "Перспективное направление для перехода от визуального макета к реализации с сохранением дизайнерского замысла."
+      },
+      "features": {
+        "en": [
+          "Explore editable design files and agent-assisted workflows.",
+          "Review the official MCP setup for your chosen coding environment."
+        ],
+        "ru": [
+          "Изучите редактируемые макеты и рабочие процессы с агентами.",
+          "Проверьте официальную настройку MCP для выбранной среды разработки."
+        ]
+      },
+      "start": {
+        "en": "Start with the official documentation. Check current requirements, availability and licensing before installing or connecting an agent.",
+        "ru": "Начните с официальной документации. Перед установкой или подключением агента проверьте актуальные требования, доступность и лицензионные условия."
+      },
+      "limits": {
+        "en": "Evaluation candidate. No release version, license classification or full integration test is claimed in this public listing.",
+        "ru": "Кандидат на изучение. В этой публичной карточке не утверждаются версия релиза, классификация лицензии или результат полного интеграционного теста."
+      }
+    },
+    {
+      "slug": "drama-skills",
+      "id": "EH-000001",
+      "art": "drama",
+      "name": "Drama Skills",
+      "type": {
+        "en": "Agent skill suite",
+        "ru": "Набор навыков агентов"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/zenstory-ai/drama-skills",
+      "docs": "https://github.com/zenstory-ai/drama-skills/blob/main/README_EN.md",
+      "lead": {
+        "en": "Give AI video production a repeatable workflow.",
+        "ru": "Организуйте производство AI-видео как повторяемый процесс."
+      },
+      "summary": {
+        "en": "A collection of 12 agent skills for short AI videos and video comics, covering writing, visual development, storyboarding, prompts, generation, editing and review.",
+        "ru": "Набор из 12 навыков агентов для коротких AI-видео и видеокомиксов: сценарий, визуальный дизайн, раскадровка, промпты, генерация, монтаж и проверка."
+      },
+      "why": {
+        "en": "Useful when you want to structure a creative project from a script to a storyboard before committing to generation costs.",
+        "ru": "Полезен, когда нужно выстроить творческий проект от сценария до раскадровки до затрат на генерацию."
+      },
+      "features": {
+        "en": [
+          "Separate creative work into purposeful stages.",
+          "Use compatible agent-skill workflows.",
+          "Review storyboards and prompts before production."
+        ],
+        "ru": [
+          "Разделяйте творческую работу на последовательные этапы.",
+          "Используйте совместимые рабочие процессы навыков агентов.",
+          "Проверяйте раскадровки и промпты перед производством."
+        ]
+      },
+      "start": {
+        "en": "Read the upstream English guide. Review the required Node.js, Python and FFmpeg dependencies and any external generation costs before installation.",
+        "ru": "Прочитайте оригинальное руководство на английском. Перед установкой изучите требования к Node.js, Python и FFmpeg, а также возможную стоимость внешней генерации."
+      },
+      "limits": {
+        "en": "Documentation reviewed; output quality and agent execution are not yet independently tested by this catalog.",
+        "ru": "Документация изучена; качество результатов и выполнение агентами ещё не проверены независимо в рамках каталога."
+      }
+    },
+    {
+      "slug": "llm-for-zotero",
+      "art": "zotero",
+      "name": "LLM-for-Zotero",
+      "type": {
+        "en": "Research extension",
+        "ru": "Расширение для исследований"
+      },
+      "license": "AGPL-3.0",
+      "version": null,
+      "status": "candidate",
+      "url": "https://github.com/yilewang/llm-for-zotero",
+      "docs": "https://github.com/yilewang/llm-for-zotero",
+      "lead": {
+        "en": "Ask better questions of your research library.",
+        "ru": "Задавайте более точные вопросы своей библиотеке исследований."
+      },
+      "summary": {
+        "en": "A Zotero extension for model-assisted reading and working with research documents and notes.",
+        "ru": "Расширение Zotero для чтения с помощью языковых моделей и работы с исследовательскими документами и заметками."
+      },
+      "why": {
+        "en": "Worth evaluating for a source-oriented workflow in which you compare answers against the underlying documents.",
+        "ru": "Стоит изучить для работы с первоисточниками, когда ответы необходимо сопоставлять с исходными документами."
+      },
+      "features": {
+        "en": [
+          "Explore questions across research documents.",
+          "Review supported model connections and source-reference features."
+        ],
+        "ru": [
+          "Изучайте вопросы по исследовательским документам.",
+          "Проверьте доступные подключения моделей и функции ссылок на источники."
+        ]
+      },
+      "start": {
+        "en": "Read the project's README and license. Check compatible Zotero versions, model configuration and privacy implications before testing.",
+        "ru": "Прочитайте README проекта и лицензию. Перед тестированием проверьте совместимые версии Zotero, настройку модели и условия приватности."
+      },
+      "limits": {
+        "en": "Evaluation candidate. Comparative quality, accuracy and costs have not been verified by this catalog.",
+        "ru": "Кандидат на изучение. Сравнительное качество, точность и затраты в рамках каталога не проверены."
+      }
+    }
+  ]
+}
