@@ -16,4 +16,8 @@ The public catalog contains descriptions, category and subcategory pages, origin
 
 ## Design
 
-See PRODUCT.md and DESIGN.md. Every thematic collection and product has original vector artwork, responsive layout and keyboard-accessible navigation. All pages are generated as real HTML routes.
+See PRODUCT.md and DESIGN.md. Every thematic collection and product has original material-study artwork and an explanatory workflow on each product page, responsive layout and keyboard-accessible navigation. All pages are generated as real HTML routes.
+
+## Practical cards
+
+Every listing includes a localized source-backed tutorial and a bounded, accessible three-step overview. The rendered JPEG material studies in `docs/assets/` are independent editorial illustrations; the site has no hosted execution or external analytics.

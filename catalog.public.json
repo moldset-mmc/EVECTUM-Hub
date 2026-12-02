@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "brand": "EVECTUM Hub",
   "base": "https://moldset-mmc.github.io/EVECTUM-Hub/",
   "languages": [
@@ -166,6 +166,193 @@
       "limits": {
         "en": "The catalog documents release 0.16.2. We have not verified live scanning or agent integration. False positives, unavailable sites and changes to website behavior can affect results.",
         "ru": "В каталоге описан релиз 0.16.2. Работа сканирования и интеграция с агентами нами не проверены. Возможны ложные совпадения, недоступность площадок и изменения их поведения."
+      },
+      "guide": {
+        "description": {
+          "en": "A practical, consent-based review of your organization's public accounts.",
+          "ru": "Практическая проверка публичных аккаунтов своей организации с разрешения владельца."
+        },
+        "requirements": {
+          "en": [
+            "Python environment with pipx, or another upstream-supported installation method.",
+            "An approved list of your own organization or brand accounts to review.",
+            "Internet access and a manual review process for results."
+          ],
+          "ru": [
+            "Среда Python с pipx либо другой способ установки из документации.",
+            "Утверждённый список аккаунтов собственной организации или бренда.",
+            "Доступ в интернет и процесс ручной проверки результатов."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Install the documented release",
+              "ru": "Установите описанный релиз"
+            },
+            "body": {
+              "en": "Use the official PyPI distribution in an isolated environment. The version is pinned to the release covered by this card.",
+              "ru": "Используйте официальный пакет PyPI в изолированной среде. Версия закреплена за релизом, описанным в карточке."
+            },
+            "code": "pipx install sherlock-project==0.16.2"
+          },
+          {
+            "title": {
+              "en": "Check the executable",
+              "ru": "Проверьте запуск"
+            },
+            "body": {
+              "en": "Confirm the version and inspect the available options before using it. If the version differs, check upstream documentation for that release.",
+              "ru": "Сверьте версию и доступные параметры до использования. Если версия отличается, проверьте руководство соответствующего релиза."
+            },
+            "code": "sherlock --version\nsherlock --help"
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Define the scope",
+              "ru": "Определите область проверки"
+            },
+            "body": {
+              "en": "Use only the approved public identifiers of your organization. Exclude private individuals, unknown third parties and sensitive personal data.",
+              "ru": "Используйте только согласованные публичные имена своей организации. Исключите частных лиц, посторонних и персональные данные."
+            }
+          },
+          {
+            "title": {
+              "en": "Review the official usage guide",
+              "ru": "Изучите руководство по использованию"
+            },
+            "body": {
+              "en": "Start with a small approved set of public platforms; use the supported settings described in the official usage guide. Review platform terms and respect restrictions.",
+              "ru": "Начните с небольшого согласованного набора публичных площадок; применяйте параметры из официального руководства. Соблюдайте условия и ограничения площадок."
+            }
+          },
+          {
+            "title": {
+              "en": "Classify possible matches",
+              "ru": "Разберите совпадения"
+            },
+            "body": {
+              "en": "Treat every reported match as an unverified lead. Compare it against your organization's official links and ownership records.",
+              "ru": "Считайте каждое совпадение непроверенной находкой. Сопоставьте его с официальными ссылками и реестром собственных аккаунтов."
+            }
+          },
+          {
+            "title": {
+              "en": "Record the reviewed outcome",
+              "ru": "Зафиксируйте проверенный результат"
+            },
+            "body": {
+              "en": "Export only necessary organization-related findings to a private review file. Classify them as confirmed, requires review, or unavailable; don't publish unverified accusations.",
+              "ru": "Сохраняйте только необходимые результаты, относящиеся к организации, в закрытый отчёт. Разделяйте подтверждённое, требующее проверки и недоступное; не публикуйте непроверенные обвинения."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Example: a quarterly brand inventory",
+            "ru": "Пример: квартальная инвентаризация бренда"
+          },
+          "task": {
+            "en": "Compare the organization's approved public account list with possible matches. Review each match manually; mark the evidence and owner confirmation.",
+            "ru": "Сопоставьте утверждённый список публичных аккаунтов организации с возможными совпадениями. Проверьте каждый результат вручную; укажите доказательство и подтверждение владельца."
+          },
+          "result": {
+            "en": "A private, reviewed inventory with platform, official account reference, verification state and next action. A matching name alone does not establish ownership.",
+            "ru": "Закрытый проверенный реестр: площадка, официальный аккаунт, статус проверки и следующий шаг. Само совпадение имени не подтверждает владение."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "Command is not found",
+              "ru": "Команда не найдена"
+            },
+            "body": {
+              "en": "Check the pipx installation and its executable path. Do not replace a pinned version silently.",
+              "ru": "Проверьте установку pipx и путь к исполняемому файлу. Не заменяйте закреплённую версию без проверки."
+            }
+          },
+          {
+            "title": {
+              "en": "A result cannot be verified",
+              "ru": "Результат не подтверждается"
+            },
+            "body": {
+              "en": "Mark it uncertain and verify manually. Do not infer identity from a username or treat network errors as evidence of absence.",
+              "ru": "Отметьте неопределённость и проверьте вручную. Не устанавливайте личность по имени пользователя и не считайте сетевую ошибку доказательством отсутствия аккаунта."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Scope",
+              "ru": "Область"
+            },
+            "value": {
+              "en": "Approved brand list",
+              "ru": "Утверждённый список бренда"
+            },
+            "body": {
+              "en": "Start with accounts you own or have permission to review.",
+              "ru": "Начните с аккаунтов, которыми владеете или которые разрешено проверять."
+            }
+          },
+          {
+            "title": {
+              "en": "Review",
+              "ru": "Проверка"
+            },
+            "value": {
+              "en": "Possible public matches",
+              "ru": "Возможные публичные совпадения"
+            },
+            "body": {
+              "en": "Supported public sources produce leads for human review, not proof of ownership.",
+              "ru": "Поддерживаемые публичные источники дают кандидатов для ручной проверки, а не доказательства владения."
+            }
+          },
+          {
+            "title": {
+              "en": "Verify",
+              "ru": "Подтверждение"
+            },
+            "value": {
+              "en": "Reviewed brand inventory",
+              "ru": "Проверенный реестр бренда"
+            },
+            "body": {
+              "en": "Compare the leads with official records; keep uncertain findings separate.",
+              "ru": "Сопоставьте находки с официальными данными; отделите сомнительные результаты."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Installation",
+              "ru": "Установка"
+            },
+            "url": "https://sherlockproject.xyz/installation"
+          },
+          {
+            "label": {
+              "en": "Usage and options",
+              "ru": "Использование и параметры"
+            },
+            "url": "https://sherlockproject.xyz/usage"
+          },
+          {
+            "label": {
+              "en": "Pinned release",
+              "ru": "Закреплённый релиз"
+            },
+            "url": "https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2"
+          }
+        ]
       }
     },
     {
@@ -210,6 +397,191 @@
       "limits": {
         "en": "Evaluation candidate. No release version, license classification or full integration test is claimed in this public listing.",
         "ru": "Кандидат на изучение. В этой публичной карточке не утверждаются версия релиза, классификация лицензии или результат полного интеграционного теста."
+      },
+      "guide": {
+        "description": {
+          "en": "A practical first design-to-code experiment with an open .pen document.",
+          "ru": "Практический первый эксперимент «дизайн → код» с открытым документом .pen."
+        },
+        "requirements": {
+          "en": [
+            "The pen.dev desktop application or supported IDE extension.",
+            "A compatible, authenticated agent such as Codex or Claude Code for the external MCP workflow.",
+            "A disposable .pen test document, separate from production designs."
+          ],
+          "ru": [
+            "Приложение pen.dev или поддерживаемое расширение IDE.",
+            "Совместимый авторизованный агент, например Codex или Claude Code, для внешнего MCP.",
+            "Отдельный тестовый документ .pen, не производственный макет."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Install and open a test file",
+              "ru": "Установите и откройте тестовый файл"
+            },
+            "body": {
+              "en": "Use the official download or the pen.dev extension in VS Code/Cursor. Create or open a disposable .pen file; complete sign-in if required.",
+              "ru": "Используйте официальный установщик или расширение pen.dev для VS Code/Cursor. Создайте тестовый .pen и выполните вход при необходимости."
+            }
+          },
+          {
+            "title": {
+              "en": "Connect the chosen agent",
+              "ru": "Подключите выбранного агента"
+            },
+            "body": {
+              "en": "In pen.dev Settings → MCP, enable your supported client. Restart/reload that client and check that pencil appears in its live MCP list.",
+              "ru": "В Settings → MCP приложения pen.dev включите поддерживаемый клиент. Перезапустите клиент и убедитесь, что pencil отображается в его списке MCP."
+            }
+          },
+          {
+            "title": {
+              "en": "Verify the active document",
+              "ru": "Проверьте активный документ"
+            },
+            "body": {
+              "en": "With the test document open, ask the agent to read its current state before changing anything.",
+              "ru": "При открытом тестовом документе попросите агента сначала прочитать его состояние без изменений."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Describe one small interface",
+              "ru": "Опишите небольшой интерфейс"
+            },
+            "body": {
+              "en": "Choose a single purpose, such as a login form. Specify labels, dimensions and the intended layout, rather than asking for a whole application.",
+              "ru": "Выберите одну задачу, например форму входа. Укажите подписи, размеры и компоновку вместо запроса на целое приложение."
+            }
+          },
+          {
+            "title": {
+              "en": "Inspect the canvas change",
+              "ru": "Проверьте изменения холста"
+            },
+            "body": {
+              "en": "Review the layers, text, spacing and states. Confirm the change matches the prompt before allowing edits to your working design.",
+              "ru": "Проверьте слои, текст, отступы и состояния. Сопоставьте изменения с заданием до работы с основным макетом."
+            }
+          },
+          {
+            "title": {
+              "en": "Move toward implementation",
+              "ru": "Перейдите к реализации"
+            },
+            "body": {
+              "en": "Ask for a code implementation based on the reviewed design; compare it with the canvas at mobile and desktop sizes. Save the .pen document separately.",
+              "ru": "Попросите реализовать проверенный дизайн в коде; сравните с холстом на мобильном и настольном размерах. Сохраните .pen отдельно."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Example: a first component",
+            "ru": "Пример: первый компонент"
+          },
+          "task": {
+            "en": "In the open test document, add a rectangular primary button with the text “Continue”, 160 by 48 pixels. Then describe the layer and its dimensions without making further changes.",
+            "ru": "В открытом тестовом документе создайте прямоугольную основную кнопку с текстом «Продолжить», 160 × 48 пикселей. Затем опишите слой и его размеры без дальнейших изменений."
+          },
+          "result": {
+            "en": "An editable layer you can inspect and compare against the requested dimensions, followed by an agent response that refers to that same document.",
+            "ru": "Редактируемый слой, который можно проверить по заданным размерам, и ответ агента, относящийся к тому же документу."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The agent cannot see the canvas",
+              "ru": "Агент не видит холст"
+            },
+            "body": {
+              "en": "Keep the intended .pen document open, reload the connected client and inspect the live MCP list. Check which document is active before editing.",
+              "ru": "Оставьте нужный .pen открытым, перезапустите подключённый клиент и проверьте список MCP. Перед редактированием проверьте активный документ."
+            }
+          },
+          {
+            "title": {
+              "en": "The generated design differs",
+              "ru": "Дизайн отличается от задания"
+            },
+            "body": {
+              "en": "Check the selected layer, prompt and active document. Ask for one bounded adjustment, and compare the result rather than regenerating the whole file.",
+              "ru": "Проверьте выбранный слой, задание и активный документ. Попросите одно ограниченное исправление и сравните результат, а не пересоздавайте весь файл."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Open",
+              "ru": "Открытие"
+            },
+            "value": {
+              "en": "Editable .pen canvas",
+              "ru": "Редактируемый холст .pen"
+            },
+            "body": {
+              "en": "A design document is the shared context for your client and agent.",
+              "ru": "Документ дизайна становится общим контекстом для клиента и агента."
+            }
+          },
+          {
+            "title": {
+              "en": "Connect",
+              "ru": "Подключение"
+            },
+            "value": {
+              "en": "MCP design context",
+              "ru": "Контекст дизайна MCP"
+            },
+            "body": {
+              "en": "A connected agent reads the intended document and receives a bounded design task.",
+              "ru": "Подключённый агент читает нужный документ и получает ограниченную задачу."
+            }
+          },
+          {
+            "title": {
+              "en": "Review",
+              "ru": "Проверка"
+            },
+            "value": {
+              "en": "Design → implementation",
+              "ru": "Дизайн → реализация"
+            },
+            "body": {
+              "en": "Inspect actual layers, then use the reviewed design as a reference for code.",
+              "ru": "Проверьте реальные слои и используйте согласованный макет как основу кода."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Installation and clients",
+              "ru": "Установка и клиенты"
+            },
+            "url": "https://docs.pen.dev/getting-started/installation"
+          },
+          {
+            "label": {
+              "en": "AI integration",
+              "ru": "Интеграция с ИИ"
+            },
+            "url": "https://docs.pen.dev/getting-started/ai-integration"
+          },
+          {
+            "label": {
+              "en": "First design",
+              "ru": "Первый дизайн"
+            },
+            "url": "https://docs.pen.dev/getting-started/create-your-first-design"
+          }
+        ]
       }
     },
     {
@@ -257,6 +629,195 @@
       "limits": {
         "en": "Documentation reviewed; output quality and agent execution are not yet independently tested by this catalog.",
         "ru": "Документация изучена; качество результатов и выполнение агентами ещё не проверены независимо в рамках каталога."
+      },
+      "guide": {
+        "description": {
+          "en": "A repeatable creative pipeline, from a brief to a production-ready plan.",
+          "ru": "Повторяемый творческий процесс: от брифа до плана производства."
+        },
+        "requirements": {
+          "en": [
+            "A compatible agent-skill runtime, such as Codex or Claude Code.",
+            "Node.js with npx; Python 3.9+ for script-backed skills; FFmpeg/FFprobe for editing tasks.",
+            "A project folder, story brief, and a separate budget for any external generation."
+          ],
+          "ru": [
+            "Среда с поддержкой навыков агентов, например Codex или Claude Code.",
+            "Node.js с npx; Python 3.9+ для навыков со скриптами; FFmpeg/FFprobe для монтажа.",
+            "Папка проекта, бриф и отдельный бюджет на внешнюю генерацию при необходимости."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Review the skills",
+              "ru": "Изучите навыки"
+            },
+            "body": {
+              "en": "Read the upstream English guide and review the files to be installed. Start in a dedicated test project; avoid unnecessary global installation.",
+              "ru": "Прочитайте оригинальное руководство и проверьте устанавливаемые файлы. Начните с отдельного тестового проекта без лишней глобальной установки."
+            }
+          },
+          {
+            "title": {
+              "en": "Install in the test project",
+              "ru": "Установите в тестовый проект"
+            },
+            "body": {
+              "en": "From the project directory, run the documented skills installer, review its choices and confirm the selected host. The project-scoped command avoids the global flag.",
+              "ru": "Из папки проекта запустите установщик навыков по документации, проверьте его выбор и подтвердите нужную среду. Команда не включает глобальную установку."
+            },
+            "code": "npx skills add zenstory-ai/drama-skills"
+          },
+          {
+            "title": {
+              "en": "Check discovery",
+              "ru": "Проверьте доступность"
+            },
+            "body": {
+              "en": "Open a fresh agent session and verify the short-drama skills are recognized. Use the invocation convention documented for your agent.",
+              "ru": "Откройте новую сессию агента и проверьте, что навыки short-drama распознаны. Используйте способ вызова из документации своей среды."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Write the brief and script",
+              "ru": "Подготовьте бриф и сценарий"
+            },
+            "body": {
+              "en": "Set the audience, duration, aspect ratio, key message and visual constraints. Have the writing skill draft the episode or short scene.",
+              "ru": "Определите аудиторию, длительность, формат, сообщение и визуальные ограничения. Попросите навык сценария подготовить эпизод или сцену."
+            }
+          },
+          {
+            "title": {
+              "en": "Build visual continuity",
+              "ru": "Сформируйте визуальную связность"
+            },
+            "body": {
+              "en": "Create a consistent visual specification, character or object references and a shot list. Review the storyboard before generation.",
+              "ru": "Создайте единое визуальное описание, референсы персонажей или объектов и список кадров. Проверьте раскадровку до генерации."
+            }
+          },
+          {
+            "title": {
+              "en": "Approve production separately",
+              "ru": "Отдельно согласуйте производство"
+            },
+            "body": {
+              "en": "Review generation prompts, provider, quantities and estimated cost before any image, audio or video generation call.",
+              "ru": "До любых вызовов генерации изображений, звука или видео проверьте промпты, провайдера, количество и предполагаемую стоимость."
+            }
+          },
+          {
+            "title": {
+              "en": "Edit and review",
+              "ru": "Смонтируйте и проверьте"
+            },
+            "body": {
+              "en": "When assets exist, plan the edit, captions and audio; run the relevant upstream checks and compare the cut with the approved brief.",
+              "ru": "Когда материалы готовы, спланируйте монтаж, субтитры и звук; выполните соответствующие проверки и сравните ролик с утверждённым брифом."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Example: a 20-second product explainer",
+            "ru": "Пример: 20-секундное видео о продукте"
+          },
+          "task": {
+            "en": "Develop a 20-second vertical explainer with a script and a five-shot storyboard. Keep the product appearance consistent. Produce a reviewable shot list and prompts only; do not call generation APIs.",
+            "ru": "Подготовьте сценарий 20-секундного вертикального объясняющего ролика и раскадровку из пяти кадров. Сохраните единый внешний вид продукта. Верните список кадров и промпты; не вызывайте API генерации."
+          },
+          "result": {
+            "en": "A script, visual rules, shot descriptions and prompt drafts that can be reviewed before spending money on media generation.",
+            "ru": "Сценарий, визуальные правила, описания кадров и черновики промптов, которые можно проверить до оплаты генерации."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "Automated checks fail on your files",
+              "ru": "Автопроверки не принимают файлы"
+            },
+            "body": {
+              "en": "The upstream scripts expect specific Chinese document names and field structures. Creative guidance is language-independent; use the upstream conventions or adapt tooling deliberately.",
+              "ru": "Скрипты оригинала ожидают определённые китайские имена документов и структуру полей. Творческие инструкции не зависят от языка; используйте оригинальные соглашения или адаптируйте инструменты осознанно."
+            }
+          },
+          {
+            "title": {
+              "en": "A generation request incurs costs",
+              "ru": "Генерация требует расходов"
+            },
+            "body": {
+              "en": "Keep API keys outside project files, review the cost and obtain separate approval before submitting paid jobs.",
+              "ru": "Храните ключи API вне файлов проекта, проверьте стоимость и отдельно согласуйте платные задания."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Plan",
+              "ru": "План"
+            },
+            "value": {
+              "en": "Script + visual direction",
+              "ru": "Сценарий и визуальная идея"
+            },
+            "body": {
+              "en": "Define the audience, story and consistent look before committing to footage.",
+              "ru": "Определите аудиторию, историю и единый стиль до создания материалов."
+            }
+          },
+          {
+            "title": {
+              "en": "Storyboard",
+              "ru": "Раскадровка"
+            },
+            "value": {
+              "en": "Shots + prompts",
+              "ru": "Кадры и промпты"
+            },
+            "body": {
+              "en": "Turn the script into a sequence of reviewed shots and generation instructions.",
+              "ru": "Преобразуйте сценарий в проверенную последовательность кадров и заданий на генерацию."
+            }
+          },
+          {
+            "title": {
+              "en": "Produce",
+              "ru": "Производство"
+            },
+            "value": {
+              "en": "Approved production plan",
+              "ru": "Согласованный план производства"
+            },
+            "body": {
+              "en": "Confirm external generation costs before creating assets; edit and review the finished cut.",
+              "ru": "Согласуйте внешние расходы до генерации материалов; затем смонтируйте и проверьте ролик."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "English upstream guide",
+              "ru": "Оригинальное руководство EN"
+            },
+            "url": "https://github.com/zenstory-ai/drama-skills/blob/main/README_EN.md"
+          },
+          {
+            "label": {
+              "en": "Source and changes",
+              "ru": "Исходники и изменения"
+            },
+            "url": "https://github.com/zenstory-ai/drama-skills"
+          }
+        ]
       }
     },
     {
@@ -301,6 +862,191 @@
       "limits": {
         "en": "Evaluation candidate. Comparative quality, accuracy and costs have not been verified by this catalog.",
         "ru": "Кандидат на изучение. Сравнительное качество, точность и затраты в рамках каталога не проверены."
+      },
+      "guide": {
+        "description": {
+          "en": "A source-oriented research workflow inside your document library.",
+          "ru": "Исследовательский процесс с первоисточниками внутри библиотеки документов."
+        },
+        "requirements": {
+          "en": [
+            "Zotero and a compatible plugin release from the official Releases page.",
+            "A chosen model backend and any required local client or provider account.",
+            "One or two non-confidential test PDFs; authorization for any external data transfer."
+          ],
+          "ru": [
+            "Zotero и совместимая версия расширения из официальных релизов.",
+            "Выбранная модель и необходимый локальный клиент или аккаунт провайдера.",
+            "Один или два неконфиденциальных тестовых PDF и разрешение на передачу данных внешнему сервису."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Install the add-on",
+              "ru": "Установите расширение"
+            },
+            "body": {
+              "en": "Download the .xpi from the project's Releases page. In Zotero, open Tools → Add-ons; use the gear menu to install from file, select the .xpi and restart Zotero.",
+              "ru": "Скачайте .xpi со страницы релизов. В Zotero откройте Tools → Add-ons, в меню с шестерёнкой выберите установку из файла, укажите .xpi и перезапустите Zotero."
+            }
+          },
+          {
+            "title": {
+              "en": "Configure a model",
+              "ru": "Настройте модель"
+            },
+            "body": {
+              "en": "Open Preferences → llm-for-zotero. Choose one supported provider or local backend, set its documented endpoint/model and credentials when required, and use Test Connection.",
+              "ru": "Откройте Preferences → llm-for-zotero. Выберите один поддерживаемый провайдер или локальную модель, настройте адрес, модель и данные доступа при необходимости и выполните Test Connection."
+            }
+          },
+          {
+            "title": {
+              "en": "Open the assistant",
+              "ru": "Откройте помощника"
+            },
+            "body": {
+              "en": "Open a non-confidential PDF in Zotero and choose the LLM Assistant icon. Keep Agent Mode off for a first read-only question.",
+              "ru": "Откройте неконфиденциальный PDF в Zotero и выберите значок LLM Assistant. Для первого вопроса только на чтение оставьте Agent Mode выключенным."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Ask a focused question",
+              "ru": "Задайте конкретный вопрос"
+            },
+            "body": {
+              "en": "Specify the paper and what you need to establish. Ask for references to supporting passages and explicitly flag missing evidence.",
+              "ru": "Укажите статью и то, что требуется установить. Попросите ссылки на подтверждающие фрагменты и явную отметку отсутствующих доказательств."
+            }
+          },
+          {
+            "title": {
+              "en": "Check source passages",
+              "ru": "Проверьте первоисточники"
+            },
+            "body": {
+              "en": "Follow available citations to the original text and check whether the response is supported. Record any unsupported interpretation separately.",
+              "ru": "Перейдите по доступным ссылкам к исходному тексту и проверьте обоснованность ответа. Неподтверждённые выводы отметьте отдельно."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare and save reviewed notes",
+              "ru": "Сопоставьте и сохраните проверенные заметки"
+            },
+            "body": {
+              "en": "Add a second open paper if needed. Ask for a comparison, verify the references, then save the reviewed notes. Approve write actions only after checking the intended changes.",
+              "ru": "При необходимости добавьте вторую статью. Попросите сравнение, проверьте ссылки и сохраните проверенные заметки. Запись разрешайте только после просмотра изменений."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Example: compare two studies",
+            "ru": "Пример: сравнение двух исследований"
+          },
+          "task": {
+            "en": "For the two open papers, compare their research methods, main findings and stated limitations. Reference supporting passages. Mark any question neither paper answers.",
+            "ru": "Для двух открытых статей сравните методы исследования, основные результаты и заявленные ограничения. Сошлитесь на подтверждающие фрагменты. Отметьте вопросы, на которые ни одна статья не отвечает."
+          },
+          "result": {
+            "en": "A source-linked comparison you can verify against the PDFs and save as a reviewed research note.",
+            "ru": "Сравнение со ссылками на источники, которое можно сверить с PDF и сохранить как проверенную исследовательскую заметку."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The connection fails",
+              "ru": "Подключение не работает"
+            },
+            "body": {
+              "en": "Check the selected provider, endpoint, model, supported Zotero version and authentication. Avoid moving documents to another provider without reviewing its data flow.",
+              "ru": "Проверьте провайдера, адрес, модель, совместимую версию Zotero и авторизацию. Не переносите документы другому сервису без проверки потока данных."
+            }
+          },
+          {
+            "title": {
+              "en": "An answer lacks evidence",
+              "ru": "Ответ не подтверждён"
+            },
+            "body": {
+              "en": "Open the cited passage, ask a narrower question, and label uncertainty. Model output is not a substitute for reading the source.",
+              "ru": "Откройте указанный фрагмент, задайте более узкий вопрос и отметьте неопределённость. Ответ модели не заменяет чтение первоисточника."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Select",
+              "ru": "Выбор"
+            },
+            "value": {
+              "en": "Research PDF",
+              "ru": "Исследовательский PDF"
+            },
+            "body": {
+              "en": "Open the document you are allowed to analyze and pose a specific question.",
+              "ru": "Откройте документ, который разрешено анализировать, и задайте конкретный вопрос."
+            }
+          },
+          {
+            "title": {
+              "en": "Connect evidence",
+              "ru": "Сопоставление"
+            },
+            "value": {
+              "en": "Source-linked answer",
+              "ru": "Ответ со ссылками"
+            },
+            "body": {
+              "en": "The model answers using the available document context and source references.",
+              "ru": "Модель отвечает с учётом доступного контекста документа и ссылок на источники."
+            }
+          },
+          {
+            "title": {
+              "en": "Verify & save",
+              "ru": "Проверка и запись"
+            },
+            "value": {
+              "en": "Reviewed research note",
+              "ru": "Проверенная заметка"
+            },
+            "body": {
+              "en": "Read the supporting passages and keep only checked conclusions in your notes.",
+              "ru": "Прочитайте подтверждающие фрагменты и сохраните только проверенные выводы."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project documentation",
+              "ru": "Документация проекта"
+            },
+            "url": "https://yilewang.github.io/llm-for-zotero/"
+          },
+          {
+            "label": {
+              "en": "Official releases",
+              "ru": "Официальные релизы"
+            },
+            "url": "https://github.com/yilewang/llm-for-zotero/releases"
+          },
+          {
+            "label": {
+              "en": "Readme and privacy",
+              "ru": "README и приватность"
+            },
+            "url": "https://github.com/yilewang/llm-for-zotero"
+          }
+        ]
       }
     }
   ]
