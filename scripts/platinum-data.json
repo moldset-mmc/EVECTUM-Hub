@@ -14,7 +14,8 @@
     "graphic-media": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/graphic-media.svg",
     "graphic-data": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/graphic-data.svg",
     "graphic-infra": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/graphic-infra.svg",
-    "graphic-apps": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/graphic-apps.svg"
+    "graphic-apps": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/graphic-apps.svg",
+    "omniget": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/omniget.webp"
   },
   "categories": [
     {
@@ -451,11 +452,14 @@
             "en": "Integrations with external applications and services.",
             "ru": "Интеграции с внешними приложениями и сервисами."
           },
-          "tools": []
+          "tools": [
+            "omniget"
+          ]
         }
       ],
       "tools": [
-        "pencil"
+        "pencil",
+        "omniget"
       ]
     },
     {
@@ -1756,6 +1760,179 @@
         "automation",
         "knowledge",
         "data"
+      ]
+    },
+    {
+      "id": "omniget",
+      "name": "OmniGet",
+      "art": "omniget",
+      "poster": "omniget",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "GPL-3.0 · MCP",
+      "type": {
+        "en": "Local MCP server",
+        "ru": "Локальный MCP-сервер"
+      },
+      "lead": {
+        "en": "One local MCP server. Multiple AI agents.",
+        "ru": "Один локальный MCP-сервер. Несколько AI-агентов."
+      },
+      "desc": {
+        "en": "Connect coding agents to local tools, files and authorized services through a desktop application. Includes a downloader and a multi-agent Canvas.",
+        "ru": "Подключайте агентов разработки к локальным инструментам, файлам и разрешённым сервисам через настольное приложение. Встроены загрузчик и Canvas для нескольких агентов."
+      },
+      "repo": "https://github.com/tonhowtf/omniget",
+      "url": "https://getomniget.com/",
+      "route": "mcp/service-connectors/omniget",
+      "evidence": {
+        "en": "Documentation reviewed · Runtime not tested. Upstream README reviewed 3 Dec 2026.",
+        "ru": "Документация изучена · Запуск не проверен. README проверен 3 декабря 2026."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Request a connection",
+            "ru": "Запросить подключение"
+          },
+          "desc": {
+            "en": "Start OmniGet locally. Ask Codex to use the documented connection endpoint, without adding any private account.",
+            "ru": "Запустите OmniGet локально. Попросите Codex обратиться к документированному адресу подключения, не добавляя личные аккаунты."
+          },
+          "kind": "terminal"
+        },
+        {
+          "title": {
+            "en": "Approve minimum permissions",
+            "ru": "Разрешить минимум операций"
+          },
+          "desc": {
+            "en": "Check the agent name and short code in the OmniGet window. Permit only the required read-only operation, then restart the client.",
+            "ru": "Сверьте имя агента и короткий код в окне OmniGet. Разрешите только необходимую операцию чтения, затем перезапустите клиент."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Compare the result with its source",
+            "ru": "Сопоставить результат с источником"
+          },
+          "desc": {
+            "en": "Ask for a public page as Markdown. Inspect the returned text and source link. Revoke the connection if it is no longer needed. This is an illustrative outcome, not a completed test.",
+            "ru": "Попросите представить публичную страницу в Markdown. Сверьте текст и ссылку на источник. Отзовите доступ, если он больше не нужен. Это иллюстрация, а не результат проведённого теста."
+          },
+          "kind": "report"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Official installer",
+            "ru": "Официальный пакет"
+          },
+          "desc": {
+            "en": "Choose your OS and verify the release checksum.",
+            "ru": "Выберите ОС и проверьте контрольную сумму релиза."
+          },
+          "kind": "download"
+        },
+        {
+          "title": {
+            "en": "Start local server",
+            "ru": "Запустите локальный сервер"
+          },
+          "desc": {
+            "en": "Open OmniGet and enable MCP in settings.",
+            "ru": "Откройте OmniGet и включите MCP в настройках."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Connect Codex",
+            "ru": "Подключите Codex"
+          },
+          "desc": {
+            "en": "Use the documented /connect endpoint, confirm the code and restart the client.",
+            "ru": "Используйте документированный /connect, подтвердите код и перезапустите клиент."
+          },
+          "kind": "terminal"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Least privilege",
+            "ru": "Минимальные права"
+          },
+          "desc": {
+            "en": "Select only read tools for an initial test.",
+            "ru": "Для первого теста выберите только чтение."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Per-client token",
+            "ru": "Отдельный токен"
+          },
+          "desc": {
+            "en": "Keep the token private and revoke when finished.",
+            "ru": "Храните токен отдельно и отзывайте доступ по завершении."
+          },
+          "kind": "scope"
+        },
+        {
+          "title": {
+            "en": "Confirmation",
+            "ru": "Подтверждения"
+          },
+          "desc": {
+            "en": "Enable Ask me first for posts and messages.",
+            "ru": "Включите Ask me first для публикаций и сообщений."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Select a public source",
+            "ru": "Выберите публичный источник"
+          },
+          "desc": {
+            "en": "Use a page you have permission to access.",
+            "ru": "Выберите страницу, к которой разрешён доступ."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Request Markdown",
+            "ru": "Запросите Markdown"
+          },
+          "desc": {
+            "en": "Ask the agent to return a bounded result with its source link.",
+            "ru": "Попросите ограниченный по объёму результат со ссылкой."
+          },
+          "kind": "terminal"
+        },
+        {
+          "title": {
+            "en": "Review",
+            "ru": "Проверьте"
+          },
+          "desc": {
+            "en": "Compare with the original; do not confuse a demonstration with a test.",
+            "ru": "Сравните с оригиналом; не считайте демонстрацию тестом."
+          },
+          "kind": "report"
+        }
+      ],
+      "categories": [
+        "mcp"
       ]
     }
   ],

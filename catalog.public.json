@@ -132,6 +132,34 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "mcp",
+      "art": "omniget",
+      "name": {
+        "en": "MCP & integrations",
+        "ru": "MCP и интеграции"
+      },
+      "intro": {
+        "en": "Connect agents to tools and approved context.",
+        "ru": "Подключение агентов к инструментам и разрешённому контексту."
+      },
+      "subcollections": [
+        {
+          "slug": "service-connectors",
+          "name": {
+            "en": "Service connectors",
+            "ru": "Сервисные коннекторы"
+          },
+          "intro": {
+            "en": "Integrations with external applications and services.",
+            "ru": "Интеграции с внешними приложениями и сервисами."
+          },
+          "tools": [
+            "omniget"
+          ]
+        }
+      ]
     }
   ],
   "tools": [
@@ -1288,6 +1316,245 @@
               "ru": "Официальный сайт"
             },
             "url": "https://fde4.ai/"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "omniget",
+      "art": "omniget",
+      "name": "OmniGet",
+      "type": {
+        "en": "Local MCP server",
+        "ru": "Локальный MCP-сервер"
+      },
+      "license": "GPL-3.0",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/tonhowtf/omniget",
+      "docs": "https://getomniget.com/",
+      "lead": {
+        "en": "One local MCP server. Multiple AI agents.",
+        "ru": "Один локальный MCP-сервер. Несколько AI-агентов."
+      },
+      "summary": {
+        "en": "Connect coding agents to local tools, files and authorized services through a desktop application. Includes a downloader and a multi-agent Canvas.",
+        "ru": "Подключайте агентов разработки к локальным инструментам, файлам и разрешённым сервисам через настольное приложение. Встроены загрузчик и Canvas для нескольких агентов."
+      },
+      "why": {
+        "en": "Connect agents to explicitly authorized tools and context. Begin with a narrow read-only scenario.",
+        "ru": "Подключайте агентов к явно разрешённым инструментам и контексту. Начните со сценария чтения."
+      },
+      "features": {
+        "en": [
+          "Local HTTP MCP endpoint and per-client permissions.",
+          "Authorized file and media workflows.",
+          "Canvas for supported multi-agent workflows."
+        ],
+        "ru": [
+          "Локальная точка HTTP MCP и разрешения клиентов.",
+          "Разрешённая работа с файлами и медиа.",
+          "Canvas для сценариев с несколькими агентами."
+        ]
+      },
+      "start": {
+        "en": "Follow official documentation; grant only read access for a first test.",
+        "ru": "Следуйте официальной документации; для первого теста разрешите только чтение."
+      },
+      "limits": {
+        "en": "Documentation review only. No installation, runtime test, security audit or T3 integration verified.",
+        "ru": "Только обзор документации. Установка, практический запуск, аудит безопасности и интеграция с T3 не проверены."
+      },
+      "guide": {
+        "description": {
+          "en": "Begin with a read-only public-source workflow before connecting any authenticated account.",
+          "ru": "Начните с чтения публичного источника без подключения авторизованных аккаунтов."
+        },
+        "requirements": {
+          "en": [
+            "A running OmniGet app and compatible coding agent.",
+            "An authorized public source."
+          ],
+          "ru": [
+            "Запущенное приложение OmniGet и совместимый агент.",
+            "Разрешённый публичный источник."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Official installer",
+              "ru": "Официальный пакет"
+            },
+            "body": {
+              "en": "Choose your OS and verify the release checksum.",
+              "ru": "Выберите ОС и проверьте контрольную сумму релиза."
+            }
+          },
+          {
+            "title": {
+              "en": "Start local server",
+              "ru": "Запустите локальный сервер"
+            },
+            "body": {
+              "en": "Open OmniGet and enable MCP in settings.",
+              "ru": "Откройте OmniGet и включите MCP в настройках."
+            }
+          },
+          {
+            "title": {
+              "en": "Connect Codex",
+              "ru": "Подключите Codex"
+            },
+            "body": {
+              "en": "Use the documented /connect endpoint, confirm the code and restart the client.",
+              "ru": "Используйте документированный /connect, подтвердите код и перезапустите клиент."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Request a connection",
+              "ru": "Запросить подключение"
+            },
+            "body": {
+              "en": "Start OmniGet locally. Ask Codex to use the documented connection endpoint, without adding any private account.",
+              "ru": "Запустите OmniGet локально. Попросите Codex обратиться к документированному адресу подключения, не добавляя личные аккаунты."
+            }
+          },
+          {
+            "title": {
+              "en": "Approve minimum permissions",
+              "ru": "Разрешить минимум операций"
+            },
+            "body": {
+              "en": "Check the agent name and short code in the OmniGet window. Permit only the required read-only operation, then restart the client.",
+              "ru": "Сверьте имя агента и короткий код в окне OmniGet. Разрешите только необходимую операцию чтения, затем перезапустите клиент."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare the result with its source",
+              "ru": "Сопоставить результат с источником"
+            },
+            "body": {
+              "en": "Ask for a public page as Markdown. Inspect the returned text and source link. Revoke the connection if it is no longer needed. This is an illustrative outcome, not a completed test.",
+              "ru": "Попросите представить публичную страницу в Markdown. Сверьте текст и ссылку на источник. Отзовите доступ, если он больше не нужен. Это иллюстрация, а не результат проведённого теста."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Read a public page",
+            "ru": "Прочитать публичную страницу"
+          },
+          "task": {
+            "en": "Ask for Markdown with its source link.",
+            "ru": "Попросите Markdown со ссылкой на источник."
+          },
+          "result": {
+            "en": "Expected text for comparison, not a verified run.",
+            "ru": "Ожидаемый текст для сверки, а не проверенный запуск."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "Least privilege",
+              "ru": "Минимальные права"
+            },
+            "body": {
+              "en": "Select only read tools for an initial test.",
+              "ru": "Для первого теста выберите только чтение."
+            }
+          },
+          {
+            "title": {
+              "en": "Per-client token",
+              "ru": "Отдельный токен"
+            },
+            "body": {
+              "en": "Keep the token private and revoke when finished.",
+              "ru": "Храните токен отдельно и отзывайте доступ по завершении."
+            }
+          },
+          {
+            "title": {
+              "en": "Confirmation",
+              "ru": "Подтверждения"
+            },
+            "body": {
+              "en": "Enable Ask me first for posts and messages.",
+              "ru": "Включите Ask me first для публикаций и сообщений."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Request a connection",
+              "ru": "Запросить подключение"
+            },
+            "value": {
+              "en": "Request a connection",
+              "ru": "Запросить подключение"
+            },
+            "body": {
+              "en": "Start OmniGet locally. Ask Codex to use the documented connection endpoint, without adding any private account.",
+              "ru": "Запустите OmniGet локально. Попросите Codex обратиться к документированному адресу подключения, не добавляя личные аккаунты."
+            }
+          },
+          {
+            "title": {
+              "en": "Approve minimum permissions",
+              "ru": "Разрешить минимум операций"
+            },
+            "value": {
+              "en": "Approve minimum permissions",
+              "ru": "Разрешить минимум операций"
+            },
+            "body": {
+              "en": "Check the agent name and short code in the OmniGet window. Permit only the required read-only operation, then restart the client.",
+              "ru": "Сверьте имя агента и короткий код в окне OmniGet. Разрешите только необходимую операцию чтения, затем перезапустите клиент."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare the result with its source",
+              "ru": "Сопоставить результат с источником"
+            },
+            "value": {
+              "en": "Compare the result with its source",
+              "ru": "Сопоставить результат с источником"
+            },
+            "body": {
+              "en": "Ask for a public page as Markdown. Inspect the returned text and source link. Revoke the connection if it is no longer needed. This is an illustrative outcome, not a completed test.",
+              "ru": "Попросите представить публичную страницу в Markdown. Сверьте текст и ссылку на источник. Отзовите доступ, если он больше не нужен. Это иллюстрация, а не результат проведённого теста."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Official repository",
+              "ru": "Официальный репозиторий"
+            },
+            "url": "https://github.com/tonhowtf/omniget"
+          },
+          {
+            "label": {
+              "en": "Official website",
+              "ru": "Официальный сайт"
+            },
+            "url": "https://getomniget.com/"
+          },
+          {
+            "label": {
+              "en": "Releases",
+              "ru": "Релизы"
+            },
+            "url": "https://github.com/tonhowtf/omniget/releases"
           }
         ]
       }
