@@ -1,4 +1,4 @@
-import {renderDarkHome} from './dark-home.mjs';
+import {renderPlatinum} from './platinum.mjs';
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {dirname} from 'node:path';
 import {renderFdeCard} from './fde-card.mjs';
@@ -99,7 +99,6 @@ return {files,routes,all:all.map(i=>i.route)};
 }
 const result=build(data);
 if(data.tools.some(t=>t.slug==='fde')) for(const lang of data.languages){const route=(lang==='ru'?'ru/':'')+'collections/knowledge/implementation-methods/fde/';result.files['docs/'+route+'index.html']=renderFdeCard(lang,data.base);}
-// Publish the approved interactive dashboard in both locale roots; keep all existing generated collection and guide routes.
-for(const lang of data.languages){result.files['docs/'+(lang==='ru'?'ru/':'')+'index.html']=renderDarkHome(lang,data);}
+const platinum=renderPlatinum(data);Object.assign(result.files,platinum.files);result.files['docs/sitemap.xml']=result.files['docs/sitemap.xml'].replace('</urlset>',platinum.routes.map(p=>'<url><loc>'+data.base+p+'</loc></url>').join('')+'</urlset>');
 for(const [path,content] of Object.entries(result.files)){mkdirSync(dirname(path),{recursive:true});writeFileSync(path,content);}
 console.log(`Generated ${result.routes.length} localized pages.`);

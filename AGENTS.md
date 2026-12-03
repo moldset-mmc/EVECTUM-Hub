@@ -8,6 +8,6 @@ Read PRODUCT.md, DESIGN.md and catalog.public.json before changes. Use original 
 
 Use node scripts/build.mjs and keep generated pages aligned with their source. Verify the live Pages deployment, changed URLs, images, interaction states and localization. Respect the owner's approval boundaries; never publish private material.
 
-## Dark Interactive Edition
+## Platinum Edition
 
-Preserve the owner-approved laptop dashboard, dark navy palette, illustrated direction cards and horizontal product workflows. No mountain hero or light homepage substitute. Update scripts/dark-home-data.json with four three-stage scenario sets for each newly approved catalog product; keep route IDs consistent with catalog.public.json. Render both roots through scripts/build.mjs, do not hand-edit generated root HTML. Keep existing collection and guide routes and use the approved public visual assets. Apply Visual Director and Impeccable, verify rendered controls, EN/RU and mobile behavior, and obtain explicit owner approval for visual changes.
+Preserve the owner-selected light Platinum system, 11 stable collection IDs, expandable subcollections, shared product IDs and existing guide URLs. Maintain scripts/platinum-data.json and scripts/platinum.mjs, use the shared runtime and CSS. Never automatically publish private-only archive records. New public entries need a real source, truthful review status and localized practical guidance. Keep accessibility, mobile navigation and explanatory motion. Verify the actual release and do not substitute deployment status for visual QA.
