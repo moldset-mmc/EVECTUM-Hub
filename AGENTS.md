@@ -8,9 +8,13 @@ Read PRODUCT.md, DESIGN.md and catalog.public.json before changes. Use original 
 
 Use node scripts/build.mjs and keep generated pages aligned with their source. Verify the live Pages deployment, changed URLs, images, interaction states and localization. Respect the owner's approval boundaries; never publish private material.
 
-## Editorial review
+## Required Humanizer review
 
-Before publishing, edit every new or changed visitor-facing text for plain, natural language in English and Russian. Apply the Russian humanizer to Russian copy and the same plain-language edit to English. This covers product descriptions, guides, collection copy, demonstration steps, buttons, alternative text and metadata. Keep product names, URLs, commands, version numbers, license terms and review status accurate. Update the source text used by the build, then check the rendered copy in both languages.
+Use the Humanizer for every new repository or tool listing and whenever you update its text. Complete the review before sharing the preview or publishing.
+
+- Read the `SKILL.md` for `humanizer-ru` and apply it to all new or changed Russian copy. Edit the English version separately using the same plain-language principles. Cover the catalog, cards, guides, collections, demo steps, interface labels, image descriptions and page metadata. Explain unfamiliar terms in plain words.
+- Keep names, source links, commands, versions, licenses, attribution and review status accurate. Preserve quotes and third-party originals. Check that both versions say the same thing.
+- Edit the source text used by the build, then read the affected pages in both languages. Record which texts were reviewed in the verification summary. If `humanizer-ru` is unavailable, report the missing check and hold the affected change until the review is complete.
 
 ## Platinum Edition
 
