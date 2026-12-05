@@ -2,7 +2,9 @@
 
 [Open the Platinum library (EN)](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Открыть русскую версию](https://moldset-mmc.github.io/EVECTUM-Hub/ru/)
 
-A curated public library of software, agent skills and practical guides. Eleven thematic collections, stable product identities, EN/RU pages and interactive explanations. Empty sections explicitly await publication. Third-party products remain the property of their authors. Interactive demonstrations illustrate workflows, not live execution.
+Find software, AI skills and practical guides by topic. Each guide explains what you can do with the tool, links to the original project and says what we checked. Demonstrations use sample data.
+
+Каталог программ, навыков для ИИ и практических руководств. В карточке написано, для чего нужен инструмент, что мы проверили и где найти оригинал. В демонстрациях используются учебные данные.
 
 ## Build
 

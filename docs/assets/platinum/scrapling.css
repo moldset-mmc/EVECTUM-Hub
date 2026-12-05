@@ -1,0 +1,71 @@
+.sc-hero {
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr);
+  gap: clamp(1.5rem, 5vw, 4.75rem);
+  padding-block: clamp(1.5rem, 3.8vw, 3.75rem);
+}
+.sc-intro h1 { max-width: none; font-size: clamp(3.2rem, 7.4vw, 5.7rem); letter-spacing: -.038em; }
+.sc-intro .sc-lead { margin-top: .8rem; font-size: clamp(1.27rem, 2.1vw, 1.72rem); line-height: 1.28; font-weight: 680; color: var(--ink); }
+.sc-intro p { max-width: 46ch; }
+.sc-source { display: inline-block; padding-block: .6rem; margin-top: .45rem; color: #285384; text-decoration: underline; text-underline-offset: .22em; }
+.sc-poster { margin: 0; }
+.sc-poster img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 15px; background: #dbe1e7; }
+.sc-poster figcaption { margin-top: .4rem; color: #476074; font-size: .8rem; }
+.sc-process { padding-block: clamp(2.15rem, 5vw, 4rem) .5rem; }
+.sc-demo {
+  min-width: 0;
+  color: #172635;
+  background: #e6edf4;
+  border: 0;
+  border-radius: 16px;
+  padding: clamp(1.05rem, 3.1vw, 2.65rem);
+}
+.sc-demo-header { display: flex; align-items: start; justify-content: space-between; gap: 1rem; }
+.sc-demo-header h2 { font-size: clamp(1.5rem, 3.2vw, 2.6rem); letter-spacing: -.028em; }
+.sc-demo-header p { margin-top: .5rem; max-width: 54ch; color: #385168; }
+.sc-play { min-height: 44px; flex: none; }
+.sc-demo .sc-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.4rem 0 .7rem; }
+.sc-demo .sc-tabs button { min-height: 44px; padding: .48rem .88rem; color: #324a63; background: transparent; border: 1px solid #839bad; border-radius: 8px; }
+.sc-demo .sc-tabs button[aria-pressed="true"] { background: #224f79; color: white; border-color: #224f79; }
+.sc-demo .sc-panels { min-height: 0; }
+.sc-demo .sc-panel {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #aabad0;
+  min-height: 238px;
+  padding: .8rem 0 1.15rem;
+  border-radius: 0;
+}
+.sc-demo [hidden], .sc-demo .sc-panel[hidden] { display: none; }
+.sc-step h3 { color: #172635; font-size: clamp(1.25rem, 2vw, 1.78rem); }
+.sc-step p { color: #385168; max-width: 37ch; margin-top: .5rem; }
+.sc-example { min-width: 0; color: #f4f8fc; background: #152b40; border-radius: 12px; overflow: hidden; }
+.sc-file { border-bottom: 1px solid #57728a; padding: .6rem .9rem; color: #d2e8fa; font-size: .82rem; font-weight: 650; }
+.sc-example pre, .sc-fields, .sc-csv { padding: .7rem .9rem; margin: 0; font-size: .84rem; }
+.sc-example pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.sc-fields div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .88fr); align-items: center; gap: .45rem; padding-block: .28rem; }
+.sc-fields dt { color: #b7ddfa; overflow-wrap: anywhere; }
+.sc-fields dd { margin: 0; }
+.sc-csv { margin: .35rem .9rem .6rem; width: calc(100% - 1.8rem); padding: 0; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.sc-csv th, .sc-csv td { padding: .46rem .22rem; text-align: left; border-bottom: 1px solid #57728a; }
+.sc-csv th { color: #b7ddfa; }
+.sc-csv tr:last-child td { border-bottom: 0; }
+.sc-note { margin: .65rem 0 0; color: #385168; font-size: .86rem; }
+.sc-demo button:focus-visible, .sc-source:focus-visible { outline: 3px solid #236cce; outline-offset: 3px; }
+.sc-demo.demo-ready[data-stage="1"] .sc-fields div { animation: sc-pick .45s ease-out both; }
+.sc-demo.demo-ready[data-stage="2"] .sc-csv tbody tr { animation: sc-pick .45s ease-out both; }
+.sc-demo.demo-ready .sc-fields div:nth-child(2), .sc-demo.demo-ready .sc-csv tbody tr:nth-child(2) { animation-delay: 70ms; }
+.sc-demo.demo-ready .sc-fields div:nth-child(3), .sc-demo.demo-ready .sc-csv tbody tr:nth-child(3) { animation-delay: 140ms; }
+@keyframes sc-pick { from { opacity: .6; transform: translateX(5px); } to { opacity: 1; transform: translateX(0); } }
+@media (max-width: 700px) {
+  .sc-hero, .sc-demo .sc-panel { grid-template-columns: 1fr; }
+  .sc-intro h1 { font-size: clamp(2.7rem, 11vw, 4.1rem); }
+  .sc-demo-header { flex-wrap: wrap; }
+  .sc-demo .sc-panel { gap: 1rem; min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sc-demo.demo-ready[data-stage] .sc-fields div, .sc-demo.demo-ready[data-stage] .sc-csv tbody tr { animation: none; }
+}

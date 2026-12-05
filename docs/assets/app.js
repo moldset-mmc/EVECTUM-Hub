@@ -12,7 +12,7 @@ for(const root of document.querySelectorAll("[data-demo]")){
  select(0,false);control.textContent=control.dataset.play;
  control.addEventListener("click",()=>playing?pause():play(active===panels.length-1));
  tabs.forEach((t,i)=>t.addEventListener("click",()=>{autoStarted=true;pause();select(i);control.textContent=i===panels.length-1?control.dataset.replay:control.dataset.play;}));
- if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting){if(playing)pause();continue;}if(!autoStarted&&!reduced.matches&&!document.hidden){autoStarted=true;play(true);}}},{threshold:.45});observer.observe(root);}
+ if("IntersectionObserver" in window){const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting){if(playing)pause();continue;}if(e.intersectionRatio>=.45&&!root.hasAttribute("data-demo-manual")&&!autoStarted&&!reduced.matches&&!document.hidden){autoStarted=true;play(true);}}},{threshold:[0,.45]});observer.observe(root);}
  document.addEventListener("visibilitychange",()=>{if(document.hidden)pause();});
  if(reduced.addEventListener)reduced.addEventListener("change",e=>{if(e.matches)pause();});
 }
