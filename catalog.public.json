@@ -72,7 +72,8 @@
             "ru": "Примеряйте идеи к сайту, пока дизайн ещё легко изменить."
           },
           "tools": [
-            "radiant"
+            "radiant",
+            "animation-handbook"
           ]
         }
       ]
@@ -2089,6 +2090,254 @@
               "ru": "Лицензия MIT"
             },
             "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/LICENSE"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "animation-handbook",
+      "id": "EH-000013",
+      "art": "animation-handbook",
+      "name": "Animation Handbook",
+      "type": {
+        "en": "Web animation handbook",
+        "ru": "Справочник веб-анимаций"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://matinmonshizadeh.github.io/animation-handbook/",
+      "docs": "https://github.com/matinmonshizadeh/animation-handbook",
+      "lead": {
+        "en": "176 website animations to try before you build.",
+        "ru": "176 анимаций для сайта: посмотрите и выберите подходящую."
+      },
+      "summary": {
+        "en": "See how a button reacts, a card appears on scroll or a heading changes. Animation Handbook collects 176 animation demos. Most have simple controls, and each includes a prompt you can give to a coding assistant.",
+        "ru": "Посмотрите, как кнопка отвечает на нажатие, карточка появляется при прокрутке или меняется заголовок. В Animation Handbook собрано 176 примеров. У большинства есть простые настройки, а у каждого — готовое задание для помощника по коду."
+      },
+      "verification": {
+        "en": "We reviewed the README, MIT license and complete source tree, which contains 176 demo pages. We have not run all the animations or measured their speed on phones.",
+        "ru": "Изучили README, лицензию MIT и полное дерево исходников: в нём 176 страниц с примерами. Работу всех анимаций и их скорость на телефонах не проверяли."
+      },
+      "why": {
+        "en": "A moving example is easier to discuss than a vague request to make a page more lively. Pick one effect, adjust it and give your assistant a concrete reference for the part of the site you want to change.",
+        "ru": "Проще показать нужное движение, чем просить «оживить страницу». Выберите один эффект, настройте его и передайте помощнику понятный образец для конкретной части сайта."
+      },
+      "features": {
+        "en": [
+          "176 examples in seven sections, including scrolling, text, buttons, page transitions and backgrounds.",
+          "Most pages have controls; the copied prompt includes the selected settings.",
+          "Each effect has source files and a README explaining how it works. The project uses HTML, CSS and JavaScript without a required build step."
+        ],
+        "ru": [
+          "176 примеров в семи разделах: прокрутка, текст, кнопки, переходы страниц, фоны и другие эффекты.",
+          "У большинства страниц есть настройки. Выбранные значения входят в задание для помощника.",
+          "К каждому эффекту приложены исходники и README с объяснением. Проект написан на HTML, CSS и JavaScript; обязательная сборка не нужна."
+        ]
+      },
+      "start": {
+        "en": "Start with Reveal on Scroll and try it on a group of service cards.",
+        "ru": "Начните с Reveal on Scroll и примерьте эффект к карточкам услуг."
+      },
+      "limits": {
+        "en": "The catalog is in English; Russian and Romanian translations are not confirmed. We have not tested all examples or measured mobile performance. Code produced by an assistant still needs review. Keep the MIT license and copyright notice when reusing the source.",
+        "ru": "Каталог на английском. Переводы на русский и румынский не подтверждены. Все примеры и скорость на телефонах не проверены; код помощника тоже нужно проверить. При использовании исходников сохраните лицензию MIT и уведомление об авторских правах."
+      },
+      "guide": {
+        "description": {
+          "en": "Choose how service cards appear on scroll, set when the effect starts and pass a clear task to your coding assistant. The three-step scene is a teaching illustration.",
+          "ru": "Выберите, как карточки услуг появляются при прокрутке, задайте момент запуска и передайте понятное задание помощнику по коду. Сцена из трёх шагов — учебная иллюстрация."
+        },
+        "requirements": {
+          "en": [
+            "A modern browser and internet access to browse the online catalog.",
+            "For your own site: access to its source code and a coding assistant that can make the change."
+          ],
+          "ru": [
+            "Современный браузер и интернет для просмотра онлайн-каталога.",
+            "Для своего сайта: доступ к исходному коду и помощник, который сможет внести изменение."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Open the handbook",
+              "ru": "Откройте справочник"
+            },
+            "body": {
+              "en": "Use the online catalog in your browser. No installation or account is needed to browse it. Downloading the repository as a ZIP is optional.",
+              "ru": "Откройте онлайн-каталог в браузере. Для просмотра не нужны установка и регистрация. Скачивать репозиторий в ZIP необязательно."
+            }
+          },
+          {
+            "title": {
+              "en": "Find Reveal on Scroll",
+              "ru": "Найдите Reveal on Scroll"
+            },
+            "body": {
+              "en": "Choose Scrolling or search for Reveal on Scroll. Open its page and scroll inside the example: cards appear when they cross the marked line.",
+              "ru": "Выберите Scrolling («Прокрутка») или найдите Reveal on Scroll через поиск. Откройте страницу и прокрутите область примера: карточки появляются, когда пересекают отмеченную линию."
+            }
+          },
+          {
+            "title": {
+              "en": "Choose when cards appear",
+              "ru": "Выберите момент появления"
+            },
+            "body": {
+              "en": "Start with Trigger line set to Normal and Plays every time switched off. The first setting places the trigger line; the second makes each card appear only once. Try other values and keep the version that suits your page.",
+              "ru": "Начните с Trigger line → Normal и выключенного Plays every time. Первая настройка задаёт линию появления, вторая оставляет однократный показ карточек. Попробуйте другие значения и выберите вариант для своей страницы."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Copy the prompt into your project",
+              "ru": "Передайте задание помощнику"
+            },
+            "body": {
+              "en": "Choose Copy prompt. Paste the text into a coding assistant that can work with your site, and say which service cards to animate. Ask it to preserve the text, links and layout. The prompt includes your settings.",
+              "ru": "Нажмите Copy prompt («Скопировать задание»). Передайте текст помощнику, который работает с кодом вашего сайта, и укажите нужные карточки услуг. Попросите сохранить текст, ссылки и вёрстку. В скопированное задание входят выбранные настройки."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the result on your page",
+              "ru": "Проверьте свою страницу"
+            },
+            "body": {
+              "en": "Review a preview before publishing. Try slow and fast scrolling, tap every service link and enable reduced motion. Cards should remain readable, and their content must stay visible if the animation cannot run.",
+              "ru": "До публикации откройте предпросмотр. Прокрутите страницу медленно и быстро, нажмите ссылки услуг и включите уменьшение движения. Карточки должны оставаться читаемыми, а их содержимое — видимым, даже если анимация не запустится."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Service cards that appear on scroll",
+            "ru": "Появление карточек услуг"
+          },
+          "task": {
+            "en": "Add a one-time Reveal on Scroll effect to the service cards on a website. Keep their text and links. With reduced motion enabled, show the cards without movement.",
+            "ru": "Добавьте карточкам услуг однократное появление при прокрутке по образцу Reveal on Scroll. Сохраните тексты и ссылки. При включённом уменьшении движения показывайте карточки без анимации."
+          },
+          "result": {
+            "en": "Expected: each card appears once when it crosses the chosen line. Service links remain usable, fast scrolling leaves no hidden cards, and reduced motion removes the movement. Check these points on the actual page.",
+            "ru": "Ожидается, что каждая карточка появится один раз при пересечении выбранной линии. Ссылки услуг работают, быстрая прокрутка не оставляет скрытых карточек, а уменьшение движения отключает анимацию. Это нужно проверить на своей странице."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "If copying does not work",
+              "ru": "Если задание не копируется"
+            },
+            "body": {
+              "en": "Select the prompt text and copy it manually. Include the chosen settings and the name of the section you want to change.",
+              "ru": "Выделите текст задания и скопируйте вручную. Добавьте выбранные настройки и название раздела, который хотите изменить."
+            }
+          },
+          {
+            "title": {
+              "en": "If cards stay hidden",
+              "ru": "Если карточки остались скрыты"
+            },
+            "body": {
+              "en": "Ask the assistant to check the scroll trigger, including a fast jump to the end of the page. Keep the content visible when JavaScript or the animation is unavailable.",
+              "ru": "Попросите помощника проверить момент запуска, в том числе при быстром переходе к концу страницы. Содержимое должно быть видно, даже когда JavaScript или анимация недоступны."
+            }
+          },
+          {
+            "title": {
+              "en": "If scrolling feels slow",
+              "ru": "Если прокрутка тормозит"
+            },
+            "body": {
+              "en": "Test the real page on a phone. Reduce the number of animated elements or use a static version if taps and scrolling become sluggish.",
+              "ru": "Проверьте настоящую страницу на телефоне. Уменьшите число движущихся элементов или оставьте статичный вариант, если прокрутка и нажатия замедляются."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Choose",
+              "ru": "Выбрать"
+            },
+            "value": {
+              "en": "Cards appear on scroll",
+              "ru": "Карточки появляются при прокрутке"
+            },
+            "body": {
+              "en": "This teaching illustration starts with service cards. Reveal on Scroll is the reference effect; the scene explains the workflow and does not run the upstream tool.",
+              "ru": "Учебная схема начинается с карточек услуг. За образец взят Reveal on Scroll. Сцена объясняет порядок работы; сам инструмент здесь не запущен."
+            }
+          },
+          {
+            "title": {
+              "en": "Adjust",
+              "ru": "Настроить"
+            },
+            "value": {
+              "en": "Set the trigger and repeat",
+              "ru": "Задайте момент и повтор"
+            },
+            "body": {
+              "en": "Choose the trigger line and whether the animation repeats. For this exercise, use Normal and turn Plays every time off, so each card appears once.",
+              "ru": "Выберите линию появления и решите, нужен ли повтор. Для этого задания оставьте Normal и выключите Plays every time: каждая карточка появляется один раз."
+            }
+          },
+          {
+            "title": {
+              "en": "Apply and check",
+              "ru": "Применить и проверить"
+            },
+            "value": {
+              "en": "Give the prompt to your assistant",
+              "ru": "Передайте задание помощнику"
+            },
+            "body": {
+              "en": "Copy the prompt, add the service-card details and review the resulting page. The illustrated outcome is a target to check, not evidence that an integration has passed a test.",
+              "ru": "Скопируйте задание, уточните, какие карточки нужно изменить, и проверьте полученную страницу. Показанный результат — цель проверки, а не отчёт об успешном внедрении."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Live Animation Handbook",
+              "ru": "Онлайн-каталог Animation Handbook"
+            },
+            "url": "https://matinmonshizadeh.github.io/animation-handbook/"
+          },
+          {
+            "label": {
+              "en": "Reveal on Scroll demo",
+              "ru": "Пример Reveal on Scroll"
+            },
+            "url": "https://matinmonshizadeh.github.io/animation-handbook/animations/01-scroll-based/reveal-on-scroll/"
+          },
+          {
+            "label": {
+              "en": "Source and README",
+              "ru": "Исходники и README"
+            },
+            "url": "https://github.com/matinmonshizadeh/animation-handbook"
+          },
+          {
+            "label": {
+              "en": "Reveal on Scroll explanation",
+              "ru": "Как работает Reveal on Scroll"
+            },
+            "url": "https://github.com/matinmonshizadeh/animation-handbook/blob/main/animations/01-scroll-based/reveal-on-scroll/README.md"
+          },
+          {
+            "label": {
+              "en": "MIT license",
+              "ru": "Лицензия MIT"
+            },
+            "url": "https://github.com/matinmonshizadeh/animation-handbook/blob/main/LICENSE"
           }
         ]
       }
