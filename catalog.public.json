@@ -60,6 +60,20 @@
           "tools": [
             "pencil"
           ]
+        },
+        {
+          "slug": "prototyping",
+          "name": {
+            "en": "Prototypes",
+            "ru": "Прототипы"
+          },
+          "intro": {
+            "en": "Try ideas for websites before committing to a design.",
+            "ru": "Примеряйте идеи к сайту, пока дизайн ещё легко изменить."
+          },
+          "tools": [
+            "radiant"
+          ]
         }
       ]
     },
@@ -1836,6 +1850,245 @@
               "en": "License from Karim Shoair and contributors",
               "ru": "Лицензия проекта Karim Shoair"
             }
+          }
+        ]
+      }
+    },
+    {
+      "slug": "radiant",
+      "id": "EH-000010",
+      "art": "radiant",
+      "name": "Radiant",
+      "type": {
+        "en": "Web effects library",
+        "ru": "Библиотека веб-эффектов"
+      },
+      "license": "MIT",
+      "version": "59e9f48",
+      "status": "documented",
+      "url": "https://radiant-shaders.com/gallery/all",
+      "docs": "https://github.com/pbakaus/radiant",
+      "lead": {
+        "en": "A moving backdrop for your website, in one HTML file.",
+        "ru": "Живой фон для сайта в одном HTML-файле."
+      },
+      "summary": {
+        "en": "Let silver silk ripple beside a headline, or watch light bend around a black hole. Radiant has 88 effects, each available as a single HTML file you can open, download and adapt.",
+        "ru": "Представьте, что рядом с заголовком мягко движется серебристая ткань. А на сайте о космосе свет огибает чёрную дыру. В Radiant 88 эффектов. Каждый можно скачать отдельным HTML-файлом и настроить под свой сайт."
+      },
+      "verification": {
+        "en": "We checked the pinned build in Chromium. All 88 effects started drawing. We checked mobile layout in an emulator. Frame rate on real phones remains unmeasured.",
+        "ru": "Проверили сборку в Chromium. Все 88 эффектов начали отрисовку. Мобильную вёрстку смотрели в эмуляторе. Частоту кадров на реальных телефонах пока не измеряли."
+      },
+      "why": {
+        "en": "Use an effect when a still background makes the page feel flat. Start with one quiet accent next to your content. You can try another effect by changing the file in the frame.",
+        "ru": "Если первый экран выглядит плоско, попробуйте добавить один спокойный эффект рядом с текстом. Чтобы примерить другой, достаточно поменять файл, который открывает iframe."
+      },
+      "features": {
+        "en": [
+          "88 effects in the checked collection, from flowing silk and rain to geometric trails and particle fields.",
+          "Six color palettes and sliders for settings such as speed or intensity.",
+          "Individual HTML downloads and an official ZIP. The effect files run in the browser without external libraries."
+        ],
+        "ru": [
+          "В проверенной коллекции 88 эффектов. В ней есть струящаяся ткань, дождь, геометрические узоры и частицы.",
+          "Шесть палитр и ползунки для настроек, например скорости и интенсивности.",
+          "Эффекты можно скачать по одному или целым ZIP. Каждый файл работает в браузере без сторонних библиотек."
+        ]
+      },
+      "start": {
+        "en": "Try Silk Cascade in the gallery, then put its file beside a short headline.",
+        "ru": "Откройте Silk Cascade в галерее и поставьте эффект рядом с коротким заголовком."
+      },
+      "limits": {
+        "en": "WebGL effects use graphics resources even when the file is small. The gallery download keeps the default slider values, and some copied Hero layouts fail to render. MIT permits commercial use with the copyright and license notice retained.",
+        "ru": "Даже маленький WebGL-файл может заметно нагружать графику. Скачанный из галереи HTML сохраняет исходные значения ползунков, а часть скопированных макетов Hero открывается без эффекта. MIT разрешает коммерческое использование при сохранении текста лицензии и уведомления об авторских правах."
+      },
+      "guide": {
+        "description": {
+          "en": "Try a silver silk effect beside a studio headline. You can save it as a file and reuse it on another page.",
+          "ru": "Попробуйте серебристый эффект рядом с заголовком студии. Его можно сохранить отдельным файлом и перенести на другую страницу."
+        },
+        "requirements": {
+          "en": [
+            "A modern browser with graphics acceleration for Silk Cascade.",
+            "An HTML page or access to the site’s static files for embedding."
+          ],
+          "ru": [
+            "Современный браузер с графическим ускорением для Silk Cascade.",
+            "HTML-страница или доступ к папке сайта, где хранятся статические файлы."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Open the gallery",
+              "ru": "Откройте галерею"
+            },
+            "body": {
+              "en": "Start with Silk Cascade. Switch to Mono and change Flow Speed. The preview lets you see the difference.",
+              "ru": "Начните с Silk Cascade. Выберите Mono и измените скорость в настройке Flow Speed. Разницу сразу видно в предпросмотре."
+            }
+          },
+          {
+            "title": {
+              "en": "Save the HTML file",
+              "ru": "Сохраните файл HTML"
+            },
+            "body": {
+              "en": "Use Download on the effect page or the official ZIP linked below. Open silk-cascade.html in a browser first. There is no package to install for a single effect.",
+              "ru": "Нажмите Download на странице эффекта или возьмите официальный ZIP по ссылке ниже. Сначала откройте silk-cascade.html в браузере. Для одного эффекта дополнительные программы устанавливать не нужно."
+            }
+          },
+          {
+            "title": {
+              "en": "Add the file beside your content",
+              "ru": "Добавьте эффект на страницу"
+            },
+            "body": {
+              "en": "Put silk-cascade.html next to your web page. An iframe displays the effect in its own rectangle. The sample assumes the animation is decorative and stays out of keyboard navigation.",
+              "ru": "Положите silk-cascade.html рядом с вашей страницей. Вставка iframe покажет эффект в отдельном прямоугольнике. В примере эффект служит украшением, поэтому при переходе по Tab фокус его пропускает."
+            },
+            "code": "<iframe src=\"silk-cascade.html\" title=\"Silk Cascade\"\n  width=\"640\" height=\"360\" loading=\"lazy\"\n  tabindex=\"-1\" aria-hidden=\"true\"\n  style=\"width:100%;border:0;filter:grayscale(1);pointer-events:none\">\n</iframe>"
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Store the settings you want to keep",
+              "ru": "Сохраните нужные настройки"
+            },
+            "body": {
+              "en": "The gallery sliders affect its preview. For your own page, set the values in the HTML file or send them to the frame after it loads, using the documented parameter names.",
+              "ru": "Ползунки меняют предпросмотр в галерее. Чтобы настройки сохранились на вашем сайте, задайте их в HTML или передайте в iframe после загрузки. Названия параметров есть в каталоге исходников."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the page on a phone",
+              "ru": "Проверьте страницу на телефоне"
+            },
+            "body": {
+              "en": "Make sure text is readable during the animation. Use a still image for visitors who prefer less motion or if the selected effect is slow.",
+              "ru": "Проверьте, что текст остаётся читаемым во время анимации. Подготовьте статичный кадр для посетителей с включённым уменьшением движения и для устройств, на которых эффект тормозит."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Silver silk for a studio site",
+            "ru": "Серебристый блик на сайте студии"
+          },
+          "task": {
+            "en": "Place a quiet monochrome silk animation next to the heading “A studio for your next idea”.",
+            "ru": "Поставьте спокойную монохромную анимацию рядом с заголовком «Студия для вашей следующей идеи»."
+          },
+          "result": {
+            "en": "The fabric moves in its own space and the headline stays clear. The link underneath still works on a phone.",
+            "ru": "Ткань движется в своей области, заголовок легко прочитать, а ссылка под ним нажимается на телефоне."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "If the effect area is blank",
+              "ru": "Если область эффекта пустая"
+            },
+            "body": {
+              "en": "Open the original HTML directly. Check the iframe path and graphics acceleration. For a copied Hero layout, try the original standalone HTML first.",
+              "ru": "Откройте исходный HTML напрямую. Проверьте путь к файлу и графическое ускорение. Если пустым оказался скопированный Hero, начните с исходного файла эффекта."
+            }
+          },
+          {
+            "title": {
+              "en": "If the page feels slow",
+              "ru": "Если страница тормозит"
+            },
+            "body": {
+              "en": "Test at your intended size with a single effect. Use a still frame if scrolling or tapping becomes sluggish.",
+              "ru": "Проверьте один эффект в том размере, в котором он будет на сайте. Если прокрутка или нажатия замедляются, оставьте статичный кадр."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Choose",
+              "ru": "Выбрать"
+            },
+            "value": {
+              "en": "Start with Silk Cascade",
+              "ru": "Выберите Silk Cascade"
+            },
+            "body": {
+              "en": "Pick the effect that fits the page. For a studio or a beauty brand, flowing fabric adds depth beside the headline.",
+              "ru": "Выберите эффект под задачу. На сайте студии струящаяся ткань добавит глубины рядом с заголовком."
+            }
+          },
+          {
+            "title": {
+              "en": "Adjust",
+              "ru": "Настроить"
+            },
+            "value": {
+              "en": "Slow the movement",
+              "ru": "Замедлите движение"
+            },
+            "body": {
+              "en": "Try the speed control and the Mono palette in the gallery. Keep the speed setting with your integration so the page uses it every time.",
+              "ru": "Попробуйте ползунок скорости и палитру Mono в галерее. Запишите выбранную скорость в настройки своей страницы, чтобы она сохранялась при каждом открытии."
+            }
+          },
+          {
+            "title": {
+              "en": "Embed",
+              "ru": "Встроить"
+            },
+            "value": {
+              "en": "Keep the headline readable",
+              "ru": "Оставьте место заголовку"
+            },
+            "body": {
+              "en": "Place the HTML file in a frame beside your content. Check the link and text on a phone. A still image can cover devices that cannot run the effect.",
+              "ru": "Вставьте HTML-файл в отдельную рамку рядом с текстом. Проверьте, удобно ли читать заголовок и нажимать кнопку на телефоне. Там, где анимация не запускается, можно показать статичное изображение."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Radiant gallery",
+              "ru": "Галерея Radiant"
+            },
+            "url": "https://radiant-shaders.com/gallery/all"
+          },
+          {
+            "label": {
+              "en": "Silk Cascade in the gallery",
+              "ru": "Silk Cascade в галерее"
+            },
+            "url": "https://radiant-shaders.com/shader/silk-cascade"
+          },
+          {
+            "label": {
+              "en": "Official ZIP with all 88 effects",
+              "ru": "Официальный ZIP с 88 эффектами"
+            },
+            "url": "https://radiant-shaders.com/radiant-shaders.zip"
+          },
+          {
+            "label": {
+              "en": "Source at the checked commit",
+              "ru": "Исходники проверенной версии"
+            },
+            "url": "https://github.com/pbakaus/radiant/tree/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40"
+          },
+          {
+            "label": {
+              "en": "MIT license",
+              "ru": "Лицензия MIT"
+            },
+            "url": "https://github.com/pbakaus/radiant/blob/59e9f48c0ad9a3db2fbeb8898b4390d5a1eabb40/LICENSE"
           }
         ]
       }

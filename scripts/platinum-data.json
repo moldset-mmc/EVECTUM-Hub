@@ -17,7 +17,8 @@
     "graphic-apps": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/graphic-apps.svg",
     "omniget": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/omniget.webp",
     "scrapling": "assets/platinum/scrapling-768.webp",
-    "web-extraction": "assets/platinum/web-extraction.webp"
+    "web-extraction": "assets/platinum/web-extraction.webp",
+    "radiant": "assets/platinum/radiant-768.webp"
   },
   "categories": [
     {
@@ -208,11 +209,14 @@
             "en": "Try an interaction before building the whole feature.",
             "ru": "Проверьте взаимодействие до полной реализации."
           },
-          "tools": []
+          "tools": [
+            "radiant"
+          ]
         }
       ],
       "tools": [
-        "pencil"
+        "pencil",
+        "radiant"
       ]
     },
     {
@@ -2101,6 +2105,168 @@
             "ru": "Откройте catalog.csv. Сверьте заголовок, число строк и значения с catalog.html."
           },
           "kind": "report"
+        }
+      ]
+    },
+    {
+      "id": "radiant",
+      "name": "Radiant",
+      "art": "radiant",
+      "poster": "radiant",
+      "status": {
+        "en": "Checked in Chromium",
+        "ru": "Проверено в Chromium"
+      },
+      "meta": "EH-000010 · 59e9f48 · MIT",
+      "type": {
+        "en": "Web effects",
+        "ru": "Веб-эффекты"
+      },
+      "lead": {
+        "en": "A moving backdrop for your website, in one HTML file.",
+        "ru": "Живой фон для сайта в одном HTML-файле."
+      },
+      "desc": {
+        "en": "Let silver silk ripple beside a headline, or watch light bend around a black hole. Radiant has 88 effects, each available as a single HTML file you can open, download and adapt.",
+        "ru": "Представьте, что рядом с заголовком мягко движется серебристая ткань. А на сайте о космосе свет огибает чёрную дыру. В Radiant 88 эффектов. Каждый можно скачать отдельным HTML-файлом и настроить под свой сайт."
+      },
+      "repo": "https://github.com/pbakaus/radiant",
+      "url": "https://radiant-shaders.com/gallery/all",
+      "route": "design-development/prototyping/radiant",
+      "categories": [
+        "design"
+      ],
+      "evidence": {
+        "en": "We checked the pinned build in Chromium. All 88 effects started drawing. We checked mobile layout in an emulator. Frame rate on real phones remains unmeasured.",
+        "ru": "Проверили сборку в Chromium. Все 88 эффектов начали отрисовку. Мобильную вёрстку смотрели в эмуляторе. Частоту кадров на реальных телефонах пока не измеряли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Start with Silk Cascade",
+            "ru": "Выберите Silk Cascade"
+          },
+          "desc": {
+            "en": "Pick the effect that fits the page. For a studio or a beauty brand, flowing fabric adds depth beside the headline.",
+            "ru": "Выберите эффект под задачу. На сайте студии струящаяся ткань добавит глубины рядом с заголовком."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Slow the movement",
+            "ru": "Замедлите движение"
+          },
+          "desc": {
+            "en": "Try the speed control and the Mono palette in the gallery. Keep the speed setting with your integration so the page uses it every time.",
+            "ru": "Попробуйте ползунок скорости и палитру Mono в галерее. Запишите выбранную скорость в настройки своей страницы, чтобы она сохранялась при каждом открытии."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Keep the headline readable",
+            "ru": "Оставьте место заголовку"
+          },
+          "desc": {
+            "en": "Place the HTML file in a frame beside your content. Check the link and text on a phone. A still image can cover devices that cannot run the effect.",
+            "ru": "Вставьте HTML-файл в отдельную рамку рядом с текстом. Проверьте, удобно ли читать заголовок и нажимать кнопку на телефоне. Там, где анимация не запускается, можно показать статичное изображение."
+          },
+          "kind": "code"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Open the gallery",
+            "ru": "Откройте галерею"
+          },
+          "desc": {
+            "en": "Start with Silk Cascade. Switch to Mono and change Flow Speed. The preview lets you see the difference.",
+            "ru": "Начните с Silk Cascade. Выберите Mono и измените скорость в настройке Flow Speed. Разницу сразу видно в предпросмотре."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Save the HTML file",
+            "ru": "Сохраните файл HTML"
+          },
+          "desc": {
+            "en": "Use Download on the effect page or the official ZIP linked below. Open silk-cascade.html in a browser first. There is no package to install for a single effect.",
+            "ru": "Нажмите Download на странице эффекта или возьмите официальный ZIP по ссылке ниже. Сначала откройте silk-cascade.html в браузере. Для одного эффекта дополнительные программы устанавливать не нужно."
+          },
+          "kind": "download"
+        },
+        {
+          "title": {
+            "en": "Add the file beside your content",
+            "ru": "Добавьте эффект на страницу"
+          },
+          "desc": {
+            "en": "Put silk-cascade.html next to your web page. An iframe displays the effect in its own rectangle. The sample assumes the animation is decorative and stays out of keyboard navigation.",
+            "ru": "Положите silk-cascade.html рядом с вашей страницей. Вставка iframe покажет эффект в отдельном прямоугольнике. В примере эффект служит украшением, поэтому при переходе по Tab фокус его пропускает."
+          },
+          "kind": "code"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Store the settings you want to keep",
+            "ru": "Сохраните нужные настройки"
+          },
+          "desc": {
+            "en": "The gallery sliders affect its preview. For your own page, set the values in the HTML file or send them to the frame after it loads, using the documented parameter names.",
+            "ru": "Ползунки меняют предпросмотр в галерее. Чтобы настройки сохранились на вашем сайте, задайте их в HTML или передайте в iframe после загрузки. Названия параметров есть в каталоге исходников."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check the page on a phone",
+            "ru": "Проверьте страницу на телефоне"
+          },
+          "desc": {
+            "en": "Make sure text is readable during the animation. Use a still image for visitors who prefer less motion or if the selected effect is slow.",
+            "ru": "Проверьте, что текст остаётся читаемым во время анимации. Подготовьте статичный кадр для посетителей с включённым уменьшением движения и для устройств, на которых эффект тормозит."
+          },
+          "kind": "report"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Start with Silk Cascade",
+            "ru": "Выберите Silk Cascade"
+          },
+          "desc": {
+            "en": "Pick the effect that fits the page. For a studio or a beauty brand, flowing fabric adds depth beside the headline.",
+            "ru": "Выберите эффект под задачу. На сайте студии струящаяся ткань добавит глубины рядом с заголовком."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Slow the movement",
+            "ru": "Замедлите движение"
+          },
+          "desc": {
+            "en": "Try the speed control and the Mono palette in the gallery. Keep the speed setting with your integration so the page uses it every time.",
+            "ru": "Попробуйте ползунок скорости и палитру Mono в галерее. Запишите выбранную скорость в настройки своей страницы, чтобы она сохранялась при каждом открытии."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Keep the headline readable",
+            "ru": "Оставьте место заголовку"
+          },
+          "desc": {
+            "en": "Place the HTML file in a frame beside your content. Check the link and text on a phone. A still image can cover devices that cannot run the effect.",
+            "ru": "Вставьте HTML-файл в отдельную рамку рядом с текстом. Проверьте, удобно ли читать заголовок и нажимать кнопку на телефоне. Там, где анимация не запускается, можно показать статичное изображение."
+          },
+          "kind": "code"
         }
       ]
     }
