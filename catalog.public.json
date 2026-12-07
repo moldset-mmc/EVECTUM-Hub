@@ -1444,12 +1444,12 @@
       "url": "https://github.com/tonhowtf/omniget",
       "docs": "https://getomniget.com/",
       "lead": {
-        "en": "Choose what your coding assistant can access.",
-        "ru": "Выберите, к чему получит доступ ваш помощник по коду."
+        "en": "Take your lessons on the road",
+        "ru": "Возьмите уроки с собой в дорогу"
       },
       "summary": {
-        "en": "OmniGet can connect a coding assistant to files and tools through a local MCP server. The desktop app also includes a downloader and a Canvas for several assistants.",
-        "ru": "OmniGet подключает помощника к файлам и инструментам через локальный сервер MCP. В приложении также есть загрузчик и Canvas для работы с несколькими помощниками."
+        "en": "OmniGet lets you save lessons to your laptop and watch them offline. The developer lists Udemy, Hotmart and Kiwify among the supported platforms.",
+        "ru": "OmniGet помогает сохранить уроки на ноутбук и смотреть их без интернета. Среди поддерживаемых учебных площадок разработчик называет Udemy, Hotmart и Kiwify."
       },
       "why": {
         "en": "Start with one read-only task to see which tools your assistant needs.",
