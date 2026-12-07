@@ -261,12 +261,12 @@
       "url": "https://github.com/sherlock-project/sherlock",
       "docs": "https://sherlockproject.xyz/",
       "lead": {
-        "en": "Find where your brand name appears online.",
-        "ru": "Проверьте, на каких сайтах встречается имя вашего бренда."
+        "en": "Find possible public profiles for a username.",
+        "ru": "Найдите возможные публичные профили по имени пользователя."
       },
       "summary": {
-        "en": "Sherlock checks the same username on supported sites and lists profiles you can review.",
-        "ru": "Sherlock ищет одно и то же имя пользователя на поддерживаемых сайтах и показывает найденные профили."
+        "en": "Sherlock checks the same username on supported public sites and returns possible profile matches. Open each result to confirm who owns it.",
+        "ru": "Sherlock проверяет одно имя пользователя на поддерживаемых публичных сайтах и собирает возможные совпадения. Каждый профиль нужно открыть и сверить владельца."
       },
       "why": {
         "en": "Use the list to check which profiles your organization owns and which need a closer look. Two accounts can share the same username.",
@@ -294,19 +294,19 @@
       },
       "guide": {
         "description": {
-          "en": "Try a small inventory of your organization's public profiles.",
-          "ru": "Составьте список публичных профилей своей организации."
+          "en": "Check one organizational username on a few sites and separate confirmed profiles from uncertain matches.",
+          "ru": "Проверьте одно имя своей организации на нескольких сайтах и отделите подтверждённые профили от сомнительных совпадений."
         },
         "requirements": {
           "en": [
-            "Python and pipx, or another installation method from the official guide.",
-            "An approved list of your organization's public usernames.",
-            "An internet connection and time to verify each match."
+            "Python 3.9 or newer for release 0.16.2, plus pipx for the installation below.",
+            "One or more public usernames belonging to your organization.",
+            "An internet connection and time to open and verify the results."
           ],
           "ru": [
-            "Python и pipx либо другой способ установки из руководства.",
-            "Имена пользователей, которые ваша организация разрешила проверить.",
-            "Интернет и время для ручной сверки."
+            "Python 3.9 или новее для версии 0.16.2 и pipx для установки ниже.",
+            "Одно или несколько публичных имён пользователей вашей организации.",
+            "Интернет и время, чтобы открыть найденные страницы и сверить их."
           ]
         },
         "setup": [
@@ -316,8 +316,8 @@
               "ru": "Установите версию из карточки"
             },
             "body": {
-              "en": "Use the official PyPI package in an isolated environment.",
-              "ru": "Установите официальный пакет PyPI в отдельном окружении."
+              "en": "The official guide recommends pipx, which keeps the package in its own environment. This command fixes the version at 0.16.2, the release covered here.",
+              "ru": "Официальное руководство рекомендует pipx: он устанавливает пакет в отдельное окружение. Команда ниже закрепляет версию 0.16.2, которую описывает эта страница."
             },
             "code": "pipx install sherlock-project==0.16.2"
           },
@@ -498,8 +498,8 @@
         "ru": "Дайте помощнику по коду доступ к макету."
       },
       "summary": {
-        "en": "Pencil works with editable .pen files. A compatible assistant can use MCP to read or edit the open design.",
-        "ru": "Pencil работает с редактируемыми файлами .pen. Совместимый помощник может через MCP прочитать или изменить открытый макет."
+        "en": "Pencil keeps a design in an editable .pen file. Its MCP connection lets a supported coding assistant inspect the open file and change layers or text.",
+        "ru": "Pencil хранит макет в редактируемом файле .pen. Подключение MCP связывает редактор с помощником по коду: тот может прочитать открытый макет, изменить слои или текст."
       },
       "why": {
         "en": "Use the same design when you discuss a change with an assistant and when you check the result in code.",
@@ -507,12 +507,12 @@
       },
       "features": {
         "en": [
-          "Edit layers and text in a .pen file.",
-          "Connect a supported coding assistant over MCP."
+          "Keep layers and text in an editable .pen file.",
+          "Let a supported assistant read and edit the open design through MCP."
         ],
         "ru": [
-          "Редактирует слои и текст в файле .pen.",
-          "Подключает совместимого помощника через MCP."
+          "Хранит слои и текст в редактируемом файле .pen.",
+          "Даёт совместимому помощнику доступ к открытому макету через MCP."
         ]
       },
       "start": {
@@ -525,19 +525,19 @@
       },
       "guide": {
         "description": {
-          "en": "Try sharing one .pen file with a coding assistant.",
-          "ru": "Проверьте, видит ли помощник один файл .pen."
+          "en": "Connect an assistant to a .pen file, check what it can read and ask it to change one button.",
+          "ru": "Подключите помощника к файлу .pen, сверьте, что он видит, и поручите изменить одну кнопку."
         },
         "requirements": {
           "en": [
-            "Pencil or a supported editor extension.",
-            "A supported MCP client, such as Codex or Claude Code.",
-            "A separate .pen file for the test."
+            "The Pencil desktop app or a supported editor extension; the current documentation uses the name pen.dev.",
+            "An assistant with MCP support, such as Codex or Claude Code.",
+            "A separate .pen file that stays open during the exercise."
           ],
           "ru": [
-            "Приложение Pencil или расширение для поддерживаемого редактора.",
-            "Совместимый клиент MCP, например Codex или Claude Code.",
-            "Отдельный файл .pen для проверки."
+            "Приложение Pencil или расширение для поддерживаемого редактора; в актуальной документации используется название pen.dev.",
+            "Помощник с поддержкой MCP, например Codex или Claude Code.",
+            "Отдельный файл .pen, открытый на время упражнения."
           ]
         },
         "setup": [
@@ -557,8 +557,8 @@
               "ru": "Подключите помощника"
             },
             "body": {
-              "en": "In Pencil's MCP settings, enable your client. Restart it and look for pencil in its MCP list.",
-              "ru": "В настройках MCP приложения Pencil включите нужный клиент. Перезапустите его и найдите pencil в списке подключений."
+              "en": "Open Settings → MCP in the app and enable your assistant. Restart the assistant and look for the pencil server in its connection list. In Claude Code, the documented check is /mcp.",
+              "ru": "В приложении откройте Settings → MCP и включите своего помощника. Перезапустите помощника и найдите сервер pencil в списке подключений. В Claude Code для проверки используется /mcp."
             }
           },
           {
@@ -732,8 +732,8 @@
         "ru": "В Drama Skills 12 навыков для коротких роликов и видеокомиксов. Они помогают написать сценарий, собрать референсы, сделать раскадровку, подготовить промпты и проверить монтаж."
       },
       "why": {
-        "en": "A storyboard gives you something concrete to approve before you spend time or money on production.",
-        "ru": "Раскадровку можно проверить заранее, пока вы ещё не начали тратить время и деньги на производство."
+        "en": "A storyboard shows the shots, timing and missing materials before you commit to generating the video.",
+        "ru": "Раскадровка показывает последовательность кадров, длительности и недостающие материалы до начала генерации видео."
       },
       "features": {
         "en": [
@@ -757,19 +757,19 @@
       },
       "guide": {
         "description": {
-          "en": "Turn a brief into a script and storyboard you can review before production.",
-          "ru": "Превратите бриф в сценарий и раскадровку, которые можно проверить до производства."
+          "en": "Plan five shots for a 20-second vertical video and review the script, storyboard and prompts before generating media.",
+          "ru": "Распишите пять кадров для вертикального ролика на 20 секунд и проверьте сценарий, раскадровку и промпты до генерации материалов."
         },
         "requirements": {
           "en": [
-            "A client that supports agent skills, such as Codex or Claude Code.",
-            "Node.js with npx. Some steps use Python 3.9+, FFmpeg or FFprobe.",
-            "A project folder, a brief and a separate budget if you plan to pay for media generation."
+            "An assistant that supports agent skills, such as Codex or Claude Code.",
+            "Node.js with npx for installation. The seven skills with scripts need Python 3.9 or newer; video breakdown and editing also use FFmpeg/FFprobe.",
+            "A project folder and a brief. Set a separate budget if you later choose paid media generation."
           ],
           "ru": [
-            "Среда с поддержкой навыков, например Codex или Claude Code.",
-            "Node.js с npx. Для отдельных шагов нужны Python 3.9+, FFmpeg или FFprobe.",
-            "Папка проекта и бриф. Если планируете платную генерацию, заложите отдельный бюджет."
+            "Помощник с поддержкой навыков, например Codex или Claude Code.",
+            "Node.js с npx для установки. Семи навыкам со скриптами нужен Python 3.9 или новее; для разбора и монтажа видео также используются FFmpeg/FFprobe.",
+            "Папка проекта и описание ролика. Если позже выберете платную генерацию, задайте отдельный бюджет."
           ]
         },
         "setup": [
@@ -789,8 +789,8 @@
               "ru": "Установите в тестовый проект"
             },
             "body": {
-              "en": "Run the documented installer from the test folder and check which client and skills it selects.",
-              "ru": "Запустите команду из тестовой папки и посмотрите, какой клиент и навыки выбрал установщик."
+              "en": "Run the current README’s installer from the test folder. The command below leaves the client and skill choices interactive and omits the global-install flag -g, so check the destination before accepting.",
+              "ru": "Запустите установщик из текущего README в тестовой папке. Команда ниже оставляет выбор клиента и навыков за вами и не содержит флаг глобальной установки -g. Перед подтверждением проверьте папку назначения."
             },
             "code": "npx skills add zenstory-ai/drama-skills"
           },
@@ -808,8 +808,8 @@
         "workflow": [
           {
             "title": {
-              "en": "Write the brief",
-              "ru": "Напишите бриф"
+              "en": "Describe the video",
+              "ru": "Опишите ролик"
             },
             "body": {
               "en": "Set the audience, length, format and message. Use the script skill to draft a scene.",
@@ -842,8 +842,8 @@
               "ru": "Проверьте монтаж"
             },
             "body": {
-              "en": "When assets are ready, compare the edit, captions and audio with the brief.",
-              "ru": "Когда материалы готовы, сверьте монтаж, субтитры и звук с брифом."
+              "en": "When the materials are ready, compare the edit, subtitles and sound with the agreed brief.",
+              "ru": "Когда материалы готовы, сверьте монтаж, субтитры и звук с согласованным заданием."
             }
           }
         ],
@@ -887,7 +887,7 @@
           {
             "title": {
               "en": "Brief",
-              "ru": "Бриф"
+              "ru": "Задача"
             },
             "value": {
               "en": "Decide what the video should say",
@@ -992,18 +992,18 @@
       },
       "guide": {
         "description": {
-          "en": "Use two public papers to see how well the assistant points you to the source.",
-          "ru": "Возьмите две открытые статьи и проверьте, помогает ли ассистент находить нужные отрывки."
+          "en": "Ask a question about two public papers, open the cited passages and save only the conclusions you can check in the PDFs.",
+          "ru": "Задайте вопрос по двум открытым статьям, перейдите к указанным отрывкам и сохраните выводы, которые удалось сверить с PDF."
         },
         "requirements": {
           "en": [
-            "Zotero and a compatible .xpi release.",
-            "A supported hosted or local model.",
-            "One or two public PDFs that you can share with your chosen provider."
+            "Zotero and a compatible .xpi file, the extension package downloaded from Releases.",
+            "A supported local model or hosted provider, with the access it requires.",
+            "One or two public PDFs that you can share with the selected provider."
           ],
           "ru": [
-            "Zotero и совместимый релиз .xpi.",
-            "Поддерживаемая модель, локальная или облачная.",
+            "Zotero и совместимый файл .xpi — пакет расширения из раздела Releases.",
+            "Поддерживаемая локальная модель или облачный сервис с необходимым доступом.",
             "Один или два открытых PDF, которые можно передать выбранному сервису."
           ]
         },
@@ -1014,8 +1014,8 @@
               "ru": "Установите файл .xpi"
             },
             "body": {
-              "en": "Download the .xpi from Releases. In Zotero open Tools → Add-ons, choose to install from file, select it and restart Zotero.",
-              "ru": "Скачайте .xpi из раздела релизов. В Zotero откройте Tools → Add-ons, выберите установку из файла и перезапустите программу."
+              "en": "Download a release compatible with your Zotero version. In Tools → Add-ons, open the gear menu, choose Install Add-on From File, select the .xpi and restart Zotero.",
+              "ru": "Скачайте релиз для своей версии Zotero. В Tools → Add-ons откройте меню с шестерёнкой, выберите Install Add-on From File, укажите .xpi и перезапустите Zotero."
             }
           },
           {
@@ -1024,8 +1024,8 @@
               "ru": "Подключите модель"
             },
             "body": {
-              "en": "Open Preferences → llm-for-zotero. Set the provider and model, enter credentials if needed, then run Test Connection.",
-              "ru": "В Preferences → llm-for-zotero выберите провайдера и модель. При необходимости укажите данные доступа и нажмите Test Connection."
+              "en": "Open the llm-for-zotero section in Zotero’s Preferences or Settings. Select the provider and model, enter the base URL and key if that connection requires them, then choose Test Connection.",
+              "ru": "В Preferences или Settings Zotero откройте раздел llm-for-zotero. Выберите сервис и модель; при необходимости укажите адрес API и ключ. Нажмите Test Connection."
             }
           },
           {
@@ -1457,12 +1457,14 @@
         },
         "requirements": {
           "en": [
-            "A running OmniGet app and a compatible assistant.",
-            "One page you have permission to read."
+            "For this local example, OmniGet and a compatible client run on the same computer.",
+            "A public page that needs no sign-in.",
+            "This sample uses a separate token and read-only permissions. Prepare the settings below before connecting."
           ],
           "ru": [
-            "Запущенное приложение OmniGet и совместимый помощник.",
-            "Одна страница, которую разрешено читать."
+            "Для локального примера OmniGet и совместимый клиент должны работать на одном компьютере.",
+            "Открытая страница без входа в аккаунт.",
+            "В этом примере используются отдельный токен и права чтения. Перед подключением измените настройки по инструкции ниже."
           ]
         },
         "setup": [
@@ -1478,12 +1480,12 @@
           },
           {
             "title": {
-              "en": "Turn on MCP",
-              "ru": "Включите MCP"
+              "en": "Choose limited access",
+              "ru": "Выберите ограниченный доступ"
             },
             "body": {
-              "en": "Open OmniGet and enable its local server in settings.",
-              "ru": "Откройте OmniGet и включите локальный сервер в настройках."
+              "en": "In Settings → AI & agents → Connect to other apps, turn off Connect without a token, keep only the required read permissions and turn on Ask me first.",
+              "ru": "В Settings → AI & agents → Connect to other apps выключите Connect without a token, оставьте только нужные права чтения и включите Ask me first."
             }
           },
           {
@@ -1492,30 +1494,30 @@
               "ru": "Подключите Codex"
             },
             "body": {
-              "en": "Use the connection address from the documentation. Confirm the short code and restart the client.",
-              "ru": "Возьмите адрес из документации. Проверьте короткий код и перезапустите клиент."
+              "en": "With those settings, request a connection from Codex. Match the code in both apps, allow the connection and restart the client if needed.",
+              "ru": "С выбранными настройками запросите подключение из Codex. Сверьте код в обоих приложениях, подтвердите доступ и при необходимости перезапустите клиент."
             }
           }
         ],
         "workflow": [
           {
             "title": {
-              "en": "Request a connection",
-              "ru": "Запросите подключение"
+              "en": "Choose limited access",
+              "ru": "Выберите ограниченный доступ"
             },
             "body": {
-              "en": "Open OmniGet on your computer and start the connection from Codex.",
-              "ru": "Откройте OmniGet на компьютере и запустите подключение из Codex."
+              "en": "For this sample, turn off Connect without a token, keep only the required read permissions and turn on Ask me first.",
+              "ru": "Для этого примера выключите Connect without a token, оставьте только нужные права чтения и включите Ask me first."
             }
           },
           {
             "title": {
-              "en": "Allow reading",
-              "ru": "Разрешите чтение"
+              "en": "Connect and match the code",
+              "ru": "Подключите и сверьте код"
             },
             "body": {
-              "en": "Compare the short code and client name in OmniGet. Allow the read tools you need.",
-              "ru": "Сверьте в OmniGet короткий код и имя клиента. Разрешите нужные инструменты чтения."
+              "en": "With those settings, request a connection from Codex. Match the code in both apps, allow the connection and restart the client if needed.",
+              "ru": "С выбранными настройками запросите подключение из Codex. Сверьте код в обоих приложениях, подтвердите доступ и при необходимости перезапустите клиент."
             }
           },
           {
@@ -1556,52 +1558,52 @@
           },
           {
             "title": {
-              "en": "Keep the token private",
-              "ru": "Храните токен отдельно"
+              "en": "Use a separate token for this sample",
+              "ru": "Используйте отдельный токен для примера"
             },
             "body": {
-              "en": "Revoke the client's token when you finish the test.",
-              "ru": "Отзовите токен клиента после проверки, если доступ больше не нужен."
+              "en": "Turn off Connect without a token and create a client connection. Keep its token private; revoke access after the trial if you no longer need it.",
+              "ru": "Выключите Connect without a token и создайте подключение клиента. Храните токен приватно; отзовите доступ после пробы, если он больше не нужен."
             }
           },
           {
             "title": {
-              "en": "Require confirmation for sending",
-              "ru": "Запрашивайте подтверждение отправки"
+              "en": "Turn on confirmation",
+              "ru": "Включите подтверждение"
             },
             "body": {
-              "en": "Turn on Ask me first for posts and messages.",
-              "ru": "Включите Ask me first для публикаций и сообщений."
+              "en": "Turn on Ask me first for new connections, messages and posts. The MCP guide lists it as off by default.",
+              "ru": "Включите Ask me first для новых подключений, сообщений и публикаций. В руководстве MCP этот режим указан как выключенный по умолчанию."
             }
           }
         ],
         "demo": [
           {
             "title": {
-              "en": "Connect",
-              "ru": "Подключить"
+              "en": "Prepare",
+              "ru": "Подготовить"
             },
             "value": {
-              "en": "Request a local connection",
-              "ru": "Запрос подключения"
+              "en": "Choose limited access",
+              "ru": "Выберите ограниченный доступ"
             },
             "body": {
-              "en": "Start OmniGet and connect Codex using the documented address.",
-              "ru": "Откройте OmniGet и подключите Codex по адресу из документации."
+              "en": "For this sample, turn off Connect without a token, keep only the required read permissions and turn on Ask me first.",
+              "ru": "Для этого примера выключите Connect without a token, оставьте только нужные права чтения и включите Ask me first."
             }
           },
           {
             "title": {
-              "en": "Allow",
-              "ru": "Разрешить"
+              "en": "Connect",
+              "ru": "Подключить"
             },
             "value": {
-              "en": "Check the code and permissions",
-              "ru": "Код и права доступа"
+              "en": "Connect and match the code",
+              "ru": "Подключите и сверьте код"
             },
             "body": {
-              "en": "Match the short code and allow reading only.",
-              "ru": "Сверьте короткий код и разрешите чтение."
+              "en": "With those settings, request a connection from Codex. Match the code in both apps, allow the connection and restart the client if needed.",
+              "ru": "С выбранными настройками запросите подключение из Codex. Сверьте код в обоих приложениях, подтвердите доступ и при необходимости перезапустите клиент."
             }
           },
           {
@@ -1663,8 +1665,8 @@
         "ru": "Соберите данные с сайта в таблицу."
       },
       "summary": {
-        "en": "Choose the fields you need, such as a title, price and link. Scrapling picks them out of each listing and can collect the same fields across several pages.",
-        "ru": "Укажите, где в карточке находятся название, цена и ссылка. Scrapling возьмёт эти поля из каждой позиции, даже если каталог разбит на несколько страниц."
+        "en": "Scrapling is a Python library for extracting fields from HTML. You describe where the title, price and link sit in a page; your script collects those values and decides which pages to load.",
+        "ru": "Scrapling — библиотека Python для извлечения данных из HTML. Вы указываете, где находятся название, цена и ссылка; скрипт собирает эти поля и определяет, какие страницы загружать."
       },
       "why": {
         "en": "When a list lives on a site you manage, a small script can turn it into a file you can sort and compare.",
@@ -1672,14 +1674,14 @@
       },
       "features": {
         "en": [
-          "Finds elements by CSS or XPath and can try to find them again after markup changes.",
-          "Reads HTML directly or loads JavaScript pages in a browser with the optional dependencies.",
-          "Can follow links and export structured results in formats such as CSV and JSON."
+          "Select page elements with CSS or XPath rules; adaptive matching can help after the markup changes.",
+          "Read saved HTML, or add the optional fetchers and browser components for online pages.",
+          "Build a crawler that follows chosen links and exports records to formats such as CSV or JSON."
         ],
         "ru": [
-          "Находит элементы по CSS или XPath и может поискать их заново после изменения разметки.",
-          "Читает HTML. С дополнительными зависимостями может загружать страницы с JavaScript в браузере.",
-          "Переходит по ссылкам и выгружает записи, например в CSV или JSON."
+          "Находит элементы по правилам CSS или XPath; адаптивный поиск может помочь после изменения разметки.",
+          "Читает сохранённый HTML; для сайтов можно добавить средства загрузки страниц и браузерные компоненты.",
+          "Позволяет написать сборщик, который переходит по выбранным ссылкам и сохраняет записи в CSV или JSON."
         ]
       },
       "start": {
@@ -1692,8 +1694,8 @@
       },
       "guide": {
         "description": {
-          "en": "Use a local file to learn what Scrapling actually extracts.",
-          "ru": "Разберите локальный файл, чтобы понять, какие данные извлекает Scrapling."
+          "en": "Extract names, prices and links from three sample cards in a local HTML file, then compare the CSV with the source.",
+          "ru": "Извлеките названия, цены и ссылки из трёх учебных карточек в локальном HTML и сверьте полученный CSV с исходником."
         },
         "requirements": {
           "en": [
@@ -1710,12 +1712,12 @@
         "setup": [
           {
             "title": {
-              "en": "Install the parser",
-              "ru": "Установите парсер"
+              "en": "Install the HTML parser",
+              "ru": "Установите пакет для чтения HTML"
             },
             "body": {
-              "en": "In an active virtual environment, install the version covered by this guide.",
-              "ru": "В активном виртуальном окружении установите версию из руководства."
+              "en": "Activate a Python virtual environment and install release 0.5.2. The base package is enough to read the local HTML in this exercise; it does not install browser automation.",
+              "ru": "Активируйте виртуальное окружение Python и установите версию 0.5.2. Базового пакета достаточно для локального HTML из упражнения; средства управления браузером он не устанавливает."
             },
             "code": "python -m pip install scrapling==0.5.2"
           },
@@ -1725,8 +1727,8 @@
               "ru": "Посмотрите настройки MCP"
             },
             "body": {
-              "en": "For a later project, follow the official MCP guide for your client. This exercise only needs the parser.",
-              "ru": "Если позже понадобится агент, подключайте MCP по официальной инструкции для своего клиента. Для упражнения хватит парсера."
+              "en": "The optional MCP server lets an assistant call Scrapling as a tool. Follow the official instructions for your client when you need that connection. The local-file exercise below does not use it.",
+              "ru": "Необязательный сервер MCP позволяет помощнику вызывать Scrapling как инструмент. Когда такое подключение понадобится, следуйте инструкции для своего клиента. Упражнение с локальным файлом его не использует."
             }
           }
         ],
@@ -1913,16 +1915,16 @@
         "ru": "Живой фон для сайта в одном HTML-файле."
       },
       "summary": {
-        "en": "Let silver silk ripple beside a headline, or watch light bend around a black hole. Radiant has 88 effects, each available as a single HTML file you can open, download and adapt.",
-        "ru": "Представьте, что рядом с заголовком мягко движется серебристая ткань. А на сайте о космосе свет огибает чёрную дыру. В Radiant 88 эффектов. Каждый можно скачать отдельным HTML-файлом и настроить под свой сайт."
+        "en": "Radiant provides animated backgrounds as standalone HTML files. The catalog at the reviewed commit lists 88 effects, including flowing silk, rain and particle fields. Download one and embed it beside your content.",
+        "ru": "Radiant предлагает анимированные фоны в отдельных HTML-файлах. В каталоге проверенного коммита перечислены 88 эффектов: струящаяся ткань, дождь, частицы и другие. Выбранный файл можно скачать и встроить рядом с содержимым страницы."
       },
       "verification": {
         "en": "We checked the pinned build in Chromium. All 88 effects started drawing. We checked mobile layout in an emulator. Frame rate on real phones remains unmeasured.",
         "ru": "Проверили сборку в Chromium. Все 88 эффектов начали отрисовку. Мобильную вёрстку смотрели в эмуляторе. Частоту кадров на реальных телефонах пока не измеряли."
       },
       "why": {
-        "en": "Use an effect when a still background makes the page feel flat. Start with one quiet accent next to your content. You can try another effect by changing the file in the frame.",
-        "ru": "Если первый экран выглядит плоско, попробуйте добавить один спокойный эффект рядом с текстом. Чтобы примерить другой, достаточно поменять файл, который открывает iframe."
+        "en": "Try one restrained background beside a headline, then check whether the words remain easy to read. Keeping the effect in a separate file makes it easy to replace.",
+        "ru": "Попробуйте один спокойный фон рядом с заголовком и проверьте, удобно ли читать текст. Эффект хранится в отдельном файле, поэтому его легко заменить."
       },
       "features": {
         "en": [
@@ -1941,13 +1943,13 @@
         "ru": "Откройте Silk Cascade в галерее и поставьте эффект рядом с коротким заголовком."
       },
       "limits": {
-        "en": "WebGL effects use graphics resources even when the file is small. The gallery download keeps the default slider values, and some copied Hero layouts fail to render. MIT permits commercial use with the copyright and license notice retained.",
-        "ru": "Даже маленький WebGL-файл может заметно нагружать графику. Скачанный из галереи HTML сохраняет исходные значения ползунков, а часть скопированных макетов Hero открывается без эффекта. MIT разрешает коммерческое использование при сохранении текста лицензии и уведомления об авторских правах."
+        "en": "WebGL animation uses graphics resources even when the HTML is small. In the Hub’s check of version 59e9f48, downloads kept default slider values and some copied Hero layouts failed to render. Retain the MIT license and copyright notice when reusing the code.",
+        "ru": "Анимация WebGL использует ресурсы видеокарты, даже если HTML весит мало. При проверке версии 59e9f48 скачанные файлы сохраняли исходные значения ползунков, а часть скопированных первых экранов Hero не показывала эффект. При использовании кода сохраните лицензию MIT и уведомление об авторских правах."
       },
       "guide": {
         "description": {
-          "en": "Try a silver silk effect beside a studio headline. You can save it as a file and reuse it on another page.",
-          "ru": "Попробуйте серебристый эффект рядом с заголовком студии. Его можно сохранить отдельным файлом и перенести на другую страницу."
+          "en": "Download Silk Cascade, place it beside a headline and check the text, motion settings and behaviour on a narrow screen.",
+          "ru": "Скачайте Silk Cascade, разместите рядом с заголовком и проверьте читаемость, настройки движения и вид на узком экране."
         },
         "requirements": {
           "en": [
@@ -1986,8 +1988,8 @@
               "ru": "Добавьте эффект на страницу"
             },
             "body": {
-              "en": "Put silk-cascade.html next to your web page. An iframe displays the effect in its own rectangle. The sample assumes the animation is decorative and stays out of keyboard navigation.",
-              "ru": "Положите silk-cascade.html рядом с вашей страницей. Вставка iframe покажет эффект в отдельном прямоугольнике. В примере эффект служит украшением, поэтому при переходе по Tab фокус его пропускает."
+              "en": "Put silk-cascade.html next to your page. An iframe opens that file inside a rectangular area. The Hub example below treats the animation as decoration, so keyboard focus and pointer input skip it.",
+              "ru": "Положите silk-cascade.html рядом со страницей. Вставка iframe открывает этот файл внутри прямоугольной области. В учебном примере Hub анимация служит украшением, поэтому не получает фокус клавиатуры и нажатия указателя."
             },
             "code": "<iframe src=\"silk-cascade.html\" title=\"Silk Cascade\"\n  width=\"640\" height=\"360\" loading=\"lazy\"\n  tabindex=\"-1\" aria-hidden=\"true\"\n  style=\"width:100%;border:0;filter:grayscale(1);pointer-events:none\">\n</iframe>"
           }
@@ -2111,8 +2113,8 @@
           },
           {
             "label": {
-              "en": "Official ZIP with all 88 effects",
-              "ru": "Официальный ZIP с 88 эффектами"
+              "en": "Official effect ZIP",
+              "ru": "Официальный ZIP с эффектами"
             },
             "url": "https://radiant-shaders.com/radiant-shaders.zip"
           },
@@ -2185,8 +2187,8 @@
       },
       "guide": {
         "description": {
-          "en": "Choose how service cards appear on scroll, set when the effect starts and pass a clear task to your coding assistant. The three-step scene is a teaching illustration.",
-          "ru": "Выберите, как карточки услуг появляются при прокрутке, задайте момент запуска и передайте понятное задание помощнику по коду. Сцена из трёх шагов — учебная иллюстрация."
+          "en": "Choose how service cards appear on scroll, adjust the trigger and give a coding assistant the selected settings and a reduced-motion requirement.",
+          "ru": "Выберите появление карточек услуг при прокрутке, настройте момент запуска и передайте помощнику параметры вместе с требованием учитывать уменьшенное движение."
         },
         "requirements": {
           "en": [
@@ -2413,14 +2415,14 @@
       },
       "features": {
         "en": [
-          "54 documented diagram types, including flowcharts, system architecture, customer journeys and charts.",
-          "Colors and fonts can follow your brand. Existing Mermaid, draw.io, Excalidraw and selected PlantUML diagrams can be redrawn.",
-          "One HTML file with inline SVG; export to SVG and PNG. A native Codex plugin manifest is included."
+          "Choose from 54 documented types, including flowcharts, system diagrams, customer journeys and charts.",
+          "Use your brand’s colours and fonts, or redraw existing Mermaid, draw.io, Excalidraw and selected PlantUML diagrams.",
+          "Save one HTML file containing SVG vector graphics, then export SVG or PNG. A separate native Codex plugin is also documented."
         ],
         "ru": [
-          "В документации описаны 54 типа схем: блок-схемы, устройство систем, путь клиента, графики и другие.",
-          "Цвета и шрифты можно подобрать под бренд. Предусмотрена переработка схем Mermaid, draw.io, Excalidraw и некоторых типов PlantUML.",
-          "Один HTML-файл со встроенным SVG и экспорт в SVG или PNG. В репозитории есть манифест плагина Codex."
+          "Предлагает 54 типа схем: процессы, устройство систем, путь клиента, графики и другие.",
+          "Применяет цвета и шрифты бренда; может перерисовать схемы Mermaid, draw.io, Excalidraw и некоторые типы PlantUML.",
+          "Сохраняет HTML со встроенной векторной графикой SVG и экспортирует SVG или PNG. Для Codex также описан отдельный нативный плагин."
         ]
       },
       "start": {
@@ -2433,8 +2435,8 @@
       },
       "guide": {
         "description": {
-          "en": "Turn a short CRM process into a branded flowchart, check the branches and prepare it for a website or slide. The three-step scene illustrates this workflow.",
-          "ru": "Превратите короткий процесс CRM в блок-схему, проверьте её ветки и подготовьте для сайта или слайда. Сцена из трёх шагов показывает этот порядок работы."
+          "en": "Draw how an enquiry moves through a customer-management system, check both decision branches and prepare the diagram for a page or slide.",
+          "ru": "Нарисуйте путь заявки в системе учёта клиентов, проверьте обе ветки решения и подготовьте схему для страницы или слайда."
         },
         "requirements": {
           "en": [
@@ -2455,8 +2457,8 @@
               "ru": "Установите навык"
             },
             "body": {
-              "en": "The official cross-agent command lets you choose a supported assistant. For Codex, the README also describes a native plugin installation. Choose one installation method. These instructions have not been run in this review.",
-              "ru": "Официальная команда предлагает выбрать подходящего помощника. Для Codex в README также описана установка через каталог плагинов. Выберите один способ. При подготовке обзора эти команды не запускались."
+              "en": "This documented command installs the skill from the current repository and asks you to choose an assistant. The guide was reviewed at version 2.6.194, so the installed version may differ. The README also describes a native Codex plugin; installing the skill alone does not install that plugin.",
+              "ru": "Эта команда из документации устанавливает навык из текущего репозитория и предлагает выбрать помощника. Руководство проверено для версии 2.6.194, поэтому установленная версия может отличаться. В README отдельно описан нативный плагин Codex; установка одного навыка его не добавляет."
             },
             "code": "npx skills add cathrynlavery/diagram-design"
           },
@@ -2476,8 +2478,8 @@
               "ru": "Начните с короткого процесса"
             },
             "body": {
-              "en": "Use the fictional CRM example below. Ask for a static flowchart with one decision and save it as crm-flow.html. Keep the labels short enough to read.",
-              "ru": "Возьмите учебный пример CRM ниже. Попросите статичную блок-схему с одним вопросом и сохраните её как crm-flow.html. Подписи должны быть короткими и читаемыми."
+              "en": "Use the fictional enquiry process below. Ask for a static flowchart with one decision and save it as crm-flow.html. Keep each label short enough to fit and read.",
+              "ru": "Возьмите учебный процесс обработки заявки ниже. Попросите статичную блок-схему с одним вопросом и сохраните её как crm-flow.html. Короткие подписи должны помещаться в блоки и легко читаться."
             }
           }
         ],
@@ -2651,16 +2653,16 @@
         "ru": "Поручите Codex или Claude Code конкретную задачу по маркетингу."
       },
       "summary": {
-        "en": "Corey Haines wrote 53 skills for jobs like rewriting a landing page, reviewing ads and planning how to measure results. Try one on the booking button at a fictional body shop.",
-        "ru": "Кори Хейнс собрал 53 инструкции для задач маркетолога. Одни помогают переписать страницу услуги, другие — разобрать рекламу или выбрать, как измерить результат. Попробуйте на примере записи в вымышленный автосервис."
+        "en": "Corey Haines’s collection contains 53 skills in the reviewed version. They guide an assistant through tasks such as reviewing a landing page, rewriting copy, checking ads and planning how to measure a change.",
+        "ru": "В проверенной версии набора Кори Хейнса 53 навыка. Они задают помощнику порядок работы: разобрать страницу, переписать текст, проверить рекламу или спланировать измерение результата."
       },
       "verification": {
         "en": "We checked the Codex manifest, MIT license, setup instructions and 53 skill files at the source revision linked below. We did not install the collection or run a campaign.",
         "ru": "Сверили манифест Codex, лицензию MIT, руководство по установке и наличие 53 файлов навыков. Практический запуск набора и проверка рекламных кампаний не проводились."
       },
       "why": {
-        "en": "A business owner can ask for a narrow review before commissioning a redesign. A marketer can use the same brief to check copy, ads or tracking and compare the assistant’s advice with the actual page.",
-        "ru": "Владелец бизнеса может начать с одной кнопки и понять, стоит ли менять страницу целиком. Маркетологу удобно взять одно описание услуги для разбора текста, рекламы и аналитики."
+        "en": "Bring the current page and one business goal. The assistant can propose a focused change; you can check its reasoning and decide what evidence would show whether the change helped.",
+        "ru": "Дайте помощнику текущую страницу и одну цель бизнеса. Он предложит конкретную правку, а вы сможете проверить доводы и решить, по каким данным оценивать результат."
       },
       "features": {
         "en": [
@@ -2684,8 +2686,8 @@
       },
       "guide": {
         "description": {
-          "en": "Use a booking page to practice giving the assistant evidence, reviewing its draft and choosing what to measure.",
-          "ru": "На странице записи можно отработать весь разбор. Покажите помощнику исходный текст, проверьте его правку и выберите показатель."
+          "en": "Review a booking page, draft a clearer call to action and choose a metric before comparing the two versions.",
+          "ru": "Разберите страницу записи, уточните призыв к действию и выберите показатель для сравнения двух вариантов."
         },
         "requirements": {
           "en": [
@@ -2704,8 +2706,8 @@
               "ru": "Прочитайте одну инструкцию"
             },
             "body": {
-              "en": "Start with the CRO skill linked below. It covers service pages, calls to action and forms. You can read it in your browser.",
-              "ru": "Откройте инструкцию cro по ссылке ниже. В ней разбираются страницы услуг, кнопки и формы. Для чтения достаточно браузера."
+              "en": "Open the cro skill below. CRO here means reviewing the page for obstacles that stop a visitor from completing the intended action, such as sending a booking request.",
+              "ru": "Откройте навык cro по ссылке ниже. CRO здесь — разбор препятствий, из-за которых посетитель не совершает нужное действие, например не отправляет заявку."
             }
           },
           {
@@ -2714,8 +2716,8 @@
               "ru": "Добавьте два нужных навыка"
             },
             "body": {
-              "en": "For this exercise, install the page review and copywriting skills in your project. The author documents this command. Select the agent you use when prompted.",
-              "ru": "Для упражнения нужны навыки разбора страниц и редактирования текста. Автор приводит такую команду для установки в проект. В предложенном списке выберите своего помощника."
+              "en": "The documented command adds cro and copywriting from the current repository. Select your assistant when prompted. This guide describes version 2.14.47; the installer does not pin that version, so compare the installed instructions with the linked source.",
+              "ru": "Команда из документации добавляет cro и copywriting из текущего репозитория. В списке выберите своего помощника. Это руководство описывает версию 2.14.47; команда её не закрепляет, поэтому сверьте установленные инструкции с источником по ссылке."
             },
             "code": "npx skills add coreyhaines31/marketingskills --skill cro copywriting"
           },
@@ -2910,27 +2912,27 @@
         "ru": "Поручите агенту задачу и задайте, как проверить результат."
       },
       "summary": {
-        "en": "Skills and a local CLI for Codex, Claude Code, Cursor and Pi. They guide an agent through planning, building and checking a feature. Tests and screenshots feed into a report; another model can review the work.",
-        "ru": "Набор навыков и локальная утилита для Codex, Claude Code, Cursor и Pi. Помогает разбить задачу на шаги, написать код и проверить результат. Собирает тесты и снимки экрана в отчёт; для дополнительной проверки можно подключить другую модель."
+        "en": "100x Engineer combines agent skills with a local command-line tool for Codex, Claude Code, Cursor and Pi. It organizes a feature’s plan, implementation and checks, then records tests, screenshots and unresolved items in a report. A separate model can review the work when configured.",
+        "ru": "100x Engineer объединяет навыки для агента и локальную утилиту командной строки для Codex, Claude Code, Cursor и Pi. Он задаёт порядок планирования, разработки и проверки функции, собирает тесты, снимки экрана и нерешённые вопросы в отчёт. При отдельной настройке работу может проверить другая модель."
       },
       "verification": {
         "en": "Reviewed documentation and selected source files on 7 December 2026 at commit c14a9a6; upstream release 0.1.6. Installation and practical runs were not tested. The example below is an exercise, not a measured result.",
         "ru": "Изучили документацию и отдельные исходные файлы 7 декабря 2026 года: коммит c14a9a6, релиз автора 0.1.6. Установку и практический запуск не проверяли. Пример ниже — упражнение, а не измеренный результат."
       },
       "why": {
-        "en": "Useful for features that need acceptance rules and evidence before release. Start with one form or calculation.",
-        "ru": "Пригодится, когда для функции нужны понятные условия приёмки и материалы, которые можно проверить перед выпуском. Начните с одной формы или расчёта."
+        "en": "For a form or calculation, write the acceptance rules before the agent starts. The report then gives you a place to compare each rule with the evidence collected for it.",
+        "ru": "Для формы или расчёта сначала запишите условия приёмки. Затем по отчёту можно сопоставить каждое требование с собранными для него подтверждениями."
       },
       "features": {
         "en": [
-          "A plan and a requirements ledger with evidence for completed work.",
-          "Checks for critical logic, including deliberately introduced faults to test the checks themselves.",
-          "Model review, screenshots and a report that records remaining gaps."
+          "Keep a plan and a requirements list linked to evidence from the work.",
+          "Check critical logic and introduce deliberate faults to see whether the tests detect them.",
+          "Collect screenshots, review findings and unresolved issues in a report."
         ],
         "ru": [
-          "План и список требований с подтверждением выполненной работы.",
-          "Проверка критичной логики; намеренные ошибки помогают выяснить, замечают ли их тесты.",
-          "Разбор другой моделью, снимки экрана и отчёт с оставшимися замечаниями."
+          "Ведёт план и список требований со ссылками на подтверждающие материалы.",
+          "Проверяет критичную логику и намеренно вносит ошибки, чтобы выяснить, замечают ли их тесты.",
+          "Собирает снимки экрана, замечания проверяющего и нерешённые вопросы в отчёт."
         ]
       },
       "start": {
@@ -2938,13 +2940,13 @@
         "ru": "Попробуйте учебную форму заявки ниже в отдельной папке проекта."
       },
       "limits": {
-        "en": "The MIT tool is free; model usage consumes subscription quota or incurs provider charges. Full runs can take hours. Formal checks cover only the stated model and bounds. A result does not prove the whole application correct or a hundredfold speedup.",
-        "ru": "Инструмент бесплатен по MIT; работа моделей расходует лимит подписки или оплачивается по тарифу провайдера. Полный проход может занять часы. Формальные проверки охватывают только описанную модель и её границы. Они не доказывают правильность всего приложения или ускорение в сто раз."
+        "en": "The MIT tool is free; model calls use subscription quota or incur provider charges. A full run can take hours. Formal verification checks the stated mathematical model within chosen bounds. It does not establish that the whole application is correct or that development is a hundred times faster.",
+        "ru": "Инструмент бесплатен по MIT; запросы к моделям расходуют лимит подписки или оплачиваются отдельно. Полный проход может занять часы. Формальная проверка относится к заданной математической модели и выбранным границам. Из неё не следует, что всё приложение работает правильно или разработка ускоряется в сто раз."
       },
       "guide": {
         "description": {
-          "en": "Build a local form with error and retry rules. Compare its behaviour with the saved evidence.",
-          "ru": "Соберите небольшую локальную форму с правилами обработки ошибок и повторной отправки. Сопоставьте требования с сохранёнными проверками."
+          "en": "Build a local form with error and retry rules, then match each acceptance rule to a saved test or screenshot.",
+          "ru": "Соберите локальную форму с обработкой ошибок и повторной отправки, затем найдите для каждого условия приёмки сохранённый тест или снимок экрана."
         },
         "requirements": {
           "en": [
@@ -2965,8 +2967,8 @@
               "ru": "Откройте инструкцию установки"
             },
             "body": {
-              "en": "Follow the pinned official installation source below for your OS: download release 0.1.6, verify its published SHA-256, then install the CLI and skills. Installer commands are not copied here.",
-              "ru": "По закреплённой официальной инструкции ниже выберите свою ОС: загрузите релиз 0.1.6, сверьте опубликованный SHA-256, затем установите утилиту и навыки. Команды установщика здесь не дублируются."
+              "en": "Use the pinned installation guide below for your operating system: download release 0.1.6, verify the published SHA-256 checksum, then install both the CLI and the skills. Copying the skill folder alone does not install the 100x command.",
+              "ru": "В закреплённой инструкции ниже выберите свою ОС: скачайте релиз 0.1.6, сверьте опубликованную контрольную сумму SHA-256, затем установите утилиту и навыки. Одного копирования папки навыка недостаточно: команда 100x устанавливается отдельно."
             }
           },
           {
@@ -3168,8 +3170,8 @@
       "url": "https://github.com/alchaincyf/huashu-motion",
       "docs": "https://github.com/alchaincyf/huashu-motion/blob/main/README.en.md",
       "lead": {
-        "en": "Turn your product materials into an animated film, then leave notes on the frames.",
-        "ru": "Соберите анимированный ролик из материалов своего продукта и оставьте правки прямо на кадрах."
+        "en": "Build a product film from its screens and leave feedback on individual frames.",
+        "ru": "Соберите ролик из экранов продукта и оставьте правки на нужных кадрах."
       },
       "summary": {
         "en": "A skill for coding agents that plans a product film, draws its motion graphics and composes music locally. Its browser editor lets you point to the detail you want changed.",
@@ -3180,21 +3182,21 @@
         "ru": "7 декабря 2026 года прочитали README и инструкцию навыка. Установку и создание ролика не проверяли. Ниже показан учебный пример задания."
       },
       "why": {
-        "en": "Useful when a product needs a short visual explanation and you already have its screens, wording and branding. Frame comments make feedback more precise than a general request to improve the video.",
-        "ru": "Подходит, когда нужно коротко показать продукт, а его экраны, тексты и оформление уже готовы. Комментарий на кадре помогает точнее объяснить правку."
+        "en": "Start with screens, text and brand materials you already have. When a detail is unclear in the draft, a comment on that frame gives the agent a specific change to make.",
+        "ru": "Возьмите готовые экраны, тексты и оформление продукта. Если в черновике непонятна деталь, комментарий прямо на кадре поможет агенту исправить нужное место."
       },
       "features": {
         "en": [
-          "Build a film around the product’s own interface and visual identity.",
-          "Compose a local soundtrack and align effects with movement.",
-          "Review frames in the browser and request changes to a chosen detail.",
-          "Export video and other formats documented by the author."
+          "Build scenes around the product’s own interface and visual identity.",
+          "Compose music locally and align sound effects with movement.",
+          "Review frames in the browser and attach a comment to the detail that needs changing.",
+          "Export the film in the formats documented for the chosen workflow."
         ],
         "ru": [
-          "Использовать настоящий интерфейс и оформление продукта.",
-          "Создать музыку локально и совместить эффекты с движением.",
-          "Просмотреть кадры в браузере и указать, какую деталь изменить.",
-          "Экспортировать видео и другие форматы, описанные автором."
+          "Строит сцены вокруг интерфейса и оформления продукта.",
+          "Сочиняет музыку локально и совмещает звуковые эффекты с движением.",
+          "Показывает кадры в браузере и позволяет привязать комментарий к нужной детали.",
+          "Экспортирует ролик в форматах, предусмотренных выбранным способом работы."
         ]
       },
       "start": {
@@ -3207,8 +3209,8 @@
       },
       "guide": {
         "description": {
-          "en": "Practice with a short film about booking an appointment. Start with the actual screens and judge the first cut by whether a viewer understands the action.",
-          "ru": "Попробуйте короткий ролик о записи на услугу. Возьмите настоящие экраны и оцените первый вариант: понятно ли зрителю, что нужно сделать."
+          "en": "Make a short booking walkthrough from supplied screens, mark one unclear frame and check the revised film with sound.",
+          "ru": "Соберите короткий ролик о записи на услугу из подготовленных экранов, отметьте один непонятный кадр и проверьте исправленную версию со звуком."
         },
         "requirements": {
           "en": [
@@ -3239,8 +3241,8 @@
               "ru": "Добавьте навык"
             },
             "body": {
-              "en": "Run the author’s command and select your agent and installation scope.",
-              "ru": "Выполните команду автора и выберите агента и место установки."
+              "en": "The command in the current README adds the skill. Choose your agent and the destination folder when the installer asks; then start a session that can see the new skill.",
+              "ru": "Команда из текущего README добавляет навык. В установщике выберите своего агента и папку назначения, затем откройте сеанс, в котором доступен новый навык."
             },
             "code": "npx skills add alchaincyf/huashu-motion"
           },
@@ -3417,8 +3419,8 @@
       "url": "https://github.com/rossark0/rossark-motion-skill",
       "docs": "https://github.com/rossark0/rossark-motion-skill/blob/main/README.md",
       "lead": {
-        "en": "Give a drawing natural movement with rules your coding agent can follow.",
-        "ru": "Добавьте рисунку естественное движение по правилам для вашего агента."
+        "en": "Animate the separate parts of a drawing with shared motion rules.",
+        "ru": "Оживите части рисунка по согласованным правилам движения."
       },
       "summary": {
         "en": "A skill for animating characters, icons, plants and complete scenes. It combines motion principles with React Native and SwiftUI examples, plus tools for studying reference videos.",
@@ -3429,8 +3431,8 @@
         "ru": "7 декабря 2026 года проверили README и SKILL.md. Навык не устанавливали, анимацию на устройстве не тестировали. Пример ниже учебный."
       },
       "why": {
-        "en": "Useful when an app already has illustrations and small movements could explain a state or reaction. A shared motion note helps an agent respect the same drawing on later edits.",
-        "ru": "Полезен, когда в приложении уже есть иллюстрации и движением нужно показать состояние или реакцию. Общая заметка о движении помогает агенту соблюдать правила рисунка при следующих правках."
+        "en": "Use a small movement to show an illustration’s reaction or state. Recording the timing and fixed parts in MOTION.md gives later edits the same starting rules.",
+        "ru": "Небольшим движением можно показать реакцию или состояние иллюстрации. Запишите ритм и неподвижные части в MOTION.md, чтобы при следующих правках агент опирался на те же правила."
       },
       "features": {
         "en": [
@@ -3456,8 +3458,8 @@
       },
       "guide": {
         "description": {
-          "en": "Start with a small movement in an illustration. A swaying plant is enough to practice timing, layering and a quiet reduced-motion state.",
-          "ru": "Начните с небольшого движения в иллюстрации. На покачивании растения удобно проверить ритм, работу слоёв и неподвижный вариант для режима уменьшенного движения."
+          "en": "Animate a plant with a fixed stem base and gently swaying leaves, then check the loop and its static reduced-motion alternative.",
+          "ru": "Закрепите основание стебля, добавьте лёгкое покачивание листьев и проверьте повторение вместе с неподвижным вариантом для уменьшенного движения."
         },
         "requirements": {
           "en": [
@@ -3666,20 +3668,20 @@
       "url": "https://github.com/talsiach/take-one",
       "docs": "https://github.com/talsiach/take-one/blob/main/README.md",
       "lead": {
-        "en": "Give Claude Code a film brief and review the idea, cut and next take.",
-        "ru": "Дайте Claude Code задание на ролик и проверьте идею, монтаж и следующую версию."
+        "en": "Review a film idea, its first cut and the revisions with Claude Code.",
+        "ru": "Пройдите с Claude Code от идеи ролика до первого монтажа и правок."
       },
       "summary": {
-        "en": "Plans and builds short product films, ads and music videos. It brings the script, visuals and sound into one workflow, with a separate reviewer agent and a local page for frame comments.",
-        "ru": "Планирует и собирает короткие ролики о продуктах, рекламу и музыкальные клипы. Объединяет сценарий, изображение и звук в одном процессе; отдельный агент-проверяющий оценивает результат, а правки можно оставлять на кадрах."
+        "en": "Take One guides Claude Code through a short product film, ad or music video. It plans the scenes, builds picture and sound, asks a separate agent to review the cut and provides a local page for frame comments.",
+        "ru": "Take One задаёт Claude Code порядок работы над коротким роликом о продукте, рекламой или музыкальным клипом. Планирует сцены, собирает изображение и звук, передаёт монтаж отдельному агенту-проверяющему и открывает локальную страницу для комментариев к кадрам."
       },
       "verification": {
         "en": "We checked the author’s README and skill instructions on 7 December 2026. We did not install Take One, render a film or use paid media services.",
         "ru": "7 декабря 2026 года проверили README и инструкцию навыка. Take One не устанавливали, ролик не создавали, платные сервисы не использовали."
       },
       "why": {
-        "en": "Useful for a small product film when you want one process for planning and revision. You can begin with code-drawn graphics and decide separately whether any scene needs externally generated media.",
-        "ru": "Подходит для небольшого ролика о продукте, когда нужен единый порядок подготовки и правок. Можно начать с графики, нарисованной кодом, и отдельно решить, нужны ли материалы внешних генераторов."
+        "en": "Approve the idea and scene plan before the full build. You can begin with graphics drawn in code and decide later whether a particular scene needs an external media service.",
+        "ru": "Проверьте идею и план сцен до полной сборки. Начать можно с графики, нарисованной кодом, а затем решить, нужен ли отдельной сцене внешний сервис создания материалов."
       },
       "features": {
         "en": [
@@ -3705,8 +3707,8 @@
       },
       "guide": {
         "description": {
-          "en": "Try a short ad for a fictional booking service. Work in stages so you can approve the story before asking for a full render.",
-          "ru": "Попробуйте короткую рекламу вымышленного сервиса записи. Работайте по этапам, чтобы проверить историю до полной сборки."
+          "en": "Plan a 15-second ad for a fictional booking service, review the first cut and request a revision through a frame comment.",
+          "ru": "Спланируйте 15-секундную рекламу вымышленного сервиса записи, посмотрите первый монтаж и запросите правку через комментарий к кадру."
         },
         "requirements": {
           "en": [
@@ -3727,8 +3729,8 @@
               "ru": "Установите для Claude Code"
             },
             "body": {
-              "en": "The author’s command installs the skill globally for Claude Code. Review the source before running it.",
-              "ru": "Команда автора устанавливает навык для всех проектов Claude Code. Перед запуском прочитайте исходный репозиторий."
+              "en": "This command from the current README installs the skill globally for Claude Code, making it available across projects. The -g flag selects that scope; -a claude-code selects the assistant.",
+              "ru": "Команда из текущего README устанавливает навык для всех проектов Claude Code. Флаг -g задаёт глобальную установку, а -a claude-code выбирает помощника."
             },
             "code": "npx skills add talsiach/take-one -g -a claude-code"
           },
@@ -3928,8 +3930,8 @@
         "ru": "7 декабря 2026 года проверили README и инструкцию навыка. Reanimate не устанавливали, сайт не записывали, точность совпадения не тестировали."
       },
       "why": {
-        "en": "Useful when a reference makes the desired timing easier to explain than words. A recorded comparison gives you something concrete to review before adapting the motion to your own content.",
-        "ru": "Полезен, когда нужный ритм проще показать на примере, чем описать словами. Запись обеих версий помогает проверить движение перед переносом на своё содержание."
+        "en": "A reference can show timing that is hard to describe. Compare recordings made under the same conditions, then keep the movement that fits your own interface.",
+        "ru": "На образце видно ритм, который трудно описать словами. Сравните записи в одинаковых условиях, затем оставьте движение, подходящее вашему интерфейсу."
       },
       "features": {
         "en": [
@@ -3955,8 +3957,8 @@
       },
       "guide": {
         "description": {
-          "en": "Practice on a short button or card animation you own. Keep the scope narrow so the original and recreation can be compared at the same moments.",
-          "ru": "Попробуйте короткую анимацию своей кнопки или карточки. Ограничьте задачу одним действием, чтобы сравнить оригинал и новую версию в одни и те же моменты."
+          "en": "Recreate one card interaction from a reference, record both versions with the same settings and list the motion differences that remain.",
+          "ru": "Воссоздайте одно действие карточки по образцу, запишите обе версии с одинаковыми настройками и перечислите оставшиеся различия в движении."
         },
         "requirements": {
           "en": [
@@ -4169,8 +4171,8 @@
         "ru": "Покажите работу приложения: действие на экране, затем понятное объяснение."
       },
       "summary": {
-        "en": "Argo turns a Playwright walkthrough into an MP4 with narration and overlays. Use it for a short product tour or a recording that needs to be remade when the interface changes.",
-        "ru": "Argo записывает действия в браузере по сценарию Playwright и собирает MP4 с озвучкой и подписями. Подходит для обзора продукта или инструкции, которую нужно переснять после изменения интерфейса."
+        "en": "Argo records a browser walkthrough written in Playwright, a tool for scripting browser actions. A separate scenes file supplies narration and overlays, which Argo combines with the recording into an MP4.",
+        "ru": "Argo записывает действия в браузере по сценарию Playwright — инструмента для управления браузером из кода. Отдельный файл описывает сцены, озвучку и подписи; Argo объединяет их с записью в MP4."
       },
       "verification": {
         "en": "We checked the author’s README, setup requirements and voice-engine options on 7 December 2026. Argo was not installed and no demo was recorded.",
@@ -4182,14 +4184,14 @@
       },
       "features": {
         "en": [
-          "Record browser actions from a Playwright script and match them to scenes.",
-          "Add narration and overlays to explain what happens on screen.",
-          "Choose local Kokoro speech or install a supported cloud voice engine."
+          "Record scripted browser actions and link them to named scenes.",
+          "Add narration and overlays to explain the actions on screen.",
+          "Use local Kokoro speech or install a supported cloud voice engine."
         ],
         "ru": [
-          "Запись действий в браузере по сценарию Playwright с привязкой к сценам.",
-          "Озвучка и подписи, которые объясняют действия на экране.",
-          "Локальный голос Kokoro или отдельный поддерживаемый облачный движок."
+          "Записывает действия по сценарию и связывает их со сценами.",
+          "Добавляет озвучку и подписи для объяснения действий на экране.",
+          "Использует локальный голос Kokoro или отдельно установленный облачный движок."
         ]
       },
       "start": {
@@ -4197,24 +4199,24 @@
         "ru": "Выберите один короткий сценарий в тестовой копии приложения."
       },
       "limits": {
-        "en": "Argo needs a Playwright script, a scenes manifest and a working app to record. Voice engines are separate dependencies; cloud providers need their own access and may charge for use. Russian and Romanian narration have not been tested here.",
-        "ru": "Для записи нужны работающий сайт, сценарий Playwright и файл с описанием сцен. Движки озвучки устанавливаются отдельно; у облачных сервисов свои ключи и тарифы. Русскую и румынскую озвучку здесь не проверяли."
+        "en": "Recording needs a working app, a Playwright script and a file describing the scenes. Voice engines are installed separately; cloud providers require access and may charge for use. Russian and Romanian narration have not been tested here.",
+        "ru": "Для записи нужны работающее приложение, сценарий Playwright и файл с описанием сцен. Движки озвучки устанавливаются отдельно; у облачных сервисов свои ключи и тарифы. Русскую и румынскую озвучку здесь не проверяли."
       },
       "guide": {
         "description": {
-          "en": "Plan a small product tour with sample data, record the steps and listen to the narration against the final video.",
-          "ru": "Подготовьте короткий обзор на вымышленных данных, запишите действия и проверьте, совпадает ли озвучка с итоговым видео."
+          "en": "Record a short booking flow with sample data and check that every click, pause and spoken explanation lands at the intended moment.",
+          "ru": "Запишите короткий сценарий бронирования на учебных данных и проверьте, что клики, паузы и объяснения диктора попадают в нужный момент."
         },
         "requirements": {
           "en": [
-            "Node.js 20 or newer, Playwright 1.59 or newer and FFmpeg for export.",
-            "A test app, a Playwright walkthrough and a scenes manifest.",
-            "Install one voice engine. Kokoro runs locally without an API key."
+            "Node.js 20 or newer, Playwright 1.59 or newer and FFmpeg for video export.",
+            "A working test app, a script of browser actions and a separate file describing the scenes.",
+            "One installed voice engine. Kokoro runs locally without an API key."
           ],
           "ru": [
-            "Node.js 20 или новее, Playwright 1.59 или новее и FFmpeg для экспорта.",
-            "Тестовое приложение, сценарий Playwright и файл с описанием сцен.",
-            "Нужен один движок озвучки. Kokoro работает локально без API-ключа."
+            "Node.js 20 или новее, Playwright 1.59 или новее и FFmpeg для экспорта видео.",
+            "Работающее тестовое приложение, сценарий действий браузера и отдельный файл с описанием сцен.",
+            "Один установленный движок озвучки. Kokoro работает локально без API-ключа."
           ]
         },
         "setup": [
@@ -4235,8 +4237,8 @@
               "ru": "Создайте начальные файлы"
             },
             "body": {
-              "en": "The initializer prepares a demo script and scenes file. Check the generated example before aiming it at your app.",
-              "ru": "Инициализация подготавливает пример сценария и файл сцен. Прочитайте их перед настройкой под своё приложение."
+              "en": "The initializer creates a sample browser script and a scenes file. Read both before replacing their actions, narration and addresses with those for your app.",
+              "ru": "Команда создаёт пример сценария браузера и файл сцен. Прочитайте оба файла, прежде чем заменять действия, озвучку и адреса данными своего приложения."
             },
             "code": "npx argo init"
           },
@@ -4424,14 +4426,14 @@
       },
       "features": {
         "en": [
-          "Link scene changes to words in the narration.",
+          "Trigger a scene change at a chosen word in the narration.",
           "Combine drawings, charts, screenshots and recorded app footage.",
-          "Export video with subtitles and a cover image; choose a format for the destination."
+          "Export the video with subtitles and a cover image in a chosen format."
         ],
         "ru": [
-          "Привязка смены элементов сцены к словам озвучки.",
-          "Рисунки, диаграммы, скриншоты и записи приложения в одном ролике.",
-          "Экспорт видео с субтитрами и обложкой в подходящем формате."
+          "Запускает изменение сцены на выбранном слове озвучки.",
+          "Объединяет рисунки, диаграммы, скриншоты и записи приложения.",
+          "Экспортирует видео с субтитрами и обложкой в выбранном формате."
         ]
       },
       "start": {
@@ -4439,13 +4441,13 @@
         "ru": "Сначала выберите поддерживаемый язык озвучки."
       },
       "limits": {
-        "en": "The language guide supports en, es, fr, it, pt-br, hi, ja, zh and de. It says other languages do not work with any voice, so an outside Russian or Romanian voice is not a documented workaround. Optional cloud services have separate access and fees.",
-        "ru": "В руководстве поддержаны en, es, fr, it, pt-br, hi, ja, zh и de. Другие языки не работают с любым голосом: сторонняя русская или румынская озвучка не решает это ограничение по документации. У необязательных облачных сервисов отдельные ключи и тарифы."
+        "en": "The current language guide supports English, Spanish, French, Italian, Brazilian Portuguese, Hindi, Japanese, Mandarin Chinese and German. It explicitly excludes other languages even with an external voice, so Russian or Romanian narration is not a documented option. Optional cloud services have separate access and fees.",
+        "ru": "Текущее руководство поддерживает английский, испанский, французский, итальянский, бразильский португальский, хинди, японский, китайский путунхуа и немецкий. Другие языки исключены даже со сторонней озвучкой: документированного варианта для русского или румынского нет. У необязательных облачных сервисов отдельные ключи и тарифы."
       },
       "guide": {
         "description": {
-          "en": "Use a short English explainer to learn the workflow. Keep the narration simple, then check each drawing against the word that should trigger it.",
-          "ru": "Освойте процесс на коротком ролике с английской озвучкой. Напишите простой текст и проверьте, появляется ли каждый рисунок на нужном слове."
+          "en": "Write a short English explanation, attach each drawing to a cue word and check the timing in the finished video.",
+          "ru": "Напишите короткое объяснение на английском, привяжите рисунки к нужным словам и проверьте совпадение в готовом видео."
         },
         "requirements": {
           "en": [
@@ -4488,8 +4490,8 @@
               "ru": "Добавьте навык для повторной работы"
             },
             "body": {
-              "en": "The README also documents installing the agent skill with skills.sh. This is optional after the npx workflow.",
-              "ru": "В README также есть установка навыка через skills.sh. Она пригодится для повторной работы; для знакомства с npx-процессом она необязательна."
+              "en": "The current README also provides a skills.sh installation for repeated use with an agent. It is optional: the npx commands above already provide the CLI and its manual.",
+              "ru": "Для повторной работы с агентом текущий README предлагает установить навык через skills.sh. Это необязательно: команды npx выше уже дают доступ к утилите и руководству."
             },
             "code": "npx skills add vincentsch/explainroo"
           }
@@ -4536,8 +4538,8 @@
             "ru": "Подготовь план 30-секундного ролика на английском о вымышленной записи: выбрать услугу, время и проверить подтверждение. Покажи три простые схемы без реальных данных клиентов."
           },
           "result": {
-            "en": "The target is a narrated MP4 whose drawings follow the explanation. The example is a plan; it does not demonstrate a completed render or Russian-language support.",
-            "ru": "Ожидается MP4 с озвучкой, где рисунки следуют за объяснением. Это план упражнения; готовый рендер и поддержка русского языка здесь не демонстрируются."
+            "en": "The target is a narrated MP4 whose drawings follow the explanation. This exercise is a plan; no video has been made here, and it does not demonstrate Russian-language support.",
+            "ru": "Ожидается MP4 с озвучкой, где рисунки следуют за объяснением. Это план упражнения: видео здесь не создавалось, поддержка русского языка не демонстрируется."
           }
         },
         "checks": [
@@ -4563,8 +4565,8 @@
           },
           {
             "title": {
-              "en": "The first render cannot start",
-              "ru": "Первый рендер не запускается"
+              "en": "The first video will not render",
+              "ru": "Первое видео не собирается"
             },
             "body": {
               "en": "Use the documented doctor command and check model downloads, FFmpeg and Chrome. Add language-specific dependencies only for the language you chose.",
@@ -4660,8 +4662,8 @@
         "ru": "Спланируйте ролик, создайте сцены и проверьте готовый файл."
       },
       "summary": {
-        "en": "Video Director guides a coding agent through short animated videos. It pairs direction rules with scripts that check the timeline and rendered video, including text, flashes, freezes and sound levels.",
-        "ru": "Video Director помогает агенту создавать короткие анимационные ролики кодом. В наборе есть правила режиссуры и скрипты проверки таймлайна и готового видео: текста, вспышек, зависших кадров и уровня звука."
+        "en": "Video Director helps a coding agent plan and build short animations. It includes direction rules and Python checks for scene timing and exported video, covering text, flashes, frozen frames and sound levels.",
+        "ru": "Video Director помогает агенту планировать и создавать короткие анимационные ролики кодом. Внутри — правила режиссуры и проверки на Python для длительности сцен и готового файла: текста, вспышек, зависших кадров и уровня звука."
       },
       "verification": {
         "en": "We read the README and skill file on 7 December 2026, including the setup and scope limits. We did not install the skill, render a film or run its QA scripts.",
@@ -4673,14 +4675,14 @@
       },
       "features": {
         "en": [
-          "Prepare a brief and a measured timeline before writing animation code.",
-          "Build videos with HTML, Canvas, SVG or supported animation frameworks.",
-          "Check the plan and render with dedicated Python QA scripts."
+          "Write the brief and scene timings before building the animation.",
+          "Create scenes with HTML, Canvas, SVG or supported animation frameworks.",
+          "Check the scene plan and exported video with the supplied Python scripts."
         ],
         "ru": [
-          "Подготовка задачи и таймлайна с длительностями до написания анимации.",
-          "Создание видео на HTML, Canvas, SVG или совместимых средствах анимации.",
-          "Проверка плана и рендера отдельными Python-скриптами."
+          "Помогает задать задачу и длительности сцен до создания анимации.",
+          "Использует HTML, Canvas, SVG или совместимые средства анимации для сцен.",
+          "Проверяет план сцен и готовое видео встроенными скриптами Python."
         ]
       },
       "start": {
@@ -4688,24 +4690,24 @@
         "ru": "Выберите одну мысль, формат просмотра и длительность ролика."
       },
       "limits": {
-        "en": "This is an instruction and QA skill; it needs an agent and rendering tools. Its scope does not include editing live-action footage or prompting video-generation models. The author’s primary setup is Claude Code with Opus 5.5; other setups were not tested here.",
-        "ru": "Навыку нужны агент и средства рендера. Монтаж живой съёмки и составление запросов к моделям генерации видео не входят в его область работы. Основная связка у автора — Claude Code с Opus 5.5; другие варианты здесь не проверяли."
+        "en": "The skill needs a coding agent and configured video-rendering tools. Its scope does not include editing live-action footage or prompting video-generation models. The author’s primary setup is Claude Code with Opus 5.5; other setups were not tested here.",
+        "ru": "Навыку нужны агент и настроенные программы для сборки видео. Монтаж живой съёмки и запросы к моделям генерации видео не входят в его задачи. Основная связка у автора — Claude Code с Opus 5.5; другие варианты здесь не проверяли."
       },
       "guide": {
         "description": {
-          "en": "Use a small animation to practice deciding what the viewer sees, when it changes and how you will judge the finished film.",
-          "ru": "На короткой анимации определите, что видит зритель, когда меняется кадр и по каким признакам вы примете готовый ролик."
+          "en": "Plan the scenes of a short promo, set readable text durations and inspect the exported file alongside the script reports.",
+          "ru": "Распишите сцены короткого ролика, оставьте время на чтение текста и проверьте готовый файл вместе с отчётами скриптов."
         },
         "requirements": {
           "en": [
-            "A coding agent with access to the project and its rendering tools.",
-            "Python 3, NumPy, Pillow and FFmpeg/FFprobe for the QA scripts.",
-            "For HTML films, Node with Playwright and Chromium, or a Remotion setup. Narration checking can optionally use faster-whisper."
+            "A coding agent with access to the project and tools that turn its scenes into video.",
+            "Python 3, NumPy, Pillow and FFmpeg/FFprobe for the supplied checks.",
+            "For HTML films: Node.js, Playwright and Chromium, or a configured Remotion project. Speech checking can optionally use faster-whisper."
           ],
           "ru": [
-            "Агент для работы с кодом, доступом к проекту и средствам рендера.",
-            "Python 3, NumPy, Pillow и FFmpeg/FFprobe для проверок.",
-            "Для HTML-роликов нужны Node с Playwright и Chromium либо настроенный Remotion. Проверка речи через faster-whisper необязательна."
+            "Помощник по коду с доступом к проекту и средствам сборки сцен в видео.",
+            "Python 3, NumPy, Pillow и FFmpeg/FFprobe для встроенных проверок.",
+            "Для HTML-роликов: Node.js, Playwright и Chromium либо настроенный проект Remotion. Проверку речи через faster-whisper можно добавить отдельно."
           ]
         },
         "setup": [
@@ -4715,19 +4717,19 @@
               "ru": "Скопируйте папку навыка"
             },
             "body": {
-              "en": "The README gives these commands for an environment with git and cp. They copy the inner skill folder into Claude Code’s personal skills; adapt the destination if you use a project folder.",
-              "ru": "В README приведены команды для окружения с git и cp. Они копируют внутреннюю папку навыка в личные навыки Claude Code. Для установки в проект нужно выбрать его папку навыков."
+              "en": "The current README uses git and cp to copy the inner skill folder into Claude Code’s personal skills. Before running the commands, make sure ~/.claude/skills/ exists. Choose a different destination if you want a project-local installation.",
+              "ru": "Текущий README использует git и cp, чтобы скопировать внутреннюю папку навыка в личные навыки Claude Code. Перед выполнением команд убедитесь, что папка ~/.claude/skills/ существует. Для установки только в проект выберите его папку навыков."
             },
             "code": "git clone https://github.com/win4r/video-director.git\ncp -R video-director/video-director ~/.claude/skills/"
           },
           {
             "title": {
-              "en": "Check the rendering tools",
-              "ru": "Проверьте средства рендера"
+              "en": "Check video rendering",
+              "ru": "Проверьте сборку видео"
             },
             "body": {
-              "en": "Confirm that the project can render a simple scene and that the Python and FFmpeg dependencies are available. Installation of this skill alone does not provide that environment.",
-              "ru": "Убедитесь, что проект может отрисовать простую сцену, а Python-зависимости и FFmpeg доступны. Установка одного навыка не создаёт это окружение."
+              "en": "Check that the project can turn a simple scene into a video and that the Python dependencies and FFmpeg are available. The skill supplies instructions and checks; the rendering environment needs its own setup.",
+              "ru": "Убедитесь, что проект может собрать видео из простой сцены, а библиотеки Python и FFmpeg доступны. Навык даёт инструкции и проверки; среду сборки нужно настроить отдельно."
             }
           }
         ],
@@ -4758,8 +4760,8 @@
               "ru": "Проверьте и исправьте"
             },
             "body": {
-              "en": "Use the timeline and video QA scripts described in the skill. Review the full film and revise specific defects before calling it ready.",
-              "ru": "Используйте описанные в навыке проверки таймлайна и видео. Посмотрите ролик целиком и исправьте конкретные дефекты перед приёмкой."
+              "en": "Run the scene-timing and video checks described in the skill. Watch the whole film and fix the specific defects before accepting it.",
+              "ru": "Выполните описанные в навыке проверки длительности сцен и готового видео. Посмотрите ролик целиком и исправьте найденные дефекты перед приёмкой."
             }
           }
         ],
@@ -4773,8 +4775,8 @@
             "ru": "Спланируй 20-секундную анимацию вымышленного сервиса: выбрать услугу, выбрать время, получить учебное подтверждение. Текст должен читаться на телефоне. Перечисли проверки перед сдачей."
           },
           "result": {
-            "en": "The target is an MP4 accompanied by its timeline and a QA report. This example states the acceptance criteria; it is not a completed film.",
-            "ru": "Ожидается MP4 вместе с таймлайном и отчётом проверки. Пример задаёт условия приёмки; готового ролика по нему нет."
+            "en": "The target is an MP4 accompanied by the scene schedule and a check report. This example sets acceptance criteria; no finished film has been produced for it.",
+            "ru": "Ожидается MP4 вместе с расписанием сцен и отчётом проверки. Пример задаёт условия приёмки; готового ролика по нему нет."
           }
         },
         "checks": [
@@ -4790,12 +4792,12 @@
           },
           {
             "title": {
-              "en": "The render fails",
-              "ru": "Рендер не собирается"
+              "en": "The video will not render",
+              "ru": "Видео не собирается"
             },
             "body": {
-              "en": "Check the project’s renderer and the required tools separately from the skill. The skill supplies instructions and checks, while the environment renders the file.",
-              "ru": "Отдельно проверьте рендер проекта и необходимые программы. Навык задаёт порядок работы и проверки, а файл собирает настроенное окружение."
+              "en": "Check the project’s video export and required programs separately. The skill provides the workflow and checks; the configured project tools create the file.",
+              "ru": "Отдельно проверьте экспорт видео из проекта и необходимые программы. Навык задаёт порядок работы и проверки, а файл создают настроенные инструменты проекта."
             }
           },
           {
@@ -4834,8 +4836,8 @@
               "ru": "Спланировать, написать код, проверить"
             },
             "body": {
-              "en": "The proposed process turns the brief into a timeline, builds the animation and runs the plan and video checks. These stages are described here without executing them.",
-              "ru": "Предлагаемый процесс превращает задачу в таймлайн, создаёт анимацию и проверяет план и видео. Здесь описаны этапы, без их выполнения."
+              "en": "The agent plans scene timing, builds the animation and checks the plan and video. This illustration explains those steps without executing them.",
+              "ru": "Агент задаёт длительности сцен, создаёт анимацию и проверяет план и видео. Иллюстрация объясняет эти шаги без их выполнения."
             }
           },
           {
@@ -4893,12 +4895,12 @@
       "url": "https://github.com/Leonxlnx/earshot",
       "docs": "https://github.com/Leonxlnx/earshot/blob/main/README.md",
       "lead": {
-        "en": "Give an interface or a video a sound you can actually review.",
-        "ru": "Добавьте интерфейсу или ролику звук, который можно прослушать и оценить."
+        "en": "Create a short sound effect and hear it in your interface or video.",
+        "ru": "Создайте короткий звуковой эффект и прослушайте его в интерфейсе или ролике."
       },
       "summary": {
-        "en": "Earshot creates sound effects from a plain-language request using CPU rendering. The base package needs no generative audio model. Install the optional listen extra to add audio matching and soundtrack analysis.",
-        "ru": "Earshot создаёт звуковые эффекты по текстовому описанию на процессоре. Базовому пакету не нужна генеративная аудиомодель. Дополнение listen добавляет сопоставление звуков с описанием и анализ звуковой дорожки."
+        "en": "Earshot turns a text request into a sound effect using a built-in catalogue and code running on the CPU. The base package needs no generative audio model. The optional listen tools compare sounds with descriptions and analyse existing audio.",
+        "ru": "Earshot создаёт эффект по текстовому запросу с помощью встроенного каталога и кода, работающего на процессоре. Базовому пакету не нужна генеративная аудиомодель. Дополнение listen сопоставляет звуки с описанием и анализирует готовые аудиофайлы."
       },
       "verification": {
         "en": "We checked the current README and limits on 7 December 2026. The base package and optional listening models are described separately. No package was installed and no sound was rendered or evaluated.",
@@ -4910,14 +4912,14 @@
       },
       "features": {
         "en": [
-          "Render effects from the built-in sound catalogue and recipes.",
-          "Use the CLI, Python interface or an optional MCP server.",
-          "Add listen for audio matching, timing and soundtrack checks."
+          "Create effects from the built-in catalogue and sound recipes.",
+          "Call it from the command line, Python or an optional MCP connection to an agent.",
+          "Add listen to compare sounds, measure timing and inspect a soundtrack."
         ],
         "ru": [
-          "Создание эффектов из встроенного каталога и рецептов.",
-          "Работа через командную строку, Python или дополнительный MCP-сервер.",
-          "Дополнение listen для сопоставления звуков, анализа времени и проверки дорожки."
+          "Создаёт эффекты из встроенного каталога и рецептов звука.",
+          "Работает из командной строки, Python или через необязательное подключение MCP к агенту.",
+          "С дополнением listen сопоставляет звуки, измеряет время и проверяет звуковую дорожку."
         ]
       },
       "start": {
@@ -4930,17 +4932,17 @@
       },
       "guide": {
         "description": {
-          "en": "Make one sound and judge it where it will be used. Add the listening tools only if you need measured feedback on audio files.",
-          "ru": "Создайте один эффект и оцените его там, где он будет звучать. Средства анализа добавляйте, когда понадобятся измерения аудиофайлов."
+          "en": "Make a quiet success sound, save it as WAV and compare how it feels alone and after the intended interface action.",
+          "ru": "Создайте тихий сигнал успеха, сохраните WAV и сравните звучание отдельно и после нужного действия в интерфейсе."
         },
         "requirements": {
           "en": [
-            "Python 3.10 or newer. Rendering runs on the CPU and does not use a GPU.",
+            "Python 3.10 or newer. Sound creation runs on the CPU; a GPU is not required.",
             "FFmpeg is needed to write MP3, OGG, M4A or WebM and to read video. WAV and FLAC work without it.",
             "Optional listen installs model dependencies and downloads CLAP and AST: about 1.1 GB downloaded and 2.2 GB on disk."
           ],
           "ru": [
-            "Python 3.10 или новее. Рендер работает на процессоре и не использует видеокарту.",
+            "Python 3.10 или новее. Звук создаётся на процессоре, видеокарта не нужна.",
             "FFmpeg нужен для записи MP3, OGG, M4A и WebM, а также для чтения видео. WAV и FLAC доступны без него.",
             "Необязательное дополнение listen устанавливает зависимости и модели CLAP и AST: около 1,1 ГБ загрузки и 2,2 ГБ на диске."
           ]
@@ -4952,8 +4954,8 @@
               "ru": "Установите базовый пакет"
             },
             "body": {
-              "en": "This README command installs sound creation without the listening models. The command is shown for reference and was not executed for this card.",
-              "ru": "Команда из README устанавливает создание звуков без моделей анализа. Здесь она приведена для справки; при подготовке карточки её не выполняли."
+              "en": "In a Python virtual environment, use this command from the current README to install sound creation without the listening models. It reads the repository’s current version. The Hub has not executed it.",
+              "ru": "В виртуальном окружении Python выполните команду из текущего README. Она устанавливает создание звуков без моделей анализа и берёт текущую версию репозитория. В Hub эту команду не запускали."
             },
             "code": "pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\""
           },
@@ -5146,8 +5148,8 @@
         "ru": "Задайте сайту понятный стиль и проверьте результат в браузере."
       },
       "summary": {
-        "en": "Taste Skill helps a coding agent choose typography, photographs, icons and motion for a website, then inspect the page. The video mentions it as another project by Earshot’s author; it is outside the main eight-tool review.",
-        "ru": "Taste Skill помогает агенту подобрать шрифты, фотографии, иконки и анимацию для сайта, а затем проверить страницу. В видео он упомянут как другой проект автора Earshot и не входит в основной обзор восьми инструментов."
+        "en": "Taste Skill guides a coding agent through choosing typography, photographs, icons and motion for a website. It then uses a browser to inspect the built page at different widths and identify details that need revision.",
+        "ru": "Taste Skill задаёт агенту порядок выбора шрифтов, фотографий, иконок и анимации для сайта. Затем помогает проверить собранную страницу в браузере на разных ширинах и найти детали для правки."
       },
       "verification": {
         "en": "We checked the README, requirements and moved-skill notes on 7 December 2026. The video description confirms the additional mention. The skill was not installed and no website was built with it.",
@@ -5159,14 +5161,14 @@
       },
       "features": {
         "en": [
-          "Choose a visual direction with typography, photographs and real brand icons.",
-          "Apply layout and motion rules appropriate to the page type.",
-          "Run browser checks for rendering, alignment, contrast and page weight."
+          "Choose typography, photographs and brand icons for a clear visual direction.",
+          "Apply layout and motion rules that fit the type of page.",
+          "Inspect the built page for rendering errors, alignment, contrast and page weight."
         ],
         "ru": [
-          "Выбор стиля со шрифтами, фотографиями и оригинальными иконками брендов.",
-          "Правила вёрстки и анимации с учётом типа страницы.",
-          "Проверки отображения, выравнивания, контраста и веса страницы в браузере."
+          "Помогает выбрать шрифты, фотографии и иконки брендов для оформления.",
+          "Применяет правила вёрстки и движения с учётом типа страницы.",
+          "Проверяет собранную страницу: отображение, выравнивание, контраст и объём загружаемых файлов."
         ]
       },
       "start": {
@@ -5179,8 +5181,8 @@
       },
       "guide": {
         "description": {
-          "en": "Try the skill on one draft page. Review the content, then the visual choices, then the browser results before deciding whether to keep the design.",
-          "ru": "Попробуйте навык на одной черновой странице. Проверьте содержание, оформление и результаты браузерных проверок, затем решите, подходит ли дизайн."
+          "en": "Build one service page from a factual brief, compare its desktop and phone layouts and record the browser findings before accepting the design.",
+          "ru": "Соберите одну страницу услуги по проверенным сведениям, сравните вид на компьютере и телефоне и запишите результаты браузерной проверки до приёмки дизайна."
         },
         "requirements": {
           "en": [
@@ -5201,8 +5203,8 @@
               "ru": "Установите текущий навык"
             },
             "body": {
-              "en": "The author documents this skills CLI command for design-taste-frontend. It is presented as a setup instruction and has not been run here.",
-              "ru": "Автор приводит эту команду skills CLI для design-taste-frontend. Здесь она показана как инструкция и не выполнялась."
+              "en": "The current README installs design-taste-frontend with this command. It selects that skill from the current repository; older style and image-generation skills now live elsewhere. This command has not been run for the Hub review.",
+              "ru": "Команда из текущего README выбирает навык design-taste-frontend из репозитория. Старые стили и навыки генерации изображений теперь находятся отдельно. При подготовке обзора Hub эту команду не выполняли."
             },
             "code": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\""
           },

@@ -920,8 +920,8 @@
             "ru": "Тройной щелчок по желанию"
           },
           "desc": {
-            "en": "Enable the floating microphone and the gesture in Windows settings if you want them.",
-            "ru": "Если нужно, включите в настройках Windows плавающий микрофон и тройной щелчок."
+            "en": "In E-Voice on Windows, enable the floating microphone and triple-click gesture if you want to use them.",
+            "ru": "В настройках E-Voice для Windows включите плавающий микрофон и тройной щелчок, если хотите ими пользоваться."
           },
           "kind": "settings"
         },
@@ -1013,12 +1013,12 @@
         "ru": "Инструмент командной строки"
       },
       "lead": {
-        "en": "Find where your brand name appears online.",
-        "ru": "Проверьте, на каких сайтах встречается имя вашего бренда."
+        "en": "Find possible public profiles for a username.",
+        "ru": "Найдите возможные публичные профили по имени пользователя."
       },
       "desc": {
-        "en": "Sherlock checks the same username on supported sites and lists profiles you can review.",
-        "ru": "Sherlock ищет одно и то же имя пользователя на поддерживаемых сайтах и показывает найденные профили."
+        "en": "Sherlock checks the same username on supported public sites and returns possible profile matches. Open each result to confirm who owns it.",
+        "ru": "Sherlock проверяет одно имя пользователя на поддерживаемых публичных сайтах и собирает возможные совпадения. Каждый профиль нужно открыть и сверить владельца."
       },
       "repo": "https://github.com/sherlock-project/sherlock",
       "route": "security/digital-footprint/sherlock",
@@ -1188,8 +1188,8 @@
         "ru": "Дайте помощнику по коду доступ к макету."
       },
       "desc": {
-        "en": "Pencil works with editable .pen files. A compatible assistant can use MCP to read or edit the open design.",
-        "ru": "Pencil работает с редактируемыми файлами .pen. Совместимый помощник может через MCP прочитать или изменить открытый макет."
+        "en": "Pencil keeps a design in an editable .pen file. Its MCP connection lets a supported coding assistant inspect the open file and change layers or text.",
+        "ru": "Pencil хранит макет в редактируемом файле .pen. Подключение MCP связывает редактор с помощником по коду: тот может прочитать открытый макет, изменить слои или текст."
       },
       "repo": "https://www.pen.dev/",
       "route": "design-development/design-to-code/pencil",
@@ -1938,23 +1938,23 @@
       "overview": [
         {
           "title": {
-            "en": "Request a local connection",
-            "ru": "Запрос подключения"
+            "en": "Choose limited access",
+            "ru": "Выберите ограниченный доступ"
           },
           "desc": {
-            "en": "Start OmniGet and connect Codex using the documented address.",
-            "ru": "Откройте OmniGet и подключите Codex по адресу из документации."
+            "en": "For this sample, turn off Connect without a token, keep only the required read permissions and turn on Ask me first.",
+            "ru": "Для этого примера выключите Connect without a token, оставьте только нужные права чтения и включите Ask me first."
           },
           "kind": "terminal"
         },
         {
           "title": {
-            "en": "Check the code and permissions",
-            "ru": "Код и права доступа"
+            "en": "Connect and match the code",
+            "ru": "Подключите и сверьте код"
           },
           "desc": {
-            "en": "Match the short code and allow reading only.",
-            "ru": "Сверьте короткий код и разрешите чтение."
+            "en": "With those settings, request a connection from Codex. Match the code in both apps, allow the connection and restart the client if needed.",
+            "ru": "С выбранными настройками запросите подключение из Codex. Сверьте код в обоих приложениях, подтвердите доступ и при необходимости перезапустите клиент."
           },
           "kind": "settings"
         },
@@ -1984,12 +1984,12 @@
         },
         {
           "title": {
-            "en": "Turn on MCP",
-            "ru": "Включите MCP"
+            "en": "Choose limited access",
+            "ru": "Выберите ограниченный доступ"
           },
           "desc": {
-            "en": "Open OmniGet and enable its local server in settings.",
-            "ru": "Откройте OmniGet и включите локальный сервер в настройках."
+            "en": "In Settings → AI & agents → Connect to other apps, turn off Connect without a token, keep only the required read permissions and turn on Ask me first.",
+            "ru": "В Settings → AI & agents → Connect to other apps выключите Connect without a token, оставьте только нужные права чтения и включите Ask me first."
           },
           "kind": "settings"
         },
@@ -1999,8 +1999,8 @@
             "ru": "Подключите Codex"
           },
           "desc": {
-            "en": "Use the connection address from the documentation. Confirm the short code and restart the client.",
-            "ru": "Возьмите адрес из документации. Проверьте короткий код и перезапустите клиент."
+            "en": "With those settings, request a connection from Codex. Match the code in both apps, allow the connection and restart the client if needed.",
+            "ru": "С выбранными настройками запросите подключение из Codex. Сверьте код в обоих приложениях, подтвердите доступ и при необходимости перезапустите клиент."
           },
           "kind": "terminal"
         }
@@ -2012,30 +2012,30 @@
             "ru": "Ограничьте права"
           },
           "desc": {
-            "en": "Allow reading for the first test.",
-            "ru": "Для первой проверки разрешите только чтение."
+            "en": "The MCP guide lists permissions as enabled by default. Keep only the read permissions this sample needs.",
+            "ru": "В руководстве MCP права указаны как разрешённые по умолчанию. Для этого примера оставьте только нужное чтение."
           },
           "kind": "settings"
         },
         {
           "title": {
-            "en": "Keep the token private",
-            "ru": "Храните токен отдельно"
+            "en": "Use a separate token for this sample",
+            "ru": "Используйте отдельный токен для примера"
           },
           "desc": {
-            "en": "Revoke the client's token when you finish the test.",
-            "ru": "Отзовите токен клиента после проверки, если доступ больше не нужен."
+            "en": "Turn off Connect without a token and create a client connection. Keep its token private; revoke access after the trial if you no longer need it.",
+            "ru": "Выключите Connect without a token и создайте подключение клиента. Храните токен приватно; отзовите доступ после пробы, если он больше не нужен."
           },
           "kind": "scope"
         },
         {
           "title": {
-            "en": "Require confirmation for sending",
-            "ru": "Запрашивайте подтверждение отправки"
+            "en": "Turn on confirmation",
+            "ru": "Включите подтверждение"
           },
           "desc": {
-            "en": "Turn on Ask me first for posts and messages.",
-            "ru": "Включите Ask me first для публикаций и сообщений."
+            "en": "Turn on Ask me first for new connections, messages and posts. The MCP guide lists it as off by default.",
+            "ru": "Включите Ask me first для новых подключений, сообщений и публикаций. В руководстве MCP этот режим указан как выключенный по умолчанию."
           },
           "kind": "settings"
         }
@@ -2108,8 +2108,8 @@
         "ru": "Соберите данные с сайта в таблицу."
       },
       "desc": {
-        "en": "Choose the fields you need, such as a title, price and link. Scrapling picks them out of each listing and can collect the same fields across several pages.",
-        "ru": "Укажите, где в карточке находятся название, цена и ссылка. Scrapling возьмёт эти поля из каждой позиции, даже если каталог разбит на несколько страниц."
+        "en": "Scrapling is a Python library for extracting fields from HTML. You describe where the title, price and link sit in a page; your script collects those values and decides which pages to load.",
+        "ru": "Scrapling — библиотека Python для извлечения данных из HTML. Вы указываете, где находятся название, цена и ссылка; скрипт собирает эти поля и определяет, какие страницы загружать."
       },
       "repo": "https://github.com/D4Vinci/Scrapling",
       "url": "https://scrapling.readthedocs.io/en/latest/",
@@ -2280,8 +2280,8 @@
         "ru": "Живой фон для сайта в одном HTML-файле."
       },
       "desc": {
-        "en": "Let silver silk ripple beside a headline, or watch light bend around a black hole. Radiant has 88 effects, each available as a single HTML file you can open, download and adapt.",
-        "ru": "Представьте, что рядом с заголовком мягко движется серебристая ткань. А на сайте о космосе свет огибает чёрную дыру. В Radiant 88 эффектов. Каждый можно скачать отдельным HTML-файлом и настроить под свой сайт."
+        "en": "Radiant provides animated backgrounds as standalone HTML files. The catalog at the reviewed commit lists 88 effects, including flowing silk, rain and particle fields. Download one and embed it beside your content.",
+        "ru": "Radiant предлагает анимированные фоны в отдельных HTML-файлах. В каталоге проверенного коммита перечислены 88 эффектов: струящаяся ткань, дождь, частицы и другие. Выбранный файл можно скачать и встроить рядом с содержимым страницы."
       },
       "repo": "https://github.com/pbakaus/radiant",
       "url": "https://radiant-shaders.com/gallery/all",
@@ -2797,8 +2797,8 @@
         "ru": "Поручите Codex или Claude Code конкретную задачу по маркетингу."
       },
       "desc": {
-        "en": "Corey Haines wrote 53 skills for jobs like rewriting a landing page, reviewing ads and planning how to measure results. Try one on the booking button at a fictional body shop.",
-        "ru": "Кори Хейнс собрал 53 инструкции для задач маркетолога. Одни помогают переписать страницу услуги, другие — разобрать рекламу или выбрать, как измерить результат. Попробуйте на примере записи в вымышленный автосервис."
+        "en": "Corey Haines’s collection contains 53 skills in the reviewed version. They guide an assistant through tasks such as reviewing a landing page, rewriting copy, checking ads and planning how to measure a change.",
+        "ru": "В проверенной версии набора Кори Хейнса 53 навыка. Они задают помощнику порядок работы: разобрать страницу, переписать текст, проверить рекламу или спланировать измерение результата."
       },
       "repo": "https://github.com/coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
@@ -2980,8 +2980,8 @@
         "ru": "Поручите агенту задачу и задайте, как проверить результат."
       },
       "desc": {
-        "en": "Skills and a local CLI for Codex, Claude Code, Cursor and Pi. They guide an agent through planning, building and checking a feature. Tests and screenshots feed into a report; another model can review the work.",
-        "ru": "Набор навыков и локальная утилита для Codex, Claude Code, Cursor и Pi. Помогает разбить задачу на шаги, написать код и проверить результат. Собирает тесты и снимки экрана в отчёт; для дополнительной проверки можно подключить другую модель."
+        "en": "100x Engineer combines agent skills with a local command-line tool for Codex, Claude Code, Cursor and Pi. It organizes a feature’s plan, implementation and checks, then records tests, screenshots and unresolved items in a report. A separate model can review the work when configured.",
+        "ru": "100x Engineer объединяет навыки для агента и локальную утилиту командной строки для Codex, Claude Code, Cursor и Pi. Он задаёт порядок планирования, разработки и проверки функции, собирает тесты, снимки экрана и нерешённые вопросы в отчёт. При отдельной настройке работу может проверить другая модель."
       },
       "repo": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
@@ -3160,8 +3160,8 @@
         "ru": "Продуктовые ролики и анимация"
       },
       "lead": {
-        "en": "Turn your product materials into an animated film, then leave notes on the frames.",
-        "ru": "Соберите анимированный ролик из материалов своего продукта и оставьте правки прямо на кадрах."
+        "en": "Build a product film from its screens and leave feedback on individual frames.",
+        "ru": "Соберите ролик из экранов продукта и оставьте правки на нужных кадрах."
       },
       "desc": {
         "en": "A skill for coding agents that plans a product film, draws its motion graphics and composes music locally. Its browser editor lets you point to the detail you want changed.",
@@ -3344,8 +3344,8 @@
         "ru": "Навык анимации рисунков"
       },
       "lead": {
-        "en": "Give a drawing natural movement with rules your coding agent can follow.",
-        "ru": "Добавьте рисунку естественное движение по правилам для вашего агента."
+        "en": "Animate the separate parts of a drawing with shared motion rules.",
+        "ru": "Оживите части рисунка по согласованным правилам движения."
       },
       "desc": {
         "en": "A skill for animating characters, icons, plants and complete scenes. It combines motion principles with React Native and SwiftUI examples, plus tools for studying reference videos.",
@@ -3528,12 +3528,12 @@
         "ru": "Навык создания роликов для Claude Code"
       },
       "lead": {
-        "en": "Give Claude Code a film brief and review the idea, cut and next take.",
-        "ru": "Дайте Claude Code задание на ролик и проверьте идею, монтаж и следующую версию."
+        "en": "Review a film idea, its first cut and the revisions with Claude Code.",
+        "ru": "Пройдите с Claude Code от идеи ролика до первого монтажа и правок."
       },
       "desc": {
-        "en": "Plans and builds short product films, ads and music videos. It brings the script, visuals and sound into one workflow, with a separate reviewer agent and a local page for frame comments.",
-        "ru": "Планирует и собирает короткие ролики о продуктах, рекламу и музыкальные клипы. Объединяет сценарий, изображение и звук в одном процессе; отдельный агент-проверяющий оценивает результат, а правки можно оставлять на кадрах."
+        "en": "Take One guides Claude Code through a short product film, ad or music video. It plans the scenes, builds picture and sound, asks a separate agent to review the cut and provides a local page for frame comments.",
+        "ru": "Take One задаёт Claude Code порядок работы над коротким роликом о продукте, рекламой или музыкальным клипом. Планирует сцены, собирает изображение и звук, передаёт монтаж отдельному агенту-проверяющему и открывает локальную страницу для комментариев к кадрам."
       },
       "repo": "https://github.com/talsiach/take-one",
       "url": "https://github.com/talsiach/take-one",
@@ -3900,8 +3900,8 @@
         "ru": "Покажите работу приложения: действие на экране, затем понятное объяснение."
       },
       "desc": {
-        "en": "Argo turns a Playwright walkthrough into an MP4 with narration and overlays. Use it for a short product tour or a recording that needs to be remade when the interface changes.",
-        "ru": "Argo записывает действия в браузере по сценарию Playwright и собирает MP4 с озвучкой и подписями. Подходит для обзора продукта или инструкции, которую нужно переснять после изменения интерфейса."
+        "en": "Argo records a browser walkthrough written in Playwright, a tool for scripting browser actions. A separate scenes file supplies narration and overlays, which Argo combines with the recording into an MP4.",
+        "ru": "Argo записывает действия в браузере по сценарию Playwright — инструмента для управления браузером из кода. Отдельный файл описывает сцены, озвучку и подписи; Argo объединяет их с записью в MP4."
       },
       "repo": "https://github.com/shreyaskarnik/argo",
       "url": "https://github.com/shreyaskarnik/argo",
@@ -4268,8 +4268,8 @@
         "ru": "Спланируйте ролик, создайте сцены и проверьте готовый файл."
       },
       "desc": {
-        "en": "Video Director guides a coding agent through short animated videos. It pairs direction rules with scripts that check the timeline and rendered video, including text, flashes, freezes and sound levels.",
-        "ru": "Video Director помогает агенту создавать короткие анимационные ролики кодом. В наборе есть правила режиссуры и скрипты проверки таймлайна и готового видео: текста, вспышек, зависших кадров и уровня звука."
+        "en": "Video Director helps a coding agent plan and build short animations. It includes direction rules and Python checks for scene timing and exported video, covering text, flashes, frozen frames and sound levels.",
+        "ru": "Video Director помогает агенту планировать и создавать короткие анимационные ролики кодом. Внутри — правила режиссуры и проверки на Python для длительности сцен и готового файла: текста, вспышек, зависших кадров и уровня звука."
       },
       "repo": "https://github.com/win4r/video-director",
       "url": "https://github.com/win4r/video-director",
@@ -4437,12 +4437,12 @@
         "ru": "Звуковые эффекты и дополнительный анализ аудио"
       },
       "lead": {
-        "en": "Give an interface or a video a sound you can actually review.",
-        "ru": "Добавьте интерфейсу или ролику звук, который можно прослушать и оценить."
+        "en": "Create a short sound effect and hear it in your interface or video.",
+        "ru": "Создайте короткий звуковой эффект и прослушайте его в интерфейсе или ролике."
       },
       "desc": {
-        "en": "Earshot creates sound effects from a plain-language request using CPU rendering. The base package needs no generative audio model. Install the optional listen extra to add audio matching and soundtrack analysis.",
-        "ru": "Earshot создаёт звуковые эффекты по текстовому описанию на процессоре. Базовому пакету не нужна генеративная аудиомодель. Дополнение listen добавляет сопоставление звуков с описанием и анализ звуковой дорожки."
+        "en": "Earshot turns a text request into a sound effect using a built-in catalogue and code running on the CPU. The base package needs no generative audio model. The optional listen tools compare sounds with descriptions and analyse existing audio.",
+        "ru": "Earshot создаёт эффект по текстовому запросу с помощью встроенного каталога и кода, работающего на процессоре. Базовому пакету не нужна генеративная аудиомодель. Дополнение listen сопоставляет звуки с описанием и анализирует готовые аудиофайлы."
       },
       "repo": "https://github.com/Leonxlnx/earshot",
       "url": "https://github.com/Leonxlnx/earshot",
@@ -4625,8 +4625,8 @@
         "ru": "Задайте сайту понятный стиль и проверьте результат в браузере."
       },
       "desc": {
-        "en": "Taste Skill helps a coding agent choose typography, photographs, icons and motion for a website, then inspect the page. The video mentions it as another project by Earshot’s author; it is outside the main eight-tool review.",
-        "ru": "Taste Skill помогает агенту подобрать шрифты, фотографии, иконки и анимацию для сайта, а затем проверить страницу. В видео он упомянут как другой проект автора Earshot и не входит в основной обзор восьми инструментов."
+        "en": "Taste Skill guides a coding agent through choosing typography, photographs, icons and motion for a website. It then uses a browser to inspect the built page at different widths and identify details that need revision.",
+        "ru": "Taste Skill задаёт агенту порядок выбора шрифтов, фотографий, иконок и анимации для сайта. Затем помогает проверить собранную страницу в браузере на разных ширинах и найти детали для правки."
       },
       "repo": "https://github.com/Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",

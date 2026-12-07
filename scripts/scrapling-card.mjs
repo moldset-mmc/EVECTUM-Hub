@@ -14,7 +14,7 @@ const content = {
     columnTitle: "Title",
     columnPrice: "Price",
     columnPath: "Path",
-    scene: ["Source HTML", "CSS selectors", "Expected CSV"],
+    scene: ["Source HTML", "CSS rules for choosing fields", "Expected CSV"],
   },
   ru: {
     label: "Демонстрация Scrapling",
@@ -31,7 +31,7 @@ const content = {
     columnTitle: "Название",
     columnPrice: "Цена",
     columnPath: "Путь",
-    scene: ["Исходный HTML", "CSS-селекторы", "Ожидаемый CSV"],
+    scene: ["Исходный HTML", "Выбор полей по CSS", "Ожидаемый CSV"],
   },
 };
 

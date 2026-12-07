@@ -6,7 +6,7 @@ const copy = {
     play: 'Play steps', pause: 'Pause', replay: 'Replay', nav: 'Example steps',
     service: 'Bodywork inspection', buttonA: 'Learn more', buttonB: 'Request an inspection',
     linkTo: 'Opens an inspection request form', original: 'Original label', proposed: 'Proposed label',
-    measure: 'Share of visitors who send a request', numerator: 'Visitors with an accepted request', denominator: 'Visitors who saw this version',
+    measure: 'Share of visitors who send a request', numerator: 'Visitors who successfully submitted a request', denominator: 'Visitors who saw this version',
     guide: 'Read the practical guide'
   },
   ru: {
@@ -16,7 +16,7 @@ const copy = {
     play: 'Воспроизвести', pause: 'Пауза', replay: 'Повторить', nav: 'Шаги примера',
     service: 'Осмотр кузова', buttonA: 'Подробнее', buttonB: 'Запросить осмотр',
     linkTo: 'Открывает форму заявки на осмотр', original: 'Сейчас', proposed: 'Предлагаем',
-    measure: 'Доля посетителей, отправивших заявку', numerator: 'Посетители, чью заявку приняла форма', denominator: 'Посетители, видевшие этот вариант',
+    measure: 'Доля посетителей, отправивших заявку', numerator: 'Посетители, успешно отправившие заявку', denominator: 'Посетители, видевшие этот вариант',
     guide: 'Читать практическое руководство'
   }
 };

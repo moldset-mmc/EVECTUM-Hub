@@ -1,9 +1,10 @@
+import { guideContents, guideSteps } from './guide-layout.mjs';
 const source='https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer';const website='https://fde4.ai/';
 const ru = {
   "crumb": "Знания и исследования / Руководства по внедрению / EH-000004",
-  "kind": "Обзор книги",
+  "kind": "Книга · метод в пилоте не проверяли",
   "artTitle": "От задачи до проверки результата",
-  "illustration": "В схеме показан учебный пример.",
+  "illustration": "Учебная схема EVECTUM по мотивам книги. Пилот на этой странице не запускается.",
   "labels": [
     "Задача",
     "Пилот",
@@ -122,10 +123,13 @@ const ru = {
   "verdictTitle": "Кому пригодится",
   "srcTitle": "Первоисточники",
   "sourceLabels": [
-    "Репозиторий и оглавление",
-    "Сайт автора"
+    "README и оглавление",
+    "Сайт автора",
+    "Глава 2: выбор задачи",
+    "Глава 4: внедрение",
+    "Приложение A: показатели"
   ],
-  "footer": "EVECTUM Hub · EH-000004. Оригинал проверили 2 декабря 2026 года.",
+  "footer": "EVECTUM Hub · EH-000004. Источники повторно сверены 7 декабря 2026 года.",
   "read": "Читать оригинал",
   "subtitle": "Forward Deployed Engineering",
   "lead": "Книга для инженеров, которые внедряют программы у заказчика.",
@@ -171,13 +175,78 @@ const ru = {
     ]
   ],
   "limits": "Оригинал можно читать бесплатно. Книга в основном на китайском. Автор разрешает некоммерческое распространение с указанием источника. Для коммерческого использования нужно письменное разрешение. Мы пока не проверили все 165 примеров автора и не испытали метод в пилоте.",
-  "verdict": "Книга поможет выбрать первую задачу и решить, по каким признакам оценить пилот."
+  "verdict": "Книга поможет выбрать первую задачу и решить, по каким признакам оценить пилот.",
+  "requirementsTitle": "Что подготовить",
+  "requirementsIntro": "Для чтения достаточно браузера или программы для PDF. Оригинал на китайском; при машинном переводе сверяйте термины и примеры с текстом автора.",
+  "requirements": [
+    [
+      "Один рабочий процесс",
+      "Выберите задачу, которую можно наблюдать: например, как обращение попадает из мессенджера в CRM."
+    ],
+    [
+      "Люди и исходные данные",
+      "Для пилота нужны согласие владельца процесса, участие сотрудников и показатели до изменения. Если данных ещё нет, начните с наблюдения."
+    ]
+  ],
+  "readingTitle": "С чего начать чтение",
+  "readingIntro": "На сайте автора и в репозитории доступны главы. PDF 1.0.26 можно читать отдельно; при расхождениях автор предлагает сверяться с Markdown-главами.",
+  "reading": [
+    [
+      "Разберитесь в роли",
+      "Введение и первая глава объясняют работу инженера у заказчика."
+    ],
+    [
+      "Выберите проблему",
+      "Во второй главе найдите критерии выбора задачи и границы первого внедрения."
+    ],
+    [
+      "Наметьте проверку",
+      "Четвёртая глава посвящена внедрению, приложение A — показателям. Выпишите, что будете сравнивать в своём процессе."
+    ]
+  ],
+  "expectedTitle": "Что должно остаться после пилота",
+  "expectedText": "Запишите исходные и итоговые показатели, найденные ошибки и решение о следующем шаге. Это ожидаемый результат учебного плана, а не отчёт о выполненном внедрении.",
+  "troubleshootingTitle": "Если пилот не продвигается",
+  "troubleshootingIntro": "Вопросы для разбора по главам о выборе задачи и внедрении. Они помогают найти причину, но не гарантируют успех проекта.",
+  "troubleshooting": [
+    [
+      "Нет исходных цифр",
+      "Сначала зафиксируйте, как процесс работает сейчас. Согласуйте, что считать обращением, ответом и дублем."
+    ],
+    [
+      "Сотрудники возвращаются к старому способу",
+      "Посмотрите, где новое решение добавляет шаги или даёт непонятный результат. Обсудите это с теми, кто выполняет работу."
+    ],
+    [
+      "Пилот разрастается",
+      "Вернитесь к одному процессу и согласованным условиям приёмки. Остальные запросы запишите отдельно."
+    ],
+    [
+      "Результаты нельзя сравнить",
+      "Проверьте период, выборку и правила подсчёта. Изменение определения показателя может создать видимость улучшения."
+    ]
+  ],
+  "reviewTitle": "Что мы проверили",
+  "reviewText": "Оригинал книги изучили 2 декабря 2026 года. 7 декабря сверили README, главы о выборе задачи и внедрении, а также приложение с показателями. Метод в пилоте не испытывали; все 165 примеров автора отдельно не проверяли.",
+  "nav": [
+    "Обзор",
+    "Как работает подход",
+    "Подготовка",
+    "Как читать",
+    "Этапы внедрения",
+    "Оглавление книги",
+    "Пример CRM",
+    "Показатели",
+    "Затруднения",
+    "Условия",
+    "Проверка и источники"
+  ]
 };
 const en = {
   "crumb": "Knowledge & research / Implementation guides / EH-000004",
-  "kind": "Book review",
+  "kind": "Handbook · method not tested in a pilot",
   "artTitle": "From a problem to a measured result",
-  "illustration": "The walkthrough uses a sample scenario.",
+  "illustration": "An EVECTUM walkthrough based on the book. This page does not run a pilot.",
   "labels": [
     "Problem",
     "Pilot",
@@ -296,10 +365,13 @@ const en = {
   "verdictTitle": "Who may find it useful",
   "srcTitle": "Original sources",
   "sourceLabels": [
-    "Repository and contents",
-    "Author's website"
+    "README and contents",
+    "Author’s website",
+    "Chapter 2: choosing a problem",
+    "Chapter 4: rollout",
+    "Appendix A: measures"
   ],
-  "footer": "EVECTUM Hub · EH-000004. We checked the original on 2 December 2026.",
+  "footer": "EVECTUM Hub · EH-000004. Sources rechecked on 7 December 2026.",
   "read": "Read the original",
   "subtitle": "Forward Deployed Engineering",
   "lead": "A handbook for engineers who put software to work at a client's company.",
@@ -345,7 +417,72 @@ const en = {
     ]
   ],
   "limits": "The original is free to read and mostly in Chinese. The author allows noncommercial sharing with attribution and requires written permission for commercial use. We haven't independently checked all 165 reported examples or tested the method in a pilot.",
-  "verdict": "Use it when you need to decide what to tackle first and how to tell whether the pilot was worth doing."
+  "verdict": "Use it when you need to decide what to tackle first and how to tell whether the pilot was worth doing.",
+  "requirementsTitle": "What to prepare",
+  "requirementsIntro": "Read in a browser or PDF reader. The original is in Chinese; if you use machine translation, check terms and examples against the author’s text.",
+  "requirements": [
+    [
+      "One workflow",
+      "Choose a task you can observe, such as how a message becomes a CRM request."
+    ],
+    [
+      "People and starting data",
+      "A pilot needs the process owner’s agreement, staff participation and figures from before the change. If those figures do not exist, start by observing the work."
+    ]
+  ],
+  "readingTitle": "Where to start reading",
+  "readingIntro": "The author’s website and repository offer the chapters. PDF 1.0.26 is also available; the author says to use the Markdown chapters when versions differ.",
+  "reading": [
+    [
+      "Understand the role",
+      "The introduction and first chapter explain the engineer’s work at the client’s company."
+    ],
+    [
+      "Choose the problem",
+      "Chapter 2 covers task selection and the boundaries of a first rollout."
+    ],
+    [
+      "Plan the check",
+      "Chapter 4 covers rollout, and Appendix A explains measures. Write down what you will compare in your workflow."
+    ]
+  ],
+  "expectedTitle": "What the pilot should leave you with",
+  "expectedText": "Record the starting and final figures, the problems you found and the next decision. This is the intended output of the sample plan, not a report of a completed rollout.",
+  "troubleshootingTitle": "When the pilot gets stuck",
+  "troubleshootingIntro": "Questions adapted from the chapters on problem selection and rollout. They can help locate a cause; they do not guarantee a successful project.",
+  "troubleshooting": [
+    [
+      "No starting figures",
+      "Record how the process works now. Agree on what counts as a request, a reply and a duplicate."
+    ],
+    [
+      "Staff return to their old method",
+      "Look for extra steps or unclear results in the new solution. Discuss them with the people doing the work."
+    ],
+    [
+      "The pilot keeps growing",
+      "Return to one workflow and the agreed acceptance criteria. Record other requests separately."
+    ],
+    [
+      "The results cannot be compared",
+      "Check the period, sample and counting rules. A changed definition can make a measure look better without improving the process."
+    ]
+  ],
+  "reviewTitle": "What we checked",
+  "reviewText": "We reviewed the original book on 2 December 2026. On 7 December, we rechecked the README, the chapters on problem selection and rollout, and the metrics appendix. We have not tested the method in a pilot or independently checked all 165 examples.",
+  "nav": [
+    "Overview",
+    "How the approach works",
+    "Preparation",
+    "How to read",
+    "Rollout stages",
+    "Book contents",
+    "CRM example",
+    "Measures",
+    "Troubleshooting",
+    "Terms",
+    "Review and sources"
+  ]
 };
 
 const css = `
@@ -370,18 +507,25 @@ const renderContent=(d,lang,base)=>{
   const isRu=lang==='ru',play=isRu?'Воспроизвести':'Play',pause=isRu?'Пауза':'Pause',replay=isRu?'Повторить':'Replay';
   const artAlt=isRu?'Открытая книга, металлический мост с отдельным модулем и штангенциркуль: идея, внедрение и проверка результата.':'An open book, a metal bridge with a removable module, and a caliper: an idea, implementation, and measurement.';
   const artCaption=isRu?'Иллюстрация EVECTUM к книге FDE.':'EVECTUM concept artwork for the FDE guide.';
+  const ids=['overview','process','requirements','installation','workflow','chapters','example','metrics','troubleshooting','limits','official-sources'];
+  const facts='<dl class="facts">'+d.meta.map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')+'</dl>';
+  const pinned=source+'/blob/d733312218653dff819a8c9e1fad49ced2f53266/';
+  const sourceUrls=[pinned+'README.md',website,pinned+encodeURIComponent('02-第2章-解决正确的问题.md'),pinned+encodeURIComponent('04-第4章-激活部署.md'),pinned+encodeURIComponent('10-附录A-FDE应当关注的常用指标.md')];
   return `<div class="crumb">${d.crumb}</div>
-<section class="hero hub-product-hero"><div class="hub-product-copy"><h1>FDE</h1><div class="subtitle">${d.subtitle}</div><p class="lede hub-product-lead">${d.lead}</p><p class="hero-kind hub-product-meta">${d.kind}</p><div class="hero-actions hub-actions"><a class="btn hub-primary" href="#process">${isRu?'Посмотреть пример':'See the example'}</a><a class="btn secondary hub-secondary" href="${website}">${d.read}</a></div></div><figure class="fde-art hub-product-art"><img src="${base}assets/platinum/fde.webp" srcset="${base}assets/platinum/fde-768.webp 768w, ${base}assets/platinum/fde.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1280px) 46vw, 600px" width="1536" height="1024" alt="${esc(artAlt)}" decoding="async" fetchpriority="high"><figcaption>${artCaption}</figcaption></figure></section>
-<div class="meta">${d.meta.map(([a,b])=>`<div><span>${esc(a)}</span><strong>${esc(b)}</strong></div>`).join('')}</div>
-<section class="process" id="process" aria-labelledby="process-title"><h2 id="process-title">${d.artTitle}</h2><p>${d.illustration}</p><div class="process-demo" id="fde-demo"><div class="process-diagram" aria-hidden="true">${d.labels.map((label,i)=>`${i?'<svg class="process-link" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h23m-6-6 6 6-6 6"/></svg>':''}<div class="process-node${i===0?' active':''}" data-node="${i}"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">${icons[i]}</svg><strong>${esc(label)}</strong></div>`).join('')}</div><div class="demo-meta" aria-live="polite"><strong id="demo-title">${esc(d.demo[0][0])}</strong><p id="demo-body">${esc(d.demo[0][1])}</p></div><div class="controls" hidden><button class="play" id="fde-play" type="button" data-play="${play}" data-pause="${pause}" data-replay="${replay}">${play}</button><button id="fde-replay" type="button">${replay}</button>${d.labels.map((s,i)=>`<button type="button" data-stage="${i}" aria-pressed="${i===0}" aria-controls="demo-title demo-body">0${i+1} · ${esc(s)}</button>`).join('')}<span class="demo-count" id="demo-count">01 / 03</span></div><noscript><ol class="noscript-stages">${d.demo.map(([a,b])=>`<li><strong>${esc(a)}</strong> — ${esc(b)}</li>`).join('')}</ol></noscript></div></section>
-<div class="fde-reading" id="practical-guide"><nav class="guide-nav" aria-label="${isRu?'Разделы руководства':'Guide sections'}"><a href="#chapters">${d.chapTitle}</a><a href="#example">${d.guideTitle}</a><a href="#limits">${d.limitsTitle}</a><a href="#official-sources">${d.srcTitle}</a></nav>
-<section class="section"><h2>${d.what}</h2><p>${d.whatText}</p><div class="twocol">${pairs(d.panels)}</div></section>
-<section class="section"><h2>${d.flowTitle}</h2><p>${d.flowIntro}</p><div class="flow">${d.steps.map(([a,b],i)=>`<div class="step"><small>0${i+1}</small><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join('')}</div></section>
-<section class="section" id="chapters"><h2>${d.chapTitle}</h2>${d.chapters.map(([a,b],i)=>`<div class="chapter"><b>${String(i+1).padStart(2,'0')}</b><div><strong>${esc(a)}</strong><p>${esc(b)}</p></div></div>`).join('')}</section>
-<section class="section" id="example"><h2>${d.guideTitle}</h2><p>${d.guideText}</p><div class="twocol">${pairs(d.example)}</div></section>
-<section class="section"><h2>${d.metricTitle}</h2><div class="twocol">${pairs(d.metrics)}</div></section>
-<section class="section" id="limits"><h2>${d.limitsTitle}</h2><p>${d.limits}</p><div class="note"><h3>${d.verdictTitle}</h3><p>${d.verdict}</p></div></section>
-<section class="section" id="official-sources"><h2>${d.srcTitle}</h2><div class="sources"><a href="${source}">${d.sourceLabels[0]}</a><a href="${website}">${d.sourceLabels[1]}</a></div></section></div>`;
+<section class="hero hub-product-hero"><div class="hub-product-copy"><h1 id="guide-top" tabindex="-1">FDE</h1><div class="subtitle">${d.subtitle}</div><p class="lede hub-product-lead">${d.lead}</p><p class="hero-kind hub-product-meta">${d.kind}</p><div class="hero-actions hub-actions"><a class="btn hub-primary" href="#process">${isRu?'Посмотреть пример':'See the example'}</a><a class="btn secondary hub-secondary" href="${website}">${d.read}</a></div></div><figure class="fde-art hub-product-art"><img src="${base}assets/platinum/fde.webp" srcset="${base}assets/platinum/fde-768.webp 768w, ${base}assets/platinum/fde.webp 1536w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1280px) 46vw, 600px" width="1536" height="1024" alt="${esc(artAlt)}" decoding="async" fetchpriority="high"><figcaption>${artCaption}</figcaption></figure></section>
+<div class="hub-guide-layout">${guideContents(lang,ids.map((id,i)=>({id,label:d.nav[i]})),facts)}<article class="hub-guide-content fde-reading" id="practical-guide">
+<section class="hub-guide-section" id="overview"><h2>${d.what}</h2><p>${d.whatText}</p><div class="twocol">${pairs(d.panels)}</div></section>
+<section class="hub-guide-section hub-guide-demo" id="process" aria-labelledby="process-title"><h2 id="process-title">${d.artTitle}</h2><p>${d.illustration}</p><div class="process-demo" id="fde-demo"><div class="process-diagram" aria-hidden="true">${d.labels.map((label,i)=>`${i?'<svg class="process-link" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h23m-6-6 6 6-6 6"/></svg>':''}<div class="process-node${i===0?' active':''}" data-node="${i}"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">${icons[i]}</svg><strong>${esc(label)}</strong></div>`).join('')}</div><div class="demo-meta" aria-live="polite"><strong id="demo-title">${esc(d.demo[0][0])}</strong><p id="demo-body">${esc(d.demo[0][1])}</p></div><div class="controls" hidden><button class="play" id="fde-play" type="button" data-play="${play}" data-pause="${pause}" data-replay="${replay}">${play}</button><button id="fde-replay" type="button">${replay}</button>${d.labels.map((s,i)=>`<button type="button" data-stage="${i}" aria-pressed="${i===0}" aria-controls="demo-title demo-body">0${i+1} · ${esc(s)}</button>`).join('')}<span class="demo-count" id="demo-count">01 / 03</span></div><noscript><ol class="noscript-stages">${d.demo.map(([a,b])=>`<li><strong>${esc(a)}</strong> — ${esc(b)}</li>`).join('')}</ol></noscript></div></section>
+<section class="hub-guide-section" id="requirements"><h2>${d.requirementsTitle}</h2><p>${d.requirementsIntro}</p><div class="twocol">${pairs(d.requirements)}</div></section>
+<section class="hub-guide-section" id="installation"><h2>${d.readingTitle}</h2><p>${d.readingIntro}</p>${guideSteps(d.reading.map(([title,body])=>({title,body})),lang)}</section>
+<section class="hub-guide-section" id="workflow"><h2>${d.flowTitle}</h2><p>${d.flowIntro}</p><div class="flow">${d.steps.map(([a,b],i)=>`<div class="step"><small>0${i+1}</small><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join('')}</div></section>
+<section class="hub-guide-section" id="chapters"><h2>${d.chapTitle}</h2>${d.chapters.map(([a,b],i)=>`<div class="chapter"><b>${String(i+1).padStart(2,'0')}</b><div><strong>${esc(a)}</strong><p>${esc(b)}</p></div></div>`).join('')}</section>
+<section class="hub-guide-section" id="example"><h2>${d.guideTitle}</h2><p>${d.guideText}</p><div class="twocol">${pairs(d.example)}</div><div class="note"><h3>${d.expectedTitle}</h3><p>${d.expectedText}</p></div></section>
+<section class="hub-guide-section" id="metrics"><h2>${d.metricTitle}</h2><div class="twocol">${pairs(d.metrics)}</div></section>
+<section class="hub-guide-section" id="troubleshooting"><h2>${d.troubleshootingTitle}</h2><p>${d.troubleshootingIntro}</p><div class="hub-guide-checks">${d.troubleshooting.map(([h,b])=>`<details><summary>${esc(h)}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div><p>${esc(b)}</p></div></details>`).join('')}</div></section>
+<section class="hub-guide-section" id="limits"><h2>${d.limitsTitle}</h2><p>${d.limits}</p><div class="note"><h3>${d.verdictTitle}</h3><p>${d.verdict}</p></div></section>
+<section class="hub-guide-section" id="review-status"><h2>${d.reviewTitle}</h2><p>${d.reviewText}</p></section>
+<section class="hub-guide-section" id="official-sources"><h2>${d.srcTitle}</h2><ul class="hub-guide-sources">${sourceUrls.map((href,i)=>`<li><a href="${href}"><span>${esc(d.sourceLabels[i])}</span><span class="hub-guide-domain">${new URL(href).hostname}</span></a></li>`).join('')}</ul></section></article></div>`;
 };
 function activate(stages){
   const controls=document.querySelector('.controls'),root=document.getElementById('fde-demo');if(!controls||!root)return;
@@ -399,5 +543,5 @@ export function renderFdeCard(lang,base){
   const links=lang==='ru'?['Главная','Коллекции','Все инструменты','О проекте']:['Home','Collections','All tools','About'];
   const content=renderContent(d,lang,base).replace(`<div class="crumb">${d.crumb}</div>`,`<nav class="crumb" aria-label="${lang==='ru'?'Хлебные крошки':'Breadcrumb'}"><a href="${root}">${links[0]}</a><span>/</span><a href="${root}collections/knowledge/">${lang==='ru'?'Знания и исследования':'Knowledge & research'}</a><span>/</span><a href="${back}">${lang==='ru'?'Руководства по внедрению':'Implementation guides'}</a><span>/ EH-000004</span></nav>`);
   const script='('+activate.toString()+')('+JSON.stringify(d.demo).replace(/</g,'\\u003c')+');';
-  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>FDE · EVECTUM Hub — EH-000004</title><meta name="description" content="${esc(d.lead)}"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="en" href="${eng}"><link rel="alternate" hreflang="ru" href="${rus}"><link rel="alternate" hreflang="x-default" href="${eng}"><link rel="icon" href="${base}assets/mark.svg" type="image/svg+xml"><meta property="og:image" content="${base}assets/platinum/fde.webp"><link rel="preload" href="${base}assets/golos-text.ttf" as="font" type="font/ttf" crossorigin><style>@font-face{font-family:'Golos Text';src:url('${base}assets/golos-text.ttf') format('truetype');font-style:normal;font-weight:400 900;font-display:swap}${css}</style><link rel="stylesheet" href="${base}assets/platinum/catalog-unified.css?v=20261207"></head><body class="hub-unified" data-guide-id="fde"><a class="skip" href="#main">${lang==='ru'?'Перейти к содержанию':'Skip to content'}</a><header class="hub-header"><div class="hub-shell hub-header-inner"><a class="hub-brand" href="${root}" aria-label="EVECTUM Hub"><svg class="brand-mark" viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="2.8" aria-hidden="true"><path d="M22 15C12 0 3 6 3 15s9 15 19 0 19-15 19 0-9 15-19 0Z"/></svg><strong>EVECTUM <span>Hub</span></strong></a><nav class="hub-nav" aria-label="${lang==='ru'?'Основная навигация':'Main navigation'}">${[root,root+'#catalog',root+'tools/',root+'about/'].map((href,i)=>`<a href="${href}">${links[i]}</a>`).join('')}</nav><nav class="hub-language" aria-label="${lang==='ru'?'Язык':'Language'}"><a href="${eng}" hreflang="en" lang="en" aria-current="${lang==='en'}">EN</a><a href="${rus}" hreflang="ru" lang="ru" aria-current="${lang==='ru'}">RU</a></nav></div></header><main class="hub-shell" id="main">${content}</main><footer class="footer hub-shell"><p>${esc(d.footer)}</p><a href="${back}">${lang==='ru'?'Назад к руководствам по внедрению':'Back to implementation guides'}</a></footer><script>${script}</script></body></html>`;
+  return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>FDE · EVECTUM Hub — EH-000004</title><meta name="description" content="${esc(d.lead)}"><link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="en" href="${eng}"><link rel="alternate" hreflang="ru" href="${rus}"><link rel="alternate" hreflang="x-default" href="${eng}"><link rel="icon" href="${base}assets/mark.svg" type="image/svg+xml"><meta property="og:image" content="${base}assets/platinum/fde.webp"><link rel="preload" href="${base}assets/golos-text.ttf" as="font" type="font/ttf" crossorigin><style>@font-face{font-family:'Golos Text';src:url('${base}assets/golos-text.ttf') format('truetype');font-style:normal;font-weight:400 900;font-display:swap}${css}</style><link rel="stylesheet" href="${base}assets/platinum/catalog-unified.css?v=20261207"></head><body class="hub-unified hub-guide" data-guide="fde" data-guide-id="fde"><a class="skip" href="#main">${lang==='ru'?'Перейти к содержанию':'Skip to content'}</a><header class="hub-header"><div class="hub-shell hub-header-inner"><a class="hub-brand" href="${root}" aria-label="EVECTUM Hub"><svg class="brand-mark" viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="2.8" aria-hidden="true"><path d="M22 15C12 0 3 6 3 15s9 15 19 0 19-15 19 0-9 15-19 0Z"/></svg><strong>EVECTUM <span>Hub</span></strong></a><nav class="hub-nav" aria-label="${lang==='ru'?'Основная навигация':'Main navigation'}">${[root,root+'#catalog',root+'tools/',root+'about/'].map((href,i)=>`<a href="${href}">${links[i]}</a>`).join('')}</nav><nav class="hub-language" aria-label="${lang==='ru'?'Язык':'Language'}"><a href="${eng}" hreflang="en" lang="en" aria-current="${lang==='en'}">EN</a><a href="${rus}" hreflang="ru" lang="ru" aria-current="${lang==='ru'}">RU</a></nav></div></header><main class="hub-shell" id="main">${content}</main><footer class="footer hub-shell"><p>${esc(d.footer)}</p><a href="${back}">${lang==='ru'?'Назад к руководствам по внедрению':'Back to implementation guides'}</a></footer><script>${script}</script></body></html>`;
 }

@@ -12,7 +12,7 @@ const copy = {
     checksTitle: 'Checks to run', states: ['Ready', 'Sending', 'Saved'],
     checks: ['Required field missing', 'Connection failure', 'Repeated submission'],
     outputTitle: 'Expected report contents',
-    outputs: [['Tests', 'Commands and their real output'], ['Screens', 'The page at different widths'], ['Review', 'Findings, fixes and open questions']],
+    outputs: [['Tests', 'Commands and their real output'], ['Screenshots', 'The page at different widths'], ['Review', 'Findings, fixes and open questions']],
     outcome: 'Inspect the evidence before accepting the result.',
     credit: 'Dead Internet Studios · MIT'
   },
@@ -24,13 +24,13 @@ const copy = {
     heading: 'От формы заявки к результатам проверок',
     note: 'Учебный пример. Шаги объясняют, что поручить помощнику и как принять результат. Сам 100x на этой странице не работает.',
     play: 'Воспроизвести', pause: 'Пауза', replay: 'Повторить', navigation: 'Этапы работы',
-    briefTitle: 'Задать условия готовности',
+    briefTitle: 'Что должна делать форма',
     requirements: ['Обязательные данные заполнены.', 'После ошибки можно повторить отправку.', 'Повторный клик не создаёт вторую заявку.'],
     checksTitle: 'Что предстоит проверить', states: ['Готово к отправке', 'Отправляется', 'Сохранено'],
     checks: ['Пропущено обязательное поле', 'Соединение прервалось', 'Отправку повторили'],
-    outputTitle: 'Что ожидается в отчёте',
-    outputs: [['Тесты', 'Команды и фактические результаты'], ['Снимки', 'Страница на разных размерах экрана'], ['Рецензия', 'Замечания, исправления и открытые вопросы']],
-    outcome: 'Проверьте подтверждения, прежде чем принять работу.',
+    outputTitle: 'Что должно быть в отчёте',
+    outputs: [['Тесты', 'Команды и фактические результаты'], ['Снимки', 'Страница на экранах разной ширины'], ['Рецензия', 'Замечания, исправления и открытые вопросы']],
+    outcome: 'Сверьте требования с тестами и снимками экрана перед приёмкой.',
     credit: 'Dead Internet Studios · MIT'
   }
 };
