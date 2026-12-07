@@ -229,7 +229,8 @@
             "ru": "Используйте готовые инструкции для повторяющихся задач."
           },
           "tools": [
-            "marketing-skills"
+            "marketing-skills",
+            "100x-engineer"
           ]
         }
       ]
@@ -2877,6 +2878,268 @@
               "ru": "Лицензия MIT"
             },
             "url": "https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/LICENSE"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "100x-engineer",
+      "id": "EH-000022",
+      "art": "100x-engineer",
+      "name": "100x Engineer Skill",
+      "type": {
+        "en": "Coding skills and verification CLI",
+        "ru": "Навыки разработки и утилита проверки"
+      },
+      "license": "MIT",
+      "version": "0.1.6",
+      "status": "documented",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "docs": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/c14a9a6d9400f3e09e4595332f3e416475c60837/README.md",
+      "lead": {
+        "en": "Give your coding agent a task and acceptance rules.",
+        "ru": "Поручите агенту задачу и задайте, как проверить результат."
+      },
+      "summary": {
+        "en": "Skills and a local CLI for Codex, Claude Code, Cursor and Pi. They guide an agent through planning, building and checking a feature. Tests and screenshots feed into a report; another model can review the work.",
+        "ru": "Набор навыков и локальная утилита для Codex, Claude Code, Cursor и Pi. Помогает разбить задачу на шаги, написать код и проверить результат. Собирает тесты и снимки экрана в отчёт; для дополнительной проверки можно подключить другую модель."
+      },
+      "verification": {
+        "en": "Reviewed documentation and selected source files on 7 December 2026 at commit c14a9a6; upstream release 0.1.6. Installation and practical runs were not tested. The example below is an exercise, not a measured result.",
+        "ru": "Изучили документацию и отдельные исходные файлы 7 декабря 2026 года: коммит c14a9a6, релиз автора 0.1.6. Установку и практический запуск не проверяли. Пример ниже — упражнение, а не измеренный результат."
+      },
+      "why": {
+        "en": "Useful for features that need acceptance rules and evidence before release. Start with one form or calculation.",
+        "ru": "Пригодится, когда для функции нужны понятные условия приёмки и материалы, которые можно проверить перед выпуском. Начните с одной формы или расчёта."
+      },
+      "features": {
+        "en": [
+          "A plan and a requirements ledger with evidence for completed work.",
+          "Checks for critical logic, including deliberately introduced faults to test the checks themselves.",
+          "Model review, screenshots and a report that records remaining gaps."
+        ],
+        "ru": [
+          "План и список требований с подтверждением выполненной работы.",
+          "Проверка критичной логики; намеренные ошибки помогают выяснить, замечают ли их тесты.",
+          "Разбор другой моделью, снимки экрана и отчёт с оставшимися замечаниями."
+        ]
+      },
+      "start": {
+        "en": "Try the fictional enquiry form below in a separate project folder.",
+        "ru": "Попробуйте учебную форму заявки ниже в отдельной папке проекта."
+      },
+      "limits": {
+        "en": "The MIT tool is free; model usage consumes subscription quota or incurs provider charges. Full runs can take hours. Formal checks cover only the stated model and bounds. A result does not prove the whole application correct or a hundredfold speedup.",
+        "ru": "Инструмент бесплатен по MIT; работа моделей расходует лимит подписки или оплачивается по тарифу провайдера. Полный проход может занять часы. Формальные проверки охватывают только описанную модель и её границы. Они не доказывают правильность всего приложения или ускорение в сто раз."
+      },
+      "guide": {
+        "description": {
+          "en": "Build a local form with error and retry rules. Compare its behaviour with the saved evidence.",
+          "ru": "Соберите небольшую локальную форму с правилами обработки ошибок и повторной отправки. Сопоставьте требования с сохранёнными проверками."
+        },
+        "requirements": {
+          "en": [
+            "Codex, Claude Code, Cursor or Pi with model access.",
+            "Node.js 22 or later, a terminal, both the skills and the 100x CLI.",
+            "A separate test project. Screenshots require Playwright and Chromium."
+          ],
+          "ru": [
+            "Codex, Claude Code, Cursor или Pi с доступом к модели.",
+            "Node.js 22 или новее, терминал, навыки и команда 100x.",
+            "Отдельный учебный проект. Для снимков нужны Playwright и Chromium."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Read the installation guide",
+              "ru": "Откройте инструкцию установки"
+            },
+            "body": {
+              "en": "Follow the pinned official installation source below for your OS: download release 0.1.6, verify its published SHA-256, then install the CLI and skills. Installer commands are not copied here.",
+              "ru": "По закреплённой официальной инструкции ниже выберите свою ОС: загрузите релиз 0.1.6, сверьте опубликованный SHA-256, затем установите утилиту и навыки. Команды установщика здесь не дублируются."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the installation",
+              "ru": "Проверьте установку"
+            },
+            "body": {
+              "en": "Run the diagnostic below. For Codex, follow the guide’s additional skills-folder step. If screenshots need a browser, the guide documents 100x browsers.",
+              "ru": "Запустите диагностику ниже. Для Codex выполните указанный в инструкции шаг подключения папки навыков. Если для снимков не хватает браузера, инструкция описывает команду 100x browsers."
+            },
+            "code": "100x doctor"
+          },
+          {
+            "title": {
+              "en": "Choose the model roles",
+              "ru": "Выберите роли моделей"
+            },
+            "body": {
+              "en": "In Codex, use $100x-setup and specify your actual plan. Review the builder and reviewer choices. For custom review.command, read SECURITY.md: it executes with your account’s permissions and approvals disabled.",
+              "ru": "В Codex вызовите $100x-setup и укажите свой тариф. Проверьте выбор исполнителя и проверяющего. Для собственной review.command прочитайте SECURITY.md: команда выполняется с правами вашей учётной записи и без запросов подтверждения."
+            },
+            "code": "$100x-setup"
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Define the behaviour",
+              "ru": "Опишите поведение"
+            },
+            "body": {
+              "en": "Give Codex the example below after $100x. Review the requirements before building: mandatory fields, retry behaviour and duplicate prevention.",
+              "ru": "Передайте Codex пример ниже после $100x. Перед разработкой проверьте требования: обязательные поля, повторная попытка и защита от дублей."
+            }
+          },
+          {
+            "title": {
+              "en": "Build and check",
+              "ru": "Соберите и проверьте"
+            },
+            "body": {
+              "en": "Exercise each path with a local stub. Inspect tests, model assumptions and browser screenshots. Record whether another model actually reviewed the work.",
+              "ru": "Пройдите каждый сценарий с локальной заглушкой. Проверьте тесты, допущения модели и снимки браузера. Отметьте, состоялся ли разбор другой моделью."
+            }
+          },
+          {
+            "title": {
+              "en": "Inspect the evidence",
+              "ru": "Изучите подтверждения"
+            },
+            "body": {
+              "en": "Use $100x-report in Codex and open .100x/REPORT.html. Match each requirement to its evidence. A missing check remains unresolved; publishing requires a separate decision.",
+              "ru": "В Codex вызовите $100x-report и откройте .100x/REPORT.html. Сопоставьте требования с проверками. Отсутствующая проверка остаётся открытым вопросом; публикацию согласуют отдельно."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A fictional enquiry form",
+            "ru": "Учебная форма заявки"
+          },
+          "task": {
+            "en": "Build a local enquiry form requiring a name and valid email. Use a stub, no external integration. Reject missing fields. Simulate a network failure; retain input and allow retry. Retries reuse the submission ID; the stub creates at most one record per ID. Test each rule.",
+            "ru": "Сделай локальную форму заявки: имя и корректный email обязательны. Используй заглушку без внешних подключений. Отклоняй пустые поля. Имитируй сбой сети, сохрани ввод и разреши повторить. Повтор использует тот же ID заявки; заглушка создаёт не более одной записи на ID. Проверь каждое правило."
+          },
+          "result": {
+            "en": "Target: a working local form with evidence for validation, retry and duplicate handling. This target has not been implemented or tested here.",
+            "ru": "Цель: локальная форма с подтверждением проверки полей, повторной отправки и обработки дублей. Здесь эта цель не реализовывалась и не тестировалась."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The skill or CLI is missing",
+              "ru": "Не найден навык или команда"
+            },
+            "body": {
+              "en": "Run 100x doctor and check both installation parts. Copying only the skill files does not install the CLI.",
+              "ru": "Запустите 100x doctor и проверьте обе части установки. Копирование файлов навыка не устанавливает команду 100x."
+            }
+          },
+          {
+            "title": {
+              "en": "The reviewer did not run",
+              "ru": "Проверяющий не запустился"
+            },
+            "body": {
+              "en": "Keep the result marked UNREVIEWED. The reviewed setup guide says the cross-vendor review.command route has not returned a successful review yet.",
+              "ru": "Сохраните отметку UNREVIEWED. В изученной инструкции маршрут review.command между разными провайдерами ещё не подтверждён успешным разбором."
+            }
+          },
+          {
+            "title": {
+              "en": "The model check looks complete",
+              "ru": "Модель прошла проверку"
+            },
+            "body": {
+              "en": "Read its assumptions. Check whether retries and duplicate submissions were modelled. A bounded search does not establish an exhaustive proof.",
+              "ru": "Прочитайте допущения. Учтены ли повторные попытки и дубли? Поиск, остановленный на заданном пределе, не даёт полного доказательства."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Specify",
+              "ru": "Задать требования"
+            },
+            "value": {
+              "en": "Required fields, retry, duplicate rule",
+              "ru": "Поля, повторная попытка, правило дублей"
+            },
+            "body": {
+              "en": "Define the form’s expected behaviour. This scene explains the workflow; it does not run 100x.",
+              "ru": "Опишите ожидаемое поведение формы. Сцена объясняет порядок работы; 100x здесь не запущен."
+            }
+          },
+          {
+            "title": {
+              "en": "Build and check",
+              "ru": "Собрать и проверить"
+            },
+            "value": {
+              "en": "Local form and simulated failures",
+              "ru": "Локальная форма и имитация ошибок"
+            },
+            "body": {
+              "en": "The planned exercise checks each requirement against a stub, including failure and repeated submission.",
+              "ru": "В упражнении каждое требование проверяют на заглушке, включая сбой и повторную отправку."
+            }
+          },
+          {
+            "title": {
+              "en": "Inspect evidence",
+              "ru": "Изучить подтверждения"
+            },
+            "value": {
+              "en": "Tests, screenshots, open questions",
+              "ru": "Тесты, снимки, открытые вопросы"
+            },
+            "body": {
+              "en": "Read the actual report before deciding. No test verdict or measurement is claimed by this illustration.",
+              "ru": "Прочитайте фактический отчёт перед решением. Иллюстрация не заявляет успешных тестов или измеренных показателей."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Pinned installation guide",
+              "ru": "Закреплённая инструкция установки"
+            },
+            "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/c14a9a6d9400f3e09e4595332f3e416475c60837/docs/install.md#install-a-pinned-release"
+          },
+          {
+            "label": {
+              "en": "Verification and its limits",
+              "ru": "Проверки и их границы"
+            },
+            "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/c14a9a6d9400f3e09e4595332f3e416475c60837/docs/verification.md"
+          },
+          {
+            "label": {
+              "en": "Models, plans and usage",
+              "ru": "Модели, тарифы и расход лимита"
+            },
+            "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/c14a9a6d9400f3e09e4595332f3e416475c60837/docs/plans-and-setup.md"
+          },
+          {
+            "label": {
+              "en": "Commands and permissions",
+              "ru": "Команды и права доступа"
+            },
+            "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/c14a9a6d9400f3e09e4595332f3e416475c60837/SECURITY.md"
+          },
+          {
+            "label": {
+              "en": "MIT license",
+              "ru": "Лицензия MIT"
+            },
+            "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/blob/c14a9a6d9400f3e09e4595332f3e416475c60837/LICENSE"
           }
         ]
       }

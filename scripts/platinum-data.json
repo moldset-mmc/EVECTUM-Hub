@@ -21,7 +21,8 @@
     "radiant": "assets/platinum/radiant-768.webp",
     "animation-handbook": "assets/platinum/animation-handbook-768.webp",
     "diagram-design": "assets/platinum/diagram-design-768.webp",
-    "marketing-skills": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/marketing-skills-768.webp"
+    "marketing-skills": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/marketing-skills-768.webp",
+    "100x-engineer": "assets/platinum/100x-engineer-768.webp"
   },
   "categories": [
     {
@@ -55,7 +56,8 @@
             "ru": "Работайте с кодом и макетами прямо в редакторе."
           },
           "tools": [
-            "pencil"
+            "pencil",
+            "100x-engineer"
           ]
         },
         {
@@ -87,7 +89,8 @@
       ],
       "tools": [
         "pencil",
-        "fde"
+        "fde",
+        "100x-engineer"
       ]
     },
     {
@@ -123,7 +126,8 @@
           "tools": [
             "drama",
             "diagram-design",
-            "marketing-skills"
+            "marketing-skills",
+            "100x-engineer"
           ]
         },
         {
@@ -157,7 +161,8 @@
         "drama",
         "fde",
         "diagram-design",
-        "marketing-skills"
+        "marketing-skills",
+        "100x-engineer"
       ]
     },
     {
@@ -2776,6 +2781,180 @@
             "ru": "Для каждого варианта разделите число посетителей, чью заявку приняла форма, на число посетителей, видевших этот вариант. Заранее определите размер выборки и когда подведёте итоги."
           },
           "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "100x-engineer",
+      "name": "100x Engineer Skill",
+      "art": "100x-engineer",
+      "poster": "100x-engineer",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000022 · 0.1.6 · MIT",
+      "type": {
+        "en": "Coding skills and verification CLI",
+        "ru": "Навыки разработки и утилита проверки"
+      },
+      "lead": {
+        "en": "Give your coding agent a task and acceptance rules.",
+        "ru": "Поручите агенту задачу и задайте, как проверить результат."
+      },
+      "desc": {
+        "en": "Skills and a local CLI for Codex, Claude Code, Cursor and Pi. They guide an agent through planning, building and checking a feature. Tests and screenshots feed into a report; another model can review the work.",
+        "ru": "Набор навыков и локальная утилита для Codex, Claude Code, Cursor и Pi. Помогает разбить задачу на шаги, написать код и проверить результат. Собирает тесты и снимки экрана в отчёт; для дополнительной проверки можно подключить другую модель."
+      },
+      "repo": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "route": "agents/skills/100x-engineer",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "Reviewed documentation and selected source files on 7 December 2026 at commit c14a9a6; upstream release 0.1.6. Installation and practical runs were not tested. The example below is an exercise, not a measured result.",
+        "ru": "Изучили документацию и отдельные исходные файлы 7 декабря 2026 года: коммит c14a9a6, релиз автора 0.1.6. Установку и практический запуск не проверяли. Пример ниже — упражнение, а не измеренный результат."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Specify",
+            "ru": "Задать требования"
+          },
+          "desc": {
+            "en": "Define the form’s expected behaviour. This scene explains the workflow; it does not run 100x.",
+            "ru": "Опишите ожидаемое поведение формы. Сцена объясняет порядок работы; 100x здесь не запущен."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Build and check",
+            "ru": "Собрать и проверить"
+          },
+          "desc": {
+            "en": "The planned exercise checks each requirement against a stub, including failure and repeated submission.",
+            "ru": "В упражнении каждое требование проверяют на заглушке, включая сбой и повторную отправку."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Inspect evidence",
+            "ru": "Изучить подтверждения"
+          },
+          "desc": {
+            "en": "Read the actual report before deciding. No test verdict or measurement is claimed by this illustration.",
+            "ru": "Прочитайте фактический отчёт перед решением. Иллюстрация не заявляет успешных тестов или измеренных показателей."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Read the installation guide",
+            "ru": "Откройте инструкцию установки"
+          },
+          "desc": {
+            "en": "Follow the pinned official installation source below for your OS: download release 0.1.6, verify its published SHA-256, then install the CLI and skills. Installer commands are not copied here.",
+            "ru": "По закреплённой официальной инструкции ниже выберите свою ОС: загрузите релиз 0.1.6, сверьте опубликованный SHA-256, затем установите утилиту и навыки. Команды установщика здесь не дублируются."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Check the installation",
+            "ru": "Проверьте установку"
+          },
+          "desc": {
+            "en": "Run the diagnostic below. For Codex, follow the guide’s additional skills-folder step. If screenshots need a browser, the guide documents 100x browsers.",
+            "ru": "Запустите диагностику ниже. Для Codex выполните указанный в инструкции шаг подключения папки навыков. Если для снимков не хватает браузера, инструкция описывает команду 100x browsers."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Choose the model roles",
+            "ru": "Выберите роли моделей"
+          },
+          "desc": {
+            "en": "In Codex, use $100x-setup and specify your actual plan. Review the builder and reviewer choices. For custom review.command, read SECURITY.md: it executes with your account’s permissions and approvals disabled.",
+            "ru": "В Codex вызовите $100x-setup и укажите свой тариф. Проверьте выбор исполнителя и проверяющего. Для собственной review.command прочитайте SECURITY.md: команда выполняется с правами вашей учётной записи и без запросов подтверждения."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Define the behaviour",
+            "ru": "Опишите поведение"
+          },
+          "desc": {
+            "en": "Give Codex the example below after $100x. Review the requirements before building: mandatory fields, retry behaviour and duplicate prevention.",
+            "ru": "Передайте Codex пример ниже после $100x. Перед разработкой проверьте требования: обязательные поля, повторная попытка и защита от дублей."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Build and check",
+            "ru": "Соберите и проверьте"
+          },
+          "desc": {
+            "en": "Exercise each path with a local stub. Inspect tests, model assumptions and browser screenshots. Record whether another model actually reviewed the work.",
+            "ru": "Пройдите каждый сценарий с локальной заглушкой. Проверьте тесты, допущения модели и снимки браузера. Отметьте, состоялся ли разбор другой моделью."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Inspect the evidence",
+            "ru": "Изучите подтверждения"
+          },
+          "desc": {
+            "en": "Use $100x-report in Codex and open .100x/REPORT.html. Match each requirement to its evidence. A missing check remains unresolved; publishing requires a separate decision.",
+            "ru": "В Codex вызовите $100x-report и откройте .100x/REPORT.html. Сопоставьте требования с проверками. Отсутствующая проверка остаётся открытым вопросом; публикацию согласуют отдельно."
+          },
+          "kind": "document"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Specify",
+            "ru": "Задать требования"
+          },
+          "desc": {
+            "en": "Define the form’s expected behaviour. This scene explains the workflow; it does not run 100x.",
+            "ru": "Опишите ожидаемое поведение формы. Сцена объясняет порядок работы; 100x здесь не запущен."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Build and check",
+            "ru": "Собрать и проверить"
+          },
+          "desc": {
+            "en": "The planned exercise checks each requirement against a stub, including failure and repeated submission.",
+            "ru": "В упражнении каждое требование проверяют на заглушке, включая сбой и повторную отправку."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Inspect evidence",
+            "ru": "Изучить подтверждения"
+          },
+          "desc": {
+            "en": "Read the actual report before deciding. No test verdict or measurement is claimed by this illustration.",
+            "ru": "Прочитайте фактический отчёт перед решением. Иллюстрация не заявляет успешных тестов или измеренных показателей."
+          },
+          "kind": "document"
         }
       ]
     }
