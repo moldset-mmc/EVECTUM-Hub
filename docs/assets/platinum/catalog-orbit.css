@@ -1,6 +1,9 @@
 /* A small visible window on a circular 3D track. No image or content is fabricated. */
 .hub-orbit{width:100%;max-width:100%;min-width:0;--hub-orbit-duration:460ms}
 .hub-orbit [data-orbit-viewport]{width:100%;max-width:100%;min-width:0;touch-action:pan-y pinch-zoom}
+/* Cards and clipped artwork are scroll containers themselves. Set the gesture
+   policy on every hit target so their global button/link styles cannot claim a swipe. */
+.hub-orbit[data-orbit-ready] [data-orbit-card],.hub-orbit[data-orbit-ready] [data-orbit-card] *{touch-action:pan-y pinch-zoom}
 .hub-orbit:not([data-orbit-ready]) [data-orbit-ring]{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:20px 2px}
 .hub-orbit:not([data-orbit-ready]) [data-orbit-card]{flex:0 0 min(82vw,360px);scroll-snap-align:center}
 .hub-orbit[data-orbit-ready] .hub-orbit-viewport{position:relative;height:var(--hub-orbit-height,430px);overflow:hidden;perspective:var(--hub-orbit-perspective,1200px);perspective-origin:50% 50%;outline-offset:-4px;cursor:grab}
@@ -13,7 +16,7 @@
 .hub-orbit[data-orbit-ready] .hub-orbit-card[data-orbit-jump="true"]{visibility:hidden;opacity:0;transition:none}
 .hub-orbit[data-orbit-instant] .hub-orbit-ring>.hub-orbit-card,.hub-orbit[data-orbit-dragging] .hub-orbit-ring>.hub-orbit-card{transition:none}
 .hub-orbit[data-orbit-dragging] .hub-orbit-viewport,.hub-orbit[data-orbit-dragging] .hub-orbit-card{cursor:grabbing}
-.hub-orbit[data-orbit-moving] .hub-orbit-card:not([data-orbit-rear="true"]){will-change:transform,opacity}
+.hub-orbit[data-orbit-moving] .hub-orbit-card:not([data-orbit-rear="true"]),.hub-orbit[data-orbit-dragging] .hub-orbit-card:not([data-orbit-rear="true"]){will-change:transform,opacity}
 .hub-orbit .hub-orbit-card img{display:block;width:100%;max-width:100%;pointer-events:none;-webkit-user-drag:none}
 .hub-orbit .hub-orbit-card:focus-visible{outline:3px solid var(--hub-blue,#355b83);outline-offset:3px}
 .hub-orbit-controls{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;max-width:100%;min-width:0;padding:5px 0 18px}

@@ -17,8 +17,8 @@ export const voiceGuideMetadata = {
 
 const copy = {
   ru:{
-    title:'Практическое руководство E-Voice',
-    intro:'Установите пакет для своего компьютера, разрешите доступ к микрофону и проверьте короткую фразу в обычном текстовом поле.',
+    title:'Вызовите микрофон тремя кликами',
+    intro:'В Windows включите «Вызывать тройным щелчком» в настройках E-Voice. Три быстрых клика в одной точке вызовут микрофон у курсора; отдельное нажатие на него начнёт запись. Ниже — установка, диктовка и проверка текста.',
     requirements:'Перед началом',
     needs:[
       'Windows 10/11 x64; на Windows 11 ARM используется тот же установщик с эмуляцией x64.',
@@ -30,23 +30,27 @@ const copy = {
     setup:[
       {title:'Выберите официальный пакет',body:'Откройте релиз 1.1.5 и скачайте установщик для своей ОС и процессора. Контрольные суммы и сведения о составе пакетов опубликованы рядом с файлами.'},
       {title:'Откройте приложение',body:'В Windows оно появляется в трее; двойной щелчок по ярлыку открывает настройки. На macOS приложение открывается после установки. В Linux запустите его из меню приложений; для переносимого архива README указывает ./EVoice/EVoice из папки распаковки.'},
-      {title:'Разрешите нужные функции',body:'Разрешите микрофон в настройках ОС. На macOS добавьте Accessibility и Input Monitoring. На Windows плавающий микрофон и вызов тройным щелчком включаются по желанию.'}
+      {title:'Разрешите микрофон и настройте вызов',body:'Разрешите микрофон в настройках ОС. Для показанного сценария Windows включите в E-Voice «Вызывать тройным щелчком»: по умолчанию эта настройка выключена. Жест сам показывает плавающую кнопку. На macOS добавьте Accessibility и Input Monitoring.'}
     ],
-    workflow:'Как диктовать',
+    workflow:'Три шага: вызвать, продиктовать, проверить',
     steps:[
-      {title:'Выберите поле для текста',body:'Поставьте курсор в документе или сообщении. На Windows можно вызвать плавающий микрофон тройным щелчком в одном месте вне E-Voice, если этот жест включён.'},
-      {title:'Запишите фразу',body:'Нажмите Ctrl + Alt + Space, произнесите фразу и нажмите сочетание ещё раз. Запись также можно начать и остановить плавающим микрофоном.'},
-      {title:'Проверьте вставку',body:'На поддерживаемой системе текст вставляется в активное поле. В Wayland используйте плавающий микрофон и вставьте результат из буфера обмена. Проверьте слова и знаки препинания.'}
+      {title:'Трижды кликните в одной точке',body:'В Windows выберите поле для текста и сделайте три быстрых клика левой кнопкой мыши в одной точке вне окон E-Voice. При включённом жесте микрофон появится у указателя или переместится к нему, если уже виден.'},
+      {title:'Нажмите микрофон и говорите',body:'Отдельно нажмите большую кнопку с микрофоном, чтобы начать запись. Произнесите короткую фразу. Маленькая кнопка «…» рядом открывает меню, а запись включает большая.'},
+      {title:'Остановите запись и проверьте текст',body:'Нажмите большую кнопку ещё раз: во время записи на ней значок остановки. Дождитесь распознавания. Если включено «Вставлять текст у курсора» и поле остаётся активным, результат появится в нём. Проверьте слова и пунктуацию. Если вставки нет, откройте «Последний текст» в меню «…».'}
     ],
+    platformNote:'Выше показан сценарий Windows. Жест также предусмотрен в macOS и Linux/X11: в macOS нужны Accessibility и Input Monitoring, а в X11 — доступ к нажатиям мыши за пределами E-Voice. В Wayland тройной щелчок не обрабатывается.',
+    workflowNote:'Для начала и остановки записи также доступно Ctrl + Alt + Space, если система поддерживает глобальное сочетание. В Wayland используйте плавающий микрофон и вставляйте результат из буфера обмена.',
     example:'Первая проба',exampleTitle:'Одна фраза в пустом документе',taskLabel:'Задача',outcomeLabel:'Ожидаемый результат',
-    task:'Откройте пустой документ и продиктуйте: «Сегодня я проверяю диктовку короткой фразой». Остановите запись и прочитайте результат.',
-    outcome:'Фраза появилась в выбранном поле или доступна в буфере обмена в Wayland. Сравните слова, пунктуацию и место вставки. Это задание для вашей проверки; браузерная сцена использует подготовленный текст.',
+    task:'В Windows с включённым жестом откройте пустой документ и сделайте три быстрых клика в одной точке. Нажмите появившийся микрофон и скажите: «Сегодня я проверяю диктовку короткой фразой». Нажмите остановку, дождитесь текста и прочитайте его.',
+    outcome:'При включённой автовставке фраза появляется в активном поле. Если вставки нет, результат можно открыть через «Последний текст» и скопировать. Сравните слова и пунктуацию. Это задание для вашей проверки; сцена на странице использует подготовленный текст.',
     troubleshooting:'Если что-то не работает',
     checks:[
       ['Запись не начинается','Проверьте, что приложение запущено, а ОС разрешает ему доступ к микрофону. Проверьте сам микрофон в системных настройках.'],
       ['На macOS текст не вставляется','Проверьте разрешение Accessibility для E-Voice и активное текстовое поле. Для глобальных сочетаний и жестов проверьте также Input Monitoring.'],
       ['В Wayland не срабатывает сочетание','В README для Wayland указан другой порядок: начать запись плавающим микрофоном, затем вставить текст из буфера обмена.'],
-      ['В Windows не появляется плавающий микрофон','Включите плавающий микрофон и тройной щелчок в настройках E-Voice. Сделайте три щелчка в одной точке вне окна приложения.']
+      ['В Windows три клика не вызывают микрофон','Проверьте, что E-Voice запущен и в его настройках включено «Вызывать тройным щелчком». Быстро нажмите левую кнопку мыши три раза в одной точке вне окон E-Voice. Для вызова достаточно этой настройки: жест сам показывает кнопку.'],
+      ['После трёх кликов запись не началась','Три клика вызывают кнопку. Чтобы начать запись, отдельно нажмите большой микрофон; для остановки нажмите его ещё раз.'],
+      ['Фраза распознана, но не вставилась','В Windows проверьте настройку «Вставлять текст у курсора» и оставьте нужное поле активным. Если вставить не удалось, откройте «Последний текст» через «…» и скопируйте результат.']
     ],
     limits:'Ограничения и проверка',
     limitations:[
@@ -56,11 +60,11 @@ const copy = {
       'Сцена на этой странице показывает заранее подготовленную фразу. Она не обращается к микрофону и не запускает модель распознавания.'
     ],
     sources:'Первоисточники',
-    sourceLabels:['Официальный сайт и загрузки','README на проверенном коммите','Релиз 1.1.5 и контрольные суммы','Проверки, на которые ссылается релиз','Лицензия приложения']
+    sourceLabels:['Официальный сайт и загрузки','README на проверенном коммите','Релиз 1.1.5 и контрольные суммы','Проверки, на которые ссылается релиз','Лицензия приложения','Вызов кнопки и настройки Windows: исходный код','Жест в macOS, X11 и Wayland: исходный код']
   },
   en:{
-    title:'E-Voice practical guide',
-    intro:'Install the package for your computer, allow microphone access and test a short sentence in an ordinary text field.',
+    title:'Bring up the microphone with three clicks',
+    intro:'In E-Voice for Windows, enable the triple-click setting. Three quick clicks in one spot bring the microphone to your cursor; a separate click on it starts recording. Follow the steps below to install, dictate and check the text.',
     requirements:'Before you begin',
     needs:[
       'Windows 10/11 x64; Windows 11 ARM uses the same installer with x64 emulation.',
@@ -72,23 +76,27 @@ const copy = {
     setup:[
       {title:'Choose an official package',body:'Open release 1.1.5 and download the installer for your system and processor. Checksums and package contents are published with the downloads.'},
       {title:'Open the application',body:'On Windows it appears in the system tray; double-click the shortcut to open settings. On macOS it opens after installation. On Linux, launch it from the application menu; for the portable archive, the README gives ./EVoice/EVoice from the extracted directory.'},
-      {title:'Allow the functions you need',body:'Allow microphone access in your system settings. On macOS, also grant Accessibility and Input Monitoring. On Windows, the floating microphone and triple-click gesture are optional settings.'}
+      {title:'Allow the microphone and set up the gesture',body:'Allow microphone access in your system settings. For the Windows example, enable the triple-click setting in E-Voice; it is off by default. The gesture itself shows the floating button. On macOS, also grant Accessibility and Input Monitoring.'}
     ],
-    workflow:'Dictate a phrase',
+    workflow:'Three steps: open, dictate, check',
     steps:[
-      {title:'Choose a text field',body:'Put the cursor in a document or message. On Windows, triple-clicking one spot outside E-Voice can open the floating microphone when the gesture is enabled.'},
-      {title:'Record a phrase',body:'Press Ctrl + Alt + Space, speak, then press the shortcut again. The floating microphone can also start and stop recording.'},
-      {title:'Check the insertion',body:'On a supported system the text appears in the active field. On Wayland, use the floating microphone and paste the result from the clipboard. Check words and punctuation.'}
+      {title:'Click three times in one spot',body:'On Windows, choose a text field and make three quick left clicks in one spot outside E-Voice windows. With the gesture enabled, the microphone appears by your pointer or moves there if it is already visible.'},
+      {title:'Click the microphone and speak',body:'Click the large microphone button separately to start recording, then say a short phrase. The smaller “…” button beside it opens the menu; the large button controls recording.'},
+      {title:'Stop and check the text',body:'Click the large button again; it shows a stop icon while recording. Wait for recognition. If automatic insertion is enabled and the field stays active, the text appears there. Check the words and punctuation. If insertion fails, open the last-text item (“Последний текст”) in the “…” menu.'}
     ],
+    platformNote:'The example above uses Windows. The gesture is also supported on macOS and Linux/X11: macOS needs Accessibility and Input Monitoring, while X11 needs access to mouse clicks outside E-Voice. Under Wayland, E-Voice does not handle the triple-click gesture.',
+    workflowNote:'Ctrl + Alt + Space can also start and stop recording where the system supports the global shortcut. On Wayland, use the floating microphone and paste the result from the clipboard.',
     example:'Your first check',exampleTitle:'One sentence in a blank document',taskLabel:'Task',outcomeLabel:'Expected result',
-    task:'Open a blank document and dictate: “Today I am testing dictation with a short sentence.” Stop recording and read the result.',
-    outcome:'The sentence appears in the chosen field or is available in the clipboard on Wayland. Check the words, punctuation and insertion point. This is a task for your own test; the browser scene uses prepared text.',
+    task:'On Windows with the gesture enabled, open a blank document and make three quick clicks in one spot. Click the microphone that appears and say: “Today I am testing dictation with a short sentence.” Click stop, wait for the text and read it.',
+    outcome:'With automatic insertion enabled, the sentence appears in the active field. If insertion fails, open the last-text item (“Последний текст”) and copy the result. Check the words and punctuation. This is a task for your own test; the scene on this page uses prepared text.',
     troubleshooting:'If something goes wrong',
     checks:[
       ['Recording does not start','Check that the app is running and the operating system allows microphone access. Test the microphone in your system settings.'],
       ['Text is not inserted on macOS','Check E-Voice’s Accessibility permission and the active text field. For global shortcuts and gestures, also check Input Monitoring.'],
       ['The shortcut does not work on Wayland','The README gives a different workflow for Wayland: start with the floating microphone, then paste the text from the clipboard.'],
-      ['The floating microphone does not appear on Windows','Enable the floating microphone and triple-click gesture in E-Voice settings. Click three times in the same spot outside the app window.']
+      ['Three clicks do not bring up the microphone on Windows','Check that E-Voice is running and its triple-click setting is enabled. Make three quick left clicks in one spot outside E-Voice windows. This setting is enough: the gesture itself shows the button.'],
+      ['Recording did not start after three clicks','The three clicks bring up the button. Click the large microphone separately to start recording, then click it again to stop.'],
+      ['The phrase was recognized but not inserted','On Windows, check that automatic insertion (“Вставлять текст у курсора”) is enabled and keep the intended field active. If insertion fails, open the last-text item (“Последний текст”) through “…” and copy the result.']
     ],
     limits:'Limits and verification',
     limitations:[
@@ -98,11 +106,11 @@ const copy = {
       'The scene on this page uses a prepared sentence. It does not access your microphone or run the recognition model.'
     ],
     sources:'Official sources',
-    sourceLabels:['Official site and downloads','README at the reviewed commit','Release 1.1.5 and checksums','Checks linked from the release','Application licence']
+    sourceLabels:['Official site and downloads','README at the reviewed commit','Release 1.1.5 and checksums','Checks linked from the release','Application licence','Windows button activation and settings: source code','Gesture handling on macOS, X11 and Wayland: source code']
   }
 };
 
-const sourceUrls = ['https://moldset-mmc.github.io/e-voice/',pinned+'README.md',release,source+'/actions/runs/46010963119',pinned+'LICENSE'];
+const sourceUrls = ['https://moldset-mmc.github.io/e-voice/',pinned+'README.md',release,source+'/actions/runs/46010963119',pinned+'LICENSE',pinned+'app.py',pinned+'unix_input.py'];
 const keys = ['requirements','installation','workflow','example','troubleshooting','limits','official-sources'];
 
 export function voiceGuideEntries(lang) {
@@ -118,7 +126,7 @@ export function voiceGuideSections(lang) {
   return section('guide',c.title,'<span id="practical-guide" aria-hidden="true"></span><p class="hub-guide-intro">'+esc(c.intro)+'</p>')+
     section('requirements',c.requirements,'<ul class="hub-guide-requirements">'+c.needs.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>')+
     section('installation',c.installation,guideSteps(c.setup,lang))+
-    section('workflow',c.workflow,guideSteps(c.steps,lang))+
+    section('workflow',c.workflow,guideSteps(c.steps,lang)+'<p>'+esc(c.platformNote)+'</p><p>'+esc(c.workflowNote)+'</p>')+
     section('example',c.example,`<div class="hub-guide-example"><h3>${esc(c.exampleTitle)}</h3><dl><dt>${esc(c.taskLabel)}</dt><dd>${esc(c.task)}</dd><dt>${esc(c.outcomeLabel)}</dt><dd>${esc(c.outcome)}</dd></dl></div>`)+
     section('troubleshooting',c.troubleshooting,'<div class="hub-guide-checks">'+c.checks.map(([title,body])=>`<details><summary>${esc(title)}${plus}</summary><div><p>${esc(body)}</p></div></details>`).join('')+'</div>')+
     section('limits',c.limits,c.limitations.map(s=>'<p>'+esc(s)+'</p>').join(''))+

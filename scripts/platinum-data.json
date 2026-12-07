@@ -830,12 +830,12 @@
         "ru": "Диктовка без интернета"
       },
       "lead": {
-        "en": "Dictate into the app you're using.",
-        "ru": "Диктуйте прямо в открытом приложении."
+        "en": "Three clicks bring the microphone to your cursor.",
+        "ru": "Три клика — и микрофон у курсора."
       },
       "desc": {
-        "en": "Put the cursor where you want the text, dictate a phrase and review the result. E-Voice recognizes speech locally on Windows, macOS and Linux.",
-        "ru": "Поставьте курсор, продиктуйте фразу и проверьте текст. E-Voice распознаёт речь на устройстве в Windows, macOS и Linux."
+        "en": "In E-Voice for Windows, enable the triple-click setting. Three quick clicks in one spot outside the app bring up the microphone. Click it separately to dictate, then again to stop. Recognition runs on your computer.",
+        "ru": "В E-Voice для Windows включите «Вызывать тройным щелчком». Три быстрых клика в одной точке вне приложения вызовут микрофон. Нажмите на него отдельно, чтобы диктовать, и ещё раз — для остановки. Речь распознаётся на компьютере."
       },
       "repo": "https://github.com/moldset-mmc/e-voice",
       "url": "https://moldset-mmc.github.io/e-voice/",
@@ -846,34 +846,34 @@
       "overview": [
         {
           "title": {
-            "en": "Open the microphone",
-            "ru": "Откройте микрофон"
+            "en": "Three clicks in one spot",
+            "ru": "Три клика в одной точке"
           },
           "desc": {
-            "en": "In Windows, the optional triple-click opens a microphone button near the cursor.",
-            "ru": "В Windows тройной щелчок можно настроить так, чтобы у курсора появилась кнопка микрофона."
+            "en": "On Windows, enable the triple-click setting, then make three quick left clicks outside E-Voice. The floating microphone appears by your pointer.",
+            "ru": "В Windows включите «Вызывать тройным щелчком», затем сделайте три быстрых клика левой кнопкой вне E-Voice. Плавающий микрофон появится у указателя."
           },
           "kind": "voice-trigger"
         },
         {
           "title": {
-            "en": "Dictate",
-            "ru": "Продиктуйте"
+            "en": "Click the microphone",
+            "ru": "Нажмите микрофон"
           },
           "desc": {
-            "en": "Start recording and say a short phrase. Recognition happens on your device.",
-            "ru": "Начните запись и произнесите короткую фразу. Речь распознаётся на вашем устройстве."
+            "en": "Click the large microphone button separately and say a short phrase. The small “…” button opens the menu.",
+            "ru": "Отдельно нажмите большую кнопку микрофона и произнесите фразу. Маленькая кнопка «…» открывает меню."
           },
           "kind": "voice-record"
         },
         {
           "title": {
-            "en": "Read the inserted text",
-            "ru": "Проверьте вставленный текст"
+            "en": "Stop and check the text",
+            "ru": "Остановите запись и проверьте текст"
           },
           "desc": {
-            "en": "Stop recording and review the words in the active field.",
-            "ru": "Остановите запись и проверьте слова в поле, где стоит курсор."
+            "en": "Click the large button again to stop. Wait for recognition and review the words. Automatic insertion needs its setting enabled and the text field to stay active.",
+            "ru": "Нажмите большую кнопку ещё раз для остановки. Дождитесь распознавания и проверьте слова. Для автовставки должна быть включена соответствующая настройка, а текстовое поле должно оставаться активным."
           },
           "kind": "voice-output"
         }
@@ -907,8 +907,8 @@
             "ru": "Попробуйте короткую фразу"
           },
           "desc": {
-            "en": "Open a text field and dictate a sentence.",
-            "ru": "Откройте текстовое поле и продиктуйте предложение."
+            "en": "Open a text field. For the Windows example, enable the triple-click setting, bring up the button and click the microphone.",
+            "ru": "Откройте поле для текста. Для примера Windows включите «Вызывать тройным щелчком», вызовите кнопку и нажмите микрофон."
           },
           "kind": "document"
         }
@@ -916,12 +916,12 @@
       "settings": [
         {
           "title": {
-            "en": "Optional triple-click",
-            "ru": "Тройной щелчок по желанию"
+            "en": "Bring it up with three clicks",
+            "ru": "Вызов тремя кликами"
           },
           "desc": {
-            "en": "In E-Voice on Windows, enable the floating microphone and triple-click gesture if you want to use them.",
-            "ru": "В настройках E-Voice для Windows включите плавающий микрофон и тройной щелчок, если хотите ими пользоваться."
+            "en": "In E-Voice for Windows, enable the triple-click setting; it is off by default. The gesture shows the floating button by itself.",
+            "ru": "В E-Voice для Windows включите «Вызывать тройным щелчком» — по умолчанию настройка выключена. Жест сам показывает плавающую кнопку."
           },
           "kind": "settings"
         },
@@ -951,34 +951,34 @@
       "example": [
         {
           "title": {
-            "en": "Pick a text field",
-            "ru": "Выберите текстовое поле"
+            "en": "Bring up the microphone",
+            "ru": "Вызовите микрофон"
           },
           "desc": {
-            "en": "Put the cursor in a document or message.",
-            "ru": "Поставьте курсор в документе или сообщении."
+            "en": "On Windows with the gesture enabled, keep your text field active and click three times in one spot outside E-Voice.",
+            "ru": "В Windows с включённым жестом оставьте поле активным и трижды кликните в одной точке вне E-Voice."
           },
           "kind": "document"
         },
         {
           "title": {
-            "en": "Say your note",
-            "ru": "Продиктуйте заметку"
+            "en": "Click and dictate",
+            "ru": "Нажмите и продиктуйте"
           },
           "desc": {
-            "en": "Start recording, speak and stop recording.",
-            "ru": "Включите запись, произнесите заметку и завершите запись."
+            "en": "Click the large microphone separately, then say your note. The three clicks alone do not start recording.",
+            "ru": "Отдельно нажмите большой микрофон и произнесите заметку. Сами три клика запись не начинают."
           },
           "kind": "mic"
         },
         {
           "title": {
-            "en": "Read it back",
-            "ru": "Прочитайте текст"
+            "en": "Stop and read it back",
+            "ru": "Остановите запись и прочитайте текст"
           },
           "desc": {
-            "en": "Check the wording and punctuation before you use the text.",
-            "ru": "Перед использованием проверьте слова и знаки препинания."
+            "en": "Click stop and wait for recognition. With automatic insertion enabled, keep the field active, then check the wording and punctuation.",
+            "ru": "Нажмите остановку и дождитесь распознавания. При включённой автовставке оставьте поле активным, затем проверьте слова и пунктуацию."
           },
           "kind": "report"
         }
