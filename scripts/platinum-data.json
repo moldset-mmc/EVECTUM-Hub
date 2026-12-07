@@ -44,7 +44,17 @@
     "collection-data": "assets/platinum/collection-data.webp",
     "collection-infrastructure": "assets/platinum/collection-infrastructure.webp",
     "collection-applications": "assets/platinum/collection-applications.webp",
-    "ouroboros": "assets/platinum/ouroboros.webp"
+    "ouroboros": "assets/platinum/ouroboros.webp",
+    "img2threejs": "assets/platinum/img2threejs-768.webp",
+    "reticle": "assets/platinum/reticle-768.webp",
+    "chisle": "assets/platinum/chisle-768.webp",
+    "ui-skills": "assets/platinum/ui-skills-768.webp",
+    "fwc-swiftui-skills": "assets/platinum/fwc-swiftui-skills-768.webp",
+    "caliper": "assets/platinum/caliper-768.webp",
+    "anti-slop": "assets/platinum/anti-slop-768.webp",
+    "caveman": "assets/platinum/caveman-768.webp",
+    "ponytail": "assets/platinum/ponytail-768.webp",
+    "mcp-use": "assets/platinum/mcp-use-768.webp"
   },
   "categories": [
     {
@@ -79,7 +89,11 @@
           },
           "tools": [
             "pencil",
-            "100x-engineer"
+            "100x-engineer",
+            "chisle",
+            "fwc-swiftui-skills",
+            "caveman",
+            "ponytail"
           ]
         },
         {
@@ -106,13 +120,26 @@
             "en": "Editors, libraries, builds and tests.",
             "ru": "Редакторы, библиотеки, сборка и тесты."
           },
-          "tools": []
+          "tools": [
+            "reticle",
+            "caliper",
+            "anti-slop",
+            "mcp-use"
+          ]
         }
       ],
       "tools": [
         "pencil",
         "fde",
-        "100x-engineer"
+        "100x-engineer",
+        "reticle",
+        "chisle",
+        "fwc-swiftui-skills",
+        "caliper",
+        "anti-slop",
+        "caveman",
+        "ponytail",
+        "mcp-use"
       ]
     },
     {
@@ -158,7 +185,15 @@
             "explainroo",
             "video-director",
             "earshot",
-            "taste-skill"
+            "taste-skill",
+            "img2threejs",
+            "chisle",
+            "ui-skills",
+            "fwc-swiftui-skills",
+            "caliper",
+            "anti-slop",
+            "caveman",
+            "ponytail"
           ]
         },
         {
@@ -172,7 +207,8 @@
             "ru": "Проверьте ИИ на небольшой части реальной работы."
           },
           "tools": [
-            "fde"
+            "fde",
+            "reticle"
           ]
         },
         {
@@ -205,7 +241,16 @@
         "video-director",
         "earshot",
         "taste-skill",
-        "ouroboros"
+        "ouroboros",
+        "img2threejs",
+        "reticle",
+        "chisle",
+        "ui-skills",
+        "fwc-swiftui-skills",
+        "caliper",
+        "anti-slop",
+        "caveman",
+        "ponytail"
       ]
     },
     {
@@ -241,7 +286,8 @@
           "tools": [
             "pencil",
             "diagram-design",
-            "taste-skill"
+            "taste-skill",
+            "fwc-swiftui-skills"
           ]
         },
         {
@@ -254,7 +300,9 @@
             "en": "Keep components, spacing and colors consistent.",
             "ru": "Используйте общие компоненты, отступы и цвета."
           },
-          "tools": []
+          "tools": [
+            "ui-skills"
+          ]
         },
         {
           "id": "prototyping",
@@ -270,7 +318,8 @@
             "radiant",
             "animation-handbook",
             "rossark-motion",
-            "reanimate"
+            "reanimate",
+            "img2threejs"
           ]
         }
       ],
@@ -281,7 +330,10 @@
         "diagram-design",
         "rossark-motion",
         "reanimate",
-        "taste-skill"
+        "taste-skill",
+        "img2threejs",
+        "ui-skills",
+        "fwc-swiftui-skills"
       ]
     },
     {
@@ -498,7 +550,8 @@
             "ru": "Дайте помощнику доступ к редактируемому макету."
           },
           "tools": [
-            "pencil"
+            "pencil",
+            "ui-skills"
           ]
         },
         {
@@ -524,13 +577,16 @@
             "ru": "Выберите приложения и сервисы для помощника."
           },
           "tools": [
-            "omniget"
+            "omniget",
+            "mcp-use"
           ]
         }
       ],
       "tools": [
         "pencil",
-        "omniget"
+        "omniget",
+        "ui-skills",
+        "mcp-use"
       ]
     },
     {
@@ -582,7 +638,9 @@
             "en": "Create images and organize them for a project.",
             "ru": "Создавайте изображения и собирайте их в проект."
           },
-          "tools": []
+          "tools": [
+            "img2threejs"
+          ]
         },
         {
           "id": "audio",
@@ -608,7 +666,8 @@
         "argo",
         "explainroo",
         "video-director",
-        "earshot"
+        "earshot",
+        "img2threejs"
       ]
     },
     {
@@ -671,7 +730,8 @@
             "ru": "Запишите исходные цифры и сравните их с результатом после изменений."
           },
           "tools": [
-            "fde"
+            "fde",
+            "caliper"
           ]
         },
         {
@@ -690,7 +750,8 @@
       "tools": [
         "scrapling",
         "zotero",
-        "fde"
+        "fde",
+        "caliper"
       ]
     },
     {
@@ -4976,6 +5037,1630 @@
           "ru": "Концептуальная иллюстрация: платиновое кольцо превращает разрозненные листы в упорядоченные стеклянные пластины."
         }
       }
+    },
+    {
+      "id": "img2threejs",
+      "name": "img2threejs",
+      "art": "img2threejs",
+      "poster": "img2threejs",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000035 · Apache-2.0",
+      "type": {
+        "en": "3D models for websites",
+        "ru": "3D-модели для сайта"
+      },
+      "lead": {
+        "en": "Turns a reference photo into a 3D object you can turn in a browser.",
+        "ru": "Превращает фотографию предмета в объёмную модель, которую можно повернуть в браузере."
+      },
+      "desc": {
+        "en": "A café has a new takeaway cup. Its menu has one front-facing photo, but customers ought to see the lid and the side as well. A coding assistant rebuilds the cup from shapes and saves it as code. A change of lid colour can be a follow-up request.",
+        "ru": "У кофейни появился фирменный стакан. Для меню есть только фотография спереди, а хочется показать ещё крышку и рисунок сбоку. По снимку помощник собирает модель из деталей и записывает её в виде кода. Цвет крышки потом можно поменять отдельной просьбой."
+      },
+      "repo": "https://github.com/img2threejs/img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "route": "design-development/prototyping/img2threejs",
+      "categories": [
+        "design",
+        "media",
+        "agents"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Show the outline",
+            "ru": "Покажите силуэт"
+          },
+          "desc": {
+            "en": "Use a sharp photo of the cup. Mark where the body ends and the lid begins.",
+            "ru": "Возьмите резкий снимок стакана. Отметьте, где заканчивается корпус и начинается крышка."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Body and lid",
+            "ru": "Корпус и крышка"
+          },
+          "desc": {
+            "en": "The assistant defines both parts in Three.js. Check height and taper before adding the design.",
+            "ru": "Помощник задаёт форму двух деталей в Three.js. Сверьте высоту и наклон стенок до добавления рисунка."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Inspect the side view",
+            "ru": "Проверьте боковой вид"
+          },
+          "desc": {
+            "en": "Turn the model. If the lid sticks out too far, ask for an adjustment and compare it with your photo again.",
+            "ru": "Поверните модель. Если край крышки выступает слишком сильно, попросите изменить его и снова сверьте со снимком."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "Choose your assistant in the installation guide. A simple object and the base skill are enough for a first attempt. The doctor command reports the installation state.",
+            "ru": "В руководстве установки выберите своего помощника. Для первой попытки хватит обычного предмета и базового набора. Команда doctor покажет состояние подключения."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Show the outline",
+            "ru": "Покажите силуэт"
+          },
+          "desc": {
+            "en": "Use a sharp photo of the cup. Mark where the body ends and the lid begins.",
+            "ru": "Возьмите резкий снимок стакана. Отметьте, где заканчивается корпус и начинается крышка."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Body and lid",
+            "ru": "Корпус и крышка"
+          },
+          "desc": {
+            "en": "The assistant defines both parts in Three.js. Check height and taper before adding the design.",
+            "ru": "Помощник задаёт форму двух деталей в Three.js. Сверьте высоту и наклон стенок до добавления рисунка."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Inspect the side view",
+            "ru": "Проверьте боковой вид"
+          },
+          "desc": {
+            "en": "Turn the model. If the lid sticks out too far, ask for an adjustment and compare it with your photo again.",
+            "ru": "Поверните модель. Если край крышки выступает слишком сильно, попросите изменить его и снова сверьте со снимком."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Show the outline",
+            "ru": "Покажите силуэт"
+          },
+          "desc": {
+            "en": "Use a sharp photo of the cup. Mark where the body ends and the lid begins.",
+            "ru": "Возьмите резкий снимок стакана. Отметьте, где заканчивается корпус и начинается крышка."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Body and lid",
+            "ru": "Корпус и крышка"
+          },
+          "desc": {
+            "en": "The assistant defines both parts in Three.js. Check height and taper before adding the design.",
+            "ru": "Помощник задаёт форму двух деталей в Three.js. Сверьте высоту и наклон стенок до добавления рисунка."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Inspect the side view",
+            "ru": "Проверьте боковой вид"
+          },
+          "desc": {
+            "en": "Turn the model. If the lid sticks out too far, ask for an adjustment and compare it with your photo again.",
+            "ru": "Поверните модель. Если край крышки выступает слишком сильно, попросите изменить его и снова сверьте со снимком."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/img2threejs.webp",
+        "small": "assets/platinum/img2threejs-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A reusable cup and lid beside a photograph of the same cup.",
+          "ru": "Многоразовый стакан с крышкой рядом со своей фотографией."
+        }
+      }
+    },
+    {
+      "id": "reticle",
+      "name": "Reticle",
+      "art": "reticle",
+      "poster": "reticle",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000036 · Apache-2.0",
+      "type": {
+        "en": "Application testing",
+        "ru": "Проверка приложений"
+      },
+      "lead": {
+        "en": "Checks whether someone can complete an action on a website.",
+        "ru": "Проверяет, что у человека действительно получилось выполнить действие на сайте."
+      },
+      "desc": {
+        "en": "A salon client picks a time and presses Book. The button changes colour, but is there a booking? Reticle follows that path in a running app and returns the evidence. If it cannot establish what happened, its verdict says so.",
+        "ru": "Клиент выбрал время в салоне и нажал «Записаться». Кнопка сменила цвет, но появилась ли запись? Reticle проходит этот путь в работающем приложении и возвращает наблюдения. Если по ним нельзя подтвердить результат, так и пишет."
+      },
+      "repo": "https://github.com/reticlehq/reticle",
+      "url": "https://github.com/reticlehq/reticle",
+      "route": "agents/skills/reticle",
+      "categories": [
+        "development",
+        "agents"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A booking at 11:30",
+            "ru": "Запись на 11:30"
+          },
+          "desc": {
+            "en": "Give the test client an available slot and specify where the resulting appointment should appear.",
+            "ru": "Дайте тестовому клиенту свободное время и укажите, где после отправки должна появиться запись."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Follow the customer’s path",
+            "ru": "Пройдите путь клиента"
+          },
+          "desc": {
+            "en": "The assistant presses Book in the running app. Specify the confirmation text the customer should see.",
+            "ru": "Помощник нажимает «Записаться» в открытом приложении. Заранее укажите, какой текст должен увидеть клиент."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Two signs of success",
+            "ru": "Два признака успеха"
+          },
+          "desc": {
+            "en": "Check the customer message and the test schedule entry. Mark any missing evidence separately.",
+            "ru": "Сверьте сообщение для клиента и тестовую запись в расписании. Отсутствующее наблюдение обозначьте отдельно."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "Run the first check in your test app’s directory. To delegate checks to an assistant, follow the connection steps for your client.",
+            "ru": "Запустите первую проверку в папке тестового приложения. Чтобы поручать проверки помощнику, подключите Reticle по инструкции для своего клиента."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "A booking at 11:30",
+            "ru": "Запись на 11:30"
+          },
+          "desc": {
+            "en": "Give the test client an available slot and specify where the resulting appointment should appear.",
+            "ru": "Дайте тестовому клиенту свободное время и укажите, где после отправки должна появиться запись."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Follow the customer’s path",
+            "ru": "Пройдите путь клиента"
+          },
+          "desc": {
+            "en": "The assistant presses Book in the running app. Specify the confirmation text the customer should see.",
+            "ru": "Помощник нажимает «Записаться» в открытом приложении. Заранее укажите, какой текст должен увидеть клиент."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Two signs of success",
+            "ru": "Два признака успеха"
+          },
+          "desc": {
+            "en": "Check the customer message and the test schedule entry. Mark any missing evidence separately.",
+            "ru": "Сверьте сообщение для клиента и тестовую запись в расписании. Отсутствующее наблюдение обозначьте отдельно."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A booking at 11:30",
+            "ru": "Запись на 11:30"
+          },
+          "desc": {
+            "en": "Give the test client an available slot and specify where the resulting appointment should appear.",
+            "ru": "Дайте тестовому клиенту свободное время и укажите, где после отправки должна появиться запись."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Follow the customer’s path",
+            "ru": "Пройдите путь клиента"
+          },
+          "desc": {
+            "en": "The assistant presses Book in the running app. Specify the confirmation text the customer should see.",
+            "ru": "Помощник нажимает «Записаться» в открытом приложении. Заранее укажите, какой текст должен увидеть клиент."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Two signs of success",
+            "ru": "Два признака успеха"
+          },
+          "desc": {
+            "en": "Check the customer message and the test schedule entry. Mark any missing evidence separately.",
+            "ru": "Сверьте сообщение для клиента и тестовую запись в расписании. Отсутствующее наблюдение обозначьте отдельно."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/reticle.webp",
+        "small": "assets/platinum/reticle-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A finger presses a service bell next to a paper ticket.",
+          "ru": "Палец нажимает звонок на стойке рядом с бумажным талоном."
+        }
+      }
+    },
+    {
+      "id": "chisle",
+      "name": "Chisle",
+      "art": "chisle",
+      "poster": "chisle",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000037 · MIT",
+      "type": {
+        "en": "Shorter replies and logs",
+        "ru": "Короткие ответы и журналы"
+      },
+      "lead": {
+        "en": "Helps you find an error in a long log and get a concise answer from your assistant.",
+        "ru": "Помогает найти причину ошибки среди сотен строк отчёта и получить короткий ответ от помощника."
+      },
+      "desc": {
+        "en": "One website check failed after an update and the rest passed. Reading every line to find the failure takes time. Chisle can trim repeated command output and teaches the assistant to answer directly. The features available depend on the assistant.",
+        "ru": "После обновления сайта одна проверка упала, остальные прошли. Читать весь журнал ради одной строки долго. Chisle умеет сокращать повторяющийся вывод команд и подсказывает помощнику писать по делу. Набор возможностей зависит от того, в каком помощнике он работает."
+      },
+      "repo": "https://github.com/JayPokale/Chisle",
+      "url": "https://github.com/JayPokale/Chisle",
+      "route": "agents/skills/chisle",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "One failure amid repeated lines",
+            "ru": "Одна поломка среди повторов"
+          },
+          "desc": {
+            "en": "Take the test form’s log and retain the original for comparison.",
+            "ru": "Возьмите журнал тестовой формы и сохраните исходный текст для сравнения."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Keep the failure reason",
+            "ru": "Оставьте причину ошибки"
+          },
+          "desc": {
+            "en": "Ask to collapse repeated successes and retain the failed check’s name and message.",
+            "ru": "Попросите убрать повторяющиеся сообщения об успехе и показать имя упавшей проверки с её сообщением."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is it enough to fix the issue?",
+            "ru": "Достаточно ли этого для правки?"
+          },
+          "desc": {
+            "en": "Find the original line. Does the short answer retain enough information to reproduce the failure?",
+            "ru": "Найдите исходную строку. Есть ли в коротком ответе всё, что нужно, чтобы воспроизвести сбой?"
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "Read the installation section and the feature support for your assistant. The universal installer looks for supported programs on the machine.",
+            "ru": "Откройте раздел установки и проверьте, какие функции доступны для вашего помощника. Универсальный установщик ищет поддерживаемые программы на компьютере."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "One failure amid repeated lines",
+            "ru": "Одна поломка среди повторов"
+          },
+          "desc": {
+            "en": "Take the test form’s log and retain the original for comparison.",
+            "ru": "Возьмите журнал тестовой формы и сохраните исходный текст для сравнения."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Keep the failure reason",
+            "ru": "Оставьте причину ошибки"
+          },
+          "desc": {
+            "en": "Ask to collapse repeated successes and retain the failed check’s name and message.",
+            "ru": "Попросите убрать повторяющиеся сообщения об успехе и показать имя упавшей проверки с её сообщением."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is it enough to fix the issue?",
+            "ru": "Достаточно ли этого для правки?"
+          },
+          "desc": {
+            "en": "Find the original line. Does the short answer retain enough information to reproduce the failure?",
+            "ru": "Найдите исходную строку. Есть ли в коротком ответе всё, что нужно, чтобы воспроизвести сбой?"
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "One failure amid repeated lines",
+            "ru": "Одна поломка среди повторов"
+          },
+          "desc": {
+            "en": "Take the test form’s log and retain the original for comparison.",
+            "ru": "Возьмите журнал тестовой формы и сохраните исходный текст для сравнения."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Keep the failure reason",
+            "ru": "Оставьте причину ошибки"
+          },
+          "desc": {
+            "en": "Ask to collapse repeated successes and retain the failed check’s name and message.",
+            "ru": "Попросите убрать повторяющиеся сообщения об успехе и показать имя упавшей проверки с её сообщением."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is it enough to fix the issue?",
+            "ru": "Достаточно ли этого для правки?"
+          },
+          "desc": {
+            "en": "Find the original line. Does the short answer retain enough information to reproduce the failure?",
+            "ru": "Найдите исходную строку. Есть ли в коротком ответе всё, что нужно, чтобы воспроизвести сбой?"
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/chisle.webp",
+        "small": "assets/platinum/chisle-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A paper cutter and a trimmed stack of proof strips.",
+          "ru": "Бумагорез и аккуратно подрезанная стопка бумажных полос."
+        }
+      }
+    },
+    {
+      "id": "ui-skills",
+      "name": "UI Skills",
+      "art": "ui-skills",
+      "poster": "ui-skills",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000038 · MIT",
+      "type": {
+        "en": "Design instruction catalogue",
+        "ru": "Каталог инструкций по дизайну"
+      },
+      "lead": {
+        "en": "Finds a design instruction that fits the part of a website you are working on.",
+        "ru": "Помогает подобрать одну инструкцию по оформлению под конкретную задачу на сайте."
+      },
+      "desc": {
+        "en": "A studio has a booking form and a portfolio. One needs a clear way to pick a time, while the other needs a way to present photographs. UI Skills lets you look up guidance for the task at hand and pass the relevant instruction to your assistant.",
+        "ru": "У студии есть страница записи и страница с фотографиями работ. На первой посетитель должен легко выбрать время, на второй хочется аккуратно показать фотографии. UI Skills позволяет искать инструкции по теме и передавать помощнику ту, которая пригодится прямо сейчас."
+      },
+      "repo": "https://github.com/ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills",
+      "route": "design-development/design-to-code/ui-skills",
+      "categories": [
+        "design",
+        "agents",
+        "mcp"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Portfolio photographs",
+            "ru": "Фотографии в портфолио"
+          },
+          "desc": {
+            "en": "Pick one gallery and describe what gets in the way when a visitor moves to the next item.",
+            "ru": "Выберите одну галерею. Сформулируйте, что посетителю мешает при переходе к следующей работе."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Choose a motion rule",
+            "ru": "Подберите правило движения"
+          },
+          "desc": {
+            "en": "Browse the motion category. Give the assistant one relevant skill together with the gallery brief.",
+            "ru": "В разделе motion посмотрите подходящие инструкции. Передайте помощнику одну из них вместе с описанием галереи."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is it easy to browse?",
+            "ru": "Удобно ли листать?"
+          },
+          "desc": {
+            "en": "Try switching photos on a phone and with a keyboard. Check that they remain reachable with motion reduced.",
+            "ru": "Проверьте переключение фото на телефоне и с клавиатуры. Убедитесь, что снимки доступны и при отключении движения."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "List the available motion skills. The command below lists options. MCP connects the assistant to the registry so it can list the skills and read the one you choose.",
+            "ru": "Откройте список инструкций по движению. Команда лишь перечисляет доступные варианты. Через MCP — способ связать помощника с каталогом — он может сам получить список и прочитать выбранную инструкцию."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Portfolio photographs",
+            "ru": "Фотографии в портфолио"
+          },
+          "desc": {
+            "en": "Pick one gallery and describe what gets in the way when a visitor moves to the next item.",
+            "ru": "Выберите одну галерею. Сформулируйте, что посетителю мешает при переходе к следующей работе."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Choose a motion rule",
+            "ru": "Подберите правило движения"
+          },
+          "desc": {
+            "en": "Browse the motion category. Give the assistant one relevant skill together with the gallery brief.",
+            "ru": "В разделе motion посмотрите подходящие инструкции. Передайте помощнику одну из них вместе с описанием галереи."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is it easy to browse?",
+            "ru": "Удобно ли листать?"
+          },
+          "desc": {
+            "en": "Try switching photos on a phone and with a keyboard. Check that they remain reachable with motion reduced.",
+            "ru": "Проверьте переключение фото на телефоне и с клавиатуры. Убедитесь, что снимки доступны и при отключении движения."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Portfolio photographs",
+            "ru": "Фотографии в портфолио"
+          },
+          "desc": {
+            "en": "Pick one gallery and describe what gets in the way when a visitor moves to the next item.",
+            "ru": "Выберите одну галерею. Сформулируйте, что посетителю мешает при переходе к следующей работе."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Choose a motion rule",
+            "ru": "Подберите правило движения"
+          },
+          "desc": {
+            "en": "Browse the motion category. Give the assistant one relevant skill together with the gallery brief.",
+            "ru": "В разделе motion посмотрите подходящие инструкции. Передайте помощнику одну из них вместе с описанием галереи."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is it easy to browse?",
+            "ru": "Удобно ли листать?"
+          },
+          "desc": {
+            "en": "Try switching photos on a phone and with a keyboard. Check that they remain reachable with motion reduced.",
+            "ru": "Проверьте переключение фото на телефоне и с клавиатуры. Убедитесь, что снимки доступны и при отключении движения."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/ui-skills.webp",
+        "small": "assets/platinum/ui-skills-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A hand selects a translucent sample from a designer’s drawer.",
+          "ru": "Рука выбирает полупрозрачный образец в ящике с материалами дизайнера."
+        }
+      }
+    },
+    {
+      "id": "fwc-swiftui-skills",
+      "name": "FWC SwiftUI Skills",
+      "art": "fwc-swiftui-skills",
+      "poster": "fwc-swiftui-skills",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000039 · MIT",
+      "type": {
+        "en": "Guides for Apple app development",
+        "ru": "Инструкции для приложений Apple"
+      },
+      "lead": {
+        "en": "Helps build an app screen with native Apple controls and arrange it for different widths.",
+        "ru": "Помогает собрать экран приложения из привычных кнопок и меню Apple и разложить его на разной ширине."
+      },
+      "desc": {
+        "en": "A family planner has room for a task list on a narrow screen. With more space, the details of a selected task can sit beside it. The collection guides an assistant through those layouts in SwiftUI, Apple’s toolkit for app interfaces. A separate skill covers its translucent Liquid Glass controls.",
+        "ru": "В семейном планировщике на узком экране помещается список дел. Когда места больше, рядом удобно открыть подробности выбранного дела. Набор FloWritesCode помогает собрать такой экран в SwiftUI — наборе Apple для создания интерфейсов. Отдельная инструкция показывает, как использовать прозрачные кнопки и панели Liquid Glass."
+      },
+      "repo": "https://github.com/FloWritesCode/fwc-swiftui-skills",
+      "url": "https://github.com/FloWritesCode/fwc-swiftui-skills",
+      "route": "design-development/design-to-code/fwc-swiftui-skills",
+      "categories": [
+        "design",
+        "development",
+        "agents"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A list and one task",
+            "ru": "Список и одно дело"
+          },
+          "desc": {
+            "en": "Start with three fictional tasks. One should open for editing.",
+            "ru": "Возьмите три вымышленных дела. Одно должно открываться для редактирования."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One or two columns",
+            "ru": "Один или два столбца"
+          },
+          "desc": {
+            "en": "Ask the assistant to use the available width. Give the list more space on narrow screens.",
+            "ru": "Попросите помощника использовать доступную ширину. На узком экране дайте больше места списку."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Can you reach Done?",
+            "ru": "Кнопка «Готово» доступна?"
+          },
+          "desc": {
+            "en": "Open both widths with large text. Find the selected task and the save button.",
+            "ru": "Откройте обе ширины с крупным текстом. Найдите выбранное дело и кнопку сохранения."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "For the native controls exercise, select just the Liquid Glass skill. The README links a separate guide for the wide iPhone Duo layout.",
+            "ru": "Для упражнения с системными кнопками установите только навык Liquid Glass. В README есть отдельная инструкция для широкого формата iPhone Duo."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "A list and one task",
+            "ru": "Список и одно дело"
+          },
+          "desc": {
+            "en": "Start with three fictional tasks. One should open for editing.",
+            "ru": "Возьмите три вымышленных дела. Одно должно открываться для редактирования."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One or two columns",
+            "ru": "Один или два столбца"
+          },
+          "desc": {
+            "en": "Ask the assistant to use the available width. Give the list more space on narrow screens.",
+            "ru": "Попросите помощника использовать доступную ширину. На узком экране дайте больше места списку."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Can you reach Done?",
+            "ru": "Кнопка «Готово» доступна?"
+          },
+          "desc": {
+            "en": "Open both widths with large text. Find the selected task and the save button.",
+            "ru": "Откройте обе ширины с крупным текстом. Найдите выбранное дело и кнопку сохранения."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A list and one task",
+            "ru": "Список и одно дело"
+          },
+          "desc": {
+            "en": "Start with three fictional tasks. One should open for editing.",
+            "ru": "Возьмите три вымышленных дела. Одно должно открываться для редактирования."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One or two columns",
+            "ru": "Один или два столбца"
+          },
+          "desc": {
+            "en": "Ask the assistant to use the available width. Give the list more space on narrow screens.",
+            "ru": "Попросите помощника использовать доступную ширину. На узком экране дайте больше места списку."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Can you reach Done?",
+            "ru": "Кнопка «Готово» доступна?"
+          },
+          "desc": {
+            "en": "Open both widths with large text. Find the selected task and the save button.",
+            "ru": "Откройте обе ширины с крупным текстом. Найдите выбранное дело и кнопку сохранения."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/fwc-swiftui-skills.webp",
+        "small": "assets/platinum/fwc-swiftui-skills-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Two glass samples of different widths with a coloured detail beneath them.",
+          "ru": "Два прозрачных стеклянных образца разной ширины с цветной деталью под ними."
+        }
+      }
+    },
+    {
+      "id": "caliper",
+      "name": "Caliper",
+      "art": "caliper",
+      "poster": "caliper",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000040 · MIT",
+      "type": {
+        "en": "AI assistant evaluations",
+        "ru": "Сравнение работы ИИ-помощника"
+      },
+      "lead": {
+        "en": "Tests whether an instruction improves an assistant’s work on the same tasks.",
+        "ru": "Показывает, даёт ли ваша инструкция лучший результат на одних и тех же задачах."
+      },
+      "desc": {
+        "en": "You taught an assistant to sort incoming requests. After a model update, does the old instruction still earn its place? Caliper runs the same tasks with and without it. You define a correct answer first and then compare the outcomes and token usage. Tokens are the units of text the model processes.",
+        "ru": "Вы научили помощника разбирать заявки. После обновления модели хочется понять, пригодилась ли прежняя инструкция. Caliper запускает одинаковые задания с ней и без неё. Вы заранее решаете, что считать верным ответом, а затем сравниваете результат и расход токенов. Токены — это части текста, которые обрабатывает модель."
+      },
+      "repo": "https://github.com/edonadei/caliper",
+      "url": "https://github.com/edonadei/caliper",
+      "route": "agents/skills/caliper",
+      "categories": [
+        "agents",
+        "data",
+        "development"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "What counts as correct?",
+            "ru": "Что считать верным?"
+          },
+          "desc": {
+            "en": "A rescheduling email should have the right category and a request for a new time.",
+            "ru": "У письма о переносе записи должен быть свой тип и следующий шаг — уточнить новое время."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "The same emails",
+            "ru": "Одинаковые письма"
+          },
+          "desc": {
+            "en": "Keep the model and inputs fixed. Run one group with the skill and another without it.",
+            "ru": "Оставьте модель и входные данные прежними. Один набор прогонов выполните с инструкцией, другой без неё."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Where did the results differ?",
+            "ru": "Где появилась разница?"
+          },
+          "desc": {
+            "en": "Inspect answers and usage for each task. A single good attempt is too little evidence of a consistent gain.",
+            "ru": "Посмотрите ответы и расход по каждому заданию. Одна удачная попытка ещё не показывает устойчивого преимущества."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "Install the CLI from the README and describe the tasks in a .eval.yaml file. The grill-skill and evaluate-skill guides help design and run the comparison.",
+            "ru": "Установите программу из README. Опишите задания в файле .eval.yaml. Инструкции grill-skill и evaluate-skill помогут составить и провести сравнение."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "What counts as correct?",
+            "ru": "Что считать верным?"
+          },
+          "desc": {
+            "en": "A rescheduling email should have the right category and a request for a new time.",
+            "ru": "У письма о переносе записи должен быть свой тип и следующий шаг — уточнить новое время."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "The same emails",
+            "ru": "Одинаковые письма"
+          },
+          "desc": {
+            "en": "Keep the model and inputs fixed. Run one group with the skill and another without it.",
+            "ru": "Оставьте модель и входные данные прежними. Один набор прогонов выполните с инструкцией, другой без неё."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Where did the results differ?",
+            "ru": "Где появилась разница?"
+          },
+          "desc": {
+            "en": "Inspect answers and usage for each task. A single good attempt is too little evidence of a consistent gain.",
+            "ru": "Посмотрите ответы и расход по каждому заданию. Одна удачная попытка ещё не показывает устойчивого преимущества."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "What counts as correct?",
+            "ru": "Что считать верным?"
+          },
+          "desc": {
+            "en": "A rescheduling email should have the right category and a request for a new time.",
+            "ru": "У письма о переносе записи должен быть свой тип и следующий шаг — уточнить новое время."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "The same emails",
+            "ru": "Одинаковые письма"
+          },
+          "desc": {
+            "en": "Keep the model and inputs fixed. Run one group with the skill and another without it.",
+            "ru": "Оставьте модель и входные данные прежними. Один набор прогонов выполните с инструкцией, другой без неё."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Where did the results differ?",
+            "ru": "Где появилась разница?"
+          },
+          "desc": {
+            "en": "Inspect answers and usage for each task. A single good attempt is too little evidence of a consistent gain.",
+            "ru": "Посмотрите ответы и расход по каждому заданию. Одна удачная попытка ещё не показывает устойчивого преимущества."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/caliper.webp",
+        "small": "assets/platinum/caliper-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Two small sets of test cards on the pans of a balance.",
+          "ru": "Две стопки тестовых карточек на чашах механических весов."
+        }
+      }
+    },
+    {
+      "id": "anti-slop",
+      "name": "Anti-Slop",
+      "art": "anti-slop",
+      "poster": "anti-slop",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000041 · MIT",
+      "type": {
+        "en": "JavaScript and TypeScript code checks",
+        "ru": "Проверка кода JavaScript и TypeScript"
+      },
+      "lead": {
+        "en": "Flags specific lines of code worth reviewing before a website release.",
+        "ru": "Отмечает в коде конкретные места, которые стоит пересмотреть перед выпуском сайта."
+      },
+      "desc": {
+        "en": "An online shop goes through its product list twice to display the names of items in stock. One Anti-Slop rule spots that pattern in JavaScript and TypeScript. The developer can inspect the line and decide whether a simpler version would work.",
+        "ru": "Интернет-магазин дважды перебирает один и тот же список товаров, чтобы показать названия тех, что есть в наличии. Одно из правил Anti-Slop находит такой шаблон в JavaScript и TypeScript. Разработчик видит строку и может проверить, упростится ли код после правки."
+      },
+      "repo": "https://github.com/dmmulroy/anti-slop",
+      "url": "https://github.com/dmmulroy/anti-slop",
+      "route": "agents/skills/anti-slop",
+      "categories": [
+        "development",
+        "agents"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Show only available products",
+            "ru": "Показать только доступные товары"
+          },
+          "desc": {
+            "en": "Pick a function that selects in-stock products and returns their names.",
+            "ru": "Возьмите функцию, которая отбирает доступные товары и возвращает их названия."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Two passes over the list",
+            "ru": "Два прохода по списку"
+          },
+          "desc": {
+            "en": "With no-array-filter-map enabled, the analyser flags consecutive filter and map passes over an array.",
+            "ru": "При включённом правиле no-array-filter-map анализатор укажет на последовательные filter и map для массива."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is product order preserved?",
+            "ru": "Порядок товаров сохранился?"
+          },
+          "desc": {
+            "en": "Try an empty list, one item and several items. Measure time if you intend to claim a speed gain.",
+            "ru": "Проверьте пустой список, один товар и несколько. Замерьте время, только если заявляете ускорение."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "The author recommends keeping a copy of the rules in your project. This command adds the installation skill. The assistant can then configure Oxlint. Adding the skill alone does not check any code.",
+            "ru": "В README автор предлагает скопировать правила в проект. Команда добавляет навык установки, затем помощник может настроить Oxlint. Команда из примера сама по себе ещё не проверяет код."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Show only available products",
+            "ru": "Показать только доступные товары"
+          },
+          "desc": {
+            "en": "Pick a function that selects in-stock products and returns their names.",
+            "ru": "Возьмите функцию, которая отбирает доступные товары и возвращает их названия."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Two passes over the list",
+            "ru": "Два прохода по списку"
+          },
+          "desc": {
+            "en": "With no-array-filter-map enabled, the analyser flags consecutive filter and map passes over an array.",
+            "ru": "При включённом правиле no-array-filter-map анализатор укажет на последовательные filter и map для массива."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is product order preserved?",
+            "ru": "Порядок товаров сохранился?"
+          },
+          "desc": {
+            "en": "Try an empty list, one item and several items. Measure time if you intend to claim a speed gain.",
+            "ru": "Проверьте пустой список, один товар и несколько. Замерьте время, только если заявляете ускорение."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Show only available products",
+            "ru": "Показать только доступные товары"
+          },
+          "desc": {
+            "en": "Pick a function that selects in-stock products and returns their names.",
+            "ru": "Возьмите функцию, которая отбирает доступные товары и возвращает их названия."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Two passes over the list",
+            "ru": "Два прохода по списку"
+          },
+          "desc": {
+            "en": "With no-array-filter-map enabled, the analyser flags consecutive filter and map passes over an array.",
+            "ru": "При включённом правиле no-array-filter-map анализатор укажет на последовательные filter и map для массива."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Is product order preserved?",
+            "ru": "Порядок товаров сохранился?"
+          },
+          "desc": {
+            "en": "Try an empty list, one item and several items. Measure time if you intend to claim a speed gain.",
+            "ru": "Проверьте пустой список, один товар и несколько. Замерьте время, только если заявляете ускорение."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/anti-slop.webp",
+        "small": "assets/platinum/anti-slop-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A red pencil marking a printed proof.",
+          "ru": "Правка красным карандашом на печатной корректуре."
+        }
+      }
+    },
+    {
+      "id": "caveman",
+      "name": "Caveman",
+      "art": "caveman",
+      "poster": "caveman",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000042 · Apache-2.0",
+      "type": {
+        "en": "Concise assistant replies",
+        "ru": "Краткие ответы помощника"
+      },
+      "lead": {
+        "en": "Shortens an assistant’s replies when you need a fact and one next action.",
+        "ru": "Сокращает ответы помощника, когда вместо длинного объяснения нужны факт и одно действие."
+      },
+      "desc": {
+        "en": "A manager opens the engineering conversation before a meeting. What was fixed, and what still needs checking? Caveman has a terse reply mode. Ask for a short handover and return to a normal conversation when you need a fuller explanation.",
+        "ru": "Менеджер открывает переписку с разработчиком перед встречей. Ему нужно понять, что уже исправлено и что ещё проверить. У Caveman есть режим короткой речи. Можно попросить сводку, а когда потребуется объяснение для новичка — вернуться к обычному разговору."
+      },
+      "repo": "https://github.com/JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "route": "agents/skills/caveman",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Prepare a handover",
+            "ru": "Подготовьте передачу смены"
+          },
+          "desc": {
+            "en": "Choose a note with a page address, an observed error and a next action.",
+            "ru": "Возьмите заметку с адресом страницы, наблюдаемой ошибкой и следующим действием."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Ask for the short version",
+            "ru": "Попросите короткую версию"
+          },
+          "desc": {
+            "en": "Enable terse mode and name the three details to keep.",
+            "ru": "Включите краткий режим и укажите, какие три детали обязательно сохранить."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Could a colleague continue?",
+            "ru": "Сможет ли коллега продолжить?"
+          },
+          "desc": {
+            "en": "Give the summary to someone else. If they have to ask which page to open, put the address back.",
+            "ru": "Дайте сводку другому человеку. Если ему приходится спрашивать, какую страницу открыть, верните адрес."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "The README has a skill-only option. The -g flag installs it for the user. In Codex, invoke $caveman. In Claude Code, use /caveman.",
+            "ru": "Для одного навыка в README есть отдельный способ установки. Параметр -g добавляет его для пользователя. В Codex режим вызывается через $caveman, в Claude Code — через /caveman."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Prepare a handover",
+            "ru": "Подготовьте передачу смены"
+          },
+          "desc": {
+            "en": "Choose a note with a page address, an observed error and a next action.",
+            "ru": "Возьмите заметку с адресом страницы, наблюдаемой ошибкой и следующим действием."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Ask for the short version",
+            "ru": "Попросите короткую версию"
+          },
+          "desc": {
+            "en": "Enable terse mode and name the three details to keep.",
+            "ru": "Включите краткий режим и укажите, какие три детали обязательно сохранить."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Could a colleague continue?",
+            "ru": "Сможет ли коллега продолжить?"
+          },
+          "desc": {
+            "en": "Give the summary to someone else. If they have to ask which page to open, put the address back.",
+            "ru": "Дайте сводку другому человеку. Если ему приходится спрашивать, какую страницу открыть, верните адрес."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a handover",
+            "ru": "Подготовьте передачу смены"
+          },
+          "desc": {
+            "en": "Choose a note with a page address, an observed error and a next action.",
+            "ru": "Возьмите заметку с адресом страницы, наблюдаемой ошибкой и следующим действием."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Ask for the short version",
+            "ru": "Попросите короткую версию"
+          },
+          "desc": {
+            "en": "Enable terse mode and name the three details to keep.",
+            "ru": "Включите краткий режим и укажите, какие три детали обязательно сохранить."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Could a colleague continue?",
+            "ru": "Сможет ли коллега продолжить?"
+          },
+          "desc": {
+            "en": "Give the summary to someone else. If they have to ask which page to open, put the address back.",
+            "ru": "Дайте сводку другому человеку. Если ему приходится спрашивать, какую страницу открыть, верните адрес."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/caveman.webp",
+        "small": "assets/platinum/caveman-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Long and short lines on a clipped sheet of paper.",
+          "ru": "Длинные и короткие строки на листе с зажимом."
+        }
+      }
+    },
+    {
+      "id": "ponytail",
+      "name": "Ponytail",
+      "art": "ponytail",
+      "poster": "ponytail",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000043 · MIT",
+      "type": {
+        "en": "Simpler coding choices",
+        "ru": "Простые решения в коде"
+      },
+      "lead": {
+        "en": "Teaches an assistant to check whether the project already has what a task needs.",
+        "ru": "Учит помощника сначала проверить, можно ли решить задачу тем, что уже есть в проекте."
+      },
+      "desc": {
+        "en": "A workshop needs a date field for appointments. An assistant might suggest adding a whole calendar library. Ponytail prompts it to check the browser’s date input and the site’s existing controls first. Sometimes that covers the entire job.",
+        "ru": "Мастерской нужен выбор даты при записи. Помощник может предложить целую библиотеку календарей. Ponytail подталкивает его сначала проверить встроенное поле даты и то, чем уже пользуется сайт. Иногда этого хватает для всей задачи."
+      },
+      "repo": "https://github.com/DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "route": "agents/skills/ponytail",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Which dates are allowed?",
+            "ru": "Какую дату можно выбрать?"
+          },
+          "desc": {
+            "en": "Separate date entry from checking availability. The exercise needs date entry only.",
+            "ru": "Разделите ввод даты и проверку свободных мест. Для упражнения нужен только ввод даты."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "What does the form already use?",
+            "ru": "Что уже есть в форме?"
+          },
+          "desc": {
+            "en": "Ask the assistant to inspect the existing field and the browser’s native date picker.",
+            "ru": "Попросите помощника проверить существующее поле и встроенный календарь браузера."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Can the user reach submission?",
+            "ru": "Пользователь дошёл до отправки?"
+          },
+          "desc": {
+            "en": "Try touch and keyboard. If a requirement is unmet, name it before adding a library.",
+            "ru": "Выберите дату пальцем и клавишами. Если какое-то условие не выполнено, назовите его до добавления новой библиотеки."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "Open skills/ponytail/SKILL.md and follow the README for your assistant. Codex and Claude Code have separate installation paths.",
+            "ru": "Откройте skills/ponytail/SKILL.md и подключите инструкцию способом для своего помощника из README. У автора есть отдельные варианты для Codex и Claude Code."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Which dates are allowed?",
+            "ru": "Какую дату можно выбрать?"
+          },
+          "desc": {
+            "en": "Separate date entry from checking availability. The exercise needs date entry only.",
+            "ru": "Разделите ввод даты и проверку свободных мест. Для упражнения нужен только ввод даты."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "What does the form already use?",
+            "ru": "Что уже есть в форме?"
+          },
+          "desc": {
+            "en": "Ask the assistant to inspect the existing field and the browser’s native date picker.",
+            "ru": "Попросите помощника проверить существующее поле и встроенный календарь браузера."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Can the user reach submission?",
+            "ru": "Пользователь дошёл до отправки?"
+          },
+          "desc": {
+            "en": "Try touch and keyboard. If a requirement is unmet, name it before adding a library.",
+            "ru": "Выберите дату пальцем и клавишами. Если какое-то условие не выполнено, назовите его до добавления новой библиотеки."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Which dates are allowed?",
+            "ru": "Какую дату можно выбрать?"
+          },
+          "desc": {
+            "en": "Separate date entry from checking availability. The exercise needs date entry only.",
+            "ru": "Разделите ввод даты и проверку свободных мест. Для упражнения нужен только ввод даты."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "What does the form already use?",
+            "ru": "Что уже есть в форме?"
+          },
+          "desc": {
+            "en": "Ask the assistant to inspect the existing field and the browser’s native date picker.",
+            "ru": "Попросите помощника проверить существующее поле и встроенный календарь браузера."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Can the user reach submission?",
+            "ru": "Пользователь дошёл до отправки?"
+          },
+          "desc": {
+            "en": "Try touch and keyboard. If a requirement is unmet, name it before adding a library.",
+            "ru": "Выберите дату пальцем и клавишами. Если какое-то условие не выполнено, назовите его до добавления новой библиотеки."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/ponytail.webp",
+        "small": "assets/platinum/ponytail-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A wooden drawer with a fitted pull and an unopened hardware kit.",
+          "ru": "Деревянный ящик с установленной ручкой и нераспечатанным комплектом деталей."
+        }
+      }
+    },
+    {
+      "id": "mcp-use",
+      "name": "mcp-use",
+      "art": "mcp-use",
+      "poster": "mcp-use",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000044 · MIT",
+      "type": {
+        "en": "Connecting assistants to services",
+        "ru": "Подключение помощника к сервисам"
+      },
+      "lead": {
+        "en": "Helps a developer connect a chat to the application that already holds the answer.",
+        "ru": "Помогает разработчику связать чат с программой, в которой уже лежит ответ на вопрос."
+      },
+      "desc": {
+        "en": "Someone asks a salesperson whether a brass handle is in stock. The salesperson opens a table and searches for the item. With mcp-use, a developer can give an assistant a single stock-lookup function. The number comes from the table and reaches the salesperson in chat. MCP is the protocol that lets an assistant call an external tool.",
+        "ru": "Продавца спрашивают, есть ли латунная ручка на складе. Он открывает таблицу и ищет артикул. С помощью mcp-use разработчик может дать помощнику одну функцию — узнать остаток по артикулу. Тогда число придёт из таблицы, а продавец получит его прямо в чате. MCP — название способа, которым помощник обращается к внешней программе."
+      },
+      "repo": "https://github.com/mcp-use/mcp-use",
+      "url": "https://github.com/mcp-use/mcp-use",
+      "route": "mcp/service-connectors/mcp-use",
+      "categories": [
+        "mcp",
+        "development"
+      ],
+      "evidence": {
+        "en": "We reviewed the repository and its documentation on 7 December 2026. The example was prepared for this guide. We have not run the tool.",
+        "ru": "Изучили документацию и исходный репозиторий 7 декабря 2026 года. Пример придуман для этого руководства. Практический запуск инструмента не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A sample inventory",
+            "ru": "Учебный склад"
+          },
+          "desc": {
+            "en": "Make a table of three fictional SKUs and quantities. For instance, give R-17 a stock of four.",
+            "ru": "Запишите три вымышленных артикула и остатки в таблицу. Например, для R-17 укажите четыре штуки."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One read-only request",
+            "ru": "Один запрос на чтение"
+          },
+          "desc": {
+            "en": "Call the function for R-17 in the Inspector, then try an unknown SKU.",
+            "ru": "Через Inspector вызовите функцию для R-17, затем для неизвестного артикула."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Did the number come from the table?",
+            "ru": "Число пришло из таблицы?"
+          },
+          "desc": {
+            "en": "Change the sample stock from four to three and repeat the lookup. Compare with the updated row.",
+            "ru": "Измените учебный остаток с четырёх до трёх и повторите запрос. Сверьте ответ с новой строкой."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Getting started",
+            "ru": "Первые шаги"
+          },
+          "desc": {
+            "en": "Create a local project following the author’s guide. Start the development server and open its Inspector. It can call your test function before you connect a chat client.",
+            "ru": "Создайте локальный проект по руководству автора. Запустите его в режиме разработки и откройте встроенный Inspector. В нём можно вызвать тестовую функцию до подключения чата."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "A sample inventory",
+            "ru": "Учебный склад"
+          },
+          "desc": {
+            "en": "Make a table of three fictional SKUs and quantities. For instance, give R-17 a stock of four.",
+            "ru": "Запишите три вымышленных артикула и остатки в таблицу. Например, для R-17 укажите четыре штуки."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One read-only request",
+            "ru": "Один запрос на чтение"
+          },
+          "desc": {
+            "en": "Call the function for R-17 in the Inspector, then try an unknown SKU.",
+            "ru": "Через Inspector вызовите функцию для R-17, затем для неизвестного артикула."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Did the number come from the table?",
+            "ru": "Число пришло из таблицы?"
+          },
+          "desc": {
+            "en": "Change the sample stock from four to three and repeat the lookup. Compare with the updated row.",
+            "ru": "Измените учебный остаток с четырёх до трёх и повторите запрос. Сверьте ответ с новой строкой."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A sample inventory",
+            "ru": "Учебный склад"
+          },
+          "desc": {
+            "en": "Make a table of three fictional SKUs and quantities. For instance, give R-17 a stock of four.",
+            "ru": "Запишите три вымышленных артикула и остатки в таблицу. Например, для R-17 укажите четыре штуки."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One read-only request",
+            "ru": "Один запрос на чтение"
+          },
+          "desc": {
+            "en": "Call the function for R-17 in the Inspector, then try an unknown SKU.",
+            "ru": "Через Inspector вызовите функцию для R-17, затем для неизвестного артикула."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Did the number come from the table?",
+            "ru": "Число пришло из таблицы?"
+          },
+          "desc": {
+            "en": "Change the sample stock from four to three and repeat the lookup. Compare with the updated row.",
+            "ru": "Измените учебный остаток с четырёх до трёх и повторите запрос. Сверьте ответ с новой строкой."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/mcp-use.webp",
+        "small": "assets/platinum/mcp-use-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A brass hardware drawer linked to a desk terminal by a blue cable.",
+          "ru": "Ящик с латунной фурнитурой соединён с настольным устройством синим кабелем."
+        }
+      }
     }
   ],
   "icons": {
@@ -5207,6 +6892,46 @@
     "ouroboros": {
       "width": 1536,
       "height": 1024
+    },
+    "img2threejs": {
+      "width": 768,
+      "height": 512
+    },
+    "reticle": {
+      "width": 768,
+      "height": 512
+    },
+    "chisle": {
+      "width": 768,
+      "height": 512
+    },
+    "ui-skills": {
+      "width": 768,
+      "height": 512
+    },
+    "fwc-swiftui-skills": {
+      "width": 768,
+      "height": 512
+    },
+    "caliper": {
+      "width": 768,
+      "height": 512
+    },
+    "anti-slop": {
+      "width": 768,
+      "height": 512
+    },
+    "caveman": {
+      "width": 768,
+      "height": 512
+    },
+    "ponytail": {
+      "width": 768,
+      "height": 512
+    },
+    "mcp-use": {
+      "width": 768,
+      "height": 512
     }
   }
 }

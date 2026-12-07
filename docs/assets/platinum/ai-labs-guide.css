@@ -1,0 +1,45 @@
+.labs-guide {
+  max-width: 980px;
+  margin-inline: auto;
+  padding-block: clamp(30px, 5vw, 74px);
+}
+.labs-back, .labs-foot a { color: #315673; font-weight: 600; }
+.labs-intro { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); gap: clamp(24px, 4vw, 64px); align-items: center; margin-block: 32px; }
+.labs-intro figure { margin: 0; }
+.labs-intro img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.labs-source { color: #506273; font-size: 14px; font-weight: 600; }
+.labs-intro h1 { margin-block: 12px 20px; font-size: clamp(34px, 5.2vw, 64px); line-height: 1.05; }
+.labs-intro > div > p:last-child { max-width: 66ch; color: #384652; font-size: 18px; line-height: 1.6; }
+.labs-jump { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-block: 24px 44px; }
+.labs-jump a { padding-block: 8px; color: #315673; text-decoration: underline; text-underline-offset: 4px; }
+.labs-group { margin-block: 44px; scroll-margin-top: 105px; }
+.labs-group h2 { margin-bottom: 16px; font-size: clamp(24px, 3vw, 34px); line-height: 1.16; }
+.labs-group ul { list-style: none; padding: 0; margin: 0; }
+.labs-entry {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) 24px;
+  gap: clamp(12px, 2.5vw, 28px);
+  align-items: center;
+  padding-block: 16px;
+  border-top: 1px solid #cbd2d8;
+  color: #202d37;
+  text-decoration: none;
+}
+.labs-entry:hover h3, .labs-entry:focus-visible h3 { text-decoration: underline; }
+.labs-entry img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.labs-entry h3 { margin: 0 0 4px; font-size: 20px; }
+.labs-entry p, .labs-foot p { margin: 0; line-height: 1.55; color: #46535e; }
+.labs-entry svg, .labs-foot svg { width: 19px; height: 19px; }
+.labs-foot { margin-top: 46px; padding-top: 20px; border-top: 1px solid #cbd2d8; }
+.labs-foot a { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; }
+@media (max-width: 700px) {
+  .labs-intro { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .labs-intro img { max-height: 170px; object-fit: cover; object-position: center 55%; }
+}
+@media (max-width: 580px) {
+  .labs-entry { grid-template-columns: 76px minmax(0, 1fr) 16px; }
+  .labs-entry h3 { font-size: 18px; }
+  .labs-entry p { font-size: 15px; }
+  .labs-jump { gap: 4px 14px; margin-block: 16px 30px; }
+}
+.site-footer .brand, .site-footer .brand strong, .site-footer .brand span { color: #273642; }

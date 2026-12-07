@@ -216,3 +216,7 @@
   .hub-guide-content>section{break-inside:avoid}
   .hub-guide .hub-guide-code pre{white-space:pre-wrap;overflow-wrap:anywhere}
 }
+
+.hub-guide .labs-example-facts { margin: 0; }
+.hub-guide .labs-example-facts dt { color: var(--guide-muted); font-size: 14px; }
+.hub-guide .labs-example-facts dd { margin: 6px 0 0; color: var(--guide-ink); font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }

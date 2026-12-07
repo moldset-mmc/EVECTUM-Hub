@@ -16,6 +16,10 @@ Use the Humanizer for every new repository or tool listing and whenever you upda
 - Keep names, source links, commands, versions, licenses, attribution and review status accurate. Preserve quotes and third-party originals. Check that both versions say the same thing.
 - Edit the source text used by the build, then read the affected pages in both languages. Record which texts were reviewed in the verification summary. If `humanizer-ru` is unavailable, report the missing check and hold the affected change until the review is complete.
 
+## Write for the person choosing the tool
+
+Open with one plain sentence explaining what the tool does. Follow it with a believable everyday situation. Name the person, what they give the tool, what they do and the result they can see or check. Let the example carry the explanation before introducing specialist terms. Say where the tool stops or where a person must verify the outcome. Identify illustrative scenarios as examples and reserve claims of observed results for documented tests. Apply this to English and Russian whenever a public tool guide is added or revised.
+
 ## Platinum Edition
 
 Preserve the owner-selected light Platinum system, 11 stable collection IDs, expandable subcollections, shared product IDs and existing guide URLs. Maintain scripts/platinum-data.json and scripts/platinum.mjs, use the shared runtime and CSS. Never automatically publish private-only archive records. New public entries need a real source, truthful review status and localized practical guidance. Keep accessibility, mobile navigation and explanatory motion. Verify the actual release and do not substitute deployment status for visual QA.
