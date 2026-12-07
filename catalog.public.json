@@ -241,6 +241,21 @@
             "earshot",
             "taste-skill"
           ]
+        },
+        {
+          "slug": "orchestration",
+          "name": {
+            "en": "Multiple agents",
+            "ru": "Работа нескольких агентов"
+          },
+          "intro": {
+            "en": "Clarify requirements and coordinate coding work.",
+            "ru": "Уточняйте требования и организуйте работу ИИ-разработчиков."
+          },
+          "art": "collection-agents",
+          "tools": [
+            "ouroboros"
+          ]
         }
       ]
     }
@@ -5372,6 +5387,288 @@
               "ru": "Дополнительное упоминание в главе Earshot, 12:57"
             },
             "url": "https://www.youtube.com/watch?v=oTWUyW_bR-g&t=777s"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "ouroboros",
+      "id": "EH-000034",
+      "art": "ouroboros",
+      "name": "Ouroboros",
+      "type": {
+        "en": "Requirements and verification for AI coding",
+        "ru": "Постановка задач и проверка ИИ-разработки"
+      },
+      "license": "MIT",
+      "version": "main · 07.12.2026",
+      "status": "documented",
+      "url": "https://github.com/Q00/ouroboros",
+      "docs": "https://ouroboros.page/",
+      "lead": {
+        "en": "Know what to build before the agent starts.",
+        "ru": "Сначала понять, что строить."
+      },
+      "summary": {
+        "en": "“Build a booking form” sounds clear until someone asks where requests go, which fields are required and what counts as a successful submission. Ouroboros asks those questions, turns the answers into a fixed specification and gives it to your coding agent. After the work, it checks the result against the agreed criteria.",
+        "ru": "«Сделай форму записи» звучит понятно, пока не выясняется, куда отправлять заявки, какие поля обязательны и что считать успешной отправкой. Ouroboros помогает ответить на эти вопросы, превращает ответы в зафиксированное ТЗ и передаёт его ИИ-разработчику. После работы проверяет результат по согласованным условиям."
+      },
+      "verification": {
+        "en": "Documentation reviewed on 7 December 2026 at commit 0a73acf. Latest release endpoint returned v0.65.7 dated 23 November. This guide describes the reviewed main branch. Ouroboros was not installed or run; no savings, language quality or production reliability were measured.",
+        "ru": "Документация проверена 7 декабря 2026 года, коммит 0a73acf. Последний релиз, возвращённый GitHub: v0.65.7 от 23 ноября. Руководство описывает изученную ветку main. Ouroboros не устанавливали и не запускали; экономию, качество языков и надёжность в рабочих проектах не измеряли."
+      },
+      "why": {
+        "en": "Useful when an idea contains decisions that have not been made yet: a website, a small CRM feature or an integration. Our assessment: the interview and acceptance criteria are the strongest reasons to try it. Start with one bounded task and compare rework and model usage with your usual workflow.",
+        "ru": "Пригодится, когда в идее ещё много нерешённых вопросов: для сайта, небольшой функции CRM или интеграции. Наш вывод: прежде всего стоит попробовать интервью и критерии приёмки. Начните с одной небольшой задачи и сравните число переделок и расход модели с привычным способом работы."
+      },
+      "features": {
+        "en": [
+          "An interview exposes missing decisions before execution; Auto mode can fill gaps itself.",
+          "A Seed records the specification and checkable acceptance criteria for the coding agent.",
+          "Official guides cover Claude Code, Codex CLI and other runtimes. A browser console brings chat, runs and connections into one place."
+        ],
+        "ru": [
+          "Интервью выявляет недостающие решения до начала разработки; режим Auto может заполнять пробелы самостоятельно.",
+          "Seed — сохранённое ТЗ с условиями, по которым можно проверить работу ИИ-разработчика.",
+          "Есть официальные инструкции для Claude Code, Codex CLI и других сред. В браузерной панели собраны чат, запуски и подключения."
+        ]
+      },
+      "start": {
+        "en": "Begin with an interview about a local test form. Read the generated specification before allowing a build.",
+        "ru": "Начните с интервью о локальной тестовой форме. Прочитайте получившееся ТЗ до разрешения на разработку."
+      },
+      "limits": {
+        "en": "MIT covers the software; model access and any hosting have their own costs and limits. Native Windows is experimental; the project's Codex integration requires WSL 2 there. Russian and Romanian interface localization and end-to-end work in those languages were not verified. A clear specification still needs human review. This is Q00/ouroboros, separate from razzant/ouroboros.",
+        "ru": "Само ПО распространяется по MIT. Доступ к модели и размещение имеют свои расходы и лимиты. Обычный Windows помечен как экспериментальный; для интеграции с Codex проект требует WSL 2. Русский и румынский интерфейсы и полный рабочий цикл на этих языках не проверены. Даже ясное ТЗ требует проверки человеком. Здесь описан Q00/ouroboros; razzant/ouroboros — другой проект."
+      },
+      "guide": {
+        "description": {
+          "en": "Turn a small idea into acceptance criteria, connect a coding agent and inspect the evidence. The example below is a proposed exercise, not a completed run.",
+          "ru": "Превратите небольшую идею в критерии приёмки, подключите ИИ-разработчика и проверьте доказательства результата. Ниже — учебное задание, а не отчёт о выполненном запуске."
+        },
+        "requirements": {
+          "en": [
+            "macOS, Linux or Windows with WSL 2; Python 3.12+ for the standalone package.",
+            "A supported coding agent with working authentication and model access. uv or pipx provides an isolated package environment.",
+            "A separate test project with fictional data. The agent can change files and run commands in its working directory."
+          ],
+          "ru": [
+            "macOS, Linux или Windows с WSL 2; Python 3.12+ для отдельного пакета.",
+            "Поддерживаемый ИИ-разработчик с настроенным входом и доступом к модели. uv или pipx создаёт отдельное окружение пакета.",
+            "Отдельный тестовый проект с вымышленными данными. Агент может менять файлы и выполнять команды в своей рабочей папке."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Choose the host",
+              "ru": "Выберите среду"
+            },
+            "body": {
+              "en": "Use the official guide for your existing coding agent. The following commands document the standalone Codex route from the reviewed source; they have not been executed here.",
+              "ru": "Откройте инструкцию для своего ИИ-разработчика. Ниже показан вариант отдельной установки для Codex из изученной документации; эти команды здесь не выполнялись."
+            }
+          },
+          {
+            "title": {
+              "en": "Install and connect",
+              "ru": "Установите и подключите"
+            },
+            "body": {
+              "en": "Run these commands in a supported environment after uv and Codex are available. On Windows, use WSL 2. Complete the setup questions and start a new agent session if requested.",
+              "ru": "Выполните команды в поддерживаемой среде, где уже доступны uv и Codex. На Windows используйте WSL 2. Ответьте на вопросы настройки и при необходимости начните новую сессию агента."
+            },
+            "code": "uv tool install 'ouroboros-ai[mcp]'\nouroboros setup --runtime codex"
+          },
+          {
+            "title": {
+              "en": "Open the console",
+              "ru": "Откройте панель"
+            },
+            "body": {
+              "en": "Run ouroboros gui to open the local browser console. Check the connection status before starting work. The console is part of the current documentation; availability in an older installed release may differ.",
+              "ru": "Команда ouroboros gui открывает локальную панель в браузере. До начала работы проверьте состояние подключения. Панель описана в текущей документации; в старом установленном релизе возможности могут отличаться."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Answer the interview",
+              "ru": "Ответьте на вопросы"
+            },
+            "body": {
+              "en": "In Console Chat choose Interview and describe the test form. Specify its fields, validation, destination and what must remain outside scope. Auto mode fills gaps itself, so review its assumptions carefully.",
+              "ru": "В чате панели выберите Interview и опишите тестовую форму. Уточните поля, проверки ввода, получателя заявки и границы задачи. В режиме Auto пробелы заполняются автоматически, поэтому его предположения нужно внимательно проверить."
+            }
+          },
+          {
+            "title": {
+              "en": "Review the Seed",
+              "ru": "Проверьте ТЗ"
+            },
+            "body": {
+              "en": "Read the generated Seed before execution. Each criterion should be observable: an empty phone field prevents submission; a valid request appears in the local test list exactly once.",
+              "ru": "Прочитайте Seed до запуска. Каждый критерий должен быть проверяемым: пустой телефон блокирует отправку; корректная заявка появляется в локальном тестовом списке ровно один раз."
+            }
+          },
+          {
+            "title": {
+              "en": "Inspect the result",
+              "ru": "Проверьте результат"
+            },
+            "body": {
+              "en": "After the agent runs, inspect the changed files, checks and reported failures. Try the form yourself. Decide whether the evidence supports each criterion before accepting the work.",
+              "ru": "После работы агента просмотрите изменённые файлы, проверки и найденные ошибки. Попробуйте форму сами. Принимайте работу, когда для каждого условия есть понятное подтверждение."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A local service request form",
+            "ru": "Локальная форма заявки на услугу"
+          },
+          "task": {
+            "en": "Build a test form with name, phone and service. No real messages, CRM or payments. Store fictional requests locally, prevent duplicate submissions and show a clear confirmation.",
+            "ru": "Сделать тестовую форму: имя, телефон, услуга. Без настоящих сообщений, CRM и оплаты. Вымышленные заявки сохраняются локально, повторная отправка блокируется, пользователь видит понятное подтверждение."
+          },
+          "result": {
+            "en": "Expected deliverables: the specification, working files and evidence for each acceptance criterion. This is the target outcome of the exercise; no such result was produced in this review.",
+            "ru": "Ожидается ТЗ, рабочие файлы и подтверждение каждого критерия приёмки. Это цель упражнения; при подготовке обзора такой результат не получали."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The connection is missing",
+              "ru": "Подключение не появилось"
+            },
+            "body": {
+              "en": "Check the selected host, uv/uvx availability and account sign-in. Follow the runtime-specific guide. A saved configuration file alone does not prove a working MCP connection.",
+              "ru": "Проверьте выбранную среду, наличие uv/uvx и вход в аккаунт. Следуйте инструкции для своего агента. Сохранённый файл настроек сам по себе не доказывает, что MCP-подключение работает."
+            }
+          },
+          {
+            "title": {
+              "en": "The task keeps expanding",
+              "ru": "Задача разрастается"
+            },
+            "body": {
+              "en": "Reduce the first task to one form and define what is out of scope. Return to the specification when a requirement changes; do not accept a result against outdated criteria.",
+              "ru": "Ограничьте первую задачу одной формой и запишите, что в неё не входит. При изменении требований вернитесь к ТЗ; не принимайте результат по устаревшим условиям."
+            }
+          },
+          {
+            "title": {
+              "en": "What people are discussing",
+              "ru": "Что обсуждают пользователи"
+            },
+            "body": {
+              "en": "On Hacker News, a commenter highlights clarification before generation; the author's launch posts explain the same approach. These are discussions and demonstrations, not independent comparative tests. We found no verified speed or cost advantage for this example.",
+              "ru": "В обсуждении Hacker News один участник выделяет уточнение задачи до генерации; автор объясняет этот же подход в своих публикациях. Это мнения и демонстрации, а не независимые сравнительные испытания. Подтверждённого выигрыша по времени или цене для нашего примера не найдено."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Ask",
+              "ru": "Уточнить"
+            },
+            "value": {
+              "en": "“Build a request form” leaves decisions open",
+              "ru": "В просьбе «сделать форму» ещё есть пробелы"
+            },
+            "body": {
+              "en": "The interview asks which fields matter, where requests go and what the user should see. These are prepared example questions.",
+              "ru": "Интервью уточняет поля, получателя заявки и поведение после отправки. Здесь показаны заранее подготовленные вопросы."
+            }
+          },
+          {
+            "title": {
+              "en": "Specify",
+              "ru": "Зафиксировать"
+            },
+            "value": {
+              "en": "Give the agent checkable conditions",
+              "ru": "Дайте агенту проверяемые условия"
+            },
+            "body": {
+              "en": "The Seed records a local test list, required phone validation and one request per submission. These criteria belong to this illustrative exercise.",
+              "ru": "В Seed записаны локальный список, обязательный телефон и одна заявка на отправку. Это условия нашего учебного примера."
+            }
+          },
+          {
+            "title": {
+              "en": "Verify",
+              "ru": "Проверить"
+            },
+            "value": {
+              "en": "Ask for evidence of the result",
+              "ru": "Попросите доказательства результата"
+            },
+            "body": {
+              "en": "The agent builds, then the workflow evaluates the result against the Seed. Review the checks and try the form yourself. No run is taking place on this page.",
+              "ru": "Агент пишет код, затем система сверяет работу с Seed. Просмотрите проверки и попробуйте форму сами. На этой странице запуск не выполняется."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Repository and README",
+              "ru": "Репозиторий и README"
+            },
+            "url": "https://github.com/Q00/ouroboros"
+          },
+          {
+            "label": {
+              "en": "Reviewed setup instructions",
+              "ru": "Изученная инструкция установки"
+            },
+            "url": "https://github.com/Q00/ouroboros/blob/0a73acfb96435c7736d51ccd1001787252fc242d/docs/getting-started.md"
+          },
+          {
+            "label": {
+              "en": "Platform support",
+              "ru": "Поддержка платформ"
+            },
+            "url": "https://github.com/Q00/ouroboros/blob/0a73acfb96435c7736d51ccd1001787252fc242d/docs/platform-support.md"
+          },
+          {
+            "label": {
+              "en": "Codex integration guide",
+              "ru": "Инструкция подключения Codex"
+            },
+            "url": "https://github.com/Q00/ouroboros/blob/0a73acfb96435c7736d51ccd1001787252fc242d/docs/runtime-guides/codex.md"
+          },
+          {
+            "label": {
+              "en": "Official site",
+              "ru": "Официальный сайт"
+            },
+            "url": "https://ouroboros.page/"
+          },
+          {
+            "label": {
+              "en": "Latest release checked: v0.65.7",
+              "ru": "Проверенный последний релиз v0.65.7"
+            },
+            "url": "https://github.com/Q00/ouroboros/releases/tag/v0.65.7"
+          },
+          {
+            "label": {
+              "en": "MIT license",
+              "ru": "Лицензия MIT"
+            },
+            "url": "https://github.com/Q00/ouroboros/blob/0a73acfb96435c7736d51ccd1001787252fc242d/LICENSE"
+          },
+          {
+            "label": {
+              "en": "Hacker News discussion",
+              "ru": "Обсуждение Hacker News"
+            },
+            "url": "https://news.ycombinator.com/item?id=47327559"
           }
         ]
       }

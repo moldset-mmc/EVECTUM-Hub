@@ -14,6 +14,22 @@ export function guideScene(slug, lang, phase) {
     title = T('A note with a path back to the papers','Заметка, которую можно сверить со статьями');
     const rows = [T('Methods','Методы'),T('Findings','Результаты'),T('Limits','Ограничения')];
     content = `<div class="guide-research-example" data-example-phase="${phase}"><div class="guide-paper-pair"><div><strong>PDF 1</strong><span>${T('First paper','Первая статья')}</span></div><div><strong>PDF 2</strong><span>${T('Second paper','Вторая статья')}</span></div></div><div class="guide-evidence-table">${rows.map(label => `<div><span>${esc(label)}</span><strong>${phase === 0 ? T('Ask a question','Задайте вопрос') : phase === 1 ? T('Find a supporting passage','Найдите подтверждение') : T('Check against both PDFs','Сверьте с обоими PDF')}</strong></div>`).join('')}</div><div class="guide-source-note">${T('Conclusion → source passage → your note','Вывод → отрывок статьи → ваша заметка')}</div></div>`;
+  } else if (slug === 'ouroboros') {
+    title = T('From an idea to acceptance criteria','От идеи к условиям приёмки');
+    const rows = phase === 0 ? [
+      [T('Fields','Поля'),T('Which information is required?','Какие сведения обязательны?')],
+      [T('Destination','Получатель'),T('Where should requests go?','Куда попадут заявки?')],
+      [T('Confirmation','Подтверждение'),T('What does success look like?','Как выглядит успешная отправка?')]
+    ] : phase === 1 ? [
+      [T('Fields','Поля'),T('Name, phone, service','Имя, телефон, услуга')],
+      [T('Scope','Границы'),T('Local test list; no real messages','Тестовый список; без настоящих сообщений')],
+      [T('Criterion','Критерий'),T('One request per submission','Одна заявка на отправку')]
+    ] : [
+      [T('Check input','Проверить ввод'),T('Try an empty phone field','Попробовать пустое поле телефона')],
+      [T('Check storage','Проверить запись'),T('Find the test request in the list','Найти тестовую заявку в списке')],
+      [T('Check duplicates','Проверить дубли'),T('Submit twice and compare','Отправить дважды и сравнить')]
+    ];
+    content = `<div class="guide-evidence-table">${rows.map(([label,value])=>`<div><span>${esc(label)}</span><strong>${esc(value)}</strong></div>`).join('')}</div>`;
   } else return '';
   return `<div class="hub-guide-scene" aria-hidden="true"><div class="hub-guide-scene-title">${title}</div>${content}<p class="hub-guide-scene-caption">${T('Illustration of the example below. This page does not run the tool.','Схема примера из руководства. Инструмент на этой странице не запускается.')}</p></div>`;
 }
