@@ -22,7 +22,16 @@
     "animation-handbook": "assets/platinum/animation-handbook-768.webp",
     "diagram-design": "assets/platinum/diagram-design-768.webp",
     "marketing-skills": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/marketing-skills-768.webp",
-    "100x-engineer": "assets/platinum/100x-engineer-768.webp"
+    "100x-engineer": "assets/platinum/100x-engineer-768.webp",
+    "huashu-motion": "assets/platinum/huashu-motion-768.webp",
+    "rossark-motion": "assets/platinum/rossark-motion-768.webp",
+    "take-one": "assets/platinum/take-one-768.webp",
+    "reanimate": "assets/platinum/reanimate-768.webp",
+    "argo": "assets/platinum/argo-768.webp",
+    "explainroo": "assets/platinum/explainroo-768.webp",
+    "video-director": "assets/platinum/video-director-768.webp",
+    "earshot": "assets/platinum/earshot-768.webp",
+    "taste-skill": "assets/platinum/taste-skill-768.webp"
   },
   "categories": [
     {
@@ -127,7 +136,16 @@
             "drama",
             "diagram-design",
             "marketing-skills",
-            "100x-engineer"
+            "100x-engineer",
+            "huashu-motion",
+            "rossark-motion",
+            "take-one",
+            "reanimate",
+            "argo",
+            "explainroo",
+            "video-director",
+            "earshot",
+            "taste-skill"
           ]
         },
         {
@@ -162,7 +180,16 @@
         "fde",
         "diagram-design",
         "marketing-skills",
-        "100x-engineer"
+        "100x-engineer",
+        "huashu-motion",
+        "rossark-motion",
+        "take-one",
+        "reanimate",
+        "argo",
+        "explainroo",
+        "video-director",
+        "earshot",
+        "taste-skill"
       ]
     },
     {
@@ -197,7 +224,8 @@
           },
           "tools": [
             "pencil",
-            "diagram-design"
+            "diagram-design",
+            "taste-skill"
           ]
         },
         {
@@ -224,7 +252,9 @@
           },
           "tools": [
             "radiant",
-            "animation-handbook"
+            "animation-handbook",
+            "rossark-motion",
+            "reanimate"
           ]
         }
       ],
@@ -232,7 +262,10 @@
         "pencil",
         "radiant",
         "animation-handbook",
-        "diagram-design"
+        "diagram-design",
+        "rossark-motion",
+        "reanimate",
+        "taste-skill"
       ]
     },
     {
@@ -515,7 +548,12 @@
             "ru": "Пишите сценарии, планируйте кадры и готовьте монтаж."
           },
           "tools": [
-            "drama"
+            "drama",
+            "huashu-motion",
+            "take-one",
+            "argo",
+            "explainroo",
+            "video-director"
           ]
         },
         {
@@ -537,17 +575,24 @@
             "ru": "Аудио и голос"
           },
           "desc": {
-            "en": "Record speech and turn it into text.",
-            "ru": "Записывайте речь и переводите её в текст."
+            "en": "Work with speech, sound effects and audio files.",
+            "ru": "Работайте с речью, звуковыми эффектами и аудиофайлами."
           },
           "tools": [
-            "voice"
+            "voice",
+            "earshot"
           ]
         }
       ],
       "tools": [
         "drama",
-        "voice"
+        "voice",
+        "huashu-motion",
+        "take-one",
+        "argo",
+        "explainroo",
+        "video-director",
+        "earshot"
       ]
     },
     {
@@ -2955,6 +3000,1561 @@
             "ru": "Прочитайте фактический отчёт перед решением. Иллюстрация не заявляет успешных тестов или измеренных показателей."
           },
           "kind": "document"
+        }
+      ]
+    },
+    {
+      "id": "huashu-motion",
+      "name": "Huashu Motion",
+      "art": "huashu-motion",
+      "poster": "huashu-motion",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000023 · MIT",
+      "type": {
+        "en": "Product videos and motion graphics",
+        "ru": "Продуктовые ролики и анимация"
+      },
+      "lead": {
+        "en": "Turn your product materials into an animated film, then leave notes on the frames.",
+        "ru": "Соберите анимированный ролик из материалов своего продукта и оставьте правки прямо на кадрах."
+      },
+      "desc": {
+        "en": "A skill for coding agents that plans a product film, draws its motion graphics and composes music locally. Its browser editor lets you point to the detail you want changed.",
+        "ru": "Навык для агента, который планирует ролик о продукте, создаёт анимацию и сочиняет музыку на компьютере. В браузерном редакторе можно указать на конкретную деталь и написать, что исправить."
+      },
+      "repo": "https://github.com/alchaincyf/huashu-motion",
+      "url": "https://github.com/alchaincyf/huashu-motion",
+      "route": "agents/skills/huashu-motion",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "We reviewed the author’s README and skill instructions on 7 December 2026. We did not install the tool or render a film. The walkthrough below is an example brief.",
+        "ru": "7 декабря 2026 года прочитали README и инструкцию навыка. Установку и создание ролика не проверяли. Ниже показан учебный пример задания."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Three screens and one message",
+            "ru": "Три экрана и одна мысль"
+          },
+          "desc": {
+            "en": "Illustrative brief: a visitor chooses a service, selects a time and receives confirmation. Supply the screens and approved wording.",
+            "ru": "Учебное задание: посетитель выбирает услугу и время, затем получает подтверждение. Передайте экраны и согласованный текст."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Choose a direction and review frames",
+            "ru": "Выберите оформление и проверьте кадры"
+          },
+          "desc": {
+            "en": "The proposed process is to choose a visual direction, build a timed sequence and leave comments on unclear moments. This page does not run the tool.",
+            "ru": "Предлагаемый порядок: выбрать оформление, собрать последовательность сцен и отметить непонятные моменты. Эта страница не запускает инструмент."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A film ready for your review",
+            "ru": "Ролик для вашей проверки"
+          },
+          "desc": {
+            "en": "Expect a draft that shows the booking steps, with music and editable source. Inspect the actual export before sharing it.",
+            "ru": "Ожидается черновик с этапами записи, музыкой и исходником для правок. Перед публикацией проверьте настоящий экспортированный файл."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check the environment",
+            "ru": "Проверьте окружение"
+          },
+          "desc": {
+            "en": "Compare your installed software with the README requirements before adding the skill.",
+            "ru": "Сверьте установленные программы с требованиями README."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Add the skill",
+            "ru": "Добавьте навык"
+          },
+          "desc": {
+            "en": "Run the author’s command and select your agent and installation scope.",
+            "ru": "Выполните команду автора и выберите агента и место установки."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check missing components",
+            "ru": "Проверьте зависимости"
+          },
+          "desc": {
+            "en": "Ask the agent to run the documented om doctor check from the installed skill. Its report tells you what needs attention before a render.",
+            "ru": "Попросите агента запустить предусмотренную автором проверку om doctor из установленного навыка. Отчёт покажет, чего не хватает для создания ролика."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Agree on the direction",
+            "ru": "Выберите направление"
+          },
+          "desc": {
+            "en": "Give the agent the product materials and one message the film should communicate. Review its proposed directions before the full build.",
+            "ru": "Дайте агенту материалы продукта и одну мысль, которую должен передать ролик. Выберите оформление до полной сборки."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the first cut",
+            "ru": "Посмотрите первый вариант"
+          },
+          "desc": {
+            "en": "Check that the important action is visible. Put a comment on a confusing frame and describe the change in plain words.",
+            "ru": "Проверьте, видно ли главное действие. На непонятном кадре оставьте комментарий с конкретной правкой."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Watch the export",
+            "ru": "Посмотрите готовый файл"
+          },
+          "desc": {
+            "en": "Review the exported file with sound and on the intended screen size. Check the ending, readable text and music levels.",
+            "ru": "Просмотрите экспортированный файл со звуком на экране нужного размера. Проверьте финал, читаемость текста и громкость."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Three screens and one message",
+            "ru": "Три экрана и одна мысль"
+          },
+          "desc": {
+            "en": "Illustrative brief: a visitor chooses a service, selects a time and receives confirmation. Supply the screens and approved wording.",
+            "ru": "Учебное задание: посетитель выбирает услугу и время, затем получает подтверждение. Передайте экраны и согласованный текст."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Choose a direction and review frames",
+            "ru": "Выберите оформление и проверьте кадры"
+          },
+          "desc": {
+            "en": "The proposed process is to choose a visual direction, build a timed sequence and leave comments on unclear moments. This page does not run the tool.",
+            "ru": "Предлагаемый порядок: выбрать оформление, собрать последовательность сцен и отметить непонятные моменты. Эта страница не запускает инструмент."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A film ready for your review",
+            "ru": "Ролик для вашей проверки"
+          },
+          "desc": {
+            "en": "Expect a draft that shows the booking steps, with music and editable source. Inspect the actual export before sharing it.",
+            "ru": "Ожидается черновик с этапами записи, музыкой и исходником для правок. Перед публикацией проверьте настоящий экспортированный файл."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "rossark-motion",
+      "name": "Rossark Motion",
+      "art": "rossark-motion",
+      "poster": "rossark-motion",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000024 · MIT",
+      "type": {
+        "en": "Animation skills for drawings",
+        "ru": "Навык анимации рисунков"
+      },
+      "lead": {
+        "en": "Give a drawing natural movement with rules your coding agent can follow.",
+        "ru": "Добавьте рисунку естественное движение по правилам для вашего агента."
+      },
+      "desc": {
+        "en": "A skill for animating characters, icons, plants and complete scenes. It combines motion principles with React Native and SwiftUI examples, plus tools for studying reference videos.",
+        "ru": "Навык для анимации персонажей, иконок, растений и целых сцен. Внутри — правила движения, примеры для React Native и SwiftUI и инструменты разбора видеообразцов."
+      },
+      "repo": "https://github.com/rossark0/rossark-motion-skill",
+      "url": "https://github.com/rossark0/rossark-motion-skill",
+      "route": "agents/skills/rossark-motion",
+      "categories": [
+        "agents",
+        "design"
+      ],
+      "evidence": {
+        "en": "We checked the README and SKILL.md on 7 December 2026. We did not install the skill or test animation on a device. The example below is illustrative.",
+        "ru": "7 декабря 2026 года проверили README и SKILL.md. Навык не устанавливали, анимацию на устройстве не тестировали. Пример ниже учебный."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A plant split into movable parts",
+            "ru": "Растение с отдельными частями"
+          },
+          "desc": {
+            "en": "Illustrative input: an editable plant with a pot, stem and leaves. Define which parts may move and where each part is attached.",
+            "ru": "Учебный пример: рисунок с горшком, стеблем и листьями. Укажите, что может двигаться и где закреплена каждая часть."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One action with small timing differences",
+            "ru": "Одно действие с небольшими задержками"
+          },
+          "desc": {
+            "en": "The proposed exercise adds a gentle sway, then adjusts the leaves so they follow the stem. No animation is being generated by this page.",
+            "ru": "В упражнении добавляется лёгкое покачивание, а листья следуют за стеблем с небольшой задержкой. Страница не создаёт анимацию."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A checked loop and a still version",
+            "ru": "Проверяемый цикл и статичный вариант"
+          },
+          "desc": {
+            "en": "Expect animation code to review in your project, with a still state for reduced motion. Inspect the joins and device behaviour before using it.",
+            "ru": "Ожидается код для проверки в вашем проекте и статичный вариант при уменьшенном движении. Перед использованием проверьте стыки и работу на устройстве."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Prepare the artwork",
+            "ru": "Подготовьте рисунок"
+          },
+          "desc": {
+            "en": "Choose a drawing with parts that can move separately. Write down what must stay fixed.",
+            "ru": "Выберите рисунок, части которого можно двигать отдельно. Запишите, что должно оставаться неподвижным."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Install the skill",
+            "ru": "Установите навык"
+          },
+          "desc": {
+            "en": "Use the command documented in the repository and choose the intended agent.",
+            "ru": "Используйте команду из репозитория и выберите своего агента."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Add project notes",
+            "ru": "Добавьте заметки проекта"
+          },
+          "desc": {
+            "en": "Copy the repository’s MOTION.md beside the artwork and fill in the project section: source files, movement rules and checks.",
+            "ru": "Скопируйте MOTION.md из репозитория рядом с рисунком. В разделе проекта укажите файлы, правила движения и способ проверки."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Describe the action",
+            "ru": "Опишите движение"
+          },
+          "desc": {
+            "en": "Ask for one main action. For the sample, the stem stays rooted while the leaves sway gently.",
+            "ru": "Попросите одно основное действие. В примере основание стебля закреплено, а листья слегка покачиваются."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Tune the motion",
+            "ru": "Настройте анимацию"
+          },
+          "desc": {
+            "en": "Review the speed and distance of movement. Ask for a smaller change if the drawing distracts from the interface.",
+            "ru": "Оцените скорость и размах. Если рисунок мешает пользоваться интерфейсом, попросите уменьшить движение."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check the loop",
+            "ru": "Проверьте повторение"
+          },
+          "desc": {
+            "en": "Watch several loops and the static reduced-motion state. Check the result in the app or browser where it will be used.",
+            "ru": "Посмотрите несколько повторов и неподвижный вариант при уменьшенном движении. Проверьте результат в целевом приложении или браузере."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A plant split into movable parts",
+            "ru": "Растение с отдельными частями"
+          },
+          "desc": {
+            "en": "Illustrative input: an editable plant with a pot, stem and leaves. Define which parts may move and where each part is attached.",
+            "ru": "Учебный пример: рисунок с горшком, стеблем и листьями. Укажите, что может двигаться и где закреплена каждая часть."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "One action with small timing differences",
+            "ru": "Одно действие с небольшими задержками"
+          },
+          "desc": {
+            "en": "The proposed exercise adds a gentle sway, then adjusts the leaves so they follow the stem. No animation is being generated by this page.",
+            "ru": "В упражнении добавляется лёгкое покачивание, а листья следуют за стеблем с небольшой задержкой. Страница не создаёт анимацию."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A checked loop and a still version",
+            "ru": "Проверяемый цикл и статичный вариант"
+          },
+          "desc": {
+            "en": "Expect animation code to review in your project, with a still state for reduced motion. Inspect the joins and device behaviour before using it.",
+            "ru": "Ожидается код для проверки в вашем проекте и статичный вариант при уменьшенном движении. Перед использованием проверьте стыки и работу на устройстве."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "take-one",
+      "name": "Take One",
+      "art": "take-one",
+      "poster": "take-one",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000025 · MIT",
+      "type": {
+        "en": "Film-making skill for Claude Code",
+        "ru": "Навык создания роликов для Claude Code"
+      },
+      "lead": {
+        "en": "Give Claude Code a film brief and review the idea, cut and next take.",
+        "ru": "Дайте Claude Code задание на ролик и проверьте идею, монтаж и следующую версию."
+      },
+      "desc": {
+        "en": "Plans and builds short product films, ads and music videos. It brings the script, visuals and sound into one workflow, with a separate reviewer agent and a local page for frame comments.",
+        "ru": "Планирует и собирает короткие ролики о продуктах, рекламу и музыкальные клипы. Объединяет сценарий, изображение и звук в одном процессе; отдельный агент-проверяющий оценивает результат, а правки можно оставлять на кадрах."
+      },
+      "repo": "https://github.com/talsiach/take-one",
+      "url": "https://github.com/talsiach/take-one",
+      "route": "agents/skills/take-one",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "We checked the author’s README and skill instructions on 7 December 2026. We did not install Take One, render a film or use paid media services.",
+        "ru": "7 декабря 2026 года проверили README и инструкцию навыка. Take One не устанавливали, ролик не создавали, платные сервисы не использовали."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A 15-second fictional ad",
+            "ru": "Учебная реклама на 15 секунд"
+          },
+          "desc": {
+            "en": "Give the agent the product idea, one action to show and a code-only budget. The sample business is fictional.",
+            "ru": "Опишите продукт, одно действие для показа и условие использовать только код. Бизнес в примере вымышленный."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the plan, then the cut",
+            "ru": "Проверьте план, затем монтаж"
+          },
+          "desc": {
+            "en": "The proposed workflow builds the scene plan, creates the film and asks a separate reviewer agent to assess it. This is an explanation of the workflow.",
+            "ru": "Предлагаемый процесс: составить план сцен, собрать ролик и передать его отдельному агенту-проверяющему. Здесь показано объяснение порядка работы."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A draft with specific revision notes",
+            "ru": "Черновик с конкретными замечаниями"
+          },
+          "desc": {
+            "en": "Expect an MP4 to watch and frame comments for the next take. The page does not contain a real Take One run or a reviewer score.",
+            "ru": "Ожидается MP4 для просмотра и комментарии к кадрам для следующей версии. На странице нет реального запуска Take One или оценки проверяющего."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install for Claude Code",
+            "ru": "Установите для Claude Code"
+          },
+          "desc": {
+            "en": "The author’s command installs the skill globally for Claude Code. Review the source before running it.",
+            "ru": "Команда автора устанавливает навык для всех проектов Claude Code. Перед запуском прочитайте исходный репозиторий."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Run the environment check",
+            "ru": "Проверьте окружение"
+          },
+          "desc": {
+            "en": "The documented doctor script reports missing components. These commands are instructions; EVECTUM Hub has not run them.",
+            "ru": "Скрипт doctor из документации показывает недостающие компоненты. Команды приведены как инструкция; EVECTUM Hub их не запускал."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Start a new session",
+            "ru": "Откройте новую сессию"
+          },
+          "desc": {
+            "en": "Open a new Claude Code session so it can see the skill. State that the first exercise uses code-only visuals and no paid services.",
+            "ru": "Откройте новую сессию Claude Code, чтобы навык появился. Укажите, что первое упражнение должно использовать графику из кода без платных сервисов."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Review the pitch",
+            "ru": "Проверьте идею"
+          },
+          "desc": {
+            "en": "Ask for a short concept and scene plan. Check the proposed route and any costs before accepting the build.",
+            "ru": "Попросите короткую идею и план сцен. До сборки проверьте выбранный способ и возможные расходы."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the first cut",
+            "ru": "Посмотрите первый монтаж"
+          },
+          "desc": {
+            "en": "Watch the full draft once. Note the point where the message becomes unclear rather than asking for a general improvement.",
+            "ru": "Посмотрите черновик целиком. Отметьте момент, где теряется смысл, и опишите конкретную правку."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Accept the revised file",
+            "ru": "Проверьте исправленный файл"
+          },
+          "desc": {
+            "en": "Read the reviewer’s remaining issues and watch the actual MP4. Confirm that the wording and materials are approved for the intended publication.",
+            "ru": "Прочитайте оставшиеся замечания проверяющего и посмотрите настоящий MP4. Убедитесь, что текст и материалы согласованы для публикации."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A 15-second fictional ad",
+            "ru": "Учебная реклама на 15 секунд"
+          },
+          "desc": {
+            "en": "Give the agent the product idea, one action to show and a code-only budget. The sample business is fictional.",
+            "ru": "Опишите продукт, одно действие для показа и условие использовать только код. Бизнес в примере вымышленный."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the plan, then the cut",
+            "ru": "Проверьте план, затем монтаж"
+          },
+          "desc": {
+            "en": "The proposed workflow builds the scene plan, creates the film and asks a separate reviewer agent to assess it. This is an explanation of the workflow.",
+            "ru": "Предлагаемый процесс: составить план сцен, собрать ролик и передать его отдельному агенту-проверяющему. Здесь показано объяснение порядка работы."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A draft with specific revision notes",
+            "ru": "Черновик с конкретными замечаниями"
+          },
+          "desc": {
+            "en": "Expect an MP4 to watch and frame comments for the next take. The page does not contain a real Take One run or a reviewer score.",
+            "ru": "Ожидается MP4 для просмотра и комментарии к кадрам для следующей версии. На странице нет реального запуска Take One или оценки проверяющего."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "reanimate",
+      "name": "Reanimate",
+      "art": "reanimate",
+      "poster": "reanimate",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000026 · MIT",
+      "type": {
+        "en": "Animation study and recreation",
+        "ru": "Разбор и воссоздание анимации"
+      },
+      "lead": {
+        "en": "Study an animation frame by frame and rebuild its movement in your project.",
+        "ru": "Разберите анимацию по кадрам и воссоздайте её движение в своём проекте."
+      },
+      "desc": {
+        "en": "Uses a website, video, GIF or Lottie file as a reference. It records the original and the new version the same way, compares movement and reports what still differs.",
+        "ru": "Берёт за образец сайт, видео, GIF или Lottie-файл. Записывает оригинал и новую версию одинаковым способом, сравнивает движение и показывает оставшиеся отличия."
+      },
+      "repo": "https://github.com/NiazMorshed2007/reanimate",
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "route": "agents/skills/reanimate",
+      "categories": [
+        "agents",
+        "design"
+      ],
+      "evidence": {
+        "en": "We checked the README and skill instructions on 7 December 2026. We did not install Reanimate, capture a site or test its matching accuracy.",
+        "ru": "7 декабря 2026 года проверили README и инструкцию навыка. Reanimate не устанавливали, сайт не записывали, точность совпадения не тестировали."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A two-second card interaction",
+            "ru": "Двухсекундное движение карточки"
+          },
+          "desc": {
+            "en": "Illustrative input: your own screen recording of a card lifting on hover, plus a destination component in your project.",
+            "ru": "Учебный вход: ваша запись карточки, которая приподнимается при наведении, и целевой компонент проекта."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Record, rebuild and compare",
+            "ru": "Записать, воссоздать и сравнить"
+          },
+          "desc": {
+            "en": "The proposed process measures the motion, rebuilds it in the target project and captures the new version under the same conditions. This page runs no capture.",
+            "ru": "Предлагаемый процесс: измерить движение, воссоздать его в проекте и записать новую версию в тех же условиях. Эта страница ничего не записывает."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Code with evidence to review",
+            "ru": "Код и материалы для проверки"
+          },
+          "desc": {
+            "en": "Expect a component and a side-by-side comparison with unresolved differences listed. Confirm the actual recordings before claiming a match.",
+            "ru": "Ожидается компонент и сравнение двух версий со списком оставшихся отличий. Подтвердите совпадение по настоящим записям."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Define the small target",
+            "ru": "Определите небольшой фрагмент"
+          },
+          "desc": {
+            "en": "Choose one element or a short time range. Name the destination component and whether you want motion only or a closer visual match.",
+            "ru": "Выберите один элемент или короткий отрезок видео. Укажите целевой компонент и нужное сходство: только движение или также оформление."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Install the skill",
+            "ru": "Установите навык"
+          },
+          "desc": {
+            "en": "The author documents a global installation. Select the intended agent when the installer asks.",
+            "ru": "Автор приводит команду глобальной установки. Выберите нужного агента в установщике."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Allow for first-run setup",
+            "ru": "Учтите подготовку первого запуска"
+          },
+          "desc": {
+            "en": "The skill’s documented setup downloads its browser and FFmpeg. Confirm the prerequisites before asking it to record the reference.",
+            "ru": "При первой подготовке навык скачивает браузер и FFmpeg. Проверьте зависимости до записи образца."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Record the reference",
+            "ru": "Запишите образец"
+          },
+          "desc": {
+            "en": "Ask the agent to capture the selected interaction with fixed dimensions and timing. Keep the target narrower than the whole site.",
+            "ru": "Попросите агента записать выбранное действие с фиксированными размерами и временем. Ограничьте задачу нужным фрагментом."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Recreate it in the project",
+            "ru": "Воссоздайте в проекте"
+          },
+          "desc": {
+            "en": "Use the project’s existing animation approach. For the exercise, preserve the motion while applying your own text and colours.",
+            "ru": "Используйте подход к анимации, который уже принят в проекте. В упражнении сохраните движение, но возьмите свои тексты и цвета."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Inspect the comparison",
+            "ru": "Проверьте сравнение"
+          },
+          "desc": {
+            "en": "Review both recordings and the listed differences. Keep unresolved items in the handoff instead of marking them as complete.",
+            "ru": "Посмотрите обе записи и список отличий. Нерешённые пункты оставьте в отчёте, не отмечая их как готовые."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A two-second card interaction",
+            "ru": "Двухсекундное движение карточки"
+          },
+          "desc": {
+            "en": "Illustrative input: your own screen recording of a card lifting on hover, plus a destination component in your project.",
+            "ru": "Учебный вход: ваша запись карточки, которая приподнимается при наведении, и целевой компонент проекта."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Record, rebuild and compare",
+            "ru": "Записать, воссоздать и сравнить"
+          },
+          "desc": {
+            "en": "The proposed process measures the motion, rebuilds it in the target project and captures the new version under the same conditions. This page runs no capture.",
+            "ru": "Предлагаемый процесс: измерить движение, воссоздать его в проекте и записать новую версию в тех же условиях. Эта страница ничего не записывает."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Code with evidence to review",
+            "ru": "Код и материалы для проверки"
+          },
+          "desc": {
+            "en": "Expect a component and a side-by-side comparison with unresolved differences listed. Confirm the actual recordings before claiming a match.",
+            "ru": "Ожидается компонент и сравнение двух версий со списком оставшихся отличий. Подтвердите совпадение по настоящим записям."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "argo",
+      "name": "Argo",
+      "art": "argo",
+      "poster": "argo",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000027 · MIT",
+      "type": {
+        "en": "Narrated demos of web apps",
+        "ru": "Демонстрации веб-приложений с озвучкой"
+      },
+      "lead": {
+        "en": "Show how your app works, with the voice following each action.",
+        "ru": "Покажите работу приложения: действие на экране, затем понятное объяснение."
+      },
+      "desc": {
+        "en": "Argo turns a Playwright walkthrough into an MP4 with narration and overlays. Use it for a short product tour or a recording that needs to be remade when the interface changes.",
+        "ru": "Argo записывает действия в браузере по сценарию Playwright и собирает MP4 с озвучкой и подписями. Подходит для обзора продукта или инструкции, которую нужно переснять после изменения интерфейса."
+      },
+      "repo": "https://github.com/shreyaskarnik/argo",
+      "url": "https://github.com/shreyaskarnik/argo",
+      "route": "agents/skills/argo",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "We checked the author’s README, setup requirements and voice-engine options on 7 December 2026. Argo was not installed and no demo was recorded.",
+        "ru": "7 декабря 2026 года сверили README автора, требования и варианты озвучки. Argo не устанавливали, демонстрационную запись не запускали."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A calendar walkthrough",
+            "ru": "Сценарий работы с календарём"
+          },
+          "desc": {
+            "en": "A fictional app has a calendar and a sample confirmation screen. Prepare three actions and a sentence for each. This example contains no customer data.",
+            "ru": "В вымышленном приложении есть календарь и учебный экран подтверждения. Подготовьте три действия и по одному пояснению к ним. Данных клиентов в примере нет."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Record and align",
+            "ru": "Записать и совместить"
+          },
+          "desc": {
+            "en": "The planned workflow runs the browser script, records the scene marks and places voice clips against them. This page describes the workflow; it does not run Argo.",
+            "ru": "По плану инструмент выполняет сценарий в браузере, записывает метки сцен и размещает рядом голосовые фрагменты. Страница объясняет этот процесс; Argo здесь не запускается."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "An MP4 ready for review",
+            "ru": "MP4 для проверки"
+          },
+          "desc": {
+            "en": "A reviewer should be able to follow the booking steps without guessing what each click does. Confirm that in the actual exported video before using it as a tutorial.",
+            "ru": "В готовом файле зритель должен понимать назначение каждого клика. Это проверяют просмотром реального экспорта перед использованием ролика как инструкции."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install Argo and a local voice",
+            "ru": "Установите Argo и локальный голос"
+          },
+          "desc": {
+            "en": "These are the project-local commands from the README. They are shown as instructions and have not been run for this card.",
+            "ru": "Команды из README устанавливают пакеты в проект. Здесь они приведены как инструкция; при подготовке карточки их не выполняли."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Create the starter files",
+            "ru": "Создайте начальные файлы"
+          },
+          "desc": {
+            "en": "The initializer prepares a demo script and scenes file. Check the generated example before aiming it at your app.",
+            "ru": "Инициализация подготавливает пример сценария и файл сцен. Прочитайте их перед настройкой под своё приложение."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check the environment",
+            "ru": "Проверьте окружение"
+          },
+          "desc": {
+            "en": "The documented doctor command reports installed engines and the setup commands for your installation.",
+            "ru": "Команда doctor показывает установленные движки и команды настройки для выбранного способа установки."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Describe the journey",
+            "ru": "Опишите действия"
+          },
+          "desc": {
+            "en": "Use a test account and sample records. Write down the screen, action and narration for each scene.",
+            "ru": "Возьмите тестовый аккаунт и вымышленные записи. Для каждой сцены укажите экран, действие и текст озвучки."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Record the example",
+            "ru": "Запишите пример"
+          },
+          "desc": {
+            "en": "Adapt the starter script and scenes manifest, then use the README’s npx argo pipeline example command for that example project.",
+            "ru": "Настройте начальный сценарий и описание сцен. Для проекта с именем example автор приводит команду npx argo pipeline example."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Review the full video",
+            "ru": "Просмотрите ролик целиком"
+          },
+          "desc": {
+            "en": "Check clicks, waiting time, narration and overlays at normal speed. Fix the script when an action is missing or rushed.",
+            "ru": "Проверьте клики, паузы, голос и подписи на обычной скорости. Если действие пропущено или показано слишком быстро, исправьте сценарий."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A calendar walkthrough",
+            "ru": "Сценарий работы с календарём"
+          },
+          "desc": {
+            "en": "A fictional app has a calendar and a sample confirmation screen. Prepare three actions and a sentence for each. This example contains no customer data.",
+            "ru": "В вымышленном приложении есть календарь и учебный экран подтверждения. Подготовьте три действия и по одному пояснению к ним. Данных клиентов в примере нет."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Record and align",
+            "ru": "Записать и совместить"
+          },
+          "desc": {
+            "en": "The planned workflow runs the browser script, records the scene marks and places voice clips against them. This page describes the workflow; it does not run Argo.",
+            "ru": "По плану инструмент выполняет сценарий в браузере, записывает метки сцен и размещает рядом голосовые фрагменты. Страница объясняет этот процесс; Argo здесь не запускается."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "An MP4 ready for review",
+            "ru": "MP4 для проверки"
+          },
+          "desc": {
+            "en": "A reviewer should be able to follow the booking steps without guessing what each click does. Confirm that in the actual exported video before using it as a tutorial.",
+            "ru": "В готовом файле зритель должен понимать назначение каждого клика. Это проверяют просмотром реального экспорта перед использованием ролика как инструкции."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "explainroo",
+      "name": "Explainroo",
+      "art": "explainroo",
+      "poster": "explainroo",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000028 · MIT",
+      "type": {
+        "en": "Narrated explainers from code",
+        "ru": "Объясняющие ролики из кода с озвучкой"
+      },
+      "lead": {
+        "en": "Make drawings appear at the word that explains them.",
+        "ru": "Показывайте рисунок в тот момент, когда о нём говорит диктор."
+      },
+      "desc": {
+        "en": "Explainroo turns a script and JavaScript scenes into a narrated video. Its local voice, word timing and browser renderer coordinate the picture and speech. Russian and Romanian are not supported in the current language guide.",
+        "ru": "Explainroo собирает ролик из текста и сцен на JavaScript. Локальная озвучка, разметка слов по времени и отрисовка в браузере помогают совместить речь с изображением. По текущей документации русский и румынский не поддерживаются."
+      },
+      "repo": "https://github.com/vincentsch/explainroo",
+      "url": "https://github.com/vincentsch/explainroo",
+      "route": "agents/skills/explainroo",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "We checked the README and language guide on 7 December 2026. The guide explicitly limits supported languages, including when using an outside voice. No installation or render was tested.",
+        "ru": "7 декабря 2026 года сверили README и руководство по языкам. Оно прямо ограничивает список поддерживаемых языков, в том числе при сторонней озвучке. Установку и рендер не проверяли."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A short English explanation",
+            "ru": "Короткое объяснение на английском"
+          },
+          "desc": {
+            "en": "Start with a fictional booking process and one sentence per action. English keeps this exercise within the documented language support.",
+            "ru": "Возьмите вымышленный процесс записи и по одному предложению на действие. Английский язык позволяет выполнить упражнение в пределах заявленной поддержки."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Voice, word timing and scenes",
+            "ru": "Голос, время слов и сцены"
+          },
+          "desc": {
+            "en": "The planned process generates narration, marks word times and renders the scene code against those cues. No audio or video is generated by this page.",
+            "ru": "По плану инструмент создаёт озвучку, определяет время слов и отрисовывает сцены по этим меткам. Эта страница не создаёт аудио или видео."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "An explainer to review",
+            "ru": "Объясняющий ролик для проверки"
+          },
+          "desc": {
+            "en": "A finished test should produce an MP4 with understandable narration and readable labels. Check those qualities in the actual file before publishing.",
+            "ru": "После тестового запуска ожидается MP4 с понятной речью и читаемыми подписями. Эти свойства нужно проверить в реальном файле перед публикацией."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check and prepare the computer",
+            "ru": "Проверьте и подготовьте компьютер"
+          },
+          "desc": {
+            "en": "The README gives this command to check dependencies and fetch the local voice components. It is an installation example, not a record of a completed setup.",
+            "ru": "Автор приводит эту команду для проверки зависимостей и загрузки локальной озвучки. Это пример установки, а не отчёт о выполненной настройке."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Give the agent the current manual",
+            "ru": "Передайте агенту актуальное руководство"
+          },
+          "desc": {
+            "en": "The documented entry point prints instructions for the coding agent. Read the language guide before choosing the narration.",
+            "ru": "Эта команда из README показывает инструкции для агента. Перед выбором озвучки прочитайте руководство по языкам."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Keep the skill if you use it regularly",
+            "ru": "Добавьте навык для повторной работы"
+          },
+          "desc": {
+            "en": "The README also documents installing the agent skill with skills.sh. This is optional after the npx workflow.",
+            "ru": "В README также есть установка навыка через skills.sh. Она пригодится для повторной работы; для знакомства с npx-процессом она необязательна."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Write the explanation",
+            "ru": "Напишите объяснение"
+          },
+          "desc": {
+            "en": "Choose one question and a supported narration language. Check the wording and facts before drawing the scenes.",
+            "ru": "Выберите один вопрос и поддерживаемый язык озвучки. Проверьте формулировки и факты до подготовки сцен."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Connect words and scenes",
+            "ru": "Свяжите слова со сценами"
+          },
+          "desc": {
+            "en": "Let the agent prepare the script and scene code. Ask which word introduces each drawing, number or label.",
+            "ru": "Поручите агенту подготовить текст и код сцен. Для рисунка, числа или подписи укажите слово, на котором элемент должен появиться."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Render and inspect",
+            "ru": "Соберите и проверьте"
+          },
+          "desc": {
+            "en": "Follow the generated manual to render and verify the video. Review speech, timing and text at the final viewing size.",
+            "ru": "Выполните сборку и проверку по руководству инструмента. Оцените речь, синхронизацию и читаемость текста в конечном размере видео."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A short English explanation",
+            "ru": "Короткое объяснение на английском"
+          },
+          "desc": {
+            "en": "Start with a fictional booking process and one sentence per action. English keeps this exercise within the documented language support.",
+            "ru": "Возьмите вымышленный процесс записи и по одному предложению на действие. Английский язык позволяет выполнить упражнение в пределах заявленной поддержки."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Voice, word timing and scenes",
+            "ru": "Голос, время слов и сцены"
+          },
+          "desc": {
+            "en": "The planned process generates narration, marks word times and renders the scene code against those cues. No audio or video is generated by this page.",
+            "ru": "По плану инструмент создаёт озвучку, определяет время слов и отрисовывает сцены по этим меткам. Эта страница не создаёт аудио или видео."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "An explainer to review",
+            "ru": "Объясняющий ролик для проверки"
+          },
+          "desc": {
+            "en": "A finished test should produce an MP4 with understandable narration and readable labels. Check those qualities in the actual file before publishing.",
+            "ru": "После тестового запуска ожидается MP4 с понятной речью и читаемыми подписями. Эти свойства нужно проверить в реальном файле перед публикацией."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "video-director",
+      "name": "Video Director",
+      "art": "video-director",
+      "poster": "video-director",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000029 · MIT",
+      "type": {
+        "en": "Direction and checks for coded videos",
+        "ru": "Режиссура и проверка роликов из кода"
+      },
+      "lead": {
+        "en": "Plan the film, build the scenes and check the rendered file.",
+        "ru": "Спланируйте ролик, создайте сцены и проверьте готовый файл."
+      },
+      "desc": {
+        "en": "Video Director guides a coding agent through short animated videos. It pairs direction rules with scripts that check the timeline and rendered video, including text, flashes, freezes and sound levels.",
+        "ru": "Video Director помогает агенту создавать короткие анимационные ролики кодом. В наборе есть правила режиссуры и скрипты проверки таймлайна и готового видео: текста, вспышек, зависших кадров и уровня звука."
+      },
+      "repo": "https://github.com/win4r/video-director",
+      "url": "https://github.com/win4r/video-director",
+      "route": "agents/skills/video-director",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "We read the README and skill file on 7 December 2026, including the setup and scope limits. We did not install the skill, render a film or run its QA scripts.",
+        "ru": "7 декабря 2026 года прочитали README и файл навыка, включая установку и ограничения применения. Навык не устанавливали, ролик не собирали, скрипты проверки не запускали."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "One message and a duration",
+            "ru": "Одна мысль и длительность"
+          },
+          "desc": {
+            "en": "The fictional booking service needs a 20-second phone video. Supply the message, sample labels and the required frame size.",
+            "ru": "Вымышленному сервису записи нужен 20-секундный ролик для телефона. Подготовьте мысль, учебные подписи и требуемый размер кадра."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Plan, code and inspect",
+            "ru": "Спланировать, написать код, проверить"
+          },
+          "desc": {
+            "en": "The proposed process turns the brief into a timeline, builds the animation and runs the plan and video checks. These stages are described here without executing them.",
+            "ru": "Предлагаемый процесс превращает задачу в таймлайн, создаёт анимацию и проверяет план и видео. Здесь описаны этапы, без их выполнения."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A film and evidence for review",
+            "ru": "Ролик и данные для приёмки"
+          },
+          "desc": {
+            "en": "Expect a video file, its timing plan and a report of checks and remaining issues. A person still needs to watch it before acceptance.",
+            "ru": "Ожидаются видеофайл, план времени и отчёт с проверками и оставшимися замечаниями. Перед приёмкой ролик должен посмотреть человек."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Copy the documented skill folder",
+            "ru": "Скопируйте папку навыка"
+          },
+          "desc": {
+            "en": "The README gives these commands for an environment with git and cp. They copy the inner skill folder into Claude Code’s personal skills; adapt the destination if you use a project folder.",
+            "ru": "В README приведены команды для окружения с git и cp. Они копируют внутреннюю папку навыка в личные навыки Claude Code. Для установки в проект нужно выбрать его папку навыков."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Check the rendering tools",
+            "ru": "Проверьте средства рендера"
+          },
+          "desc": {
+            "en": "Confirm that the project can render a simple scene and that the Python and FFmpeg dependencies are available. Installation of this skill alone does not provide that environment.",
+            "ru": "Убедитесь, что проект может отрисовать простую сцену, а Python-зависимости и FFmpeg доступны. Установка одного навыка не создаёт это окружение."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Set the brief and timing",
+            "ru": "Определите задачу и время"
+          },
+          "desc": {
+            "en": "Write one claim and the evidence for it. Give each scene a duration and decide how long text remains readable.",
+            "ru": "Запишите одну мысль и факты, которые её подтверждают. Задайте длительность сцен и время, в течение которого зритель читает текст."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Build the scenes",
+            "ru": "Создайте сцены"
+          },
+          "desc": {
+            "en": "Have the agent follow the skill’s planning gates and render the animation frame by frame. Keep the plan alongside the code.",
+            "ru": "Поручите агенту пройти этапы планирования из навыка и отрисовать анимацию покадрово. Храните план рядом с кодом."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check and revise",
+            "ru": "Проверьте и исправьте"
+          },
+          "desc": {
+            "en": "Use the timeline and video QA scripts described in the skill. Review the full film and revise specific defects before calling it ready.",
+            "ru": "Используйте описанные в навыке проверки таймлайна и видео. Посмотрите ролик целиком и исправьте конкретные дефекты перед приёмкой."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "One message and a duration",
+            "ru": "Одна мысль и длительность"
+          },
+          "desc": {
+            "en": "The fictional booking service needs a 20-second phone video. Supply the message, sample labels and the required frame size.",
+            "ru": "Вымышленному сервису записи нужен 20-секундный ролик для телефона. Подготовьте мысль, учебные подписи и требуемый размер кадра."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Plan, code and inspect",
+            "ru": "Спланировать, написать код, проверить"
+          },
+          "desc": {
+            "en": "The proposed process turns the brief into a timeline, builds the animation and runs the plan and video checks. These stages are described here without executing them.",
+            "ru": "Предлагаемый процесс превращает задачу в таймлайн, создаёт анимацию и проверяет план и видео. Здесь описаны этапы, без их выполнения."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A film and evidence for review",
+            "ru": "Ролик и данные для приёмки"
+          },
+          "desc": {
+            "en": "Expect a video file, its timing plan and a report of checks and remaining issues. A person still needs to watch it before acceptance.",
+            "ru": "Ожидаются видеофайл, план времени и отчёт с проверками и оставшимися замечаниями. Перед приёмкой ролик должен посмотреть человек."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "earshot",
+      "name": "Earshot",
+      "art": "earshot",
+      "poster": "earshot",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000030 · MIT",
+      "type": {
+        "en": "Sound effects and optional audio analysis",
+        "ru": "Звуковые эффекты и дополнительный анализ аудио"
+      },
+      "lead": {
+        "en": "Give an interface or a video a sound you can actually review.",
+        "ru": "Добавьте интерфейсу или ролику звук, который можно прослушать и оценить."
+      },
+      "desc": {
+        "en": "Earshot creates sound effects from a plain-language request using CPU rendering. The base package needs no generative audio model. Install the optional listen extra to add audio matching and soundtrack analysis.",
+        "ru": "Earshot создаёт звуковые эффекты по текстовому описанию на процессоре. Базовому пакету не нужна генеративная аудиомодель. Дополнение listen добавляет сопоставление звуков с описанием и анализ звуковой дорожки."
+      },
+      "repo": "https://github.com/Leonxlnx/earshot",
+      "url": "https://github.com/Leonxlnx/earshot",
+      "route": "agents/skills/earshot",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "We checked the current README and limits on 7 December 2026. The base package and optional listening models are described separately. No package was installed and no sound was rendered or evaluated.",
+        "ru": "7 декабря 2026 года сверили текущий README и ограничения. Базовый пакет и дополнительные модели анализа описаны отдельно. Пакет не устанавливали, звук не создавали и не оценивали."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A quiet confirmation",
+            "ru": "Спокойное подтверждение"
+          },
+          "desc": {
+            "en": "A fictional app needs a brief signal after saving a sample entry. Describe the event and the desired volume; no real customer action is involved.",
+            "ru": "Вымышленному приложению нужен короткий сигнал после сохранения учебной записи. Опишите событие и желаемую громкость; реальных действий клиента в примере нет."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Render, then listen",
+            "ru": "Создать и прослушать"
+          },
+          "desc": {
+            "en": "The proposed base workflow creates a WAV candidate. Optional listen can add measurements later. This page neither renders audio nor downloads models.",
+            "ru": "Предлагаемый базовый процесс создаёт пробный WAV. Дополнение listen может добавить измерения позже. Эта страница не создаёт аудио и не загружает модели."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A sound ready for a listening test",
+            "ru": "Звук для проверки на слух"
+          },
+          "desc": {
+            "en": "The expected file should be brief, audible and comfortable in context. These are acceptance criteria for a real test, not claims about a generated sample.",
+            "ru": "Ожидаемый файл должен быть коротким, различимым и комфортным в нужном месте. Это условия реального теста, а не описание уже созданного образца."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install the base package",
+            "ru": "Установите базовый пакет"
+          },
+          "desc": {
+            "en": "This README command installs sound creation without the listening models. The command is shown for reference and was not executed for this card.",
+            "ru": "Команда из README устанавливает создание звуков без моделей анализа. Здесь она приведена для справки; при подготовке карточки её не выполняли."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Try one documented sound request",
+            "ru": "Попробуйте запрос из документации"
+          },
+          "desc": {
+            "en": "The README starts with a soft success sound saved as WAV. Check the file by ear before adding it to a product.",
+            "ru": "В README первым примером показан мягкий сигнал успеха в WAV. Прослушайте файл перед добавлением в продукт."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Add analysis only when needed",
+            "ru": "Добавьте анализ при необходимости"
+          },
+          "desc": {
+            "en": "The README provides a separate installation for listening and MCP. The fetch command downloads the models ahead of first use.",
+            "ru": "В README есть отдельная установка для анализа звука и MCP. Команда fetch заранее загружает модели для первого использования."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Name the sound and its job",
+            "ru": "Назовите звук и его назначение"
+          },
+          "desc": {
+            "en": "Describe a concrete event and where the effect will play. For a first test, use a confirmation in a fictional interface.",
+            "ru": "Опишите конкретное событие и место воспроизведения. Для первого теста возьмите подтверждение в вымышленном интерфейсе."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Render a candidate",
+            "ru": "Создайте пробный вариант"
+          },
+          "desc": {
+            "en": "Generate a short file with the base package. Keep the original request so you can compare later changes with the same brief.",
+            "ru": "Создайте короткий файл базовым пакетом. Сохраните исходный запрос, чтобы сравнивать следующие варианты с одной задачей."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Listen in context",
+            "ru": "Прослушайте в нужном месте"
+          },
+          "desc": {
+            "en": "Play the sound with the interface or video. If you install listen, use its findings as additional evidence and keep the final decision with a listener.",
+            "ru": "Воспроизведите звук вместе с интерфейсом или видео. Если добавите listen, учитывайте его измерения, а окончательное решение принимайте после прослушивания."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A quiet confirmation",
+            "ru": "Спокойное подтверждение"
+          },
+          "desc": {
+            "en": "A fictional app needs a brief signal after saving a sample entry. Describe the event and the desired volume; no real customer action is involved.",
+            "ru": "Вымышленному приложению нужен короткий сигнал после сохранения учебной записи. Опишите событие и желаемую громкость; реальных действий клиента в примере нет."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Render, then listen",
+            "ru": "Создать и прослушать"
+          },
+          "desc": {
+            "en": "The proposed base workflow creates a WAV candidate. Optional listen can add measurements later. This page neither renders audio nor downloads models.",
+            "ru": "Предлагаемый базовый процесс создаёт пробный WAV. Дополнение listen может добавить измерения позже. Эта страница не создаёт аудио и не загружает модели."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A sound ready for a listening test",
+            "ru": "Звук для проверки на слух"
+          },
+          "desc": {
+            "en": "The expected file should be brief, audible and comfortable in context. These are acceptance criteria for a real test, not claims about a generated sample.",
+            "ru": "Ожидаемый файл должен быть коротким, различимым и комфортным в нужном месте. Это условия реального теста, а не описание уже созданного образца."
+          },
+          "kind": "dashboard"
+        }
+      ]
+    },
+    {
+      "id": "taste-skill",
+      "name": "Taste Skill",
+      "art": "taste-skill",
+      "poster": "taste-skill",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000031 · MIT",
+      "type": {
+        "en": "Website design guidance and browser checks",
+        "ru": "Дизайн сайтов и проверка в браузере"
+      },
+      "lead": {
+        "en": "Give a website a clear visual direction and check it in a browser.",
+        "ru": "Задайте сайту понятный стиль и проверьте результат в браузере."
+      },
+      "desc": {
+        "en": "Taste Skill helps a coding agent choose typography, photographs, icons and motion for a website, then inspect the page. The video mentions it as another project by Earshot’s author; it is outside the main eight-tool review.",
+        "ru": "Taste Skill помогает агенту подобрать шрифты, фотографии, иконки и анимацию для сайта, а затем проверить страницу. В видео он упомянут как другой проект автора Earshot и не входит в основной обзор восьми инструментов."
+      },
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "route": "agents/skills/taste-skill",
+      "categories": [
+        "agents",
+        "design"
+      ],
+      "evidence": {
+        "en": "We checked the README, requirements and moved-skill notes on 7 December 2026. The video description confirms the additional mention. The skill was not installed and no website was built with it.",
+        "ru": "7 декабря 2026 года сверили README, требования и сведения о перенесённых навыках. Дополнительное упоминание подтверждено описанием видео. Навык не устанавливали, сайт с его помощью не создавали."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A page brief and sample content",
+            "ru": "Задача страницы и учебные материалы"
+          },
+          "desc": {
+            "en": "A fictional repair studio needs a service page. Supply the sample service description, the intended action and clearly labelled reference photographs.",
+            "ru": "Вымышленной ремонтной студии нужна страница услуги. Подготовьте учебное описание, целевое действие и явно обозначенные фотографии для примера."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Design and browser review",
+            "ru": "Дизайн и проверка в браузере"
+          },
+          "desc": {
+            "en": "The proposed process chooses a direction, builds the draft and checks several screen widths. This page outlines that process without installing or running Taste Skill.",
+            "ru": "Предлагаемый процесс выбирает оформление, собирает черновик и проверяет несколько ширин экрана. Здесь описаны этапы без установки и запуска Taste Skill."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A page you can assess",
+            "ru": "Страница для оценки"
+          },
+          "desc": {
+            "en": "Expect a draft, desktop and phone screenshots, and remaining issues. Approve it only after checking the message and actions as well as the visual design.",
+            "ru": "Ожидаются черновик, скриншоты для компьютера и телефона и список замечаний. Перед одобрением проверьте смысл и действия на странице вместе с оформлением."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install the current skill",
+            "ru": "Установите текущий навык"
+          },
+          "desc": {
+            "en": "The author documents this skills CLI command for design-taste-frontend. It is presented as a setup instruction and has not been run here.",
+            "ru": "Автор приводит эту команду skills CLI для design-taste-frontend. Здесь она показана как инструкция и не выполнялась."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Prepare the page brief",
+            "ru": "Подготовьте задачу для страницы"
+          },
+          "desc": {
+            "en": "Provide the business facts, audience, action and available photographs. Mark any fictional content as sample material.",
+            "ru": "Укажите факты о бизнесе, аудиторию, целевое действие и доступные фотографии. Вымышленные сведения отметьте как учебные."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check browser access",
+            "ru": "Проверьте доступ к браузеру"
+          },
+          "desc": {
+            "en": "The skill’s scripts need an installed supported browser. Follow the README if its location must be set through CHROME_PATH.",
+            "ru": "Скриптам навыка нужен установленный поддерживаемый браузер. Если требуется явно указать его расположение через CHROME_PATH, следуйте README."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Choose the direction",
+            "ru": "Выберите оформление"
+          },
+          "desc": {
+            "en": "Ask the agent to explain the proposed typography, photographs and layout in relation to the page’s purpose. Keep the factual content visible in the review.",
+            "ru": "Попросите агента объяснить выбор шрифтов, фотографий и вёрстки через задачу страницы. При оценке оформления держите перед собой проверенный текст."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Build one page",
+            "ru": "Соберите одну страницу"
+          },
+          "desc": {
+            "en": "Start with a draft and use the project’s existing stack. Label temporary photographs and sample claims so they are not mistaken for real business material.",
+            "ru": "Начните с черновика в текущем стеке проекта. Подпишите временные фотографии и учебные утверждения, чтобы их не приняли за реальные данные бизнеса."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Inspect desktop and phone layouts",
+            "ru": "Проверьте компьютер и телефон"
+          },
+          "desc": {
+            "en": "Use the documented browser checks and review screenshots. Fix unreadable text, missing images and awkward spacing before accepting the page.",
+            "ru": "Выполните описанные браузерные проверки и посмотрите скриншоты. До приёмки исправьте нечитаемый текст, отсутствующие изображения и неудобные отступы."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A page brief and sample content",
+            "ru": "Задача страницы и учебные материалы"
+          },
+          "desc": {
+            "en": "A fictional repair studio needs a service page. Supply the sample service description, the intended action and clearly labelled reference photographs.",
+            "ru": "Вымышленной ремонтной студии нужна страница услуги. Подготовьте учебное описание, целевое действие и явно обозначенные фотографии для примера."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Design and browser review",
+            "ru": "Дизайн и проверка в браузере"
+          },
+          "desc": {
+            "en": "The proposed process chooses a direction, builds the draft and checks several screen widths. This page outlines that process without installing or running Taste Skill.",
+            "ru": "Предлагаемый процесс выбирает оформление, собирает черновик и проверяет несколько ширин экрана. Здесь описаны этапы без установки и запуска Taste Skill."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A page you can assess",
+            "ru": "Страница для оценки"
+          },
+          "desc": {
+            "en": "Expect a draft, desktop and phone screenshots, and remaining issues. Approve it only after checking the message and actions as well as the visual design.",
+            "ru": "Ожидаются черновик, скриншоты для компьютера и телефона и список замечаний. Перед одобрением проверьте смысл и действия на странице вместе с оформлением."
+          },
+          "kind": "dashboard"
         }
       ]
     }
