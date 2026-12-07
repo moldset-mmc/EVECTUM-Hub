@@ -20,7 +20,8 @@
     "web-extraction": "assets/platinum/web-extraction.webp",
     "radiant": "assets/platinum/radiant-768.webp",
     "animation-handbook": "assets/platinum/animation-handbook-768.webp",
-    "diagram-design": "assets/platinum/diagram-design-768.webp"
+    "diagram-design": "assets/platinum/diagram-design-768.webp",
+    "marketing-skills": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/marketing-skills-768.webp"
   },
   "categories": [
     {
@@ -121,7 +122,8 @@
           },
           "tools": [
             "drama",
-            "diagram-design"
+            "diagram-design",
+            "marketing-skills"
           ]
         },
         {
@@ -154,7 +156,8 @@
       "tools": [
         "drama",
         "fde",
-        "diagram-design"
+        "diagram-design",
+        "marketing-skills"
       ]
     },
     {
@@ -2600,6 +2603,179 @@
             "ru": "Перед экспортом проверьте обе ветки и читаемость подписей. Показанные файлы обозначают ожидаемые форматы; это не результаты рабочего запуска."
           },
           "kind": "download"
+        }
+      ]
+    },
+    {
+      "id": "marketing-skills",
+      "name": "Marketing Skills",
+      "art": "marketing-skills",
+      "poster": "marketing-skills",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000016 · 2.14.47 · MIT",
+      "type": {
+        "en": "Marketing skills for AI assistants",
+        "ru": "Маркетинговые навыки для ИИ-помощников"
+      },
+      "lead": {
+        "en": "Give Codex or Claude Code a marketing task it can work through step by step.",
+        "ru": "Поручите Codex или Claude Code конкретную задачу по маркетингу."
+      },
+      "desc": {
+        "en": "Corey Haines wrote 53 skills for jobs like rewriting a landing page, reviewing ads and planning how to measure results. Try one on the booking button at a fictional body shop.",
+        "ru": "Кори Хейнс собрал 53 инструкции для задач маркетолога. Одни помогают переписать страницу услуги, другие — разобрать рекламу или выбрать, как измерить результат. Попробуйте на примере записи в вымышленный автосервис."
+      },
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "route": "agents/skills/marketing-skills",
+      "categories": [
+        "agents"
+      ],
+      "evidence": {
+        "en": "We checked the Codex manifest, MIT license, setup instructions and 53 skill files at the source revision linked below. We did not install the collection or run a campaign.",
+        "ru": "Сверили манифест Codex, лицензию MIT, руководство по установке и наличие 53 файлов навыков. Практический запуск набора и проверка рекламных кампаний не проводились."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "What does the button promise?",
+            "ru": "Что обещает кнопка?"
+          },
+          "desc": {
+            "en": "The sample page offers an inspection. Its button says “Learn more”, but opens a request form. Give the assistant the page text and explain what happens after a click.",
+            "ru": "На странице предлагают осмотр. Кнопка «Подробнее» открывает форму заявки. Дайте помощнику текст страницы и объясните, куда ведёт кнопка."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Name the action the visitor can take",
+            "ru": "Назовите действие, которое ждёт клиента"
+          },
+          "desc": {
+            "en": "Ask for an alternative label that describes the next step. Our proposed variant is “Request an inspection”. Keep the form and the rest of the page identical for the comparison.",
+            "ru": "Попросите предложить надпись, которая объясняет следующий шаг. Наш вариант — «Запросить осмотр». Форму и остальной текст оставьте прежними, чтобы проверить именно надпись."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Count completed requests",
+            "ru": "Считайте отправленные заявки"
+          },
+          "desc": {
+            "en": "For each variant, divide the number of visitors whose request was accepted by the number who saw that variant. Decide the sample size and stopping rule before collecting results.",
+            "ru": "Для каждого варианта разделите число посетителей, чью заявку приняла форма, на число посетителей, видевших этот вариант. Заранее определите размер выборки и когда подведёте итоги."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Read one skill",
+            "ru": "Прочитайте одну инструкцию"
+          },
+          "desc": {
+            "en": "Start with the CRO skill linked below. It covers service pages, calls to action and forms. You can read it in your browser.",
+            "ru": "Откройте инструкцию cro по ссылке ниже. В ней разбираются страницы услуг, кнопки и формы. Для чтения достаточно браузера."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Add the two skills you need",
+            "ru": "Добавьте два нужных навыка"
+          },
+          "desc": {
+            "en": "For this exercise, install the page review and copywriting skills in your project. The author documents this command. Select the agent you use when prompted.",
+            "ru": "Для упражнения нужны навыки разбора страниц и редактирования текста. Автор приводит такую команду для установки в проект. В предложенном списке выберите своего помощника."
+          },
+          "kind": "code"
+        },
+        {
+          "title": {
+            "en": "Give the assistant a short brief",
+            "ru": "Опишите услугу и клиента"
+          },
+          "desc": {
+            "en": "Supply the current page text, the intended reader and the action you want them to take. Sample copy is enough. Live figures require a separate data source.",
+            "ru": "Дайте помощнику текст страницы, опишите клиента и действие, которого вы от него ждёте. Для первого разбора хватит вымышленного примера. Фактические показатели берут отдельно из аналитики."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Ask for one observation",
+            "ru": "Попросите найти одно препятствие"
+          },
+          "desc": {
+            "en": "Have the assistant quote the wording it would change. Ask why a visitor might hesitate there.",
+            "ru": "Попросите процитировать одно место, где посетитель может остановиться, и объяснить причину."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Write one alternative",
+            "ru": "Подготовьте один вариант"
+          },
+          "desc": {
+            "en": "Ask the copywriting skill for a short button label. Check that the form actually delivers what the wording promises.",
+            "ru": "Попросите навык copywriting предложить короткую надпись для кнопки. Убедитесь, что за ней действительно происходит то, что обещано посетителю."
+          },
+          "kind": "code"
+        },
+        {
+          "title": {
+            "en": "Write down the decision rule",
+            "ru": "Запишите, как оцените результат"
+          },
+          "desc": {
+            "en": "Use the A/B testing guide to define an outcome and how long to collect data. Include visitors who leave without sending a request.",
+            "ru": "По инструкции ab-testing выберите показатель и условия завершения теста. В общее число посетителей включите и тех, кто ушёл без заявки."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "What does the button promise?",
+            "ru": "Что обещает кнопка?"
+          },
+          "desc": {
+            "en": "The sample page offers an inspection. Its button says “Learn more”, but opens a request form. Give the assistant the page text and explain what happens after a click.",
+            "ru": "На странице предлагают осмотр. Кнопка «Подробнее» открывает форму заявки. Дайте помощнику текст страницы и объясните, куда ведёт кнопка."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Name the action the visitor can take",
+            "ru": "Назовите действие, которое ждёт клиента"
+          },
+          "desc": {
+            "en": "Ask for an alternative label that describes the next step. Our proposed variant is “Request an inspection”. Keep the form and the rest of the page identical for the comparison.",
+            "ru": "Попросите предложить надпись, которая объясняет следующий шаг. Наш вариант — «Запросить осмотр». Форму и остальной текст оставьте прежними, чтобы проверить именно надпись."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Count completed requests",
+            "ru": "Считайте отправленные заявки"
+          },
+          "desc": {
+            "en": "For each variant, divide the number of visitors whose request was accepted by the number who saw that variant. Decide the sample size and stopping rule before collecting results.",
+            "ru": "Для каждого варианта разделите число посетителей, чью заявку приняла форма, на число посетителей, видевших этот вариант. Заранее определите размер выборки и когда подведёте итоги."
+          },
+          "kind": "dashboard"
         }
       ]
     }
