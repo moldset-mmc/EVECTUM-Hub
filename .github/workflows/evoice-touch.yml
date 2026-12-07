@@ -1,0 +1,21 @@
+name: E-Voice mobile gestures
+on:
+  push:
+    branches: [qa/evoice-touch-20261207]
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: node scripts/build.mjs && git diff --exit-code -- docs
+      - run: node .github/qa/gesture-regression.mjs docs/assets/platinum/catalog-orbit.js
+      - run: python3 -m venv "$RUNNER_TEMP/voice-test" && "$RUNNER_TEMP/voice-test/bin/pip" install playwright==1.55.0
+      - run: "$RUNNER_TEMP/voice-test/bin/python -m playwright install --with-deps chromium"
+      - name: Test native touch input on the proposed build
+        run: "$RUNNER_TEMP/voice-test/bin/python .github/qa/mobile_gestures.py"
+      - name: Test native touch input against the published site
+        if: ${{ github.run_attempt > 1 }}
+        run: "$RUNNER_TEMP/voice-test/bin/python .github/qa/mobile_gestures.py --live"
