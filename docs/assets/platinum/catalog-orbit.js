@@ -85,7 +85,7 @@
       autoWanted = false; suspend();
     }
     function syncPlayback() {
-      if (!autoWanted || destroyed || reduced.matches || doc.hidden || !inView || cards.length < 2) { suspend(); return; }
+      if (!autoWanted || pointer || destroyed || reduced.matches || doc.hidden || !inView || cards.length < 2) { suspend(); return; }
       if (!playing) { playing = true; controls(); }
       if (!pending) schedule();
     }
@@ -240,17 +240,24 @@
       event.preventDefault(); event.stopPropagation(); stop();
       choose(wrap(destinations[event.key], cards.length), {source:'keyboard', focusCard:!!cardAt(event.target)});
     }
+    function gestureAxis(dx, dy) {
+      const x = Math.abs(dx), y = Math.abs(dy);
+      if (Math.max(x, y) <= 9) return null;
+      if (x > y * 1.1) return 'x';
+      if (y > x * 1.1) return 'y';
+      return null;
+    }
     function pointerDown(event) {
       if (event.isPrimary === false || (event.pointerType === 'mouse' && event.button !== 0) || cards.length < 2) return;
-      stop(); suppressClick = false;
       pointer = {id:event.pointerId, x:event.clientX, y:event.clientY, dx:0, axis:null};
+      if (event.pointerType === 'mouse') stop(); else suspend();
+      suppressClick = false;
     }
     function pointerMove(event) {
       if (!pointer || event.pointerId !== pointer.id) return;
       const dx = event.clientX - pointer.x, dy = event.clientY - pointer.y;
-      if (!pointer.axis && Math.max(Math.abs(dx), Math.abs(dy)) > 9) {
-        if (Math.abs(dx) > Math.abs(dy) * 1.1) pointer.axis = 'x';
-        else if (Math.abs(dy) > Math.abs(dx) * 1.1) pointer.axis = 'y';
+      if (!pointer.axis) {
+        pointer.axis = gestureAxis(dx, dy);
         if (pointer.axis === 'x') {
           try { viewport.setPointerCapture(event.pointerId); } catch { /* Pointer may have left the document. */ }
           attr(root, 'data-orbit-dragging', 'true');
@@ -270,12 +277,17 @@
       if (dragFrame !== null) { win.cancelAnimationFrame(dragFrame); dragFrame = null; }
       attr(root, 'data-orbit-dragging', null);
       try { if (viewport.hasPointerCapture?.(event.pointerId)) viewport.releasePointerCapture(event.pointerId); } catch { /* Already released. */ }
-      if (drag.axis !== 'x') return;
+      // A fast flick can finish before the browser delivers the last move.
+      const dx = !cancelled && Number.isFinite(event.clientX) ? event.clientX - drag.x : drag.dx;
+      const dy = Number.isFinite(event.clientY) ? event.clientY - drag.y : 0;
+      const axis = drag.axis || (!cancelled && gestureAxis(dx, dy));
+      if (axis !== 'x') { syncPlayback(); return; }
+      stop();
       suppressClick = true;
       win.clearTimeout(suppressTimer);
       suppressTimer = win.setTimeout(() => { suppressClick = false; }, 400);
       const threshold = Math.max(32, Math.min(70, cardWidth * .16));
-      if (!cancelled && Math.abs(drag.dx) >= threshold) choose(wrap(targetIndex + (drag.dx < 0 ? 1 : -1), cards.length), {source:'swipe'});
+      if (!cancelled && Math.abs(dx) >= threshold) choose(wrap(targetIndex + (dx < 0 ? 1 : -1), cards.length), {source:'swipe'});
       else pose(targetIndex, 0, reduced.matches);
     }
     function wheel(event) {

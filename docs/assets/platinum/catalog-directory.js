@@ -9,7 +9,7 @@
   const empty = document.getElementById('directory-empty');
   const ru = document.documentElement.lang === 'ru';
   const orbitRoot = document.getElementById('directory-orbit');
-  const orbit = orbitRoot && window.EvectumOrbit?.mount(orbitRoot);
+  let orbit;
   let category = new URLSearchParams(location.search).get('collection') || 'all';
   if (!filters.some(f => f.dataset.filter === category)) category = 'all';
   const normalize = value => value.toLocaleLowerCase().normalize('NFKD').replace(/\p{Diacritic}/gu, '').trim();
@@ -34,4 +34,5 @@
   filters.forEach(button => button.addEventListener('click', () => { category = button.dataset.filter; update(); }));
   document.getElementById('directory-reset').addEventListener('click', () => { category = 'all'; input.value = ''; update(); input.focus(); });
   update();
+  orbit = orbitRoot && window.EvectumOrbit?.mount(orbitRoot);
 })();
