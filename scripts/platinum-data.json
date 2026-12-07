@@ -19,7 +19,8 @@
     "scrapling": "assets/platinum/scrapling-768.webp",
     "web-extraction": "assets/platinum/web-extraction.webp",
     "radiant": "assets/platinum/radiant-768.webp",
-    "animation-handbook": "assets/platinum/animation-handbook-768.webp"
+    "animation-handbook": "assets/platinum/animation-handbook-768.webp",
+    "diagram-design": "assets/platinum/diagram-design-768.webp"
   },
   "categories": [
     {
@@ -119,7 +120,8 @@
             "ru": "Используйте готовые инструкции для повторяющихся задач."
           },
           "tools": [
-            "drama"
+            "drama",
+            "diagram-design"
           ]
         },
         {
@@ -151,7 +153,8 @@
       ],
       "tools": [
         "drama",
-        "fde"
+        "fde",
+        "diagram-design"
       ]
     },
     {
@@ -185,7 +188,8 @@
             "ru": "Покажите помощнику редактируемый макет."
           },
           "tools": [
-            "pencil"
+            "pencil",
+            "diagram-design"
           ]
         },
         {
@@ -219,7 +223,8 @@
       "tools": [
         "pencil",
         "radiant",
-        "animation-handbook"
+        "animation-handbook",
+        "diagram-design"
       ]
     },
     {
@@ -2432,6 +2437,169 @@
             "ru": "Скопируйте задание, уточните, какие карточки нужно изменить, и проверьте полученную страницу. Показанный результат — цель проверки, а не отчёт об успешном внедрении."
           },
           "kind": "code"
+        }
+      ]
+    },
+    {
+      "id": "diagram-design",
+      "name": "Diagram Design",
+      "art": "diagram-design",
+      "poster": "diagram-design",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000015 · v2.6.194 · MIT",
+      "type": {
+        "en": "Diagrams and flowcharts",
+        "ru": "Схемы и диаграммы"
+      },
+      "lead": {
+        "en": "Describe a process. Get a diagram ready to share.",
+        "ru": "Опишите процесс и получите схему для сайта или презентации."
+      },
+      "desc": {
+        "en": "Give your assistant the steps of a process, the parts of a system or the stages of a customer journey. Diagram Design provides 54 diagram types and rules for matching your brand. The result is one HTML file with vector graphics, with export to SVG and PNG.",
+        "ru": "Расскажите помощнику, как устроен процесс, система или путь клиента. В Diagram Design есть 54 типа схем и правила оформления под ваш бренд. Результат — один HTML-файл с векторной графикой, который можно экспортировать в SVG и PNG."
+      },
+      "repo": "https://github.com/cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "route": "design-development/design-to-code/diagram-design",
+      "categories": [
+        "design",
+        "agents"
+      ],
+      "evidence": {
+        "en": "We reviewed the README, skill guide, Codex plugin manifest and MIT license at commit bba73a8, version 2.6.194. Installation, generated diagrams, imports and exports have not been tested here. Russian and Romanian output quality remains untested.",
+        "ru": "Изучили README, руководство навыка, манифест плагина Codex и лицензию MIT в коммите bba73a8, версия 2.6.194. Установку, создание схем, импорт и экспорт здесь не проверяли. Качество результата на русском и румынском тоже не проверено."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A new enquiry reaches the CRM",
+            "ru": "Новая заявка поступает в CRM"
+          },
+          "desc": {
+            "en": "List the steps and one decision: are the contact details complete? This scene is an explanatory illustration; it does not run Diagram Design.",
+            "ru": "Перечислите шаги и один вопрос: хватает ли контактных данных? Эта сцена объясняет работу навыка; сам Diagram Design здесь не запущен."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "The assistant lays out the flow",
+            "ru": "Помощник собирает блок-схему"
+          },
+          "desc": {
+            "en": "The intended diagram leads to scheduling a call when contact details are complete, or requesting the missing details. Colors and fonts follow the selected style.",
+            "ru": "Если контактные данные заполнены, схема ведёт к назначению звонка. Если чего-то не хватает — к уточнению данных. Цвета и шрифты соответствуют выбранному оформлению."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Review HTML, then export SVG or PNG",
+            "ru": "Проверьте HTML и сохраните SVG или PNG"
+          },
+          "desc": {
+            "en": "Check both paths and the readability of the labels before exporting. The pictured files show the expected formats; they are not results of a live test.",
+            "ru": "Перед экспортом проверьте обе ветки и читаемость подписей. Показанные файлы обозначают ожидаемые форматы; это не результаты рабочего запуска."
+          },
+          "kind": "download"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install the skill",
+            "ru": "Установите навык"
+          },
+          "desc": {
+            "en": "The official cross-agent command lets you choose a supported assistant. For Codex, the README also describes a native plugin installation. Choose one installation method. These instructions have not been run in this review.",
+            "ru": "Официальная команда предлагает выбрать подходящего помощника. Для Codex в README также описана установка через каталог плагинов. Выберите один способ. При подготовке обзора эти команды не запускались."
+          },
+          "kind": "download"
+        },
+        {
+          "title": {
+            "en": "Set the appearance",
+            "ru": "Задайте оформление"
+          },
+          "desc": {
+            "en": "Ask the assistant to use your website’s colors and fonts, or provide them yourself. Review the proposed choices. For a file that works without font downloads, request system fonts.",
+            "ru": "Попросите помощника взять цвета и шрифты с вашего сайта или задайте их сами. Проверьте предложенное оформление. Если файл должен работать без загрузки шрифтов, попросите использовать системные."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Start with a short process",
+            "ru": "Начните с короткого процесса"
+          },
+          "desc": {
+            "en": "Use the fictional CRM example below. Ask for a static flowchart with one decision and save it as crm-flow.html. Keep the labels short enough to read.",
+            "ru": "Возьмите учебный пример CRM ниже. Попросите статичную блок-схему с одним вопросом и сохраните её как crm-flow.html. Подписи должны быть короткими и читаемыми."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Check the meaning and layout",
+            "ru": "Проверьте смысл и вёрстку"
+          },
+          "desc": {
+            "en": "Open the HTML in a browser. Follow both branches, check the wording and look for overlapping text or arrows. Ask the assistant to run the included self_check.py and verify_geometry.py checks and fix the findings.",
+            "ru": "Откройте HTML в браузере. Пройдите обе ветки, прочитайте подписи и проверьте, не перекрывают ли друг друга текст и стрелки. Попросите помощника запустить встроенные проверки self_check.py и verify_geometry.py и исправить замечания."
+          },
+          "kind": "report"
+        },
+        {
+          "title": {
+            "en": "Export the checked diagram",
+            "ru": "Экспортируйте проверенную схему"
+          },
+          "desc": {
+            "en": "Keep the HTML for later edits. Ask for SVG for a design file or PNG for a slide. PNG export needs Playwright and Chromium. Open the exported file and check its labels and boundaries again.",
+            "ru": "Сохраните HTML для дальнейших правок. Попросите SVG для макета или PNG для слайда. Для экспорта PNG нужны Playwright и Chromium. Откройте готовый файл и ещё раз проверьте подписи и края схемы."
+          },
+          "kind": "download"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "A new enquiry reaches the CRM",
+            "ru": "Новая заявка поступает в CRM"
+          },
+          "desc": {
+            "en": "List the steps and one decision: are the contact details complete? This scene is an explanatory illustration; it does not run Diagram Design.",
+            "ru": "Перечислите шаги и один вопрос: хватает ли контактных данных? Эта сцена объясняет работу навыка; сам Diagram Design здесь не запущен."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "The assistant lays out the flow",
+            "ru": "Помощник собирает блок-схему"
+          },
+          "desc": {
+            "en": "The intended diagram leads to scheduling a call when contact details are complete, or requesting the missing details. Colors and fonts follow the selected style.",
+            "ru": "Если контактные данные заполнены, схема ведёт к назначению звонка. Если чего-то не хватает — к уточнению данных. Цвета и шрифты соответствуют выбранному оформлению."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Review HTML, then export SVG or PNG",
+            "ru": "Проверьте HTML и сохраните SVG или PNG"
+          },
+          "desc": {
+            "en": "Check both paths and the readability of the labels before exporting. The pictured files show the expected formats; they are not results of a live test.",
+            "ru": "Перед экспортом проверьте обе ветки и читаемость подписей. Показанные файлы обозначают ожидаемые форматы; это не результаты рабочего запуска."
+          },
+          "kind": "download"
         }
       ]
     }
