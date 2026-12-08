@@ -249,7 +249,9 @@
             "caliper",
             "anti-slop",
             "caveman",
-            "ponytail"
+            "ponytail",
+            "romanian-humanizer",
+            "humanizer-ru"
           ]
         },
         {
@@ -8111,6 +8113,467 @@
           }
         ]
       }
+    },
+    {
+      "slug": "romanian-humanizer",
+      "id": "EH-000045",
+      "name": "Romanian Humanizer",
+      "url": "https://github.com/apetcu/skills/tree/main/skills/romanian-humanizer",
+      "docs": "https://github.com/apetcu/skills/blob/main/skills/romanian-humanizer/SKILL.md",
+      "license": "Apache-2.0",
+      "type": {
+        "en": "Romanian editing skill",
+        "ru": "Навык редактирования румынского текста"
+      },
+      "lead": {
+        "en": "Make Romanian drafts read naturally and keep the original meaning.",
+        "ru": "Отредактируйте румынский черновик, сохранив его смысл."
+      },
+      "summary": {
+        "en": "The skill from apetcu gives an AI assistant 26 editing patterns, including 12 specific to Romanian. It helps spot literal translations, heavy phrasing and missing Romanian diacritics.",
+        "ru": "Навык из репозитория apetcu даёт ИИ-помощнику 26 правил редактуры, из них 12 для румынского. Он помогает заметить кальки, тяжёлые обороты и пропущенные диакритические знаки."
+      },
+      "verification": {
+        "en": "We read SKILL.md, the examples in references and the Apache-2.0 license. We have not tested rewriting in a separate assistant.",
+        "ru": "Прочитали SKILL.md, примеры в references и лицензию Apache-2.0. Переписывание текста в отдельном помощнике не проверяли."
+      },
+      "why": {
+        "en": "Use it on a Romanian website draft, an email or a client message that reads like a literal translation.",
+        "ru": "Попробуйте на румынском тексте сайта, письме или сообщении клиенту, если фразы звучат как дословный перевод."
+      },
+      "features": {
+        "en": [
+          "Spot constructions copied from another language.",
+          "Restore Romanian spelling marks such as ă, â, î, ș and ț.",
+          "Ask for a small edit that keeps names, dates and figures."
+        ],
+        "ru": [
+          "Найти обороты, перенесённые из другого языка.",
+          "Восстановить румынские знаки ă, â, î, ș и ț.",
+          "Попросить точечную правку с сохранением имён, дат и чисел."
+        ]
+      },
+      "start": {
+        "en": "Start with one paragraph and tell the assistant who will read it.",
+        "ru": "Начните с одного абзаца и скажите помощнику, кто будет его читать."
+      },
+      "limits": {
+        "en": "The skill consists of editing instructions. Results depend on the assistant. Review terminology, local usage and all original facts before publishing.",
+        "ru": "Навык состоит из инструкций по редактуре. Результат зависит от помощника. Перед публикацией проверьте термины, местное словоупотребление и факты исходника."
+      },
+      "guide": {
+        "description": {
+          "en": "Use one Romanian paragraph to practise removing a literal translation and checking that a deadline survives the edit.",
+          "ru": "На одном румынском абзаце уберите кальку и проверьте, сохранился ли срок."
+        },
+        "requirements": {
+          "en": [
+            "A draft in Romanian and an AI assistant that can load Agent Skills or read the supplied instruction files.",
+            "A copy of the original text for comparison."
+          ],
+          "ru": [
+            "Черновик на румынском и ИИ-помощник, который поддерживает Agent Skills или может прочитать файлы инструкций.",
+            "Копия исходного текста для сверки."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Open the skill folder",
+              "ru": "Откройте папку навыка"
+            },
+            "body": {
+              "en": "Read SKILL.md and its references folder from the original project.",
+              "ru": "Прочитайте SKILL.md и папку references в оригинальном проекте."
+            }
+          },
+          {
+            "title": {
+              "en": "Give the assistant the instructions",
+              "ru": "Передайте помощнику инструкции"
+            },
+            "body": {
+              "en": "Use your assistant’s method for adding an Agent Skill. Keep the references folder with SKILL.md. In a chat without skill installation, provide both the instructions and the relevant reference text.",
+              "ru": "Добавьте навык способом, который поддерживает ваш помощник. Оставьте папку references рядом с SKILL.md. Если чат не умеет устанавливать навыки, передайте инструкцию и нужный фрагмент справочника."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Describe the reader and purpose",
+              "ru": "Опишите читателя и задачу"
+            },
+            "body": {
+              "en": "Paste a Romanian paragraph and say where it will appear. Mark any wording or terms you need to keep.",
+              "ru": "Вставьте румынский абзац и скажите, где он будет опубликован. Укажите термины и формулировки, которые нужно сохранить."
+            }
+          },
+          {
+            "title": {
+              "en": "Ask for a focused edit",
+              "ru": "Попросите точечную правку"
+            },
+            "body": {
+              "en": "Ask for natural Romanian, correct diacritics and the same facts. Request the revised paragraph and a short list of edits.",
+              "ru": "Попросите естественный румынский, правильную диакритику и сохранение фактов. Запросите новый абзац и короткий список правок."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare both versions",
+              "ru": "Сверьте обе версии"
+            },
+            "body": {
+              "en": "Check names, quantities and deadlines against the source. Read the final paragraph aloud to check the tone.",
+              "ru": "Проверьте имена, числа и сроки по исходнику. Прочитайте итоговый абзац вслух и оцените тон."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A short booking message",
+            "ru": "Короткое сообщение о записи"
+          },
+          "task": {
+            "en": "Simplify a Romanian request to send photos by 15 December before booking.",
+            "ru": "Упростите румынскую просьбу прислать фотографии для записи до 15 декабря."
+          },
+          "result": {
+            "en": "The message says what to send and keeps 15 December as the deadline.",
+            "ru": "Из сообщения понятно, что нужно прислать, а срок остаётся прежним — 15 декабря."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The text still sounds translated",
+              "ru": "Текст всё ещё похож на перевод"
+            },
+            "body": {
+              "en": "Ask the assistant to point out the awkward construction, then give it one example of the tone you want.",
+              "ru": "Попросите помощника назвать неудачный оборот и дайте один пример нужного тона."
+            }
+          },
+          {
+            "title": {
+              "en": "A date or term changed",
+              "ru": "Изменилась дата или термин"
+            },
+            "body": {
+              "en": "Restore the original detail and ask the assistant to edit the surrounding words only.",
+              "ru": "Верните исходную деталь и попросите отредактировать только окружающий текст."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Draft",
+              "ru": "Черновик"
+            },
+            "value": {
+              "en": "Start with the original paragraph",
+              "ru": "Возьмите исходный абзац"
+            },
+            "body": {
+              "en": "The photos and the 15 December deadline both matter.",
+              "ru": "Важно сохранить просьбу прислать фотографии и срок до 15 декабря."
+            }
+          },
+          {
+            "title": {
+              "en": "Edit",
+              "ru": "Правка"
+            },
+            "value": {
+              "en": "Replace the heavy opening",
+              "ru": "Упростите начало фразы"
+            },
+            "body": {
+              "en": "The customer needs a clear request. Keep natural Romanian diacritics.",
+              "ru": "Клиенту нужна понятная просьба. Сохраните румынские диакритические знаки."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare",
+              "ru": "Сверка"
+            },
+            "value": {
+              "en": "Check what stayed the same",
+              "ru": "Проверьте, что сохранилось"
+            },
+            "body": {
+              "en": "Compare the two versions and confirm the action and the deadline.",
+              "ru": "Сравните версии и проверьте, что действие и срок сохранились."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Original skill folder",
+              "ru": "Папка оригинального навыка"
+            },
+            "url": "https://github.com/apetcu/skills/tree/main/skills/romanian-humanizer"
+          },
+          {
+            "label": {
+              "en": "Editing instructions",
+              "ru": "Инструкция по редактуре"
+            },
+            "url": "https://github.com/apetcu/skills/blob/main/skills/romanian-humanizer/SKILL.md"
+          },
+          {
+            "label": {
+              "en": "Pattern reference",
+              "ru": "Справочник шаблонов"
+            },
+            "url": "https://github.com/apetcu/skills/blob/main/skills/romanian-humanizer/references/patterns.md"
+          },
+          {
+            "label": {
+              "en": "Apache-2.0 license",
+              "ru": "Лицензия Apache-2.0"
+            },
+            "url": "https://github.com/apetcu/skills/blob/main/LICENSE"
+          }
+        ]
+      },
+      "art": "romanian-humanizer",
+      "status": "documented"
+    },
+    {
+      "slug": "humanizer-ru",
+      "id": "EH-000046",
+      "name": "humanizer-ru",
+      "url": "https://github.com/Vladimir-Human/humanizer-ru",
+      "docs": "https://github.com/Vladimir-Human/humanizer-ru/blob/v3.7.1/SKILL.md",
+      "license": "MIT",
+      "type": {
+        "en": "Russian editing skill",
+        "ru": "Навык редактирования русского текста"
+      },
+      "lead": {
+        "en": "Remove boilerplate from Russian drafts and check the facts after editing.",
+        "ru": "Уберите канцелярит из русского черновика и сверьте факты после правки."
+      },
+      "summary": {
+        "en": "Vladimir-Human’s editing skill helps an assistant find stock phrases, bureaucratic language and awkward translations. It can flag issues before you ask for a rewrite.",
+        "ru": "Навык Владимира из репозитория Vladimir-Human помогает найти штампы, канцелярит и кальки. Можно сначала попросить разобрать текст, а затем выбрать, что переписать."
+      },
+      "verification": {
+        "en": "We reviewed the upstream v3.7.1 instructions, installation guide and MIT license. We have not tested rewriting in a separate assistant.",
+        "ru": "Сверили инструкцию v3.7.1, руководство по установке и лицензию MIT. Переписывание текста в отдельном помощнике не проверяли."
+      },
+      "why": {
+        "en": "Use it on a service page, an email or a note with details readers need to act on.",
+        "ru": "Попробуйте на странице услуги, письме или памятке, где читателю нужны понятные действия и точные детали."
+      },
+      "features": {
+        "en": [
+          "Ask for a review before rewriting.",
+          "Replace stock phrases and unclear wording with direct language.",
+          "Compare names, figures, dates and links with the original."
+        ],
+        "ru": [
+          "Сначала запросить разбор текста.",
+          "Заменить штампы и неясные обороты прямыми формулировками.",
+          "Сверить имена, числа, даты и ссылки с исходником."
+        ]
+      },
+      "start": {
+        "en": "Choose a short Russian draft. Tell the assistant which details it must keep.",
+        "ru": "Возьмите короткий русский черновик и укажите факты, которые нужно сохранить."
+      },
+      "limits": {
+        "en": "Review the final wording and protected details yourself. The guide covers the v3.7.1 instructions. Style signals alone cannot establish who wrote a text.",
+        "ru": "Самостоятельно проверьте итоговый текст и важные детали. Руководство описывает v3.7.1. По одним стилистическим признакам авторство не определяют."
+      },
+      "guide": {
+        "description": {
+          "en": "Use a short client message to practise removing bureaucracy while keeping a quantity and a date.",
+          "ru": "Уберите канцелярит из сообщения клиенту и проверьте, что количество и срок сохранились."
+        },
+        "requirements": {
+          "en": [
+            "A Russian draft and a copy of the original for comparison.",
+            "An assistant that supports Agent Skills, or a chat where you can provide the instructions and references."
+          ],
+          "ru": [
+            "Русский черновик и копия исходника для сверки.",
+            "Помощник с поддержкой Agent Skills или чат, которому можно передать инструкцию и справочник."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Review the source version",
+              "ru": "Откройте нужную версию"
+            },
+            "body": {
+              "en": "Open the v3.7.1 instructions and the linked references. The original README explains how to add the skill to Codex and other assistants.",
+              "ru": "Откройте инструкцию v3.7.1 и справочные файлы. В оригинальном README описана установка в Codex и другие среды."
+            }
+          },
+          {
+            "title": {
+              "en": "Load the editing material",
+              "ru": "Подключите материалы навыка"
+            },
+            "body": {
+              "en": "Follow the setup steps for your assistant. If using a plain chat, provide the relevant instructions and examples as editing material.",
+              "ru": "Следуйте инструкции для своего помощника. Если используете обычный чат, передайте нужные правила и примеры как материал для редактуры."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Ask for an initial review",
+              "ru": "Запросите разбор"
+            },
+            "body": {
+              "en": "Name the audience and ask the assistant to quote wording that would be clearer after an edit.",
+              "ru": "Укажите читателя и попросите процитировать места, которые можно сделать понятнее."
+            }
+          },
+          {
+            "title": {
+              "en": "Approve a small rewrite",
+              "ru": "Попросите точечную правку"
+            },
+            "body": {
+              "en": "Ask for a direct version. Specify the numbers, names, dates and links to keep.",
+              "ru": "Попросите переписать фразу проще. Укажите числа, имена, даты и ссылки, которые нужно сохранить."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the facts",
+              "ru": "Сверьте факты"
+            },
+            "body": {
+              "en": "Read both texts side by side. Check the figures and dates first, then read the edited text for tone.",
+              "ru": "Положите версии рядом. Сначала проверьте числа и даты, затем прочитайте правку и оцените тон."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A request for photos",
+            "ru": "Просьба прислать фотографии"
+          },
+          "task": {
+            "en": "Rewrite a request for 3 photographs by 15 December in plain Russian.",
+            "ru": "Перепишите простым языком просьбу прислать 3 фотографии до 15 декабря."
+          },
+          "result": {
+            "en": "The request starts with the action and keeps 3 photographs and 15 December.",
+            "ru": "Просьба начинается с действия, а 3 фотографии и срок до 15 декабря сохраняются."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The edit sounds too informal",
+              "ru": "Правка звучит слишком разговорно"
+            },
+            "body": {
+              "en": "Name the tone you want and show one sentence that already fits it.",
+              "ru": "Назовите нужный тон и покажите одно предложение, которое ему соответствует."
+            }
+          },
+          {
+            "title": {
+              "en": "A detail went missing",
+              "ru": "Пропала важная деталь"
+            },
+            "body": {
+              "en": "Restore the detail from the source. Mark it as fixed before asking for another edit.",
+              "ru": "Верните деталь из исходника. Укажите, что её нельзя менять при следующей правке."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Draft",
+              "ru": "Черновик"
+            },
+            "value": {
+              "en": "Find the action in the original",
+              "ru": "Найдите действие в исходнике"
+            },
+            "body": {
+              "en": "The customer needs to send three photographs by a known date.",
+              "ru": "Клиенту нужно прислать три фотографии к указанной дате."
+            }
+          },
+          {
+            "title": {
+              "en": "Edit",
+              "ru": "Правка"
+            },
+            "value": {
+              "en": "Move the request to the front",
+              "ru": "Начните с просьбы"
+            },
+            "body": {
+              "en": "Drop the formal opening and keep the original action, quantity and deadline.",
+              "ru": "Уберите формальное вступление и сохраните действие, количество и срок."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare",
+              "ru": "Сверка"
+            },
+            "value": {
+              "en": "Compare the protected facts",
+              "ru": "Сверьте важные детали"
+            },
+            "body": {
+              "en": "Both versions should say three photographs and 15 December.",
+              "ru": "В обеих версиях должны остаться три фотографии и 15 декабря."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Original project",
+              "ru": "Оригинальный проект"
+            },
+            "url": "https://github.com/Vladimir-Human/humanizer-ru"
+          },
+          {
+            "label": {
+              "en": "v3.7.1 instructions",
+              "ru": "Инструкция v3.7.1"
+            },
+            "url": "https://github.com/Vladimir-Human/humanizer-ru/blob/v3.7.1/SKILL.md"
+          },
+          {
+            "label": {
+              "en": "Installation guide",
+              "ru": "Руководство по установке"
+            },
+            "url": "https://github.com/Vladimir-Human/humanizer-ru/blob/v3.7.1/README.md"
+          },
+          {
+            "label": {
+              "en": "MIT license",
+              "ru": "Лицензия MIT"
+            },
+            "url": "https://github.com/Vladimir-Human/humanizer-ru/blob/v3.7.1/LICENSE"
+          }
+        ]
+      },
+      "art": "humanizer-ru",
+      "status": "documented",
+      "version": "3.7.1"
     }
   ]
 }

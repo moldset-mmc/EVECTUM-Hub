@@ -30,6 +30,22 @@ export function guideScene(slug, lang, phase) {
       [T('Check duplicates','Проверить дубли'),T('Submit twice and compare','Отправить дважды и сравнить')]
     ];
     content = `<div class="guide-evidence-table">${rows.map(([label,value])=>`<div><span>${esc(label)}</span><strong>${esc(value)}</strong></div>`).join('')}</div>`;
+  } else if (slug === 'romanian-humanizer' || slug === 'humanizer-ru') {
+    const romanian = slug === 'romanian-humanizer';
+    const original = romanian
+      ? 'În vederea efectuării programării, vă rugăm să transmiteți fotografiile până la 15 decembrie.'
+      : 'Информируем вас о необходимости предоставить 3 фотографии до 15 декабря.';
+    const edited = romanian
+      ? 'Pentru programare, trimiteți fotografiile până la 15 decembrie.'
+      : 'Пришлите 3 фотографии до 15 декабря.';
+    const textLang = romanian ? 'ro' : 'ru';
+    const quote = (label, text) => '<div><dt>' + label + '</dt><dd lang="' + textLang + '">' + esc(text) + '</dd></div>';
+    title = [T('Original wording','Исходная фраза'),T('Suggested wording','Вариант правки'),T('Details to keep','Детали, которые нужно сохранить')][phase];
+    const details = romanian ? T('Photos for booking · 15 December','Фото для записи · 15 декабря') : T('3 photographs · 15 December','3 фотографии · 15 декабря');
+    content = phase === 2
+      ? '<dl class="guide-properties guide-editor-properties">' + quote(T('Before','До правки'), original) + quote(T('After','После правки'), edited) + '</dl><div class="guide-source-note">' + details + '</div>'
+      : '<dl class="guide-properties guide-editor-properties">' + quote(phase === 0 ? T('Draft','Черновик') : T('Edit','Правка'), phase === 0 ? original : edited) + '</dl>';
+    return `<div class="hub-guide-scene"><div class="hub-guide-scene-title">${title}</div>${content}</div>`;
   } else return '';
   return `<div class="hub-guide-scene" aria-hidden="true"><div class="hub-guide-scene-title">${title}</div>${content}<p class="hub-guide-scene-caption">${T('Illustration of the example below. This page does not run the tool.','Схема примера из руководства. Инструмент на этой странице не запускается.')}</p></div>`;
 }
