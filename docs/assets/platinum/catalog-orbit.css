@@ -9,8 +9,13 @@
 .hub-orbit[data-orbit-ready] .hub-orbit-viewport{position:relative;height:var(--hub-orbit-height,430px);overflow:hidden;perspective:var(--hub-orbit-perspective,1200px);perspective-origin:50% 50%;outline-offset:-4px;cursor:grab}
 .hub-orbit[data-orbit-count="0"] .hub-orbit-viewport{height:0;visibility:hidden}
 .hub-orbit[data-orbit-count="1"] .hub-orbit-viewport{cursor:default}
+.hub-orbit:not([data-orbit-ready]) .hub-orbit-controls,
+.hub-orbit:is([data-orbit-count="0"],[data-orbit-count="1"]) :is(.hub-orbit-controls,.hub-orbit-hint){display:none}
+.hub-orbit-toggle[aria-pressed="true"] > svg{display:none}
+.hub-orbit-toggle[aria-pressed="true"]::before{content:"";box-sizing:border-box;width:13px;height:15px;border-inline:4px solid currentColor}
+.hub-orbit .hub-orbit-toggle{font-weight:600}
 .hub-orbit[data-orbit-ready] .hub-orbit-ring{position:absolute;inset:0;display:block;width:100%;height:100%;min-width:0;padding:0;margin:0;overflow:visible;transform-style:preserve-3d}
-.hub-orbit[data-orbit-ready] .hub-orbit-ring>.hub-orbit-card{position:absolute;top:50%;left:50%;display:flex;flex-direction:column;align-items:stretch;flex:none;width:var(--hub-orbit-card-width,340px);max-width:none;height:auto;min-height:0;margin:0;padding:0;overflow:hidden;border:0;border-radius:14px;background:var(--hub-paper,#fff);color:var(--hub-ink,#202b34);text-align:left;text-decoration:none;box-shadow:0 16px 34px -19px #20394d66;backface-visibility:hidden;transform:translate3d(-50%,-50%,calc(0px - var(--hub-orbit-radius,300px) - var(--hub-orbit-separation,0px))) rotateY(var(--hub-orbit-angle,0deg)) translate3d(0,0,var(--hub-orbit-radius,300px)) scale(var(--hub-orbit-scale,1));transform-origin:50% 50%;opacity:var(--hub-orbit-opacity,1);transition:transform var(--hub-orbit-duration) var(--hub-ease,cubic-bezier(.16,1,.3,1)),opacity var(--hub-orbit-duration) ease-out;cursor:pointer;user-select:none;-webkit-user-select:none}
+.hub-orbit[data-orbit-ready] .hub-orbit-ring>.hub-orbit-card{position:absolute;top:50%;left:50%;display:flex;flex-direction:column;align-items:stretch;flex:none;width:var(--hub-orbit-card-width,340px);max-width:none;height:auto;min-height:0;margin:0;padding:0;overflow:hidden;border:0;border-radius:14px;background:var(--hub-paper,#fff);color:var(--hub-ink,#202b34);text-align:left;text-decoration:none;box-shadow:0 16px 34px -19px #20394d66;backface-visibility:hidden;transform:var(--hub-orbit-pose,translate(-50%,-50%));transform-origin:50% 50%;opacity:var(--hub-orbit-opacity,1);transition:transform var(--hub-orbit-duration) var(--hub-ease,cubic-bezier(.16,1,.3,1)),opacity var(--hub-orbit-duration) ease-out;cursor:pointer;user-select:none;-webkit-user-select:none}
 .hub-orbit[data-orbit-ready] .hub-orbit-card[data-orbit-active="true"]{box-shadow:0 21px 40px -20px #20394d73}
 .hub-orbit[data-orbit-ready] .hub-orbit-card[data-orbit-rear="true"]{visibility:hidden;opacity:0;pointer-events:none}
 .hub-orbit[data-orbit-ready] .hub-orbit-card[data-orbit-jump="true"]{visibility:hidden;opacity:0;transition:none}
@@ -33,3 +38,23 @@
 .hub-orbit-status{flex:1 1 240px;max-width:560px;min-width:0;margin:0;padding:0 10px;color:var(--hub-muted,#52616c);font-size:13px;line-height:1.5;text-align:center;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 @media(max-width:680px){.hub-orbit-controls{gap:8px;padding-bottom:12px}.hub-orbit-status{flex-basis:100%;max-width:none;order:2;padding-top:4px}.hub-orbit-toggle{padding-inline:12px}.hub-orbit[data-orbit-ready] .hub-orbit-ring>.hub-orbit-card{border-radius:12px}}
 @media(prefers-reduced-motion:reduce){.hub-orbit[data-orbit-ready] .hub-orbit-ring>.hub-orbit-card{transition:none}.hub-orbit[data-orbit-ready] .hub-orbit-card{will-change:auto}}
+
+@media(max-width:680px){
+  .hub-orbit-controls{display:grid;grid-template-columns:46px minmax(0,auto) 46px;grid-template-areas:"prev toggle next" "status status status";justify-content:center;gap:5px 10px}
+  .hub-orbit [data-orbit-prev]{grid-area:prev}
+  .hub-orbit [data-orbit-next]{grid-area:next}
+  .hub-orbit-toggle{grid-area:toggle;min-width:min(45vw,180px)}
+  .hub-orbit-status{grid-area:status;order:initial}
+  .hub-orbit-hint{margin-inline:auto;max-width:36ch}
+}
+@media(max-width:680px){
+  .hub-orbit[data-orbit-ready]{display:flex;flex-direction:column}
+  .hub-orbit[data-orbit-ready] .hub-orbit-controls{order:0;padding:5px 0 0}
+  .hub-orbit[data-orbit-ready] .hub-orbit-viewport{order:1}
+  .hub-orbit[data-orbit-ready] .hub-orbit-hint{order:2}
+}
+
+/* Project each mobile cover into its own layer so its exposed edge remains tappable. */
+.hub-orbit[data-orbit-compact] .hub-orbit-viewport{perspective:none}
+.hub-orbit[data-orbit-compact] .hub-orbit-ring{transform-style:flat;pointer-events:none}
+.hub-orbit[data-orbit-compact] .hub-orbit-card[data-orbit-rear="false"]{pointer-events:auto}

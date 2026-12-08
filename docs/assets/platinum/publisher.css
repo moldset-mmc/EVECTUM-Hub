@@ -1,0 +1,45 @@
+.ev-publisher {
+  --publisher-text: #23313a;
+  --publisher-muted: #50606b;
+  box-sizing: border-box;
+  margin: 0;
+  border-top: 1px solid #ced6db;
+  background: #f4f6f7;
+  color: var(--publisher-text);
+  font: 400 15px/1.55 "Golos Hub", Golos, "Golos Text", system-ui, sans-serif;
+}
+.ev-publisher .ev-publisher-inner {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 48px;
+  max-width: 1240px;
+  margin: auto;
+  padding: clamp(24px,4vw,46px) clamp(18px,4vw,48px);
+}
+.ev-publisher .ev-publisher-identity {
+  display: inline-grid;
+  justify-items: start;
+  gap: 7px;
+  color: var(--publisher-muted);
+  font-size: 13px;
+  text-decoration: none;
+}
+.ev-publisher .ev-publisher-identity img {
+  display: block;
+  width: 174px;
+  max-width: 100%;
+  height: auto;
+}
+.ev-publisher .ev-publisher-domain { color: #315477; font-weight: 600; }
+.ev-publisher a:hover .ev-publisher-domain, .ev-publisher nav a:hover { text-decoration: underline; }
+.ev-publisher .ev-publisher-info { max-width: 48ch; min-width: 0; }
+.ev-publisher p { margin: 0; color: var(--publisher-muted); font-size: 14px; }
+.ev-publisher nav { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 6px; }
+.ev-publisher nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--publisher-text); font-size: 14px; text-decoration: none; }
+.ev-publisher a:focus-visible { outline: 3px solid #335d81; outline-offset: 4px; }
+@media (max-width: 540px) {
+  .ev-publisher .ev-publisher-inner { display: grid; gap: 16px; }
+}

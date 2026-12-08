@@ -32,3 +32,10 @@ body{background:var(--bg)}.header{background:#fff}.site{padding-top:12px}.intro{
 @media(max-width:700px){.voice-gesture-head{display:block}.voice-gesture-head>.primary{margin-top:16px;min-height:46px}.voice-gesture-head h3{max-width:22ch}.voice-workbench{padding:12px}.voice-scene .document{padding:18px 15px 80px}.voice-workbench .chapter-row{gap:8px}.voice-workbench .chapter-row button{font-size:11px}.voice-gesture-intro{padding:20px!important}.voice-gesture-meter{align-items:flex-start;gap:12px}.voice-gesture-meter>span{font-size:11px}.voice-workbench .time{min-width:56px;font-size:10px}.voice-workbench .timeline{gap:7px}}
 @media(max-width:420px){.voice-gesture-head>.primary{width:100%;white-space:normal}.voice-gesture-meter{flex-wrap:wrap;gap:10px}.voice-gesture-meter>span{flex:1;min-width:120px}.voice-click-dots span{width:27px;height:27px}.voice-click-dots{gap:6px}.voice-workbench .window-toolbar{font-size:10px}.voice-workbench .window-head{gap:5px}.voice-workbench .window-head>span:last-child{display:none}.voice-workbench .timeline{flex-wrap:wrap}.voice-workbench .timeline .voice-reset{margin-left:auto}.voice-workbench .chapter-row button{overflow-wrap:anywhere}.voice-scene .doc-heading{font-size:18px}.voice-scene .voice-floating{transform-origin:center}.voice-click-target{font-size:12px;padding:12px}.voice-gesture-intro .hub-actions>*{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){.voice-click-dots span,.voice-floating,.voice-mic,.voice-more{animation:none!important;transition:none!important}.voice-scene .cursor,.voice-scene .clickmark{display:none!important}}
+
+.searchbox input::placeholder {color:#53616c;opacity:1}
+@media(max-width:760px){
+  .voice-workbench .window-title,.voice-workbench .window-toolbar,
+  .voice-workbench .chapter-row button span,.voice-workbench .time {font-size:12px}
+  .voice-workbench .doc-context,.voice-workbench .voice-gesture-meter>span {font-size:13px}
+}

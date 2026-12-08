@@ -34,10 +34,10 @@
     const initialPlayLabel = toggle?.getAttribute('aria-label') || toggleText?.textContent || '';
     let cards = [], allCards = [], activeId = null, targetIndex = -1;
     let pending = null, settleTimer = null, autoTimer = null, frame = null, dragFrame = null, measureFrame = null;
-    let playing = false, autoWanted = options.autoplay !== false, destroyed = false, inView = true;
+    let playing = false, autoWanted = options.autoplay !== false && !reduced.matches, firstAdvance = true, destroyed = false, inView = true;
     let pointer = null, suppressClick = false, suppressTimer = null;
-    let wheelDelta = 0, wheelLocked = false, wheelTimer = null, measureKey = null;
-    let cardWidth = 300, radius = 300, visibleSides = 3;
+    let wheelDelta = 0, wheelLocked = false, wheelTimer = null, ignoreTouchWheelUntil = 0, measureKey = null;
+    let cardWidth = 300, radius = 300, visibleSides = 3, compact = false, stride = 260;
     let poses = new Map();
 
     function attr(node, name, value) {
@@ -70,10 +70,10 @@
     function id(card) { return card?.getAttribute('data-orbit-id') ?? null; }
     function controls() {
       for (const button of [prev,next]) attr(button, 'disabled', cards.length < 2 ? '' : null);
-      attr(toggle, 'disabled', cards.length < 2 || reduced.matches ? '' : null);
+      attr(toggle, 'disabled', cards.length < 2 ? '' : null);
       attr(toggle, 'aria-pressed', playing);
       const label = root.getAttribute(playing ? 'data-orbit-pause-label' : 'data-orbit-play-label') || initialPlayLabel;
-      if (toggleText) toggleText.textContent = label;
+      if (toggleText && toggleText.textContent !== label) toggleText.textContent = label;
       attr(toggle, 'aria-label', label);
       attr(status, 'aria-live', playing ? 'off' : 'polite');
     }
@@ -85,7 +85,7 @@
       autoWanted = false; suspend();
     }
     function syncPlayback() {
-      if (!autoWanted || pointer || destroyed || reduced.matches || doc.hidden || !inView || cards.length < 2) { suspend(); return; }
+      if (!autoWanted || pointer || destroyed || doc.hidden || !inView || cards.length < 2) { suspend(); return; }
       if (!playing) { playing = true; controls(); }
       if (!pending) schedule();
     }
@@ -95,7 +95,9 @@
       const title = cards[index]?.getAttribute('data-orbit-title') || '';
       status.textContent = index < 0
         ? root.getAttribute('data-orbit-empty-label') || ''
-        : `${title} · ${index + 1} / ${cards.length}`;
+        : root.dataset.orbitKind === 'collections'
+          ? (doc.documentElement.lang === 'ru' ? `Папка ${index + 1} из ${cards.length}` : `Folder ${index + 1} of ${cards.length}`)
+          : `${title} · ${index + 1} / ${cards.length}`;
     }
     function checkVisibility() {
       const rect = root.getBoundingClientRect();
@@ -121,23 +123,27 @@
         }
       }
       attr(root, 'data-orbit-active', activeId || '');
-      attr(viewport, 'tabindex', cards.length ? '0' : '-1');
+      attr(viewport, 'tabindex', cards.length > 1 ? '0' : '-1');
     }
     function pose(center, delta = 0, instant = false, drag = 0) {
       const count = cards.length;
       const step = 360 / Math.max(20, count);
-      const small = visibleSides === 2;
+
       const newPoses = new Map();
       const indexes = new Map(cards.map((card, index) => [card, index]));
       for (const card of allCards) {
         const index = indexes.get(card);
         if (index === undefined) { attr(card, 'data-orbit-rear', 'true'); continue; }
-        const offset = distance(index, center, count);
+        let offset = distance(index, center, count);
+        // With two cards a neighbor can enter from either side of the ring.
+        if (compact && count === 2 && offset && drag) offset = drag > 0 ? -1 : 1;
         const rear = Math.abs(offset) > visibleSides;
         const old = poses.get(card);
         const jumped = Boolean(!instant && old && !rear && (old.rear || Math.abs(old.offset - delta - offset) > .1));
-        const angle = offset * step + drag;
-        const scale = Math.max(.58, 1 - Math.abs(offset) * (small ? .20 : .075));
+        const position = offset + drag;
+        const depth = Math.min(Math.abs(position), 2);
+        const angle = compact ? Math.max(-1.75, Math.min(1.75, position)) * 31 : position * step;
+        const scale = Math.max(.58, 1 - (compact ? depth * .095 : Math.abs(offset) * .075));
         // A tilted plane's near corner must not cut through the front card.
         const separation = offset === 0 ? 0 : cardWidth * scale * Math.abs(Math.sin(angle * Math.PI / 180)) / 2 + 16;
         attr(card, 'data-orbit-rear', rear);
@@ -145,10 +151,17 @@
         newPoses.set(card, {offset, rear});
         // Hidden cards do not need a transform on each pointer sample.
         if (rear && old?.rear) continue;
-        style(card, '--hub-orbit-angle', `${angle}deg`);
-        style(card, '--hub-orbit-scale', String(scale));
-        style(card, '--hub-orbit-separation', `${separation.toFixed(3)}px`);
-        style(card, '--hub-orbit-opacity', String(rear ? 0 : Math.max(.55, 1 - Math.abs(offset) * .12)));
+        style(card, 'z-index', compact ? String(30 - Math.round(depth * 10)) : 'auto');
+        if (compact) {
+          // A wide front arc exposes both neighboring covers; drag is measured in card spacings.
+          const arc = Math.max(-2, Math.min(2, position)) * .76;
+          const x = stride * Math.sin(arc) / Math.sin(.76);
+          const z = -cardWidth * .46 * depth;
+          style(card, '--hub-orbit-pose', `translate(-50%,-50%) perspective(var(--hub-orbit-perspective,760px)) translate3d(${x.toFixed(2)}px,0,${z.toFixed(2)}px) rotateY(${angle.toFixed(2)}deg) scale(${scale.toFixed(3)})`);
+        } else {
+          style(card, '--hub-orbit-pose', `translate3d(-50%,-50%,${(-radius-separation).toFixed(2)}px) rotateY(${angle.toFixed(2)}deg) translateZ(${radius.toFixed(2)}px) scale(${scale.toFixed(3)})`);
+        }
+        style(card, '--hub-orbit-opacity', String(rear ? 0 : Math.max(.55, 1 - (compact ? depth * .11 : Math.abs(offset) * .12))));
       }
       poses = newPoses;
       if (instant) attr(root, 'data-orbit-instant', 'true');
@@ -160,8 +173,11 @@
     function measure() {
       if (destroyed) return;
       const width = viewport.clientWidth || root.clientWidth || 320;
+      compact = width < 600;
+      attr(root, 'data-orbit-compact', compact ? '' : null);
       visibleSides = width < 680 ? 2 : 3;
-      cardWidth = width < 600 ? Math.min(320, width * .78) : Math.min(420, width * .40);
+      cardWidth = compact ? Math.min(335, width * (cards.length === 1 ? .91 : .70)) : Math.min(420, width * .40);
+      stride = cardWidth * .88;
       radius = cards.length < 2 ? 0 : Math.max(cardWidth * .75, Math.min(width * .62, cardWidth * 2.2));
       style(viewport, '--hub-orbit-card-width', `${cardWidth.toFixed(2)}px`);
       style(viewport, '--hub-orbit-radius', `${radius.toFixed(2)}px`);
@@ -170,7 +186,7 @@
       const key = `${width}/${height}/${cards.length}`;
       if (key === measureKey) return;
       measureKey = key;
-      style(viewport, '--hub-orbit-height', `${Math.ceil(height + 56)}px`);
+      style(viewport, '--hub-orbit-height', `${Math.ceil(height + (compact ? 32 : 56))}px`);
       pose(Math.max(0, targetIndex), 0, true);
     }
     function requestMeasure() {
@@ -178,13 +194,13 @@
       measureFrame = win.requestAnimationFrame(() => { measureFrame = null; measure(); });
     }
     function schedule() {
-      win.clearTimeout(autoTimer); autoTimer = null;
-      if (!playing || destroyed || !inView || doc.hidden || reduced.matches || cards.length < 2) { suspend(); return; }
+      if (autoTimer !== null) return;
+      if (!playing || destroyed || !inView || doc.hidden || cards.length < 2) { suspend(); return; }
       const requested = Number(root.getAttribute('data-orbit-interval')) || 4000;
       autoTimer = win.setTimeout(() => {
-        autoTimer = null;
+        autoTimer = null; firstAdvance = false;
         choose(wrap(targetIndex + 1, cards.length), {source:'autoplay'});
-      }, Math.max(2400, requested));
+      }, firstAdvance ? 1600 : Math.max(2400, requested));
     }
     function settle() {
       win.clearTimeout(settleTimer); settleTimer = null;
@@ -249,7 +265,7 @@
     }
     function pointerDown(event) {
       if (event.isPrimary === false || (event.pointerType === 'mouse' && event.button !== 0) || cards.length < 2) return;
-      pointer = {id:event.pointerId, x:event.clientX, y:event.clientY, dx:0, axis:null};
+      pointer = {id:event.pointerId, type:event.pointerType, x:event.clientX, y:event.clientY, dx:0, axis:null};
       if (event.pointerType === 'mouse') stop(); else suspend();
       suppressClick = false;
     }
@@ -268,7 +284,7 @@
       event.preventDefault(); pointer.dx = dx;
       if (!reduced.matches && dragFrame === null) dragFrame = win.requestAnimationFrame(() => {
         dragFrame = null;
-        if (!destroyed && pointer?.axis === 'x') pose(targetIndex, 0, false, Math.max(-12, Math.min(12, pointer.dx / cardWidth * 18)));
+        if (!destroyed && pointer?.axis === 'x') pose(targetIndex, 0, false, Math.max(-1, Math.min(1, pointer.dx / (compact ? stride : cardWidth))));
       });
     }
     function pointerEnd(event, cancelled = false) {
@@ -283,6 +299,7 @@
       const axis = drag.axis || (!cancelled && gestureAxis(dx, dy));
       if (axis !== 'x') { syncPlayback(); return; }
       stop();
+      if (drag.type === 'touch') ignoreTouchWheelUntil = win.performance.now() + 320;
       suppressClick = true;
       win.clearTimeout(suppressTimer);
       suppressTimer = win.setTimeout(() => { suppressClick = false; }, 400);
@@ -295,7 +312,13 @@
       const x = Number(event.deltaX) || 0, y = Number(event.deltaY) || 0;
       const horizontal = Math.abs(x) > Math.abs(y) ? x : event.shiftKey ? y : 0;
       if (!horizontal) return; // A vertical scroll belongs to the page.
-      event.preventDefault(); stop();
+      event.preventDefault();
+      // Some touch backends emit wheel events for the same horizontal swipe.
+      if (pointer?.type === 'touch' || win.performance.now() < ignoreTouchWheelUntil) {
+        ignoreTouchWheelUntil = win.performance.now() + 320;
+        return;
+      }
+      stop();
       win.clearTimeout(wheelTimer);
       wheelTimer = win.setTimeout(() => { wheelDelta = 0; wheelLocked = false; }, 180);
       if (wheelLocked || pending) return;
@@ -368,14 +391,15 @@
     // Touch starts with implicit capture on the hit child. Moving that capture
     // here emits a bubbling loss on the child; it must not cancel the gesture.
     listen(viewport,'lostpointercapture',event => { if (event.target === viewport) pointerEnd(event,true); });
+    listen(win,'blur',() => { if (pointer) pointerEnd({pointerId:pointer.id},true); });
     listen(viewport,'dragstart',event => event.preventDefault());
     listen(viewport,'wheel',wheel,{passive:false});
     listen(prev,'click',event => { event.preventDefault(); event.stopPropagation(); stop(); if (cards.length > 1) choose(wrap(targetIndex - 1,cards.length),{source:'previous'}); });
     listen(next,'click',event => { event.preventDefault(); event.stopPropagation(); stop(); if (cards.length > 1) choose(wrap(targetIndex + 1,cards.length),{source:'next'}); });
     listen(toggle,'click',event => { event.preventDefault(); event.stopPropagation(); if (playing) stop(); else start(); });
-    listen(root,'focusin',event => { if (!toggle?.contains(event.target)) stop(); const card = cardAt(event.target); if (card && id(card) !== activeId) focus(viewport); });
+    listen(root,'focusin',event => { if (!toggle?.contains(event.target) && !pointer) stop(); const card = cardAt(event.target); if (card && id(card) !== activeId) focus(viewport); });
     listen(doc,'visibilitychange',syncPlayback);
-    const reduceChange = () => { if (reduced.matches) { suspend(); settle(); } syncPlayback(); controls(); };
+    const reduceChange = () => { if (reduced.matches) { stop(); settle(); } syncPlayback(); controls(); };
     if (reduced.addEventListener) listen(reduced,'change',reduceChange);
     else if (reduced.addListener) { reduced.addListener(reduceChange); listeners.push(() => reduced.removeListener(reduceChange)); }
     const resizeObserver = win.ResizeObserver ? new win.ResizeObserver(requestMeasure) : null;
