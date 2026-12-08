@@ -1,3 +1,4 @@
+import {enhanceMobile} from './mobile-catalog.mjs';
 import {publisherFooter} from './publisher-footer.mjs';
 import {aiLabsRoute, aiLabsTitle, aiLabsIntro, aiLabsGuide} from './ai-labs-guide.mjs';
 import {guideContents,guideEntries,guideSections,attachGuideAssets} from './guide-layout.mjs';
@@ -147,6 +148,7 @@ for(const [path,source] of Object.entries(result.files)){
    const prefix='../'.repeat(path.slice('docs/'.length).split('/').length-1)||'./';
    const assets=path==='docs/404.html'?data.base:prefix;
    content=content.replace('</head>',`<link rel="stylesheet" href="${assets}assets/platinum/publisher.css?v=signature-1"></head>`);
+   content=enhanceMobile(content,path,data);
  }
  mkdirSync(dirname(path),{recursive:true});writeFileSync(path,content);}
 console.log(`Generated ${result.routes.length} localized pages.`);

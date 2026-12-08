@@ -1,0 +1,792 @@
+{
+  "voice": {
+    "task": {
+      "ru": "Надиктовать сообщение",
+      "en": "Dictate a message"
+    },
+    "description": {
+      "ru": "Поставьте курсор в письмо и скажите фразу. E-Voice запишет её текстом на компьютере. После загрузки модели интернет для диктовки не нужен.",
+      "en": "Place the cursor in an email and speak. E-Voice types the words on your computer. After the speech model is downloaded, dictation works offline."
+    },
+    "prompt": {
+      "ru": "Помоги мне надиктовать первое письмо в E-Voice. Спроси, какая у меня система, и проведи от установки до одной пробной фразы. Если у меня Windows, покажи, как вызвать микрофон тремя щелчками и отдельно начать запись.",
+      "en": "Help me dictate my first email with E-Voice. Ask which operating system I use and walk me through installing it and trying one sentence. On Windows, explain how to call up the microphone with three clicks and start recording separately."
+    },
+    "platforms": [
+      {
+        "system": "Windows 64-bit",
+        "url": "https://github.com/moldset-mmc/e-voice/releases/download/v1.1.5/E-Voice-Setup-x64.exe"
+      },
+      {
+        "system": "Mac · Apple silicon",
+        "url": "https://github.com/moldset-mmc/e-voice/releases/download/v1.1.5/E-Voice-macOS-arm64.pkg"
+      },
+      {
+        "system": "Mac · Intel",
+        "url": "https://github.com/moldset-mmc/e-voice/releases/download/v1.1.5/E-Voice-macOS-x86_64.pkg"
+      },
+      {
+        "system": "Linux · Debian/Ubuntu x64",
+        "url": "https://github.com/moldset-mmc/e-voice/releases/download/v1.1.5/E-Voice-Linux-amd64.deb"
+      },
+      {
+        "system": "Linux · Debian/Ubuntu ARM64",
+        "url": "https://github.com/moldset-mmc/e-voice/releases/download/v1.1.5/E-Voice-Linux-arm64.deb"
+      }
+    ]
+  },
+  "drama": {
+    "task": {
+      "ru": "Придумать короткий ролик",
+      "en": "Plan a short video"
+    },
+    "description": {
+      "ru": "Есть идея для ролика, но пока непонятно, что снимать. Начните с пяти кадров и короткой реплики для каждого.",
+      "en": "Turn a video idea into five shots so you know what to film and what to say."
+    },
+    "prompt": {
+      "ru": "Помоги придумать ролик на 20 секунд. Сначала спроси, что я хочу показать и для кого снимаю. Затем предложи пять кадров. Для каждого напиши, что видно, что сказать и сколько секунд он длится. Сделай план, по которому можно снять на телефон.",
+      "en": "Help me plan a 20-second video. Ask what I want to show and who will watch. Suggest five shots with a picture, a spoken line and a duration for each. Make it practical to film on a phone."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать набор навыков (архив)",
+        "en": "Download the skill pack (archive)"
+      },
+      "url": "https://github.com/zenstory-ai/drama-skills/releases/download/v0.14.0/drama-skills-0.14.0.tar.gz"
+    }
+  },
+  "radiant": {
+    "task": {
+      "ru": "Подобрать живой фон для сайта",
+      "en": "Choose a moving website background"
+    },
+    "description": {
+      "ru": "Посмотрите, как светлая ткань движется за заголовком. Если фон подходит, сохраните его одним файлом и передайте тому, кто делает сайт.",
+      "en": "See how a soft fabric background moves behind a headline. Save the effect as one file to share with whoever builds your site."
+    },
+    "prompt": {
+      "ru": "Хочу такой спокойный фон на своей странице. Спроси, какой заголовок и кнопка будут поверх него. Предложи место для фона и простую настройку движения. Текст должен легко читаться на телефоне. Для людей, которые отключили анимацию, покажи неподвижный фон.",
+      "en": "I want this gentle background on my page. Ask which headline and button will go over it. Suggest where to place the effect and how fast it should move. Keep the text legible on a phone and provide a still background for reduced motion."
+    },
+    "open": {
+      "label": {
+        "ru": "Посмотреть фон с тканью",
+        "en": "Preview the fabric background"
+      },
+      "url": "@assets/radiant/example-{lang}.html"
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать этот фон (.html)",
+        "en": "Download this background (.html)"
+      },
+      "url": "@assets/radiant/silk-cascade.html"
+    }
+  },
+  "pencil": {
+    "task": {
+      "ru": "Набросать экран до разработки",
+      "en": "Sketch a screen before building it"
+    },
+    "description": {
+      "ru": "Например, вы открываете запись на занятия. Сначала посмотрите, где человек выберет день и нажмёт «Записаться». Такой макет можно поправить до разработки.",
+      "en": "Opening bookings for a class? Sketch where a visitor picks a day and books a place. You can change the layout before anyone builds it."
+    },
+    "prompt": {
+      "ru": "Помоги набросать экран записи на занятие в Pencil. Спроси название занятия и как выбирают время. Предложи макет для телефона с одной главной кнопкой. Если у тебя есть доступ к моему файлу Pencil, покажи макет в нём, иначе опиши его простыми словами.",
+      "en": "Help me sketch a class booking screen in Pencil. Ask for the class name and how people choose a time. Design a phone layout with one main button. If you can access my Pencil file, show it there. Otherwise describe the layout in plain language."
+    },
+    "platforms": [
+      {
+        "system": "Windows 64-bit",
+        "url": "https://www.pen.dev/download/Pen-win-x64.exe"
+      },
+      {
+        "system": "Mac · Apple silicon",
+        "url": "https://www.pen.dev/download/Pen-mac-arm64.dmg"
+      },
+      {
+        "system": "Mac · Intel",
+        "url": "https://www.pen.dev/download/Pen-mac-x64.dmg"
+      },
+      {
+        "system": "Linux · AppImage x64",
+        "url": "https://www.pen.dev/download/Pen-linux-x86_64.AppImage"
+      },
+      {
+        "system": "Linux · AppImage ARM64",
+        "url": "https://www.pen.dev/download/Pen-linux-arm64.AppImage"
+      }
+    ]
+  },
+  "omniget": {
+    "task": {
+      "ru": "Сохранить урок на компьютер",
+      "en": "Save a lesson to your computer"
+    },
+    "description": {
+      "ru": "Сохраните занятие, которое автор разрешил скачать, и посмотрите его в дороге без интернета. Для прямого эфира понадобятся ссылка на трансляцию и работающий компьютер.",
+      "en": "Save a lesson the author allows you to download, then watch it offline on a trip. Recording a live session requires its stream link and a computer that stays on."
+    },
+    "prompt": {
+      "ru": "Хочу сохранить разрешённый к скачиванию урок с помощью OmniGet. Спроси, на какой площадке занятие, идёт ли эфир сейчас или уже есть запись, и какой у меня компьютер. Дай короткие шаги для моего случая и подскажи, как проверить готовый файл.",
+      "en": "I want to save a lesson I have permission to download using OmniGet. Ask where it is hosted, whether it is live or already recorded, and which computer I use. Give me short steps for my situation and explain how to check the saved file."
+    },
+    "platforms": [
+      {
+        "system": "Windows 64-bit",
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.3/omniget_1.0.3_x64-setup.exe"
+      },
+      {
+        "system": "Mac · Apple silicon",
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.3/omniget_1.0.3_aarch64.dmg"
+      },
+      {
+        "system": "Mac · Intel",
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.3/omniget_1.0.3_x64.dmg"
+      },
+      {
+        "system": "Linux · AppImage x64",
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.3/omniget_1.0.3_amd64.AppImage"
+      }
+    ]
+  },
+  "zotero": {
+    "task": {
+      "ru": "Найти ответ в своих PDF",
+      "en": "Find an answer in your PDFs"
+    },
+    "description": {
+      "ru": "Спросите о статье из своей библиотеки Zotero. Сверьте ответ с нужной страницей PDF перед тем, как его использовать.",
+      "en": "Ask a question about a paper in your Zotero library. Check the answer against the relevant PDF page before using it."
+    },
+    "prompt": {
+      "ru": "Я читаю две статьи в Zotero. Спроси мой вопрос и названия статей. Помоги найти по одному подходящему отрывку в каждой и укажи страницы для сверки. Если документов у тебя нет, попроси их приложить.",
+      "en": "I am reading two papers in Zotero. Ask what I want to find and the paper titles. Help me locate a relevant passage in each, with page numbers I can check. Ask me to attach the documents if you cannot see them."
+    },
+    "open": {
+      "label": {
+        "ru": "Скачать дополнение для Zotero (.xpi)",
+        "en": "Download the Zotero add-on (.xpi)"
+      },
+      "url": "https://github.com/yilewang/llm-for-zotero/releases/download/v3.9.23/llm-for-zotero.xpi"
+    }
+  },
+  "sherlock": {
+    "task": {
+      "ru": "Найти свои старые профили",
+      "en": "Find your old profiles"
+    },
+    "description": {
+      "ru": "Помните свой старый ник, но забыли, где регистрировались? Sherlock подбирает публичные ссылки с таким именем. Каждую стоит открыть и проверить.",
+      "en": "Remember an old username but not which sites you joined? Sherlock can list public links for that name. Open each link to see whether it is yours."
+    },
+    "prompt": {
+      "ru": "Хочу проверить старые публичные профили под моим собственным ником. Спроси мой ник, объясни, как пользоваться Sherlock, и помоги составить список для ручной проверки. Совпадение ника само по себе не подтверждает, что профиль мой.",
+      "en": "I want to check old public profiles under my own username. Ask for my username, explain how to use Sherlock, and help me make a list to check myself. A name match alone does not establish ownership."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/sherlock-project/sherlock/zip/8d04b636979db6f0895c16e2526e7e21f0184526"
+    }
+  },
+  "fde": {
+    "task": {
+      "ru": "Разобрать задачу заказчика",
+      "en": "Work through a client request"
+    },
+    "description": {
+      "ru": "Заказчик говорит «нам нужна программа». Эта книга помогает выяснить, где людям приходится делать лишнюю работу, и выбрать небольшое улучшение для первого запуска.",
+      "en": "A client asks for new software. This book helps you discover where people lose time and choose a small change to try first."
+    },
+    "prompt": {
+      "ru": "Помоги подготовиться к встрече с заказчиком по подходу из книги FDE. Спроси, кто будет пользоваться решением и что занимает время сегодня. Предложи пять вопросов для встречи и один способ проверить, помогло ли изменение.",
+      "en": "Help me prepare for a client meeting using the FDE guide. Ask who will use the solution and what takes time today. Suggest five questions for the meeting and one way to check whether a change helps."
+    },
+    "open": {
+      "label": {
+        "ru": "Открыть книгу у автора",
+        "en": "Read the author’s book"
+      },
+      "url": "https://fde4.ai/"
+    }
+  },
+  "scrapling": {
+    "task": {
+      "ru": "Собрать цены со своего сайта",
+      "en": "Collect prices from your website"
+    },
+    "description": {
+      "ru": "Если на вашем сайте много товаров, их названия и цены можно собрать в одну таблицу. Проверьте сначала на одной странице.",
+      "en": "Collect product names and prices from your own catalog in a single table. Start with one page to check that the columns are right."
+    },
+    "prompt": {
+      "ru": "Хочу собрать названия и цены из моего каталога в таблицу. Спроси адрес одной моей публичной страницы. Покажи, как получить первые три строки с названием, ценой и ссылкой с помощью Scrapling, чтобы я мог сверить их с сайтом.",
+      "en": "I want a table of names and prices from my own catalog. Ask for one public product page I manage. Show how to obtain three rows with the name, price and link using Scrapling so I can check them against the page."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/D4Vinci/Scrapling/zip/d36a41dcd85902b546d896a5497804ee33f1ff8f"
+    }
+  },
+  "animation-handbook": {
+    "task": {
+      "ru": "Выбрать движение для кнопки или карточки",
+      "en": "Choose how a button or card moves"
+    },
+    "description": {
+      "ru": "Примеры можно трогать и настраивать прямо в браузере. Выберите движение, которое нравится, и скопируйте задание с выбранными настройками.",
+      "en": "Try and adjust examples in your browser. Pick a movement you like and copy the request that includes your settings."
+    },
+    "prompt": {
+      "ru": "На моей странице есть карточки. Помоги подобрать перелистывание из Animation Handbook. Я хочу двигать карточку пальцем и читать её после остановки. Дай ссылку на пример, объясни, какую настройку попробовать, и как сохранить свободную прокрутку страницы вниз.",
+      "en": "Help me choose a card transition from Animation Handbook. I want to drag a card with my finger and read it when it settles. Link to a working example, name a setting to try, and keep vertical page scrolling available."
+    },
+    "open": {
+      "label": {
+        "ru": "Выбрать и настроить движение",
+        "en": "Choose and adjust a movement"
+      },
+      "url": "https://matinmonshizadeh.github.io/animation-handbook/"
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать примеры (ZIP)",
+        "en": "Download the examples (ZIP)"
+      },
+      "url": "https://codeload.github.com/matinmonshizadeh/animation-handbook/zip/02ef1f4dd387203d696a925f856fc8217309f8fa"
+    }
+  },
+  "diagram-design": {
+    "task": {
+      "ru": "Нарисовать схему из описания",
+      "en": "Turn a description into a diagram"
+    },
+    "description": {
+      "ru": "Расскажите, как проходит заказ от звонка до выдачи. Получится схема, которую проще показать новому сотруднику.",
+      "en": "Describe how an order goes from the first call to collection. Turn that explanation into a diagram a new colleague can follow."
+    },
+    "prompt": {
+      "ru": "Я опишу, как мы принимаем заказ. Спроси, с чего всё начинается, кто передаёт работу дальше и где бывают исключения. Сделай простую схему с понятными подписями и покажи её так, чтобы я мог сверить шаги.",
+      "en": "I will describe how we take an order. Ask where it starts, who hands it on and where exceptions occur. Make a simple diagram with clear labels and show it in a form I can check."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/cathrynlavery/diagram-design/zip/6b8ce869315da52c66f9b396fdaeeb0792281949"
+    }
+  },
+  "marketing-skills": {
+    "task": {
+      "ru": "Написать объявление",
+      "en": "Write an advertisement"
+    },
+    "description": {
+      "ru": "Расскажите, что вы предлагаете и кому. Получите варианты объявления, из которых можно выбрать свой тон.",
+      "en": "Describe what you offer and who it is for. Compare a few ad drafts and choose the tone that fits."
+    },
+    "prompt": {
+      "ru": "Помоги написать объявление о моей услуге. Спроси, в чём польза, кто клиент и куда он должен обратиться. Подготовь три коротких варианта с разными первыми строками. Цены и обещания используй только из моих ответов.",
+      "en": "Help me write an ad for my service. Ask who it is for, what it helps with and how to get in touch. Write three short versions with different opening lines. Use only the prices and promises I provide."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать навык для объявлений (ZIP для Claude)",
+        "en": "Download the ad-writing skill (ZIP for Claude)"
+      },
+      "url": "https://github.com/coreyhaines31/marketingskills/releases/download/v2.14.47/ad-creative-claude-web.zip"
+    }
+  },
+  "100x-engineer": {
+    "task": {
+      "ru": "Поручить исправление на сайте",
+      "en": "Ask for a website fix"
+    },
+    "description": {
+      "ru": "Опишите, что мешает посетителю. Помощник составит короткое задание и проверку, по которой вы сможете принять работу.",
+      "en": "Describe what gets in a visitor’s way. Turn it into a small change and a check you can use to accept the result."
+    },
+    "prompt": {
+      "ru": "Помоги поставить одну задачу по исправлению моего сайта. Сначала спроси, что я делаю, что происходит и что должно происходить. Запиши задачу простыми словами и предложи проверку, которую я сам смогу повторить.",
+      "en": "Help me describe one fix for my website. Ask what I do, what happens now and what I expected. Write the task plainly and give me a check I can repeat myself."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать пакет навыка (TGZ)",
+        "en": "Download the skill package (TGZ)"
+      },
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill/releases/download/v0.1.7/100x-engineer-skill-0.1.7.tgz"
+    }
+  },
+  "huashu-motion": {
+    "task": {
+      "ru": "Собрать ролик из экранов",
+      "en": "Make a video from screenshots"
+    },
+    "description": {
+      "ru": "Покажите несколько экранов приложения и укажите, на что смотреть. По ним можно собрать короткую демонстрацию и оставить правку к конкретному кадру.",
+      "en": "Choose a few app screens and say what to notice. Use them to plan a short demo and leave a change on a specific frame."
+    },
+    "prompt": {
+      "ru": "Я приложу три экрана приложения. Помоги сделать 15-секундный обзор в Huashu Motion. Для каждого экрана предложи подпись, длительность и одну деталь, которую выделить. Сначала покажи порядок кадров.",
+      "en": "I will attach three app screens. Help me make a 15-second overview with Huashu Motion. Give each screen a caption, a duration and one detail to highlight. Show the shot order first."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/alchaincyf/huashu-motion/zip/2638cc8afd0764b6c6dda8850e7f08257949d96c"
+    }
+  },
+  "rossark-motion": {
+    "task": {
+      "ru": "Оживить деталь рисунка",
+      "en": "Animate part of an illustration"
+    },
+    "description": {
+      "ru": "На рисунке могут тихо качаться листья, пока ствол остаётся неподвижным. Выберите одну деталь и проверьте, как выглядит движение.",
+      "en": "Let the leaves sway while the trunk stays still. Choose one part of a drawing and see how the movement feels."
+    },
+    "prompt": {
+      "ru": "Я приложу свой рисунок. Спроси, какую часть оживить, и предложи для неё направление, скорость и короткий повтор. Остальные части должны остаться на месте. Опиши, как посмотреть пробу.",
+      "en": "I will attach my illustration. Ask which part should move. Suggest a direction, speed and short loop while the rest stays still. Explain how to preview it."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/rossark0/rossark-motion-skill/zip/9b20964e32f07f8ac7e2948cd175746fa4a7712f"
+    }
+  },
+  "take-one": {
+    "task": {
+      "ru": "Собрать черновой монтаж",
+      "en": "Make a rough cut"
+    },
+    "description": {
+      "ru": "Сложите свои кадры в одну папку. Вместе с помощником можно выбрать порядок, убрать повторы и решить, где нужен звук.",
+      "en": "Put your footage in one folder. Work with an assistant to order the shots, remove repeats and decide where sound belongs."
+    },
+    "prompt": {
+      "ru": "Помоги собрать первый монтаж из моих кадров с Take One. Спроси, кому нужен ролик и какой длины он должен быть. Предложи порядок, места склеек и подписи. Если файлов не видно, попроси их приложить.",
+      "en": "Help me make a rough cut with Take One using my footage. Ask who will watch and how long the video should be. Suggest shot order, cut points and captions. Ask for the files if you cannot see them."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/talsiach/take-one/zip/7d44ff72229bbcdefbc2b6d52470f72a0946ba12"
+    }
+  },
+  "reanimate": {
+    "task": {
+      "ru": "Повторить движение по своему примеру",
+      "en": "Recreate motion from your own example"
+    },
+    "description": {
+      "ru": "Покажите своё короткое видео, где вам нравится движение. Помощник разложит его на последовательность, которую можно повторить в проекте.",
+      "en": "Show a short video of your own with a movement you like. Break it into a sequence you can use in your project."
+    },
+    "prompt": {
+      "ru": "Я приложу свой короткий пример движения. Разбери его по этапам и укажи, что меняется в начале, середине и конце. Предложи, как повторить этот ритм с моим изображением в Reanimate.",
+      "en": "I will attach a short motion example I own. Break it down into the start, middle and end. Suggest how to recreate that rhythm with my own image using Reanimate."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/NiazMorshed2007/reanimate/zip/3f7a55a2986a84ca2173e86ee9127eefe31d046d"
+    }
+  },
+  "argo": {
+    "task": {
+      "ru": "Показать, как пользоваться приложением",
+      "en": "Show someone how to use an app"
+    },
+    "description": {
+      "ru": "Запись экрана проще смотреть, когда видно, куда нажать и что изменилось. Оставьте в ролике только нужные действия.",
+      "en": "A screen recording is easier to follow when viewers can see what was tapped and what changed. Keep only the steps they need."
+    },
+    "prompt": {
+      "ru": "Помоги объяснить одно действие в моём приложении с помощью Argo. Спроси, что должен сделать зритель. Составь короткую последовательность экранов с местами нажатий, подписями и результатом последнего шага.",
+      "en": "Help me explain one action in my app using Argo. Ask what the viewer needs to do. Suggest screens, tap locations, captions and the result of the last step."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/shreyaskarnik/argo/zip/5f715496522c4e682f4dc4aeffae5528e866ad5e"
+    }
+  },
+  "explainroo": {
+    "task": {
+      "ru": "Совместить рисунки с голосом",
+      "en": "Match illustrations to narration"
+    },
+    "description": {
+      "ru": "Дайте помощнику текст озвучки и картинки. Он поможет решить, в какой момент показывать каждую из них.",
+      "en": "Give the assistant a narration and your illustrations. Work out when each picture should appear."
+    },
+    "prompt": {
+      "ru": "Я пришлю текст озвучки и список рисунков. Составь для Explainroo таблицу из трёх колонок: фраза, рисунок и момент смены. Если рисунка к фразе нет, отметь это.",
+      "en": "I will send my narration and a list of illustrations. Make a table for Explainroo with the phrase, the picture and when it changes. Flag any line that has no matching picture."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/vincentsch/explainroo/zip/5dbd3af80c278d3646afd0da0a4e524032cf52d8"
+    }
+  },
+  "video-director": {
+    "task": {
+      "ru": "Подготовить съёмку",
+      "en": "Plan a video shoot"
+    },
+    "description": {
+      "ru": "Прежде чем тратить время на съёмку, разложите идею на сцены и решите, какие материалы нужны для каждой.",
+      "en": "Before you start filming, divide your idea into scenes and decide what material each one needs."
+    },
+    "prompt": {
+      "ru": "Помоги подготовить съёмку короткого ролика о моём проекте. Спроси цель, длительность и какие материалы у меня уже есть. Дай план сцен и короткий список того, что осталось снять.",
+      "en": "Help me plan a short video about my project. Ask about its purpose, length and the material I already have. Give me a scene plan and a short list of what I still need to film."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/win4r/video-director/zip/4ea7a14f5ef164587c39447387d270cd56a5c88b"
+    }
+  },
+  "earshot": {
+    "task": {
+      "ru": "Подобрать звук для кнопки",
+      "en": "Create a sound for a button"
+    },
+    "description": {
+      "ru": "Опишите звук, например мягкий щелчок после сохранения. Сравните варианты до того, как добавить его в приложение.",
+      "en": "Describe a sound, such as a soft click after saving. Compare versions before using one in your app."
+    },
+    "prompt": {
+      "ru": "Хочу короткий негромкий звук успешного сохранения в Earshot. Предложи два варианта и объясни, как их прослушать. Если можешь создать звуковые файлы в моём проекте, приложи оба.",
+      "en": "I want a short, quiet save confirmation sound in Earshot. Suggest two versions and tell me how to listen to them. If you can create sound files in my project, include both."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/Leonxlnx/earshot/zip/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"
+    }
+  },
+  "taste-skill": {
+    "task": {
+      "ru": "Выбрать оформление страницы",
+      "en": "Choose a look for your page"
+    },
+    "description": {
+      "ru": "Можно обсудить внешний вид до разработки. Для страницы записи важны свободное время и заметная кнопка, а для портфолио важнее фотографии.",
+      "en": "Decide on the visual direction before building. A booking page needs times and a clear button, while a portfolio needs room for photos."
+    },
+    "prompt": {
+      "ru": "Помоги подобрать оформление моей страницы. Спроси, что должен сделать посетитель и какие примеры мне нравятся. Покажи два направления и объясни, где в каждом будут заголовок, фотография и главная кнопка.",
+      "en": "Help me choose a visual direction for my page. Ask what visitors need to do and which examples I like. Show two directions and explain where the headline, photo and main button would go."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/Leonxlnx/taste-skill/zip/952435f63acece7d2fcb4b4d3c1786c1c43603e0"
+    }
+  },
+  "ouroboros": {
+    "task": {
+      "ru": "Превратить идею в понятное задание",
+      "en": "Turn an idea into a clear brief"
+    },
+    "description": {
+      "ru": "Если вы знаете, чего хотите добиться, но пока трудно это описать, начните с разговора. В конце у вас будет задание и способ проверить результат.",
+      "en": "Start with a conversation when you know the goal but cannot yet describe it. Finish with a brief and a way to check the result."
+    },
+    "prompt": {
+      "ru": "Помоги превратить мою идею в задание по подходу Ouroboros. Задавай по одному вопросу. Когда поймёшь цель, запиши, для кого мы это делаем, что должно получиться и по какому признаку я приму результат.",
+      "en": "Help me turn my idea into a brief using the Ouroboros approach. Ask one question at a time. Then write down who it serves, what should be delivered and how I will decide it worked."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать программу для командной строки Windows",
+        "en": "Download the Windows command-line app"
+      },
+      "url": "https://github.com/Q00/ouroboros/releases/download/v0.65.7/ouroboros-tui-x86_64-pc-windows-msvc.exe"
+    }
+  },
+  "img2threejs": {
+    "task": {
+      "ru": "Показать товар со всех сторон",
+      "en": "Show a product from different angles"
+    },
+    "description": {
+      "ru": "Превратите фотографию предмета в приблизительную объёмную модель. Скрытые на фото стороны проверьте по настоящему предмету.",
+      "en": "Use a product photo to make an approximate 3D model. Check any side that was hidden in the photo against the actual object."
+    },
+    "prompt": {
+      "ru": "Я приложу фото своего предмета. Помоги подготовить модель для просмотра в браузере через img2threejs. Опиши видимые части и спроси, какие дополнительные ракурсы нужны, прежде чем додумывать скрытые детали.",
+      "en": "I will attach a photo of an object I own. Help me prepare a browser-viewable model with img2threejs. Describe the visible parts and ask for additional views before guessing hidden details."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/img2threejs/img2threejs/zip/eabbda4d282e8005c48ea7d3e31637ea37bd2200"
+    }
+  },
+  "reticle": {
+    "task": {
+      "ru": "Проверить, проходит ли запись",
+      "en": "Check whether a booking works"
+    },
+    "description": {
+      "ru": "Нажатие на кнопку ещё не гарантирует запись. Проверьте путь от выбора времени до подтверждения, которое увидит клиент.",
+      "en": "A button press alone does not confirm a booking. Check the path from choosing a time to seeing the confirmation."
+    },
+    "prompt": {
+      "ru": "Помоги проверить запись на моём тестовом сайте через Reticle. Спроси адрес и какое подтверждение должен увидеть клиент. Проверь путь тестовой записи и покажи, где появился результат. Используй только тестовые данные.",
+      "en": "Help me check bookings on my test site with Reticle. Ask for the address and the confirmation a customer should see. Check the test booking journey and show where the result appears. Use test data only."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/reticlehq/reticle/zip/ce193391c1332d6bf891fff212b1849069037a71"
+    }
+  },
+  "chisle": {
+    "task": {
+      "ru": "Понять длинное сообщение об ошибке",
+      "en": "Make sense of a long error report"
+    },
+    "description": {
+      "ru": "Из длинного отчёта можно выбрать несколько строк, которые объясняют сбой. С них проще начать разговор с разработчиком.",
+      "en": "Pull out the few lines of a long report that explain what failed. Use them to start a conversation with your developer."
+    },
+    "prompt": {
+      "ru": "Я пришлю фрагмент отчёта без паролей и личных данных. Помоги найти первую существенную ошибку, объясни её простыми словами и подскажи, какую одну проверку попросить выполнить разработчика.",
+      "en": "I will share a report excerpt with passwords and personal details removed. Find the first meaningful error, explain it plainly and suggest one check I can ask my developer to run."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/JayPokale/Chisle/zip/2f927e7bfaf23fb2b149bb045685ba3499e88517"
+    }
+  },
+  "ui-skills": {
+    "task": {
+      "ru": "Упростить экран сайта",
+      "en": "Simplify a website screen"
+    },
+    "description": {
+      "ru": "Покажите экран, на котором посетитель теряется. Выберите одно улучшение, которое сделает следующий шаг заметнее.",
+      "en": "Show the screen where a visitor gets lost. Pick one change that makes the next step easier to spot."
+    },
+    "prompt": {
+      "ru": "Я приложу снимок страницы. Спроси, что на ней должен сделать посетитель. Выбери подходящее правило из UI Skills и предложи одну конкретную правку. Подскажи, как проверить её на телефоне.",
+      "en": "I will attach a screenshot. Ask what a visitor should do on this page. Choose a suitable rule from UI Skills, suggest one specific change and explain how to check it on a phone."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/ibelick/ui-skills/zip/fa01926c1c665942e43f571f7ec51a04b468b9a8"
+    }
+  },
+  "fwc-swiftui-skills": {
+    "task": {
+      "ru": "Разместить кнопки на iPhone и iPad",
+      "en": "Arrange controls for iPhone and iPad"
+    },
+    "description": {
+      "ru": "На телефоне удобно сначала выбрать пункт. На планшете список и подробности могут поместиться рядом. Решение зависит от ширины окна.",
+      "en": "A phone can show the list first. On a wider tablet, the list and details can sit side by side. Use the available window width to decide."
+    },
+    "prompt": {
+      "ru": "Я приложу экран своего приложения. По рекомендациям FWC SwiftUI Skills предложи расположение кнопок на узком и широком экране. Покажи, какое действие главное и что изменится при повороте телефона или сужении окна на iPad.",
+      "en": "I will attach an app screen. Using FWC SwiftUI Skills, suggest where the controls should go at narrow and wide widths. Identify the main action and show what changes on rotation or when the iPad window gets narrower."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/FloWritesCode/fwc-swiftui-skills/zip/3a6c74be7bf9cbc6b19c2025922f6b364542c000"
+    }
+  },
+  "caliper": {
+    "task": {
+      "ru": "Сравнить два задания для ИИ",
+      "en": "Compare two instructions for AI"
+    },
+    "description": {
+      "ru": "Проверьте две формулировки на одних и тех же примерах. Будет видно, какая чаще даёт нужный ответ.",
+      "en": "Try two instructions on the same examples to see which one more often produces the answer you need."
+    },
+    "prompt": {
+      "ru": "Я пришлю две версии задания и три примера с правильными ответами. Помоги сравнить их с Caliper. Согласуй критерий до проверки и верни таблицу результатов с конкретными расхождениями.",
+      "en": "I will send two versions of an instruction and three examples with correct answers. Help me compare them with Caliper. Agree on a criterion first, then return a table with the specific differences."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/edonadei/caliper/zip/f0a88b48da28ecac67c56df49cc7cc7dda346cf0"
+    }
+  },
+  "anti-slop": {
+    "task": {
+      "ru": "Найти лишнее в коде перед выпуском",
+      "en": "Spot unnecessary code before release"
+    },
+    "description": {
+      "ru": "Попросите помощника проверить сделанные изменения и показать спорные места. Вы сможете обсудить их с автором до выпуска.",
+      "en": "Ask your assistant to review a change and point out questionable parts so you can discuss them with the author before release."
+    },
+    "prompt": {
+      "ru": "Я покажу изменение в своём проекте. Проверь его с Anti-Slop и укажи только места, где есть конкретное последствие для работы или поддержки. Для каждого приведи пример и предложи понятную правку.",
+      "en": "I will show a change in my project. Review it with Anti-Slop and point out only issues with a concrete effect on behaviour or maintenance. Give an example and a clear fix for each."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/dmmulroy/anti-slop/zip/63dbb09f73438e550a6991dc6d778f979ffbf183"
+    }
+  },
+  "caveman": {
+    "task": {
+      "ru": "Получить короткий ответ от ИИ",
+      "en": "Get a shorter answer from AI"
+    },
+    "description": {
+      "ru": "Когда нужен один ответ, длинное объяснение мешает. Можно попросить оставить решение, важное условие и ближайшее действие.",
+      "en": "When you need one answer, a long explanation gets in the way. Keep the decision, the important condition and what to do next."
+    },
+    "prompt": {
+      "ru": "Я задам вопрос. Ответь в трёх коротких строках: решение, важное условие и ближайшее действие. Сохрани числа и ограничения. Если сведений не хватает, задай один вопрос.",
+      "en": "I will ask a question. Reply in three short lines with the decision, the important condition and what to do next. Keep the numbers and limits. If you need information, ask one question."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/JuliusBrussee/caveman/zip/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97"
+    }
+  },
+  "ponytail": {
+    "task": {
+      "ru": "Найти самое простое решение",
+      "en": "Find the simplest workable change"
+    },
+    "description": {
+      "ru": "Иногда достаточно включить уже существующую настройку. Проверьте это, прежде чем заказывать новую функцию.",
+      "en": "An existing setting may already solve the problem. Check that before commissioning a new feature."
+    },
+    "prompt": {
+      "ru": "Я опишу изменение, которое хочу внести. Сначала проверь, есть ли уже подходящая настройка или функция. Предложи самое небольшое рабочее решение и объясни, как я могу убедиться в результате.",
+      "en": "I will describe a change I want. First check for an existing setting or feature that already does it. Suggest the smallest workable change and explain how I can verify it."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/DietrichGebert/ponytail/zip/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+    }
+  },
+  "mcp-use": {
+    "task": {
+      "ru": "Получить ответ из своей программы в чате",
+      "en": "Ask your own software a question in chat"
+    },
+    "description": {
+      "ru": "Например, спросите в чате, сколько заявок осталось открытыми. Для этого разработчику нужно подключить вашу программу и выбрать, какие данные можно читать.",
+      "en": "For example, ask in chat how many requests are still open. A developer needs to connect your software and choose which information it may read."
+    },
+    "prompt": {
+      "ru": "Помоги составить задание разработчику. Хочу спрашивать в чате число открытых заявок из моей программы через mcp-use. Спроси, где они хранятся. Предложи пробу на трёх вымышленных заявках с доступом только для чтения.",
+      "en": "Help me brief a developer. I want to ask in chat how many requests are open in my software using mcp-use. Ask where the requests are stored. Propose a read-only trial with three fictional requests."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать файлы проекта (ZIP)",
+        "en": "Download project files (ZIP)"
+      },
+      "url": "https://codeload.github.com/mcp-use/mcp-use/zip/76cf4c237f0421757df910104c72bc132238d5dc"
+    }
+  },
+  "romanian-humanizer": {
+    "task": {
+      "ru": "Отредактировать текст на румынском",
+      "en": "Polish a Romanian draft"
+    },
+    "description": {
+      "ru": "Письмо может быть грамматически правильным, но звучать как перевод. Дайте помощнику черновик и сравните правку с оригиналом.",
+      "en": "An email can be grammatically correct and still sound translated. Give the assistant a draft and compare the edit with the original."
+    },
+    "prompt": {
+      "ru": "Я пришлю текст на румынском. Отредактируй его так, как написал бы человек для этой аудитории. Сохрани имена, суммы, даты и смысл. Верни готовый текст на румынском и кратко объясни мне основные правки по-русски.",
+      "en": "I will paste a Romanian text. Edit it so it reads naturally for the intended audience. Keep names, amounts, dates and meaning. Return the edited text in Romanian and briefly explain the main changes in English."
+    },
+    "file": {
+      "label": {
+        "ru": "Открыть файл навыка",
+        "en": "Open the skill file"
+      },
+      "url": "https://raw.githubusercontent.com/apetcu/skills/373f8829c1a89b1805c9d7a12ed7f52c038e76cd/skills/romanian-humanizer/SKILL.md"
+    }
+  },
+  "humanizer-ru": {
+    "task": {
+      "ru": "Написать по-русски проще",
+      "en": "Make Russian writing sound natural"
+    },
+    "description": {
+      "ru": "Если объявление звучит как служебная записка, дайте помощнику черновик. Проверьте, что после правки сохранились обещания, цены и даты.",
+      "en": "If a Russian announcement sounds like an office memo, give the assistant a draft. Check that the promises, prices and dates still match."
+    },
+    "prompt": {
+      "ru": "Я пришлю русский черновик и скажу, кто его прочитает. Перепиши живым, понятным языком, сохрани мою интонацию, имена, даты, цены и обещания. Покажи готовую версию и отметь одно место, где смысл нужно уточнить.",
+      "en": "I will send a Russian draft and say who will read it. Rewrite it in natural Russian, keeping my tone, names, dates, prices and promises. Show the finished version and flag any point where the meaning is unclear."
+    },
+    "file": {
+      "label": {
+        "ru": "Скачать навык (ZIP)",
+        "en": "Download the skill (ZIP)"
+      },
+      "url": "https://github.com/Vladimir-Human/humanizer-ru/releases/download/v4.4.0/humanizer-ru-skill.zip"
+    }
+  }
+}
