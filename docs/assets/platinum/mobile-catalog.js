@@ -67,7 +67,7 @@
     const indexFor = name=>Math.max(0,items.findIndex(el=>el.dataset.folder===name));
     let index=indexFor(params.get('collection')), requested=null, wanted=!reduced.matches;
     let visible=false, initialized=false, first=true, startTimer, restTimer, oldWidth=0, isScrolling=false, touchOrigin=null;
-    let motionFrame=0, queuedSteps=0;
+    let motionFrame=0, queuedSteps=0, swipeTarget=null;
     const clone = item => {
       const el=item.cloneNode(true); el.dataset.wrap='';el.tabIndex=-1;el.setAttribute('aria-hidden','true');return el;
     };
@@ -96,20 +96,29 @@
     function schedule() {
       clearTimeout(startTimer);paint();
       if (wanted && visible && simple() && !document.hidden && requested===null && !isScrolling && !touchOrigin) {
-        startTimer=setTimeout(()=>{first=false;advance(1);},first?1800:4800);
+        startTimer=setTimeout(()=>{first=false;advance(1);},first?0:4800);
       }
     }
     function stop() {wanted=false;schedule();}
-    function cancelMotion() {
-      if (!motionFrame) return;
-      cancelAnimationFrame(motionFrame);motionFrame=0;
-      track.style.removeProperty('scroll-snap-type');
+    function cancelMotion(restoreSnap=true) {
+      if (motionFrame) cancelAnimationFrame(motionFrame);
+      motionFrame=0;
+      if (restoreSnap) track.style.removeProperty('scroll-snap-type');
+    }
+    function nearestSlot() {
+      const position=track.scrollLeft;
+      let nearest=0, distance=Infinity;
+      slides.forEach((slide,slot)=>{
+        const delta=Math.abs(at(slide)-position);
+        if(delta<distance){distance=delta;nearest=slot;}
+      });
+      return nearest;
     }
     function goTo(next) {
-      cancelMotion();clearTimeout(startTimer);requested=next;
+      cancelMotion(false);clearTimeout(startTimer);swipeTarget=null;requested=next;
       const origin=track.scrollLeft, target=Math.round(at(slides[next])), distance=target-origin;
       if (reduced.matches || Math.abs(distance)<3) {
-        align(slides[next]);finish();return;
+        align(slides[next]);track.style.removeProperty('scroll-snap-type');finish();return;
       }
       // Keep a native scroll surface under the finger. A timed turn only moves its offset.
       // Capping a late frame keeps a busy browser from jumping across most of a cover.
@@ -138,12 +147,16 @@
     function finish() {
       clearTimeout(restTimer);
       if (motionFrame || touchOrigin || !initialized || !track.clientWidth) return;
+      // Let the native swipe settle before correcting a short drag or rebasing a wrap.
+      if (swipeTarget!==null) {
+        const target=swipeTarget;swipeTarget=null;
+        if(Math.abs(track.scrollLeft-at(slides[target]))>2){goTo(target);return;}
+      }
       if (requested!==null && Math.abs(track.scrollLeft-at(slides[requested]))>2) return;
       isScrolling=false;
-      let nearest=0,dist=Infinity;const position=track.scrollLeft;
-      slides.forEach((s,i)=>{const d=Math.abs(at(s)-position);if(d<dist){dist=d;nearest=i;}});
+      const nearest=nearestSlot();
       index=(nearest-1+total)%total;requested=null;
-      if(nearest===0 || nearest===total+1) align(items[index]);
+      if(nearest===0 || nearest===total+1) {align(items[index]);updateDepth();}
       if(queuedSteps){
         const direction=Math.sign(queuedSteps);queuedSteps-=direction;paint();advance(direction);return;
       }
@@ -152,7 +165,7 @@
     function measure() {
       if(!track.clientWidth||!simple()) return;
       if(!initialized || oldWidth!==track.clientWidth) {
-        cancelMotion();queuedSteps=0;initialized=true;oldWidth=track.clientWidth;requested=null;
+        cancelMotion();queuedSteps=0;swipeTarget=null;initialized=true;oldWidth=track.clientWidth;requested=null;
         spacing=slides[2].offsetLeft-slides[1].offsetLeft;firstOffset=at(slides[0]);
         align(items[index]);updateDepth();track.dataset.depth='';controls.hidden=false;
       }
@@ -164,22 +177,27 @@
       restTimer=setTimeout(finish,160);
     },{passive:true});
     if ('onscrollend' in track) track.addEventListener('scrollend',finish);
-    track.addEventListener('pointerdown',()=>{cancelMotion();queuedSteps=0;requested=null;stop();},{passive:true});
+    track.addEventListener('pointerdown',event=>{
+      cancelMotion(event.pointerType!=='touch');queuedSteps=0;requested=null;swipeTarget=null;stop();
+    },{passive:true});
     track.addEventListener('touchstart',event=>{
-      if (event.touches.length!==1) {touchOrigin=null;return;}
+      if (event.touches.length!==1) {touchOrigin=null;track.style.removeProperty('scroll-snap-type');return;}
       const finger=event.touches[0];
-      touchOrigin={x:finger.clientX,y:finger.clientY,slide:index+1};
+      // A finger can interrupt a turn after the next cover has crossed the centre.
+      const slot=nearestSlot(), realSlot=(slot-1+total)%total+1;
+      if(slot!==realSlot) track.scrollBy({left:at(slides[realSlot])-at(slides[slot]),behavior:'instant'});
+      touchOrigin={x:finger.clientX,y:finger.clientY,slide:realSlot};
     },{passive:true});
     track.addEventListener('touchend',event=>{
       const origin=touchOrigin;touchOrigin=null;
       if (!origin || event.touches.length) return;
       const finger=event.changedTouches[0], dx=finger.clientX-origin.x, dy=finger.clientY-origin.y;
       if (Math.abs(dx)>Math.max(28,track.clientWidth*.13) && Math.abs(dx)>Math.abs(dy)*1.35) {
-        const next=origin.slide+(dx<0?1:-1);
-        requestAnimationFrame(()=>{if(!touchOrigin)goTo(next);});
-      } else {restTimer=setTimeout(finish,160);}
+        swipeTarget=origin.slide+(dx<0?1:-1);
+      }
+      track.style.removeProperty('scroll-snap-type');clearTimeout(restTimer);restTimer=setTimeout(finish,160);
     },{passive:true});
-    track.addEventListener('touchcancel',()=>{touchOrigin=null;restTimer=setTimeout(finish,160);},{passive:true});
+    track.addEventListener('touchcancel',()=>{touchOrigin=null;track.style.removeProperty('scroll-snap-type');restTimer=setTimeout(finish,160);},{passive:true});
     track.addEventListener('wheel',event=>{if(Math.abs(event.deltaX)>Math.abs(event.deltaY)||event.shiftKey)stop();},{passive:true});
     track.addEventListener('focusin',stop);
     track.addEventListener('keydown',event=>{

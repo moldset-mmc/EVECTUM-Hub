@@ -75,6 +75,7 @@
       const label = root.getAttribute(playing ? 'data-orbit-pause-label' : 'data-orbit-play-label') || initialPlayLabel;
       if (toggleText && toggleText.textContent !== label) toggleText.textContent = label;
       attr(toggle, 'aria-label', label);
+      attr(toggle, 'title', label);
       attr(status, 'aria-live', playing ? 'off' : 'polite');
     }
     function suspend() {
@@ -200,7 +201,7 @@
       autoTimer = win.setTimeout(() => {
         autoTimer = null; firstAdvance = false;
         choose(wrap(targetIndex + 1, cards.length), {source:'autoplay'});
-      }, firstAdvance ? 1600 : Math.max(2400, requested));
+      }, firstAdvance ? 0 : Math.max(2400, requested));
     }
     function settle() {
       win.clearTimeout(settleTimer); settleTimer = null;
