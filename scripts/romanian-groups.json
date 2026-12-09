@@ -1,0 +1,13 @@
+{
+  "development": ["Programare", {"coding":"Ajutor la scrierea codului","delivery":"De la idee la lansare","toolchains":"Unelte pentru dezvoltatori"}],
+  "agents": ["Asistenți și instrucțiuni pentru AI", {"skills":"Instrucțiuni pentru asistenți","delivery":"AI la lucru","orchestration":"Lucrul cu mai mulți asistenți"}],
+  "design": ["Aspectul site-urilor și al aplicațiilor", {"design-to-code":"De la desen la site","systems":"Reguli de design","prototyping":"Primele modele de ecran"}],
+  "automation": ["Sarcini care se repetă", {"business":"Activitatea unei firme","creative":"Crearea materialelor","operations":"Operațiuni de zi cu zi"}],
+  "knowledge": ["Căutare și organizarea informației", {"research":"Cercetare","methods":"Metode de lucru","memory":"Colecții de informații"}],
+  "security": ["Siguranță și viață privată", {"footprint":"Profiluri publice","audit":"Verificări și confidențialitate"}],
+  "mcp": ["Legături între aplicații", {"design":"Conexiuni pentru design","analytics":"Conexiuni pentru analiză","services":"Conexiuni cu alte servicii"}],
+  "media": ["Film, imagine și sunet", {"video":"Film și povești","images":"Imagini","audio":"Voce și sunet"}],
+  "data": ["Date și măsurători", {"web-extraction":"Date din pagini web","research":"Verificarea surselor","measurement":"Măsurarea rezultatelor","analytics":"Analiza datelor"}],
+  "infrastructure": ["Funcționarea sistemelor", {"deployment":"Punerea în funcțiune","hosting":"Găzduire","reliability":"Funcționare fără întreruperi"}],
+  "applications": ["Aplicații de folosit zi de zi", {"productivity":"Lucrul de zi cu zi","storage":"Fișiere","desktop":"Programe pentru calculator"}]
+}

@@ -1,6 +1,6 @@
 # EVECTUM Hub
 
-[Open the Platinum library (EN)](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Открыть русскую версию](https://moldset-mmc.github.io/EVECTUM-Hub/ru/)
+[Open the Platinum library (EN)](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Открыть русскую версию](https://moldset-mmc.github.io/EVECTUM-Hub/ru/) · [Catalog în română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/)
 
 Find software, AI skills and practical guides by topic. Each guide explains what you can do with the tool, links to the original project and says what we checked. Demonstrations use sample data.
 

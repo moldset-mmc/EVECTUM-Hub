@@ -1,0 +1,7 @@
+.ro-mobile-choices{display:inline-flex;align-items:center;gap:2px}
+.ro-choice{color:inherit;font:inherit;font-weight:600;display:inline-grid;place-items:center;text-decoration:none;padding:3px 7px;min-height:32px;border-radius:6px}
+.language .ro-choice{color:#24484e;font-size:13px}
+#quick-catalog .ro-mobile-choices .ro-choice{min-width:44px;min-height:44px;font-size:13px;color:#36545b}
+.ro-choice:hover{text-decoration:underline}.ro-choice:focus-visible{outline:3px solid #246d83;outline-offset:2px}
+.ro-fallback{max-width:72rem;margin:1rem auto;text-align:right}
+@media(max-width:32rem){.ro-choice{min-height:40px}.hub-language{flex-shrink:0}}
