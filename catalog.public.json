@@ -32,6 +32,20 @@
           "tools": [
             "sherlock"
           ]
+        },
+        {
+          "slug": "audit",
+          "name": {
+            "en": "Audit & privacy",
+            "ru": "Аудит и приватность"
+          },
+          "intro": {
+            "en": "Review account access, permissions and records.",
+            "ru": "Проверьте доступ к аккаунтам, права и записи о работе."
+          },
+          "tools": [
+            "claude-bughunter"
+          ]
         }
       ]
     },
@@ -61,7 +75,9 @@
             "pencil",
             "diagram-design",
             "ui-skills",
-            "fwc-swiftui-skills"
+            "fwc-swiftui-skills",
+            "awesome-design-md",
+            "stitch-skills"
           ]
         },
         {
@@ -77,7 +93,8 @@
           "tools": [
             "radiant",
             "animation-handbook",
-            "img2threejs"
+            "img2threejs",
+            "openui"
           ]
         }
       ]
@@ -105,7 +122,8 @@
             "ru": "Придумайте историю, распишите кадры и подготовьте ролик к производству."
           },
           "tools": [
-            "drama-skills"
+            "drama-skills",
+            "autoclip"
           ]
         }
       ]
@@ -133,7 +151,8 @@
             "ru": "Читайте статьи и сверяйте ответы с оригиналами."
           },
           "tools": [
-            "llm-for-zotero"
+            "llm-for-zotero",
+            "last30days"
           ]
         },
         {
@@ -251,7 +270,8 @@
             "caveman",
             "ponytail",
             "romanian-humanizer",
-            "humanizer-ru"
+            "humanizer-ru",
+            "superpowers"
           ]
         },
         {
@@ -266,7 +286,36 @@
           },
           "art": "collection-agents",
           "tools": [
-            "ouroboros"
+            "ouroboros",
+            "orca"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "applications",
+      "art": "collection-applications",
+      "name": {
+        "en": "Applications",
+        "ru": "Готовые приложения"
+      },
+      "intro": {
+        "en": "Programs for everyday tasks, from dictation to managing files.",
+        "ru": "Программы для повседневных задач: диктовки, работы с файлами и других операций."
+      },
+      "subcollections": [
+        {
+          "slug": "desktop",
+          "name": {
+            "en": "Desktop utilities",
+            "ru": "Настольные утилиты"
+          },
+          "intro": {
+            "en": "Use small programs for common desktop tasks.",
+            "ru": "Решайте частые задачи небольшими программами."
+          },
+          "tools": [
+            "crossdesk"
           ]
         }
       ]
@@ -8574,6 +8623,2246 @@
       "art": "humanizer-ru",
       "status": "documented",
       "version": "3.7.1"
+    },
+    {
+      "slug": "orca",
+      "id": "EH-000047",
+      "art": "orca",
+      "name": "Orca",
+      "type": {
+        "en": "Workspace for coding assistants",
+        "ru": "Рабочее место для нескольких ИИ-помощников"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/stablyai/orca",
+      "docs": "https://github.com/stablyai/orca/blob/4a039b5afe6a9e525095a6359ef4d31e5d0149fd/README.md",
+      "lead": {
+        "en": "Orca gives each coding assistant its own copy of a project and shows their work in one window.",
+        "ru": "Orca даёт каждому ИИ-помощнику свою копию проекта и показывает их работу в одном окне."
+      },
+      "summary": {
+        "en": "Think of a control room where you can see the whole crew. One assistant can fix a form while another works on photos. Each has a separate workspace, conversation and set of changes. You can see who has finished or needs an answer, then decide what to merge.",
+        "ru": "Представьте диспетчерскую, откуда видна вся бригада. Пока один помощник меняет форму, другой может заниматься фотографиями. У каждого свой рабочий стол, переписка и список правок. Вы видите, кто уже закончил и кому нужен ваш ответ, а затем решаете, что объединить."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 4a039b5. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 4a039b5. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "A workshop needs its site ready by Monday. Give one assistant the booking button, another the heavy photos and a third the copy. On Friday evening you can review each version separately and approve the booking fix while the photos are still being edited.",
+        "ru": "Вы готовите сайт мастерской к понедельнику. Одному помощнику поручаете починить кнопку записи, второму — уменьшить фотографии работ, третьему — поправить текст. В пятницу вечером открываете каждую версию по отдельности. Правку кнопки можно принять, даже если фотографии ещё не готовы."
+      },
+      "features": {
+        "en": [
+          "With a linked remote server doing the work, you can close your laptop. The mobile app can notify you when an assistant needs a decision."
+        ],
+        "ru": [
+          "Если работа идёт на подключённом сервере, ноутбук можно закрыть. Мобильное приложение подскажет, когда помощник ждёт решения."
+        ]
+      },
+      "start": {
+        "en": "Install Orca from the project site, open a copy of your project and connect the assistant you already use. Start with two independent tasks.",
+        "ru": "Установите Orca с сайта проекта, откройте копию своего проекта и подключите помощника, которым уже пользуетесь. Начните с двух независимых задач."
+      },
+      "limits": {
+        "en": "Your assistants still have their own subscriptions and limits. If two tasks change the same file, you may need to resolve a conflict when merging.",
+        "ru": "Подписки и лимиты помощников сохраняются. Если обе задачи меняют один файл, при объединении может понадобиться ваше решение."
+      },
+      "guide": {
+        "description": {
+          "en": "Think of a control room where you can see the whole crew. One assistant can fix a form while another works on photos. Each has a separate workspace, conversation and set of changes. You can see who has finished or needs an answer, then decide what to merge.",
+          "ru": "Представьте диспетчерскую, откуда видна вся бригада. Пока один помощник меняет форму, другой может заниматься фотографиями. У каждого свой рабочий стол, переписка и список правок. Вы видите, кто уже закончил и кому нужен ваш ответ, а затем решаете, что объединить."
+        },
+        "requirements": {
+          "en": [
+            "A Git project, the Orca app and access to your chosen coding assistant. To keep work running with the laptop closed, use a separate computer or server that stays on."
+          ],
+          "ru": [
+            "Проект в Git, установленная Orca и доступ к выбранному ИИ-помощнику. Для работы при закрытом ноутбуке нужен отдельный включённый компьютер или сервер."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Install Orca from the project site, open a copy of your project and connect the assistant you already use. Start with two independent tasks.",
+              "ru": "Установите Orca с сайта проекта, откройте копию своего проекта и подключите помощника, которым уже пользуетесь. Начните с двух независимых задач."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Assign tasks",
+              "ru": "Раздать задачи"
+            },
+            "body": {
+              "en": "Separate the booking form from the photo changes.",
+              "ru": "Отделите правку формы от работы с фотографиями."
+            }
+          },
+          {
+            "title": {
+              "en": "Open two workspaces",
+              "ru": "Открыть две копии"
+            },
+            "body": {
+              "en": "Give each assistant a separate working copy and inspect its changes.",
+              "ru": "Дайте каждому помощнику свою рабочую копию и посмотрите, как меняется каждая."
+            }
+          },
+          {
+            "title": {
+              "en": "Review the work",
+              "ru": "Принять результат"
+            },
+            "body": {
+              "en": "Submit a sample booking and inspect the photos. Review each change separately.",
+              "ru": "Отправьте учебную заявку и проверьте фотографии. Принимайте каждую правку отдельно."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A booking button, photos and copy due Monday",
+            "ru": "Кнопка записи, фотографии и текст к понедельнику"
+          },
+          "task": {
+            "en": "A workshop needs its site ready by Monday. Give one assistant the booking button, another the heavy photos and a third the copy. On Friday evening you can review each version separately and approve the booking fix while the photos are still being edited.",
+            "ru": "Вы готовите сайт мастерской к понедельнику. Одному помощнику поручаете починить кнопку записи, второму — уменьшить фотографии работ, третьему — поправить текст. В пятницу вечером открываете каждую версию по отдельности. Правку кнопки можно принять, даже если фотографии ещё не готовы."
+          },
+          "result": {
+            "en": "Three independent change sets the owner can review and accept individually.",
+            "ru": "Три отдельных набора правок, которые владелец может проверить и принять по очереди."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Open each version and follow the customer’s steps before merging. A finished task alone does not prove that a booking arrived.",
+              "ru": "Перед объединением откройте каждую версию и пройдите путь клиента. Зелёный статус задачи сам по себе не подтверждает, что заявка дошла."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "Your assistants still have their own subscriptions and limits. If two tasks change the same file, you may need to resolve a conflict when merging.",
+              "ru": "Подписки и лимиты помощников сохраняются. Если обе задачи меняют один файл, при объединении может понадобиться ваше решение."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Assign tasks",
+              "ru": "Раздать задачи"
+            },
+            "body": {
+              "en": "Separate the booking form from the photo changes.",
+              "ru": "Отделите правку формы от работы с фотографиями."
+            },
+            "value": {
+              "en": "Two independent tasks",
+              "ru": "Два независимых задания"
+            },
+            "sample": {
+              "title": {
+                "en": "A booking button, photos and copy due Monday",
+                "ru": "Кнопка записи, фотографии и текст к понедельнику"
+              },
+              "label": {
+                "en": "Assign tasks",
+                "ru": "Раздать задачи"
+              },
+              "value": {
+                "en": "Two independent tasks",
+                "ru": "Два независимых задания"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Open two workspaces",
+              "ru": "Открыть две копии"
+            },
+            "body": {
+              "en": "Give each assistant a separate working copy and inspect its changes.",
+              "ru": "Дайте каждому помощнику свою рабочую копию и посмотрите, как меняется каждая."
+            },
+            "value": {
+              "en": "Form and gallery",
+              "ru": "Форма и галерея"
+            },
+            "sample": {
+              "title": {
+                "en": "A booking button, photos and copy due Monday",
+                "ru": "Кнопка записи, фотографии и текст к понедельнику"
+              },
+              "label": {
+                "en": "Open two workspaces",
+                "ru": "Открыть две копии"
+              },
+              "value": {
+                "en": "Form and gallery",
+                "ru": "Форма и галерея"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Review the work",
+              "ru": "Принять результат"
+            },
+            "body": {
+              "en": "Submit a sample booking and inspect the photos. Review each change separately.",
+              "ru": "Отправьте учебную заявку и проверьте фотографии. Принимайте каждую правку отдельно."
+            },
+            "value": {
+              "en": "Reviewed changes can be merged",
+              "ru": "Готовое можно объединить"
+            },
+            "sample": {
+              "title": {
+                "en": "A booking button, photos and copy due Monday",
+                "ru": "Кнопка записи, фотографии и текст к понедельнику"
+              },
+              "label": {
+                "en": "Review the work",
+                "ru": "Принять результат"
+              },
+              "value": {
+                "en": "Reviewed changes can be merged",
+                "ru": "Готовое можно объединить"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/stablyai/orca/blob/4a039b5afe6a9e525095a6359ef4d31e5d0149fd/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "claude-bughunter",
+      "id": "EH-000048",
+      "art": "claude-bughunter",
+      "name": "Claude BugHunter",
+      "type": {
+        "en": "Security report review",
+        "ru": "Разбор отчётов о безопасности"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY",
+      "docs": "https://asvs.owasp.org/",
+      "lead": {
+        "en": "Claude BugHunter helps a security reviewer organize findings about software flaws into a report.",
+        "ru": "Claude BugHunter помогает специалисту разбирать ошибки безопасности и собирать выводы в отчёт."
+      },
+      "summary": {
+        "en": "Gemini’s analogy was a detective’s kit. To a site owner, the most useful part is a clear report. It should explain the problem, who could be affected and the evidence that would show a fix worked.",
+        "ru": "Gemini сравнил набор инструкций с рюкзаком детектива. Для владельца сайта самая полезная его часть — понятное заключение. В нём должны быть видны проблема, её последствия для людей и способ убедиться, что исправление помогло."
+      },
+      "verification": {
+        "en": "The episode and project materials were reviewed. The example illustrates how to read an existing report.",
+        "ru": "Сверили назначение по выпуску и материалам проекта. Пример служит для чтения уже готового отчёта."
+      },
+      "why": {
+        "en": "Your customer portal is about to open. A report says “access control issue.” Ask for that finding in terms of one business rule. A customer should see only their own bookings. Now you know what needs fixing and what evidence to ask the developer for.",
+        "ru": "Вы собираетесь открыть личный кабинет клиента. В отчёте написано «ошибка прав доступа». Попросите объяснить это на одном правиле вашего сервиса. Посетитель должен видеть только собственные заявки. Теперь понятно, что нужно исправить и какое подтверждение запросить у разработчика."
+      },
+      "features": {
+        "en": [
+          "Before signing off, ask who owns each finding and what the follow-up check showed. The report becomes a list of work that someone can actually complete."
+        ],
+        "ru": [
+          "Перед приёмкой попросите для каждой находки указать ответственного и результат повторной проверки. Так из отчёта получится список конкретных работ."
+        ]
+      },
+      "start": {
+        "en": "Start with one existing finding. Write down the intended behaviour, who is affected and who will verify the fix. OWASP ASVS provides requirements to compare against.",
+        "ru": "Начните с одного уже описанного замечания в отчёте. Запишите ожидаемое поведение, кого затрагивает проблема и кто подтвердит исправление. Для выбора требований пригодится стандарт OWASP ASVS."
+      },
+      "limits": {
+        "en": "A specialist needs to verify the assistant’s interpretation. A report with no findings does not establish the security of the entire site.",
+        "ru": "Вывод помощника требует проверки специалистом. Отсутствие замечаний в одном отчёте не подтверждает безопасность всего сайта."
+      },
+      "guide": {
+        "description": {
+          "en": "Gemini’s analogy was a detective’s kit. To a site owner, the most useful part is a clear report. It should explain the problem, who could be affected and the evidence that would show a fix worked.",
+          "ru": "Gemini сравнил набор инструкций с рюкзаком детектива. Для владельца сайта самая полезная его часть — понятное заключение. В нём должны быть видны проблема, её последствия для людей и способ убедиться, что исправление помогло."
+        },
+        "requirements": {
+          "en": [
+            "A redacted report about your own service and someone who knows which roles may see which data."
+          ],
+          "ru": [
+            "Готовый обезличенный отчёт о собственном сервисе и человек, который знает, кому разрешено видеть какие данные."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Start with one existing finding. Write down the intended behaviour, who is affected and who will verify the fix. OWASP ASVS provides requirements to compare against.",
+              "ru": "Начните с одного уже описанного замечания в отчёте. Запишите ожидаемое поведение, кого затрагивает проблема и кто подтвердит исправление. Для выбора требований пригодится стандарт OWASP ASVS."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Read the finding",
+              "ru": "Прочитать замечание"
+            },
+            "body": {
+              "en": "Pick one finding in a redacted report about your site.",
+              "ru": "Возьмите одну строку из обезличенного отчёта о вашем сайте."
+            }
+          },
+          {
+            "title": {
+              "en": "State the rule",
+              "ru": "Изложить правило"
+            },
+            "body": {
+              "en": "Write down which records a customer should be able to see.",
+              "ru": "Запишите, какие сведения должен видеть клиент."
+            }
+          },
+          {
+            "title": {
+              "en": "Review the fix",
+              "ru": "Принять исправление"
+            },
+            "body": {
+              "en": "Ask the reviewer to attach the follow-up result to the ticket.",
+              "ru": "Попросите специалиста приложить вывод повторной проверки к задаче."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A customer portal report the owner can use",
+            "ru": "Понятный отчёт о личном кабинете"
+          },
+          "task": {
+            "en": "Your customer portal is about to open. A report says “access control issue.” Ask for that finding in terms of one business rule. A customer should see only their own bookings. Now you know what needs fixing and what evidence to ask the developer for.",
+            "ru": "Вы собираетесь открыть личный кабинет клиента. В отчёте написано «ошибка прав доступа». Попросите объяснить это на одном правиле вашего сервиса. Посетитель должен видеть только собственные заявки. Теперь понятно, что нужно исправить и какое подтверждение запросить у разработчика."
+          },
+          "result": {
+            "en": "One clear development task and an acceptance criterion the owner understands.",
+            "ru": "Одна понятная задача разработчику и критерий, по которому владелец примет исправление."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Each finding should name an owner, the intended behaviour and the result of a follow-up check.",
+              "ru": "У каждого замечания должны быть владелец, конкретное ожидаемое поведение и результат повторной проверки."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "A specialist needs to verify the assistant’s interpretation. A report with no findings does not establish the security of the entire site.",
+              "ru": "Вывод помощника требует проверки специалистом. Отсутствие замечаний в одном отчёте не подтверждает безопасность всего сайта."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Read the finding",
+              "ru": "Прочитать замечание"
+            },
+            "body": {
+              "en": "Pick one finding in a redacted report about your site.",
+              "ru": "Возьмите одну строку из обезличенного отчёта о вашем сайте."
+            },
+            "value": {
+              "en": "Access control finding",
+              "ru": "Ошибка прав доступа"
+            },
+            "sample": {
+              "title": {
+                "en": "A customer portal report the owner can use",
+                "ru": "Понятный отчёт о личном кабинете"
+              },
+              "label": {
+                "en": "Read the finding",
+                "ru": "Прочитать замечание"
+              },
+              "value": {
+                "en": "Access control finding",
+                "ru": "Ошибка прав доступа"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "State the rule",
+              "ru": "Изложить правило"
+            },
+            "body": {
+              "en": "Write down which records a customer should be able to see.",
+              "ru": "Запишите, какие сведения должен видеть клиент."
+            },
+            "value": {
+              "en": "Only their own bookings",
+              "ru": "Только свои заявки"
+            },
+            "sample": {
+              "title": {
+                "en": "A customer portal report the owner can use",
+                "ru": "Понятный отчёт о личном кабинете"
+              },
+              "label": {
+                "en": "State the rule",
+                "ru": "Изложить правило"
+              },
+              "value": {
+                "en": "Only their own bookings",
+                "ru": "Только свои заявки"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Review the fix",
+              "ru": "Принять исправление"
+            },
+            "body": {
+              "en": "Ask the reviewer to attach the follow-up result to the ticket.",
+              "ru": "Попросите специалиста приложить вывод повторной проверки к задаче."
+            },
+            "value": {
+              "en": "Evidence of the fix",
+              "ru": "Подтверждение исправления"
+            },
+            "sample": {
+              "title": {
+                "en": "A customer portal report the owner can use",
+                "ru": "Понятный отчёт о личном кабинете"
+              },
+              "label": {
+                "en": "Review the fix",
+                "ru": "Принять исправление"
+              },
+              "value": {
+                "en": "Evidence of the fix",
+                "ru": "Подтверждение исправления"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "OWASP ASVS verification requirements",
+              "ru": "Критерии проверки OWASP ASVS"
+            },
+            "url": "https://asvs.owasp.org/"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "awesome-design-md",
+      "id": "EH-000049",
+      "art": "awesome-design-md",
+      "name": "Awesome DESIGN.md",
+      "type": {
+        "en": "Design reference collection",
+        "ru": "Каталог правил оформления"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "docs": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md",
+      "lead": {
+        "en": "Awesome DESIGN.md lets you explain once how your site should look.",
+        "ru": "Awesome DESIGN.md помогает один раз объяснить помощнику, как должен выглядеть ваш сайт."
+      },
+      "summary": {
+        "en": "Think of the file as a style passport. One plain-text document records colours, fonts, button sizes and spacing. The assistant reads those rules whenever it builds another page.",
+        "ru": "Gemini называет такой файл паспортом стиля. В обычном текстовом документе записаны цвета, шрифты, размеры кнопок и расстояния между элементами. Агент читает эти правила, когда оформляет следующую страницу."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 7bbe41f. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 7bbe41f. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "A café’s menu is cream and understated, but its order page has turned bright purple. Pick a reference with the right feel, add the café’s own colours and typeface, then ask the assistant to restyle the order page. Put the two pages side by side to check.",
+        "ru": "У кофейни меню получилось кремовым и спокойным, а страница заказа внезапно стала ярко-фиолетовой. Выберите из коллекции близкий по настроению пример, впишите свои цвета и шрифт. Попросите помощника заново оформить страницу заказа. Теперь обе страницы можно положить рядом и сравнить."
+      },
+      "features": {
+        "en": [
+          "Hand the same file to the next designer. They can immediately see which colour belongs on the main button."
+        ],
+        "ru": [
+          "Этот же файл можно передать следующему дизайнеру. Ему сразу видно, какой цвет использовать для главной кнопки."
+        ]
+      },
+      "start": {
+        "en": "Browse the reference files in the repository, choose one and keep a working copy in the project. Replace the reference brand’s identity with your own.",
+        "ru": "Откройте примеры в репозитории, выберите подходящий файл и сохраните рабочую копию в своём проекте. Замените чужие фирменные элементы своими."
+      },
+      "limits": {
+        "en": "The file describes appearance. A shopping basket, checkout or booking flow still needs its own implementation.",
+        "ru": "Файл описывает внешний вид. Для работы корзины, оплаты и записи потребуется отдельная реализация."
+      },
+      "guide": {
+        "description": {
+          "en": "Think of the file as a style passport. One plain-text document records colours, fonts, button sizes and spacing. The assistant reads those rules whenever it builds another page.",
+          "ru": "Gemini называет такой файл паспортом стиля. В обычном текстовом документе записаны цвета, шрифты, размеры кнопок и расстояния между элементами. Агент читает эти правила, когда оформляет следующую страницу."
+        },
+        "requirements": {
+          "en": [
+            "A text editor, a project folder and an assistant that can read a DESIGN.md file."
+          ],
+          "ru": [
+            "Текстовый редактор, папка проекта и помощник, которому можно дать файл DESIGN.md."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Browse the reference files in the repository, choose one and keep a working copy in the project. Replace the reference brand’s identity with your own.",
+              "ru": "Откройте примеры в репозитории, выберите подходящий файл и сохраните рабочую копию в своём проекте. Замените чужие фирменные элементы своими."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Choose a reference",
+              "ru": "Выбрать образец"
+            },
+            "body": {
+              "en": "Find a reference that fits the café.",
+              "ru": "Найдите в каталоге подходящий по настроению файл."
+            }
+          },
+          {
+            "title": {
+              "en": "Make the rules yours",
+              "ru": "Записать своё"
+            },
+            "body": {
+              "en": "Specify your colours, typeface and main button size.",
+              "ru": "Впишите свои цвета, шрифт и размер главной кнопки."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare the pages",
+              "ru": "Сверить страницы"
+            },
+            "body": {
+              "en": "Open the menu and order page on the same phone and compare the details.",
+              "ru": "Откройте меню и заказ на одном телефоне и проверьте, совпали ли детали."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A café menu and its order page",
+            "ru": "Меню и заказ одной кофейни"
+          },
+          "task": {
+            "en": "A café’s menu is cream and understated, but its order page has turned bright purple. Pick a reference with the right feel, add the café’s own colours and typeface, then ask the assistant to restyle the order page. Put the two pages side by side to check.",
+            "ru": "У кофейни меню получилось кремовым и спокойным, а страница заказа внезапно стала ярко-фиолетовой. Выберите из коллекции близкий по настроению пример, впишите свои цвета и шрифт. Попросите помощника заново оформить страницу заказа. Теперь обе страницы можно положить рядом и сравнить."
+          },
+          "result": {
+            "en": "Two pages follow the same rules for colour, buttons and spacing.",
+            "ru": "Две страницы пользуются одним набором цветов, кнопок и отступов."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Compare text sizes, spacing and buttons on both pages on a phone. If they differ, clarify the rule in the file.",
+              "ru": "Сравните на телефоне размеры текста, отступы и кнопки на двух страницах. Если что-то отличается, уточните правило в файле."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "The file describes appearance. A shopping basket, checkout or booking flow still needs its own implementation.",
+              "ru": "Файл описывает внешний вид. Для работы корзины, оплаты и записи потребуется отдельная реализация."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Choose a reference",
+              "ru": "Выбрать образец"
+            },
+            "body": {
+              "en": "Find a reference that fits the café.",
+              "ru": "Найдите в каталоге подходящий по настроению файл."
+            },
+            "value": {
+              "en": "An understated palette",
+              "ru": "Спокойная палитра"
+            },
+            "sample": {
+              "title": {
+                "en": "A café menu and its order page",
+                "ru": "Меню и заказ одной кофейни"
+              },
+              "label": {
+                "en": "Choose a reference",
+                "ru": "Выбрать образец"
+              },
+              "value": {
+                "en": "An understated palette",
+                "ru": "Спокойная палитра"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Make the rules yours",
+              "ru": "Записать своё"
+            },
+            "body": {
+              "en": "Specify your colours, typeface and main button size.",
+              "ru": "Впишите свои цвета, шрифт и размер главной кнопки."
+            },
+            "value": {
+              "en": "A DESIGN.md file",
+              "ru": "Файл DESIGN.md"
+            },
+            "sample": {
+              "title": {
+                "en": "A café menu and its order page",
+                "ru": "Меню и заказ одной кофейни"
+              },
+              "label": {
+                "en": "Make the rules yours",
+                "ru": "Записать своё"
+              },
+              "value": {
+                "en": "A DESIGN.md file",
+                "ru": "Файл DESIGN.md"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Compare the pages",
+              "ru": "Сверить страницы"
+            },
+            "body": {
+              "en": "Open the menu and order page on the same phone and compare the details.",
+              "ru": "Откройте меню и заказ на одном телефоне и проверьте, совпали ли детали."
+            },
+            "value": {
+              "en": "Two pages side by side",
+              "ru": "Две страницы рядом"
+            },
+            "sample": {
+              "title": {
+                "en": "A café menu and its order page",
+                "ru": "Меню и заказ одной кофейни"
+              },
+              "label": {
+                "en": "Compare the pages",
+                "ru": "Сверить страницы"
+              },
+              "value": {
+                "en": "Two pages side by side",
+                "ru": "Две страницы рядом"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "superpowers",
+      "id": "EH-000050",
+      "art": "superpowers",
+      "name": "Superpowers",
+      "type": {
+        "en": "A workflow for coding assistants",
+        "ru": "Метод работы для ИИ-разработчика"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/obra/superpowers",
+      "docs": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
+      "lead": {
+        "en": "Superpowers teaches a coding assistant to clarify the task, agree a plan and check each change.",
+        "ru": "Superpowers учит ИИ-помощника уточнить задачу, согласовать план и проверить каждую правку."
+      },
+      "summary": {
+        "en": "It is like working with a teacher who asks you to show how you checked your answer. The assistant first asks what should happen, then divides the work into small steps. Before changing the software it writes a check for the intended behaviour, observes it fail and repeats it after the fix.",
+        "ru": "Это похоже на работу со строгим учителем, который просит показать, как ты проверил ответ. Сначала помощник задаёт вопросы о том, что должно происходить. Затем делит работу на небольшие шаги. Перед изменением программы он пишет проверку нужного поведения, наблюдает ошибку и повторяет проверку после исправления."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 22f0b46. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 22f0b46. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "Two clients book the same salon appointment. Colouring the slot grey is not enough. Agree that the second client should see a message and choose another time. The assistant checks that precise situation. You can sign off once the first booking is preserved and the second client receives a clear answer.",
+        "ru": "На одно время в салон записались два человека. Просто перекрасить занятый час в календаре мало. Сначала договоритесь, что второй клиент должен увидеть сообщение и выбрать другое время. Помощник проверяет именно эту ситуацию. Вы сможете принять работу, когда подтвердятся обе части — первая запись сохранилась, вторая получила понятный ответ."
+      },
+      "features": {
+        "en": [
+          "If a problem returns after two fixes, the debugging workflow helps trace the cause before changing the code again."
+        ],
+        "ru": [
+          "Если ошибка вернулась после двух исправлений, навык систематической отладки помогает выяснить причину до следующей правки."
+        ]
+      },
+      "start": {
+        "en": "Follow the README’s installation section for your assistant. For a first trial, choose one small feature and write down how you will recognize success.",
+        "ru": "Откройте раздел установки для своего помощника в README. Для первого опыта выберите одну небольшую функцию и заранее запишите, по чему узнаете успех."
+      },
+      "limits": {
+        "en": "A test covers only the behaviour it checks. An unclear business rule still needs a human decision.",
+        "ru": "Тест подтверждает только то, что в нём проверяется. Неверно сформулированная задача всё равно потребует вашего решения."
+      },
+      "guide": {
+        "description": {
+          "en": "It is like working with a teacher who asks you to show how you checked your answer. The assistant first asks what should happen, then divides the work into small steps. Before changing the software it writes a check for the intended behaviour, observes it fail and repeats it after the fix.",
+          "ru": "Это похоже на работу со строгим учителем, который просит показать, как ты проверил ответ. Сначала помощник задаёт вопросы о том, что должно происходить. Затем делит работу на небольшие шаги. Перед изменением программы он пишет проверку нужного поведения, наблюдает ошибку и повторяет проверку после исправления."
+        },
+        "requirements": {
+          "en": [
+            "A supported assistant such as Claude Code or Codex and a project where checks can be run."
+          ],
+          "ru": [
+            "Совместимый помощник, например Claude Code или Codex, и проект, в котором можно запускать проверки."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Follow the README’s installation section for your assistant. For a first trial, choose one small feature and write down how you will recognize success.",
+              "ru": "Откройте раздел установки для своего помощника в README. Для первого опыта выберите одну небольшую функцию и заранее запишите, по чему узнаете успех."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Agree the rule",
+              "ru": "Назвать правило"
+            },
+            "body": {
+              "en": "Agree that a time slot can be booked only once.",
+              "ru": "Согласуйте, что один час можно занять только один раз."
+            }
+          },
+          {
+            "title": {
+              "en": "Show the failure",
+              "ru": "Проверить ошибку"
+            },
+            "body": {
+              "en": "Ask for a test with two requests for the same time.",
+              "ru": "Попросите проверить два одновременных запроса на одно время."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the fix",
+              "ru": "Сверить исправление"
+            },
+            "body": {
+              "en": "Confirm the check now passes and the first client keeps the slot.",
+              "ru": "Убедитесь, что проверка теперь проходит и первый клиент сохраняет своё место."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Two customers choose the same slot",
+            "ru": "Два посетителя выбрали один час"
+          },
+          "task": {
+            "en": "Two clients book the same salon appointment. Colouring the slot grey is not enough. Agree that the second client should see a message and choose another time. The assistant checks that precise situation. You can sign off once the first booking is preserved and the second client receives a clear answer.",
+            "ru": "На одно время в салон записались два человека. Просто перекрасить занятый час в календаре мало. Сначала договоритесь, что второй клиент должен увидеть сообщение и выбрать другое время. Помощник проверяет именно эту ситуацию. Вы сможете принять работу, когда подтвердятся обе части — первая запись сохранилась, вторая получила понятный ответ."
+          },
+          "result": {
+            "en": "The first booking is kept and the second customer is prompted to choose a different time.",
+            "ru": "Первая запись сохраняется, второй посетитель получает предложение выбрать другое время."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Ask to see the same test before and after the fix.",
+              "ru": "Попросите показать один и тот же тест до исправления и после него."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "A test covers only the behaviour it checks. An unclear business rule still needs a human decision.",
+              "ru": "Тест подтверждает только то, что в нём проверяется. Неверно сформулированная задача всё равно потребует вашего решения."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Agree the rule",
+              "ru": "Назвать правило"
+            },
+            "body": {
+              "en": "Agree that a time slot can be booked only once.",
+              "ru": "Согласуйте, что один час можно занять только один раз."
+            },
+            "value": {
+              "en": "One available slot",
+              "ru": "Одно место"
+            },
+            "sample": {
+              "title": {
+                "en": "Two customers choose the same slot",
+                "ru": "Два посетителя выбрали один час"
+              },
+              "label": {
+                "en": "Agree the rule",
+                "ru": "Назвать правило"
+              },
+              "value": {
+                "en": "One available slot",
+                "ru": "Одно место"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Show the failure",
+              "ru": "Проверить ошибку"
+            },
+            "body": {
+              "en": "Ask for a test with two requests for the same time.",
+              "ru": "Попросите проверить два одновременных запроса на одно время."
+            },
+            "value": {
+              "en": "Two requests",
+              "ru": "Две заявки"
+            },
+            "sample": {
+              "title": {
+                "en": "Two customers choose the same slot",
+                "ru": "Два посетителя выбрали один час"
+              },
+              "label": {
+                "en": "Show the failure",
+                "ru": "Проверить ошибку"
+              },
+              "value": {
+                "en": "Two requests",
+                "ru": "Две заявки"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Check the fix",
+              "ru": "Сверить исправление"
+            },
+            "body": {
+              "en": "Confirm the check now passes and the first client keeps the slot.",
+              "ru": "Убедитесь, что проверка теперь проходит и первый клиент сохраняет своё место."
+            },
+            "value": {
+              "en": "One confirmed booking",
+              "ru": "Одна подтверждённая запись"
+            },
+            "sample": {
+              "title": {
+                "en": "Two customers choose the same slot",
+                "ru": "Два посетителя выбрали один час"
+              },
+              "label": {
+                "en": "Check the fix",
+                "ru": "Сверить исправление"
+              },
+              "value": {
+                "en": "One confirmed booking",
+                "ru": "Одна подтверждённая запись"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "last30days",
+      "id": null,
+      "art": "last30days",
+      "name": "Last30Days",
+      "type": {
+        "en": "Recent discussion research",
+        "ru": "Поиск свежих обсуждений"
+      },
+      "license": "MIT",
+      "version": "4.9.0",
+      "status": "documented",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "docs": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md",
+      "lead": {
+        "en": "Last30Days collects what people have been saying about a topic over the past month and links back to the originals.",
+        "ru": "Last30Days собирает, что люди обсуждали по вашей теме за последний месяц, и даёт ссылки на оригиналы."
+      },
+      "summary": {
+        "en": "Think of a researcher who reads recent conversations on your behalf. Ask one question. The assistant looks across the discussions and publications it can access, including Reddit, YouTube and Hacker News. The brief shows recurring opinions and where they came from.",
+        "ru": "Это помощник, который читает свежие разговоры за вас. Задайте один вопрос. Помощник ищет в доступных ему открытых обсуждениях и публикациях, в том числе на Reddit, YouTube и Hacker News. В сводке видно, какие мнения повторяются и откуда они взялись."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 7b4eb89. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 7b4eb89. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "You are choosing appointment software. Three vendors have convincing websites. Ask what users have complained about since the latest updates. If several mention missing reminders, open their posts, check the dates and include reminders in your trial.",
+        "ru": "Вы выбираете программу для записи клиентов. На сайтах у трёх поставщиков всё выглядит убедительно. Спросите, на что люди жаловались после последних обновлений. Если несколько человек пишут, что пропадают напоминания, откройте их сообщения, проверьте даты и включите этот пункт в пробный запуск."
+      },
+      "features": {
+        "en": [
+          "The same approach helps you prepare for a supplier meeting or find recent accounts of a trip you are planning."
+        ],
+        "ru": [
+          "Так же можно подготовиться к встрече с поставщиком или посмотреть, что недавно писали о поездке в интересующий город."
+        ]
+      },
+      "start": {
+        "en": "Follow the setup guide for your assistant. State a narrow question, a time window and the two or three options to compare.",
+        "ru": "Установите навык по инструкции для своего помощника. Задайте узкий вопрос, период и названия двух или трёх вариантов для сравнения."
+      },
+      "limits": {
+        "en": "Coverage depends on the connected platforms. Likes indicate interest, and several complaints in one thread may describe the same incident.",
+        "ru": "Полнота зависит от подключённых площадок. Лайки показывают интерес, а частые жалобы в одной ветке могут исходить из одного случая."
+      },
+      "guide": {
+        "description": {
+          "en": "Think of a researcher who reads recent conversations on your behalf. Ask one question. The assistant looks across the discussions and publications it can access, including Reddit, YouTube and Hacker News. The brief shows recurring opinions and where they came from.",
+          "ru": "Это помощник, который читает свежие разговоры за вас. Задайте один вопрос. Помощник ищет в доступных ему открытых обсуждениях и публикациях, в том числе на Reddit, YouTube и Hacker News. В сводке видно, какие мнения повторяются и откуда они взялись."
+        },
+        "requirements": {
+          "en": [
+            "A compatible assistant and access to the sources you choose. Some platforms require their own setup or key.",
+            "A compatible Agent Skills host, such as Codex or Claude Code.",
+            "Python 3.12+ and Node.js for the documented runtime/setup; verify versions and platform support.",
+            "Internet access. Additional sources can require tools, accounts or API credentials. Review the setup wizard before granting access."
+          ],
+          "ru": [
+            "Совместимый ИИ-помощник и доступ к выбранным источникам. Некоторые площадки требуют отдельной настройки или ключа.",
+            "Совместимая среда Agent Skills, например Codex или Claude Code.",
+            "Python 3.12+ и Node.js для описанного запуска и настройки; проверьте версии и поддержку платформы.",
+            "Интернет. Дополнительные источники могут требовать инструментов, аккаунтов или API-ключей. Изучите мастер настройки до выдачи доступа."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Follow the setup guide for your assistant. State a narrow question, a time window and the two or three options to compare.",
+              "ru": "Установите навык по инструкции для своего помощника. Задайте узкий вопрос, период и названия двух или трёх вариантов для сравнения."
+            }
+          },
+          {
+            "title": {
+              "en": "Another question to try",
+              "ru": "Что ещё можно спросить"
+            },
+            "body": {
+              "en": "Research AI coding agents over the last 30 days. Identify recent releases, recurring developer complaints, and primary sources. Separate confirmed facts from opinions and list unavailable sources.",
+              "ru": "Изучи AI-агентов для программирования за последние 30 дней. Найди свежие релизы, повторяющиеся жалобы разработчиков и первоисточники. Отдели подтверждённые факты от мнений и перечисли недоступные источники."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Narrow the question",
+              "ru": "Сузить вопрос"
+            },
+            "body": {
+              "en": "Name three tools and one feature you care about.",
+              "ru": "Назовите три программы и одну интересующую функцию."
+            }
+          },
+          {
+            "title": {
+              "en": "Gather discussions",
+              "ru": "Собрать обсуждения"
+            },
+            "body": {
+              "en": "Ask for recent discussions with dated source links.",
+              "ru": "Попросите подобрать свежие сообщения и сохранить ссылки с датами."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the finding",
+              "ru": "Сверить вывод"
+            },
+            "body": {
+              "en": "Compare two independent accounts before treating an issue as a pattern.",
+              "ru": "Сопоставьте два независимых случая, прежде чем делать вывод о проблеме."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "What changed in appointment software this month",
+            "ru": "Что изменилось в программах записи за месяц"
+          },
+          "task": {
+            "en": "You are choosing appointment software. Three vendors have convincing websites. Ask what users have complained about since the latest updates. If several mention missing reminders, open their posts, check the dates and include reminders in your trial.",
+            "ru": "Вы выбираете программу для записи клиентов. На сайтах у трёх поставщиков всё выглядит убедительно. Спросите, на что люди жаловались после последних обновлений. Если несколько человек пишут, что пропадают напоминания, откройте их сообщения, проверьте даты и включите этот пункт в пробный запуск."
+          },
+          "result": {
+            "en": "A short brief with dates, links and questions for your own trial.",
+            "ru": "Короткая сводка с датами, ссылками и вопросами для собственного теста."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Open two independent sources, check the dates and see whether the examples support the conclusion.",
+              "ru": "Откройте два независимых источника, проверьте даты и посмотрите, подтверждают ли примеры вывод."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "Coverage depends on the connected platforms. Likes indicate interest, and several complaints in one thread may describe the same incident.",
+              "ru": "Полнота зависит от подключённых площадок. Лайки показывают интерес, а частые жалобы в одной ветке могут исходить из одного случая."
+            }
+          },
+          {
+            "title": {
+              "en": "Skill not recognized",
+              "ru": "Навык не распознаётся"
+            },
+            "body": {
+              "en": "Check the installed skill location and host discovery. Reopen the host session if its documentation calls for it.",
+              "ru": "Проверьте место установки и обнаружение навыков в используемой среде. При необходимости откройте новую сессию согласно её документации."
+            }
+          },
+          {
+            "title": {
+              "en": "Missing Python or source errors",
+              "ru": "Нет Python или ошибки источников"
+            },
+            "body": {
+              "en": "Verify Python 3.12+ and the dependencies in the official runtime reference. Use the documented doctor mode to diagnose sources.",
+              "ru": "Проверьте Python 3.12+ и зависимости по официальному руководству. Используйте описанный автором режим doctor для диагностики источников."
+            }
+          },
+          {
+            "title": {
+              "en": "Missing optional sources",
+              "ru": "Недоступны дополнительные источники"
+            },
+            "body": {
+              "en": "Check the configuration and source requirements; do not bypass consent or access controls.",
+              "ru": "Сверьте настройки и требования источника; не обходите запросы согласия или ограничения доступа."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Narrow the question",
+              "ru": "Сузить вопрос"
+            },
+            "body": {
+              "en": "Name three tools and one feature you care about.",
+              "ru": "Назовите три программы и одну интересующую функцию."
+            },
+            "value": {
+              "en": "Appointment reminders",
+              "ru": "Напоминания клиентам"
+            },
+            "sample": {
+              "title": {
+                "en": "What changed in appointment software this month",
+                "ru": "Что изменилось в программах записи за месяц"
+              },
+              "label": {
+                "en": "Narrow the question",
+                "ru": "Сузить вопрос"
+              },
+              "value": {
+                "en": "Appointment reminders",
+                "ru": "Напоминания клиентам"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Gather discussions",
+              "ru": "Собрать обсуждения"
+            },
+            "body": {
+              "en": "Ask for recent discussions with dated source links.",
+              "ru": "Попросите подобрать свежие сообщения и сохранить ссылки с датами."
+            },
+            "value": {
+              "en": "Individual posts",
+              "ru": "Отдельные публикации"
+            },
+            "sample": {
+              "title": {
+                "en": "What changed in appointment software this month",
+                "ru": "Что изменилось в программах записи за месяц"
+              },
+              "label": {
+                "en": "Gather discussions",
+                "ru": "Собрать обсуждения"
+              },
+              "value": {
+                "en": "Individual posts",
+                "ru": "Отдельные публикации"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Check the finding",
+              "ru": "Сверить вывод"
+            },
+            "body": {
+              "en": "Compare two independent accounts before treating an issue as a pattern.",
+              "ru": "Сопоставьте два независимых случая, прежде чем делать вывод о проблеме."
+            },
+            "value": {
+              "en": "A question for your trial",
+              "ru": "Вопрос для теста"
+            },
+            "sample": {
+              "title": {
+                "en": "What changed in appointment software this month",
+                "ru": "Что изменилось в программах записи за месяц"
+              },
+              "label": {
+                "en": "Check the finding",
+                "ru": "Сверить вывод"
+              },
+              "value": {
+                "en": "A question for your trial",
+                "ru": "Вопрос для теста"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          },
+          {
+            "label": {
+              "en": "Skill instructions",
+              "ru": "Инструкция навыка"
+            },
+            "url": "https://github.com/mvanhorn/last30days-skill/blob/7b4eb89f74979945734c6c8601ef25f78e5ce476/skills/last30days/SKILL.md"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "autoclip",
+      "id": "EH-000051",
+      "art": "autoclip",
+      "name": "AutoClip",
+      "type": {
+        "en": "Long-video clipping",
+        "ru": "Нарезка длинного видео"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "docs": "https://github.com/zhouxiaoka/autoclip/blob/0fb3958f5f87abd002d90c5cd68804e90acc439d/README.md",
+      "lead": {
+        "en": "AutoClip finds short moments in a long recording, reframes the speaker for vertical video and adds captions.",
+        "ru": "AutoClip находит в длинной записи короткие фрагменты, ставит говорящего в вертикальный кадр и добавляет субтитры."
+      },
+      "summary": {
+        "en": "It works like a small editing studio at home. Give the app a file or a recording link. It suggests excerpts, frames the shot and prepares captions and publishing materials. Cutting and rendering run on your computer.",
+        "ru": "Получается маленькая домашняя монтажная. Вы даёте программе файл или ссылку на запись. Она предлагает фрагменты по смыслу и готовит кадр, субтитры и материалы для публикации. Нарезка и сборка видео выполняются на вашем компьютере."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 0fb3958. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 0fb3958. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "A teacher records an hour-long photography class. At one point she turns a desk lamp to remove glare from a pair of glasses. She reviews the suggested excerpts, chooses that tip, fixes one caption and exports a vertical clip for her students.",
+        "ru": "Преподаватель записал часовой урок по фотографии. В одном месте он показывает, как повернуть настольную лампу, чтобы убрать блик с очков. Вместо ручной перемотки всего урока он смотрит предложенные фрагменты, выбирает этот совет, поправляет одно слово в субтитрах и получает вертикальный ролик для учеников."
+      },
+      "features": {
+        "en": [
+          "A podcast host can pick a guest’s short answer the same way. OBS can also queue a recording after a live stream ends."
+        ],
+        "ru": [
+          "Автор подкаста может так же выбрать короткий ответ гостя. Для записи эфиров предусмотрена передача материала из OBS после окончания трансляции."
+        ]
+      },
+      "start": {
+        "en": "Open the built-in example or add a short copy of your own lesson. Choose a local model or your own cloud provider in settings.",
+        "ru": "Откройте встроенный пример или добавьте короткую копию своего урока. В настройках выберите локальную модель либо своего облачного поставщика."
+      },
+      "limits": {
+        "en": "Fully offline processing requires local models. A cloud AI provider has its own pricing and data terms.",
+        "ru": "Полностью автономная работа требует локальных моделей. При выборе облачного ИИ действуют тарифы и условия его поставщика."
+      },
+      "guide": {
+        "description": {
+          "en": "It works like a small editing studio at home. Give the app a file or a recording link. It suggests excerpts, frames the shot and prepares captions and publishing materials. Cutting and rendering run on your computer.",
+          "ru": "Получается маленькая домашняя монтажная. Вы даёте программе файл или ссылку на запись. Она предлагает фрагменты по смыслу и готовит кадр, субтитры и материалы для публикации. Нарезка и сборка видео выполняются на вашем компьютере."
+        },
+        "requirements": {
+          "en": [
+            "A recording you may use and enough disk space. Desktop releases are documented for Windows and Apple Silicon Macs."
+          ],
+          "ru": [
+            "Запись, права на её использование и место на диске. Готовые настольные сборки описаны для Windows и Mac с Apple Silicon."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Open the built-in example or add a short copy of your own lesson. Choose a local model or your own cloud provider in settings.",
+              "ru": "Откройте встроенный пример или добавьте короткую копию своего урока. В настройках выберите локальную модель либо своего облачного поставщика."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Add the recording",
+              "ru": "Дать запись"
+            },
+            "body": {
+              "en": "Use a recording of your lesson or the built-in sample.",
+              "ru": "Возьмите свою запись урока или встроенный пример."
+            }
+          },
+          {
+            "title": {
+              "en": "Pick the moment",
+              "ru": "Выбрать момент"
+            },
+            "body": {
+              "en": "Find the lighting tip in the suggested clips and check the framing.",
+              "ru": "Найдите среди предложений совет про свет и проверьте кадрирование."
+            }
+          },
+          {
+            "title": {
+              "en": "Review the clip",
+              "ru": "Проверить ролик"
+            },
+            "body": {
+              "en": "Correct the captions and play the exported clip with sound.",
+              "ru": "Исправьте субтитры и досмотрите экспортированный ролик со звуком."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "One tip from an hour-long lesson",
+            "ru": "Один совет из часового урока"
+          },
+          "task": {
+            "en": "A teacher records an hour-long photography class. At one point she turns a desk lamp to remove glare from a pair of glasses. She reviews the suggested excerpts, chooses that tip, fixes one caption and exports a vertical clip for her students.",
+            "ru": "Преподаватель записал часовой урок по фотографии. В одном месте он показывает, как повернуть настольную лампу, чтобы убрать блик с очков. Вместо ручной перемотки всего урока он смотрит предложенные фрагменты, выбирает этот совет, поправляет одно слово в субтитрах и получает вертикальный ролик для учеников."
+          },
+          "result": {
+            "en": "A short clip that makes sense to someone who missed the full lesson.",
+            "ru": "Готовый к просмотру короткий ролик, смысл которого понятен и без полного урока."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Play each excerpt from start to finish with sound. Check names in the captions and make sure the demonstrated object remains in frame.",
+              "ru": "Посмотрите начало и конец каждого отрывка со звуком. Проверьте фамилии в субтитрах и остался ли предмет демонстрации в кадре."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "Fully offline processing requires local models. A cloud AI provider has its own pricing and data terms.",
+              "ru": "Полностью автономная работа требует локальных моделей. При выборе облачного ИИ действуют тарифы и условия его поставщика."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Add the recording",
+              "ru": "Дать запись"
+            },
+            "body": {
+              "en": "Use a recording of your lesson or the built-in sample.",
+              "ru": "Возьмите свою запись урока или встроенный пример."
+            },
+            "value": {
+              "en": "An hour-long lesson",
+              "ru": "Часовой урок"
+            },
+            "sample": {
+              "title": {
+                "en": "One tip from an hour-long lesson",
+                "ru": "Один совет из часового урока"
+              },
+              "label": {
+                "en": "Add the recording",
+                "ru": "Дать запись"
+              },
+              "value": {
+                "en": "An hour-long lesson",
+                "ru": "Часовой урок"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Pick the moment",
+              "ru": "Выбрать момент"
+            },
+            "body": {
+              "en": "Find the lighting tip in the suggested clips and check the framing.",
+              "ru": "Найдите среди предложений совет про свет и проверьте кадрирование."
+            },
+            "value": {
+              "en": "Turning the lamp",
+              "ru": "Поворот лампы"
+            },
+            "sample": {
+              "title": {
+                "en": "One tip from an hour-long lesson",
+                "ru": "Один совет из часового урока"
+              },
+              "label": {
+                "en": "Pick the moment",
+                "ru": "Выбрать момент"
+              },
+              "value": {
+                "en": "Turning the lamp",
+                "ru": "Поворот лампы"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Review the clip",
+              "ru": "Проверить ролик"
+            },
+            "body": {
+              "en": "Correct the captions and play the exported clip with sound.",
+              "ru": "Исправьте субтитры и досмотрите экспортированный ролик со звуком."
+            },
+            "value": {
+              "en": "A vertical clip",
+              "ru": "Вертикальный фрагмент"
+            },
+            "sample": {
+              "title": {
+                "en": "One tip from an hour-long lesson",
+                "ru": "Один совет из часового урока"
+              },
+              "label": {
+                "en": "Review the clip",
+                "ru": "Проверить ролик"
+              },
+              "value": {
+                "en": "A vertical clip",
+                "ru": "Вертикальный фрагмент"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/zhouxiaoka/autoclip/blob/0fb3958f5f87abd002d90c5cd68804e90acc439d/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "openui",
+      "id": "EH-000052",
+      "art": "openui",
+      "name": "OpenUI",
+      "type": {
+        "en": "Interfaces for AI answers",
+        "ru": "Интерфейсы для ответов ИИ"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/thesysdev/openui",
+      "docs": "https://github.com/thesysdev/openui/blob/16efaf5d361caaec8511a44e03064f72c305a44a/README.md",
+      "lead": {
+        "en": "OpenUI lets an assistant answer with a table, chart or card that people can use on screen.",
+        "ru": "OpenUI позволяет помощнику ответить таблицей, графиком или карточкой, с которой человек может работать прямо на экране."
+      },
+      "summary": {
+        "en": "Imagine a canvas on which a chat response gradually becomes an app screen. The developer defines which interface components are available. The model describes the ones it needs in the compact OpenUI language. The app renders completed parts as the answer arrives, so the first card can appear while the rest of a table is still forming.",
+        "ru": "Представьте холст, на котором ответ в чате постепенно превращается в экран приложения. Разработчик заранее задаёт доступные детали интерфейса. Модель описывает, какие из них нужны, на компактном языке OpenUI. По мере ответа приложение выводит уже готовые части. Первая карточка может появиться, пока остальная таблица ещё собирается."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 16efaf5. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 16efaf5. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "A manager asks how many appointments are booked for Saturday and who still has time. If her system supplies the schedule, the assistant can first display the total, then a table by stylist. She reads it like an ordinary timetable.",
+        "ru": "Управляющая спрашивает «Сколько записей на субботу и у кого осталось свободное время?». Если её система передаёт расписание, помощник может сначала показать число записей, а следом таблицу по мастерам. Управляющая читает экран как обычное расписание."
+      },
+      "features": {
+        "en": [
+          "A support desk can show a few order cards with permitted actions in place of a long written list."
+        ],
+        "ru": [
+          "В службе поддержки вместо длинного перечисления можно показать несколько карточек заказов с разрешёнными действиями."
+        ]
+      },
+      "start": {
+        "en": "Start with the example for your platform. Allow just a number and a table on the first screen and supply fictional bookings.",
+        "ru": "Начните с примера для вашей платформы. Для первого экрана разрешите две детали — число и таблицу — и передайте вымышленные записи."
+      },
+      "limits": {
+        "en": "The library renders the data it receives. The host application provides scheduling data, user permissions and action validation.",
+        "ru": "Библиотека отображает полученные данные. Подключение расписания, права пользователей и проверку действий задаёт приложение."
+      },
+      "guide": {
+        "description": {
+          "en": "Imagine a canvas on which a chat response gradually becomes an app screen. The developer defines which interface components are available. The model describes the ones it needs in the compact OpenUI language. The app renders completed parts as the answer arrives, so the first card can appear while the rest of a table is still forming.",
+          "ru": "Представьте холст, на котором ответ в чате постепенно превращается в экран приложения. Разработчик заранее задаёт доступные детали интерфейса. Модель описывает, какие из них нужны, на компактном языке OpenUI. По мере ответа приложение выводит уже готовые части. Первая карточка может появиться, пока остальная таблица ещё собирается."
+        },
+        "requirements": {
+          "en": [
+            "A developer, an application, a connected model and a data source. The project documents React, Vue, Svelte and Angular integrations."
+          ],
+          "ru": [
+            "Разработчик, приложение, подключённая модель и источник данных. Описаны варианты для React, Vue, Svelte и Angular."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Start with the example for your platform. Allow just a number and a table on the first screen and supply fictional bookings.",
+              "ru": "Начните с примера для вашей платформы. Для первого экрана разрешите две детали — число и таблицу — и передайте вымышленные записи."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Choose components",
+              "ru": "Определить детали"
+            },
+            "body": {
+              "en": "Allow the model to render a total and a table.",
+              "ru": "Разрешите модели вывести одно число и таблицу."
+            }
+          },
+          {
+            "title": {
+              "en": "Supply data",
+              "ru": "Передать данные"
+            },
+            "body": {
+              "en": "Supply a sample Saturday schedule.",
+              "ru": "Передайте помощнику пример субботнего расписания."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the screen",
+              "ru": "Сверить экран"
+            },
+            "body": {
+              "en": "Compare the displayed total and rows with the original schedule.",
+              "ru": "Сравните показанный итог и строки по мастерам с оригиналом."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A Saturday schedule instead of a long reply",
+            "ru": "Субботнее расписание вместо длинного ответа"
+          },
+          "task": {
+            "en": "A manager asks how many appointments are booked for Saturday and who still has time. If her system supplies the schedule, the assistant can first display the total, then a table by stylist. She reads it like an ordinary timetable.",
+            "ru": "Управляющая спрашивает «Сколько записей на субботу и у кого осталось свободное время?». Если её система передаёт расписание, помощник может сначала показать число записей, а следом таблицу по мастерам. Управляющая читает экран как обычное расписание."
+          },
+          "result": {
+            "en": "A booking total and a table by stylist that can be checked against the source.",
+            "ru": "Число записей и таблица по мастерам, которые можно сверить с исходными данными."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Compare the total on the card with the source schedule and check how the screen looks with no bookings.",
+              "ru": "Сверьте число на карточке с количеством строк исходного расписания. Проверьте экран и при пустом списке."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "The library renders the data it receives. The host application provides scheduling data, user permissions and action validation.",
+              "ru": "Библиотека отображает полученные данные. Подключение расписания, права пользователей и проверку действий задаёт приложение."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Choose components",
+              "ru": "Определить детали"
+            },
+            "body": {
+              "en": "Allow the model to render a total and a table.",
+              "ru": "Разрешите модели вывести одно число и таблицу."
+            },
+            "value": {
+              "en": "Two screen components",
+              "ru": "Две детали экрана"
+            },
+            "sample": {
+              "title": {
+                "en": "A Saturday schedule instead of a long reply",
+                "ru": "Субботнее расписание вместо длинного ответа"
+              },
+              "label": {
+                "en": "Choose components",
+                "ru": "Определить детали"
+              },
+              "value": {
+                "en": "Two screen components",
+                "ru": "Две детали экрана"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Supply data",
+              "ru": "Передать данные"
+            },
+            "body": {
+              "en": "Supply a sample Saturday schedule.",
+              "ru": "Передайте помощнику пример субботнего расписания."
+            },
+            "value": {
+              "en": "A sample schedule",
+              "ru": "Учебное расписание"
+            },
+            "sample": {
+              "title": {
+                "en": "A Saturday schedule instead of a long reply",
+                "ru": "Субботнее расписание вместо длинного ответа"
+              },
+              "label": {
+                "en": "Supply data",
+                "ru": "Передать данные"
+              },
+              "value": {
+                "en": "A sample schedule",
+                "ru": "Учебное расписание"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Check the screen",
+              "ru": "Сверить экран"
+            },
+            "body": {
+              "en": "Compare the displayed total and rows with the original schedule.",
+              "ru": "Сравните показанный итог и строки по мастерам с оригиналом."
+            },
+            "value": {
+              "en": "Total and table",
+              "ru": "Итог и таблица"
+            },
+            "sample": {
+              "title": {
+                "en": "A Saturday schedule instead of a long reply",
+                "ru": "Субботнее расписание вместо длинного ответа"
+              },
+              "label": {
+                "en": "Check the screen",
+                "ru": "Сверить экран"
+              },
+              "value": {
+                "en": "Total and table",
+                "ru": "Итог и таблица"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/thesysdev/openui/blob/16efaf5d361caaec8511a44e03064f72c305a44a/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "stitch-skills",
+      "id": "EH-000005",
+      "art": "stitch-skills",
+      "name": "Stitch Skills",
+      "type": {
+        "en": "Skills for Google Stitch designs",
+        "ru": "Навыки для макетов Google Stitch"
+      },
+      "license": "Apache-2.0",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "docs": "https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/README.md",
+      "lead": {
+        "en": "Stitch Skills helps turn an approved Google Stitch design into website components while keeping its visual rules.",
+        "ru": "Stitch Skills помогает перенести утверждённый макет из Google Stitch в компоненты сайта и сохранить его оформление."
+      },
+      "summary": {
+        "en": "The skills bridge the gap between a design and a page a visitor can open. Through its Stitch connection, the assistant reads the screens, extracts colours, type and spacing, then applies them when building React components. The collection also includes a workflow for turning an existing interface into a design.",
+        "ru": "Это мост между тем, что нарисовал дизайнер, и страницей, которую откроет посетитель. Помощник через подключение к Stitch читает экраны, извлекает цвета, шрифты и отступы, а затем использует их при сборке компонентов React. В наборе есть и обратный путь — подготовить макет по существующему интерфейсу."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 7a82e1b. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 7a82e1b. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "You approve a stylist’s mobile card with a large photo, a name and a booking button directly below it. On the first working page the button sits too low. Give the assistant the approved Stitch screen, build the page and compare the two side by side.",
+        "ru": "Вы согласовали на телефоне визитку мастера — крупное фото, имя и кнопку записи прямо под ним. В первой рабочей версии кнопка съехала вниз. Передайте помощнику утверждённый экран из Stitch и попросите собрать по нему страницу. Макет и страницу можно поставить рядом и показать пальцем, что ещё расходится."
+      },
+      "features": {
+        "en": [
+          "When adding a price list, the assistant can take the same project’s DESIGN.md and reuse its visual rules."
+        ],
+        "ru": [
+          "При добавлении страницы с ценами помощник может взять из того же проекта файл DESIGN.md и повторить оформление."
+        ]
+      },
+      "start": {
+        "en": "Pick the relevant skill from the official collection and follow the instructions for your assistant. Start with one approved screen.",
+        "ru": "Выберите нужный навык из официального набора и подключите помощника по инструкции для своей среды. Начните с одного согласованного экрана."
+      },
+      "limits": {
+        "en": "Compare the design and page at the actual screen size. Test the booking button and delivery to the schedule separately.",
+        "ru": "Совпадение макета и страницы нужно проверить на реальном размере экрана. Работу кнопки записи и передачу заявки в расписание проверяют отдельно."
+      },
+      "guide": {
+        "description": {
+          "en": "The skills bridge the gap between a design and a page a visitor can open. Through its Stitch connection, the assistant reads the screens, extracts colours, type and spacing, then applies them when building React components. The collection also includes a workflow for turning an existing interface into a design.",
+          "ru": "Это мост между тем, что нарисовал дизайнер, и страницей, которую откроет посетитель. Помощник через подключение к Stitch читает экраны, извлекает цвета, шрифты и отступы, а затем использует их при сборке компонентов React. В наборе есть и обратный путь — подготовить макет по существующему интерфейсу."
+        },
+        "requirements": {
+          "en": [
+            "Access to Google Stitch, its configured connection and a compatible assistant. The source design must be accessible in the relevant project."
+          ],
+          "ru": [
+            "Аккаунт с доступом к Google Stitch, настроенное подключение Stitch и совместимый ИИ-помощник. Для исходного макета нужен доступ к соответствующему проекту."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Pick the relevant skill from the official collection and follow the instructions for your assistant. Start with one approved screen.",
+              "ru": "Выберите нужный навык из официального набора и подключите помощника по инструкции для своей среды. Начните с одного согласованного экрана."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Choose a screen",
+              "ru": "Выбрать экран"
+            },
+            "body": {
+              "en": "Select the approved stylist card in Stitch.",
+              "ru": "Укажите согласованную визитку мастера в Stitch."
+            }
+          },
+          {
+            "title": {
+              "en": "Transfer the design",
+              "ru": "Перенести оформление"
+            },
+            "body": {
+              "en": "Build a component using the design’s colours and spacing.",
+              "ru": "Попросите собрать компонент и использовать цвета и отступы макета."
+            }
+          },
+          {
+            "title": {
+              "en": "Compare on mobile",
+              "ru": "Сравнить на телефоне"
+            },
+            "body": {
+              "en": "Compare the button position and text at the same width.",
+              "ru": "Проверьте положение кнопки и размер текста при одной ширине."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A stylist’s mobile booking card",
+            "ru": "Мобильная визитка мастера"
+          },
+          "task": {
+            "en": "You approve a stylist’s mobile card with a large photo, a name and a booking button directly below it. On the first working page the button sits too low. Give the assistant the approved Stitch screen, build the page and compare the two side by side.",
+            "ru": "Вы согласовали на телефоне визитку мастера — крупное фото, имя и кнопку записи прямо под ним. В первой рабочей версии кнопка съехала вниз. Передайте помощнику утверждённый экран из Stitch и попросите собрать по нему страницу. Макет и страницу можно поставить рядом и показать пальцем, что ещё расходится."
+          },
+          "result": {
+            "en": "A page component and a short list of visual differences from the approved design.",
+            "ru": "Компонент страницы и короткий список видимых расхождений с согласованным макетом."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Open both versions at the same width, compare spacing and type, then press the button on a test version of the site.",
+              "ru": "Откройте обе версии при одинаковой ширине, сравните отступы и шрифт, затем нажмите кнопку в тестовой версии сайта."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "Compare the design and page at the actual screen size. Test the booking button and delivery to the schedule separately.",
+              "ru": "Совпадение макета и страницы нужно проверить на реальном размере экрана. Работу кнопки записи и передачу заявки в расписание проверяют отдельно."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Choose a screen",
+              "ru": "Выбрать экран"
+            },
+            "body": {
+              "en": "Select the approved stylist card in Stitch.",
+              "ru": "Укажите согласованную визитку мастера в Stitch."
+            },
+            "value": {
+              "en": "Card design",
+              "ru": "Макет визитки"
+            },
+            "sample": {
+              "title": {
+                "en": "A stylist’s mobile booking card",
+                "ru": "Мобильная визитка мастера"
+              },
+              "label": {
+                "en": "Choose a screen",
+                "ru": "Выбрать экран"
+              },
+              "value": {
+                "en": "Card design",
+                "ru": "Макет визитки"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Transfer the design",
+              "ru": "Перенести оформление"
+            },
+            "body": {
+              "en": "Build a component using the design’s colours and spacing.",
+              "ru": "Попросите собрать компонент и использовать цвета и отступы макета."
+            },
+            "value": {
+              "en": "Page component",
+              "ru": "Компонент страницы"
+            },
+            "sample": {
+              "title": {
+                "en": "A stylist’s mobile booking card",
+                "ru": "Мобильная визитка мастера"
+              },
+              "label": {
+                "en": "Transfer the design",
+                "ru": "Перенести оформление"
+              },
+              "value": {
+                "en": "Page component",
+                "ru": "Компонент страницы"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Compare on mobile",
+              "ru": "Сравнить на телефоне"
+            },
+            "body": {
+              "en": "Compare the button position and text at the same width.",
+              "ru": "Проверьте положение кнопки и размер текста при одной ширине."
+            },
+            "value": {
+              "en": "Design review",
+              "ru": "Сверка с макетом"
+            },
+            "sample": {
+              "title": {
+                "en": "A stylist’s mobile booking card",
+                "ru": "Мобильная визитка мастера"
+              },
+              "label": {
+                "en": "Compare on mobile",
+                "ru": "Сравнить на телефоне"
+              },
+              "value": {
+                "en": "Design review",
+                "ru": "Сверка с макетом"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/google-labs-code/stitch-skills/blob/7a82e1be1659aa5c1f3d99fdb5b4b34f4664e71a/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "crossdesk",
+      "id": "EH-000053",
+      "art": "crossdesk",
+      "name": "CrossDesk",
+      "type": {
+        "en": "Remote desktop support",
+        "ru": "Помощь через удалённый экран"
+      },
+      "license": "GPL-3.0-only",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "docs": "https://github.com/kunkundi/crossdesk/blob/5471b12dd88f289e7dfa90311a4ad4760fad365c/README.md",
+      "lead": {
+        "en": "CrossDesk lets you see another computer’s screen with its owner’s permission and help using your mouse and keyboard.",
+        "ru": "CrossDesk позволяет с разрешения владельца увидеть экран другого компьютера и помочь на нём мышью и клавиатурой."
+      },
+      "summary": {
+        "en": "With the owner’s permission, a phone or another computer becomes a remote control for their screen. Open CrossDesk on the computer that needs help. The helper connects and sees the same desktop. The devices try a direct connection and may use a relay if the network requires it.",
+        "ru": "Телефон или другой компьютер становится пультом для чужого экрана с согласия его владельца. На компьютере, которому нужна помощь, открывают CrossDesk. Помощник подключается к нему и видит тот же рабочий стол. Устройства стараются связаться напрямую. Если сеть этого не позволяет, связь может пройти через промежуточный сервер."
+      },
+      "verification": {
+        "en": "We reviewed the project README at 5471b12. The scenario illustrates a possible use. The tool was not run for this collection.",
+        "ru": "Изучили руководство проекта в версии 5471b12. Пример показывает возможное применение. Сам инструмент в этой подборке не запускали."
+      },
+      "why": {
+        "en": "Your parents call because their printer started printing sideways after an update. It is hard to tell over the phone which window is open. With their permission, you view the print settings together, select portrait orientation and print a test page. The sheet itself tells you whether the fix worked.",
+        "ru": "Родители звонят — после обновления принтер стал печатать поперёк листа. По телефону трудно понять, какое окно у них открыто. Они разрешают подключение, вы вместе видите настройки печати, выбираете книжную ориентацию и печатаете пробную страницу. По её результату сразу понятно, помогло ли изменение."
+      },
+      "features": {
+        "en": [
+          "An employee can use the same approach to show support an issue on an office computer and end the session once it is resolved."
+        ],
+        "ru": [
+          "Таким же способом сотрудник может показать специалисту проблему на офисном компьютере и закончить сеанс сразу после решения."
+        ]
+      },
+      "start": {
+        "en": "Open the official app on the owner’s computer. Agree on a one-time support session and end it on both devices when finished.",
+        "ru": "На компьютере владельца откройте официальный клиент. Согласуйте разовый сеанс помощи и после работы завершите его на обоих устройствах."
+      },
+      "limits": {
+        "en": "Image quality and response time depend on the network. Review the project’s licence terms for workplace use.",
+        "ru": "Скорость и качество картинки зависят от сети. Для рабочего использования проверьте условия лицензии проекта."
+      },
+      "guide": {
+        "description": {
+          "en": "With the owner’s permission, a phone or another computer becomes a remote control for their screen. Open CrossDesk on the computer that needs help. The helper connects and sees the same desktop. The devices try a direct connection and may use a relay if the network requires it.",
+          "ru": "Телефон или другой компьютер становится пультом для чужого экрана с согласия его владельца. На компьютере, которому нужна помощь, открывают CrossDesk. Помощник подключается к нему и видит тот же рабочий стол. Устройства стараются связаться напрямую. Если сеть этого не позволяет, связь может пройти через промежуточный сервер."
+        },
+        "requirements": {
+          "en": [
+            "Supported devices, a reachable computer and its owner’s permission. The project documents Windows, macOS, Linux and a web client."
+          ],
+          "ru": [
+            "Поддерживаемые устройства, связь с компьютером и согласие его владельца. Проект описывает Windows, macOS, Linux и веб-клиент."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Getting started",
+              "ru": "С чего начать"
+            },
+            "body": {
+              "en": "Open the official app on the owner’s computer. Agree on a one-time support session and end it on both devices when finished.",
+              "ru": "На компьютере владельца откройте официальный клиент. Согласуйте разовый сеанс помощи и после работы завершите его на обоих устройствах."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Agree on help",
+              "ru": "Договориться о помощи"
+            },
+            "body": {
+              "en": "The owner opens the app for a single session.",
+              "ru": "Владелец открывает программу для одного сеанса."
+            }
+          },
+          {
+            "title": {
+              "en": "View the same screen",
+              "ru": "Увидеть тот же экран"
+            },
+            "body": {
+              "en": "Find the page-orientation setting together.",
+              "ru": "Вместе найдите настройку ориентации листа."
+            }
+          },
+          {
+            "title": {
+              "en": "Verify and disconnect",
+              "ru": "Проверить и закончить"
+            },
+            "body": {
+              "en": "Print a test page and end the session.",
+              "ru": "Напечатайте пробную страницу и завершите сеанс."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A printer that prints upright again",
+            "ru": "Принтер снова печатает вдоль листа"
+          },
+          "task": {
+            "en": "Your parents call because their printer started printing sideways after an update. It is hard to tell over the phone which window is open. With their permission, you view the print settings together, select portrait orientation and print a test page. The sheet itself tells you whether the fix worked.",
+            "ru": "Родители звонят — после обновления принтер стал печатать поперёк листа. По телефону трудно понять, какое окно у них открыто. Они разрешают подключение, вы вместе видите настройки печати, выбираете книжную ориентацию и печатаете пробную страницу. По её результату сразу понятно, помогло ли изменение."
+          },
+          "result": {
+            "en": "The test sheet prints in portrait orientation and the owner confirms the result and closes the session.",
+            "ru": "Пробный лист вышел в нужной ориентации, владелец подтвердил результат и завершил подключение."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "What to check",
+              "ru": "Что проверить"
+            },
+            "body": {
+              "en": "Ask the owner to check the result themselves and confirm that the session has ended.",
+              "ru": "Попросите владельца самостоятельно убедиться в результате и увидеть, что сеанс завершён."
+            }
+          },
+          {
+            "title": {
+              "en": "What to keep in mind",
+              "ru": "Что учесть"
+            },
+            "body": {
+              "en": "Image quality and response time depend on the network. Review the project’s licence terms for workplace use.",
+              "ru": "Скорость и качество картинки зависят от сети. Для рабочего использования проверьте условия лицензии проекта."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Agree on help",
+              "ru": "Договориться о помощи"
+            },
+            "body": {
+              "en": "The owner opens the app for a single session.",
+              "ru": "Владелец открывает программу для одного сеанса."
+            },
+            "value": {
+              "en": "Owner’s invitation",
+              "ru": "Приглашение владельца"
+            },
+            "sample": {
+              "title": {
+                "en": "A printer that prints upright again",
+                "ru": "Принтер снова печатает вдоль листа"
+              },
+              "label": {
+                "en": "Agree on help",
+                "ru": "Договориться о помощи"
+              },
+              "value": {
+                "en": "Owner’s invitation",
+                "ru": "Приглашение владельца"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "View the same screen",
+              "ru": "Увидеть тот же экран"
+            },
+            "body": {
+              "en": "Find the page-orientation setting together.",
+              "ru": "Вместе найдите настройку ориентации листа."
+            },
+            "value": {
+              "en": "Portrait orientation",
+              "ru": "Книжная ориентация"
+            },
+            "sample": {
+              "title": {
+                "en": "A printer that prints upright again",
+                "ru": "Принтер снова печатает вдоль листа"
+              },
+              "label": {
+                "en": "View the same screen",
+                "ru": "Увидеть тот же экран"
+              },
+              "value": {
+                "en": "Portrait orientation",
+                "ru": "Книжная ориентация"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Verify and disconnect",
+              "ru": "Проверить и закончить"
+            },
+            "body": {
+              "en": "Print a test page and end the session.",
+              "ru": "Напечатайте пробную страницу и завершите сеанс."
+            },
+            "value": {
+              "en": "Test sheet",
+              "ru": "Пробный лист"
+            },
+            "sample": {
+              "title": {
+                "en": "A printer that prints upright again",
+                "ru": "Принтер снова печатает вдоль листа"
+              },
+              "label": {
+                "en": "Verify and disconnect",
+                "ru": "Проверить и закончить"
+              },
+              "value": {
+                "en": "Test sheet",
+                "ru": "Пробный лист"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project README on GitHub",
+              "ru": "Руководство проекта на GitHub"
+            },
+            "url": "https://github.com/kunkundi/crossdesk/blob/5471b12dd88f289e7dfa90311a4ad4760fad365c/README.md"
+          },
+          {
+            "label": {
+              "en": "Full Stack episode",
+              "ru": "Выпуск Full Stack"
+            },
+            "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
     }
   ]
 }
