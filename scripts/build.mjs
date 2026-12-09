@@ -1,4 +1,5 @@
-import {buildRomanian, addRomanianLink} from './romanian.mjs';
+import {execFileSync} from 'node:child_process';
+import {writeCatalogIndex} from './catalog-index.mjs';
 import {enhanceMobile} from './mobile-catalog.mjs';
 import {publisherFooter} from './publisher-footer.mjs';
 import {aiLabsRoute, aiLabsTitle, aiLabsIntro, aiLabsGuide} from './ai-labs-guide.mjs';
@@ -17,7 +18,7 @@ import {animationHandbookHero,animationHandbookDemo} from './animation-handbook-
 import {diagramDesignHero,diagramDesignDemo} from './diagram-design-card.mjs';
 const releaseRevision="20261207-orbit";
 const catalog=JSON.parse(readFileSync('catalog.public.json','utf8'));
-// English and Russian have full technical guides. Romanian has plain-language editions.
+// The shared Romanian edition is rendered from the same layouts after mobile enhancement.
 const data={...catalog,languages:catalog.languages.filter(lang=>lang!=='ro')};
 function build(d){
 const files={};const put=(p,c)=>files["docs/"+p]=c;
@@ -144,9 +145,6 @@ for(const lang of data.languages){
  const example='docs/assets/radiant/example-'+lang+'.html';
  result.files[example]=readFileSync(new URL('./radiant-example-'+lang+'.html',import.meta.url),'utf8').replace('<!--publisher-->',publisherFooter(lang,'../../'));
 }
-const romanianPages = buildRomanian(visualModel, catalog);
-const romanianUrls = [...romanianPages.keys()].map(route => '<url><loc>'+catalog.base+'ro/'+route+'</loc></url>').join('');
-result.files['docs/sitemap.xml'] = result.files['docs/sitemap.xml'].replace('</urlset>',romanianUrls+'</urlset>');
 for(const [path,source] of Object.entries(result.files)){
  let content=source;
  if(path.endsWith('.html')){
@@ -155,12 +153,9 @@ for(const [path,source] of Object.entries(result.files)){
    const assets=path==='docs/404.html'?data.base:prefix;
    content=content.replace('</head>',`<link rel="stylesheet" href="${assets}assets/platinum/publisher.css?v=signature-1"></head>`);
    content=enhanceMobile(content,path,data);
-   content=addRomanianLink(content,path,romanianPages,catalog.base);
  }
  mkdirSync(dirname(path),{recursive:true});writeFileSync(path,content);}
-for (const [route, html] of romanianPages) {
- const path = 'docs/ro/'+route+'index.html';
- mkdirSync(dirname(path),{recursive:true});
- writeFileSync(path,html);
-}
-console.log(`Generated ${result.routes.length} localized pages.`);
+const index=writeCatalogIndex();
+const inputs=Object.keys(result.files).filter(path=>path.endsWith('/index.html') && !path.startsWith('docs/ru/'));
+execFileSync('python3',['scripts/localize-catalog.py'],{input:JSON.stringify(inputs),stdio:['pipe','inherit','inherit']});
+console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);

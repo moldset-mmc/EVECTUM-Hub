@@ -1,5 +1,18 @@
 # EVECTUM Hub — public presentation repository
 
+## Find tools and their artwork
+
+Start with [catalog-index.json](./catalog-index.json). One file covers every public tool and collection, with aliases, plain-language tasks, examples, source links and image captions in English, Russian and Romanian. Use the page URL for the reader’s language. Resolve requests for an illustration against its caption.
+
+A local checkout can answer a task or picture query directly:
+
+```sh
+node scripts/find-tool.mjs --lang=ru "сделать короткий ролик из урока"
+node scripts/find-tool.mjs --image --lang=ro "stilou de alamă"
+```
+
+The same [published JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-index.json) and [short directory](https://moldset-mmc.github.io/EVECTUM-Hub/llms.txt) are available without a checkout.
+
 This repository publishes the English-first catalog with Russian and Romanian editions through GitHub Pages. Preserve routes, factual attribution, test status and the separation of public editorial data from non-public materials.
 
 For an owner-authorized product addition, follow the current EVECTUM Visual Director instructions available to the maintainer through the authorized project workspace, including the mandatory Impeccable design quality gate. If those instructions or required visual assets are unavailable, report the blocker rather than inventing or lowering the standard. Do not copy private reference artifacts or history into this repository.

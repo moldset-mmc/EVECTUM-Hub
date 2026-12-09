@@ -1,0 +1,69 @@
+# EVECTUM Hub
+
+Public catalog of 44 tools and 11 collections. Languages: EN, RU, RO.
+
+- [Catalog JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-index.json): names, aliases, tasks, descriptions, examples, sources, and images with searchable captions in three languages.
+- [Browse tools](https://moldset-mmc.github.io/EVECTUM-Hub/tools/) · [Русский](https://moldset-mmc.github.io/EVECTUM-Hub/ru/tools/) · [Română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/tools/)
+
+In a checkout, use node scripts/find-tool.mjs "your task". For cover art, add --image. Open the matching localized page for the full guide.
+
+## Tools
+
+- [E-Voice](https://moldset-mmc.github.io/EVECTUM-Hub/products/e-voice/) — dictate a message offline.
+- [Sherlock](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/digital-footprint/sherlock/) — find my own public profiles.
+- [Pencil MCP](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/pencil/) — edit a design with a coding assistant.
+- [Drama Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/drama-skills/) — plan a short film.
+- [LLM-for-Zotero](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/llm-for-zotero/) — ask about my PDF papers.
+- [FDE — The Guidance Book](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/implementation-methods/fde/) — introduce software at a client's business.
+- [OmniGet](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/omniget/) — save a lesson for offline viewing.
+- [Scrapling](https://moldset-mmc.github.io/EVECTUM-Hub/collections/data/web-extraction/scrapling/) — extract a table from a web page.
+- [Radiant](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/radiant/) — animated background for my website.
+- [Animation Handbook](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/animation-handbook/) — preview a button animation.
+- [Diagram Design](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/diagram-design/) — draw a workflow.
+- [Marketing Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/marketing-skills/) — write marketing copy.
+- [100x Engineer Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/100x-engineer/) — ask for a website fix.
+- [Huashu Motion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/huashu-motion/) — film a product walkthrough.
+- [Rossark Motion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/rossark-motion/) — animate parts of a drawing.
+- [Take One](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/take-one/) — review a first cut of a film.
+- [Reanimate](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reanimate/) — study motion frame by frame.
+- [Argo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/argo/) — record a narrated app demo.
+- [Explainroo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/explainroo/) — explain code with drawings and narration.
+- [Video Director](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/video-director/) — direct a video built with code.
+- [Earshot](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/earshot/) — make a sound effect.
+- [Taste Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/taste-skill/) — choose a visual style for a website.
+- [Ouroboros](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/ouroboros/) — clarify a vague project idea.
+- [img2threejs](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/img2threejs/) — turn a photo into a 3D object.
+- [Reticle](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reticle/) — check a form as a visitor.
+- [Chisle](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/chisle/) — find an error in a long log.
+- [UI Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/ui-skills/) — find design instructions for a website component.
+- [FWC SwiftUI Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/fwc-swiftui-skills/) — adapt an Apple app to iPhone and iPad.
+- [Caliper](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caliper/) — compare two prompts on the same tasks.
+- [Anti-Slop](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/anti-slop/) — review JavaScript or TypeScript before release.
+- [Caveman](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caveman/) — get short answers from AI.
+- [Ponytail](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/ponytail/) — reuse an existing feature.
+- [mcp-use](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/mcp-use/) — connect a chat assistant to another app.
+- [Romanian Humanizer](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/romanian-humanizer/) — make Romanian sound natural.
+- [humanizer-ru](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/humanizer-ru/) — make Russian sound natural.
+- [Orca](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/orca/) — work with several coding assistants.
+- [Claude BugHunter](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/claude-bughunter/) — read an existing security report.
+- [Awesome DESIGN.md](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/awesome-design-md/) — save a website style guide.
+- [Superpowers](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/superpowers/) — plan a change with a coding assistant.
+- [Last30Days](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/last30days/) — what people said this month.
+- [AutoClip](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/autoclip/) — make a short clip from a lesson.
+- [OpenUI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/) — show a chart in chat.
+- [Stitch Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/stitch-skills/) — turn a Google Stitch design into components.
+- [CrossDesk](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/crossdesk/) — help a relative with their computer.
+
+## Collections
+
+- [Development](https://moldset-mmc.github.io/EVECTUM-Hub/topics/development/) — 14 tools.
+- [AI assistants & skills](https://moldset-mmc.github.io/EVECTUM-Hub/topics/agents/) — 30 tools.
+- [Design & UI](https://moldset-mmc.github.io/EVECTUM-Hub/topics/design/) — 13 tools.
+- [Automation](https://moldset-mmc.github.io/EVECTUM-Hub/topics/automation/) — 3 tools.
+- [Knowledge & memory](https://moldset-mmc.github.io/EVECTUM-Hub/topics/knowledge/) — 3 tools.
+- [Security & privacy](https://moldset-mmc.github.io/EVECTUM-Hub/topics/security/) — 2 tools.
+- [MCP & connections](https://moldset-mmc.github.io/EVECTUM-Hub/topics/mcp/) — 4 tools.
+- [Media & creative](https://moldset-mmc.github.io/EVECTUM-Hub/topics/media/) — 10 tools.
+- [Data & analytics](https://moldset-mmc.github.io/EVECTUM-Hub/topics/data/) — 5 tools.
+- [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 1 tools.
+- [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 2 tools.

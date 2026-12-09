@@ -6,7 +6,7 @@
   const full = document.documentElement.hasAttribute('data-full-guide');
   const simple = () => compact.matches && !full;
   const ru = view.lang === 'ru';
-  const tr = (r,e) => ru ? r : e;
+  const tr = (r,e) => view.lang === 'ro' ? window.EVECTUM_RO[e] : ru ? r : e;
   const params = new URLSearchParams(location.search);
   if (simple() && view.dataset.kind==='home' && ['#feature','#collection'].includes(location.hash)) {
     const requested = location.hash==='#feature'
@@ -246,7 +246,7 @@
   const back=view.querySelector('[data-quick-back]');
   if(back && view.dataset.kind==='tool' && document.referrer && document.referrer.startsWith(view.dataset.base)){
     const from = new URL(document.referrer);
-    const root=new URL(view.dataset.base).pathname+(ru?'ru/':'');
+    const root=new URL(view.dataset.base).pathname+(view.lang==='en'?'':view.lang+'/');
     const folder=from.pathname.startsWith(root+'topics/') || (from.pathname.startsWith(root+'collections/') && from.pathname.slice(root.length).split('/').filter(Boolean).length<4);
     if ((from.pathname===root || from.pathname===root+'tools/' || folder) && from.href!==location.href) {
       back.href=from.href;

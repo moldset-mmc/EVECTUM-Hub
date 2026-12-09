@@ -27,7 +27,7 @@
     empty.hidden = visible > 0;
     if (orbitRoot) orbitRoot.hidden = visible === 0;
     orbit?.refresh();
-    count.textContent = `${ru ? 'Инструментов' : 'Tools'}: ${visible}`;
+    count.textContent = `${ru ? 'Инструментов' : document.documentElement.lang === 'ro' ? 'Instrumente' : 'Tools'}: ${visible}`;
   }
   input.addEventListener('input', update);
   clear.addEventListener('click', () => { input.value = ''; update(); input.focus(); });

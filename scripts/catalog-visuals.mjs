@@ -6,7 +6,7 @@ export const visualModel = JSON.parse(readFileSync(new URL('./platinum-data.json
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const local = (value, lang) => typeof value === 'string' ? value : value?.[lang] ?? '';
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>';
-const infinity = '<svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="2.8" aria-hidden="true"><path d="M22 15C12 0 3 6 3 15s9 15 19 0 19-15 19 0-9 15-19 0Z"/></svg>';
+export const infinity = '<svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="2.8" aria-hidden="true"><path d="M22 15C12 0 3 6 3 15s9 15 19 0 19-15 19 0-9 15-19 0Z"/></svg>';
 export const productForTool = tool => visualModel.products.find(p => p.route?.split('/').at(-1) === tool.slug || p.id === tool.slug);
 export const productPath = (product, lang) => (lang === 'ru' ? 'ru/' : '') + (product.id === 'voice' ? 'products/e-voice/' : 'collections/' + product.route + '/');
 export const assetPath = value => value.replace(/^https:\/\/moldset-mmc\.github\.io\/EVECTUM-Hub\//, '').replace(/^assets\//, '');

@@ -1,5 +1,18 @@
 # EVECTUM Hub
 
+## Find tools and their artwork
+
+Start with [catalog-index.json](./catalog-index.json). One file covers every public tool and collection, with aliases, plain-language tasks, examples, source links and image captions in English, Russian and Romanian. Use the page URL for the reader’s language. Resolve requests for an illustration against its caption.
+
+A local checkout can answer a task or picture query directly:
+
+```sh
+node scripts/find-tool.mjs --lang=ru "сделать короткий ролик из урока"
+node scripts/find-tool.mjs --image --lang=ro "stilou de alamă"
+```
+
+The same [published JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-index.json) and [short directory](https://moldset-mmc.github.io/EVECTUM-Hub/llms.txt) are available without a checkout.
+
 [Open the Platinum library (EN)](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Открыть русскую версию](https://moldset-mmc.github.io/EVECTUM-Hub/ru/) · [Catalog în română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/)
 
 Find software, AI skills and practical guides by topic. Each guide explains what you can do with the tool, links to the original project and says what we checked. Demonstrations use sample data.
@@ -7,6 +20,8 @@ Find software, AI skills and practical guides by topic. Each guide explains what
 Каталог программ, навыков для ИИ и практических руководств. В карточке написано, для чего нужен инструмент, что мы проверили и где найти оригинал. В демонстрациях используются учебные данные.
 
 ## Build
+
+Run the build with Node.js and Python 3. It generates the three editions and both copies of the discovery index from the public catalog.
 
 ```sh
 node scripts/build.mjs

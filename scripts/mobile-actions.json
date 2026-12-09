@@ -10,7 +10,8 @@
     },
     "prompt": {
       "ru": "Помоги мне надиктовать первое письмо в E-Voice. Спроси, какая у меня система, и проведи от установки до одной пробной фразы. Если у меня Windows, покажи, как вызвать микрофон тремя щелчками и отдельно начать запись.",
-      "en": "Help me dictate my first email with E-Voice. Ask which operating system I use and walk me through installing it and trying one sentence. On Windows, explain how to call up the microphone with three clicks and start recording separately."
+      "en": "Help me dictate my first email with E-Voice. Ask which operating system I use and walk me through installing it and trying one sentence. On Windows, explain how to call up the microphone with three clicks and start recording separately.",
+      "ro": "Vreau să dictez un mesaj scurt. Întreabă-mă ce calculator folosesc. Arată-mi cum pornesc microfonul în E-Voice și cum verific textul înainte să îl trimit."
     },
     "platforms": [
       {
@@ -46,7 +47,8 @@
     },
     "prompt": {
       "ru": "Помоги придумать ролик на 20 секунд. Сначала спроси, что я хочу показать и для кого снимаю. Затем предложи пять кадров. Для каждого напиши, что видно, что сказать и сколько секунд он длится. Сделай план, по которому можно снять на телефон.",
-      "en": "Help me plan a 20-second video. Ask what I want to show and who will watch. Suggest five shots with a picture, a spoken line and a duration for each. Make it practical to film on a phone."
+      "en": "Help me plan a 20-second video. Ask what I want to show and who will watch. Suggest five shots with a picture, a spoken line and a duration for each. Make it practical to film on a phone.",
+      "ro": "Am o idee pentru un film de 15 secunde. Întreabă-mă cine îl va vedea. Propune trei cadre simple pe care le pot desena pe hârtie înainte să generez imagini."
     },
     "file": {
       "label": {
@@ -67,7 +69,8 @@
     },
     "prompt": {
       "ru": "Хочу такой спокойный фон на своей странице. Спроси, какой заголовок и кнопка будут поверх него. Предложи место для фона и простую настройку движения. Текст должен легко читаться на телефоне. Для людей, которые отключили анимацию, покажи неподвижный фон.",
-      "en": "I want this gentle background on my page. Ask which headline and button will go over it. Suggest where to place the effect and how fast it should move. Keep the text legible on a phone and provide a still background for reduced motion."
+      "en": "I want this gentle background on my page. Ask which headline and button will go over it. Suggest where to place the effect and how fast it should move. Keep the text legible on a phone and provide a still background for reduced motion.",
+      "ro": "Vreau un fundal discret, în mișcare, pentru pagina mea. Întreabă-mă ce culori folosesc. Ajută-mă să aleg un efect și să verific dacă textul rămâne ușor de citit pe telefon."
     },
     "open": {
       "label": {
@@ -95,7 +98,8 @@
     },
     "prompt": {
       "ru": "Помоги набросать экран записи на занятие в Pencil. Спроси название занятия и как выбирают время. Предложи макет для телефона с одной главной кнопкой. Если у тебя есть доступ к моему файлу Pencil, покажи макет в нём, иначе опиши его простыми словами.",
-      "en": "Help me sketch a class booking screen in Pencil. Ask for the class name and how people choose a time. Design a phone layout with one main button. If you can access my Pencil file, show it there. Otherwise describe the layout in plain language."
+      "en": "Help me sketch a class booking screen in Pencil. Ask for the class name and how people choose a time. Design a phone layout with one main button. If you can access my Pencil file, show it there. Otherwise describe the layout in plain language.",
+      "ro": "Am o schiță pentru un ecran. Întreabă-mă ce vreau să schimb. Ajută-mă să verific dacă asistentul vede schița în Pencil înainte să îi cer modificarea."
     },
     "platforms": [
       {
@@ -131,7 +135,8 @@
     },
     "prompt": {
       "ru": "Хочу сохранить разрешённый к скачиванию урок с помощью OmniGet. Спроси, на какой площадке занятие, идёт ли эфир сейчас или уже есть запись, и какой у меня компьютер. Дай короткие шаги для моего случая и подскажи, как проверить готовый файл.",
-      "en": "I want to save a lesson I have permission to download using OmniGet. Ask where it is hosted, whether it is live or already recorded, and which computer I use. Give me short steps for my situation and explain how to check the saved file."
+      "en": "I want to save a lesson I have permission to download using OmniGet. Ask where it is hosted, whether it is live or already recorded, and which computer I use. Give me short steps for my situation and explain how to check the saved file.",
+      "ro": "Vreau să păstrez pe laptop o lecție pe care am dreptul să o descarc. Întreabă-mă de pe ce platformă este și ajută-mă să verific dacă lecția și subtitrările se deschid fără internet."
     },
     "platforms": [
       {
@@ -163,7 +168,8 @@
     },
     "prompt": {
       "ru": "Я читаю две статьи в Zotero. Спроси мой вопрос и названия статей. Помоги найти по одному подходящему отрывку в каждой и укажи страницы для сверки. Если документов у тебя нет, попроси их приложить.",
-      "en": "I am reading two papers in Zotero. Ask what I want to find and the paper titles. Help me locate a relevant passage in each, with page numbers I can check. Ask me to attach the documents if you cannot see them."
+      "en": "I am reading two papers in Zotero. Ask what I want to find and the paper titles. Help me locate a relevant passage in each, with page numbers I can check. Ask me to attach the documents if you cannot see them.",
+      "ro": "Am câteva articole PDF în Zotero. Întreabă-mă ce vreau să aflu. Ajută-mă să găsesc pasajul din articol care susține răspunsul și să îl citesc în context."
     },
     "open": {
       "label": {
@@ -184,7 +190,8 @@
     },
     "prompt": {
       "ru": "Хочу проверить старые публичные профили под моим собственным ником. Спроси мой ник, объясни, как пользоваться Sherlock, и помоги составить список для ручной проверки. Совпадение ника само по себе не подтверждает, что профиль мой.",
-      "en": "I want to check old public profiles under my own username. Ask for my username, explain how to use Sherlock, and help me make a list to check myself. A name match alone does not establish ownership."
+      "en": "I want to check old public profiles under my own username. Ask for my username, explain how to use Sherlock, and help me make a list to check myself. A name match alone does not establish ownership.",
+      "ro": "Vreau să îmi găsesc profilurile vechi. Întreabă-mă ce nume de utilizator am folosit și ajută-mă să verific fiecare rezultat. Același nume poate aparține și altei persoane."
     },
     "file": {
       "label": {
@@ -205,7 +212,8 @@
     },
     "prompt": {
       "ru": "Помоги подготовиться к встрече с заказчиком по подходу из книги FDE. Спроси, кто будет пользоваться решением и что занимает время сегодня. Предложи пять вопросов для встречи и один способ проверить, помогло ли изменение.",
-      "en": "Help me prepare for a client meeting using the FDE guide. Ask who will use the solution and what takes time today. Suggest five questions for the meeting and one way to check whether a change helps."
+      "en": "Help me prepare for a client meeting using the FDE guide. Ask who will use the solution and what takes time today. Suggest five questions for the meeting and one way to check whether a change helps.",
+      "ro": "Vreau să încerc un program nou într-o firmă mică. Întreabă-mă la ce pas se pierde timp. Propune o singură schimbare și o măsurătoare simplă pentru săptămâna de probă."
     },
     "open": {
       "label": {
@@ -226,7 +234,8 @@
     },
     "prompt": {
       "ru": "Хочу собрать названия и цены из моего каталога в таблицу. Спроси адрес одной моей публичной страницы. Покажи, как получить первые три строки с названием, ценой и ссылкой с помощью Scrapling, чтобы я мог сверить их с сайтом.",
-      "en": "I want a table of names and prices from my own catalog. Ask for one public product page I manage. Show how to obtain three rows with the name, price and link using Scrapling so I can check them against the page."
+      "en": "I want a table of names and prices from my own catalog. Ask for one public product page I manage. Show how to obtain three rows with the name, price and link using Scrapling so I can check them against the page.",
+      "ro": "Pe o pagină publică văd câteva produse și prețuri. Ajută-mă să aleg câmpurile și să fac un tabel de probă cu trei rânduri. Arată-mi cum compar fiecare rând cu pagina."
     },
     "file": {
       "label": {
@@ -247,7 +256,8 @@
     },
     "prompt": {
       "ru": "На моей странице есть карточки. Помоги подобрать перелистывание из Animation Handbook. Я хочу двигать карточку пальцем и читать её после остановки. Дай ссылку на пример, объясни, какую настройку попробовать, и как сохранить свободную прокрутку страницы вниз.",
-      "en": "Help me choose a card transition from Animation Handbook. I want to drag a card with my finger and read it when it settles. Link to a working example, name a setting to try, and keep vertical page scrolling available."
+      "en": "Help me choose a card transition from Animation Handbook. I want to drag a card with my finger and read it when it settles. Link to a working example, name a setting to try, and keep vertical page scrolling available.",
+      "ro": "Am un buton pe care vreau să îl animez când îl apăs. Arată-mi două exemple din catalog și ajută-mă să aleg mișcarea care se înțelege cel mai ușor."
     },
     "open": {
       "label": {
@@ -275,7 +285,8 @@
     },
     "prompt": {
       "ru": "Я опишу, как мы принимаем заказ. Спроси, с чего всё начинается, кто передаёт работу дальше и где бывают исключения. Сделай простую схему с понятными подписями и покажи её так, чтобы я мог сверить шаги.",
-      "en": "I will describe how we take an order. Ask where it starts, who hands it on and where exceptions occur. Make a simple diagram with clear labels and show it in a form I can check."
+      "en": "I will describe how we take an order. Ask where it starts, who hands it on and where exceptions occur. Make a simple diagram with clear labels and show it in a form I can check.",
+      "ro": "Vreau să arăt cum trece o comandă de la client la livrare. Întreabă-mă care sunt pașii și cine îi face. Propune o schemă pe care o poate citi și un coleg nou."
     },
     "file": {
       "label": {
@@ -296,7 +307,8 @@
     },
     "prompt": {
       "ru": "Помоги написать объявление о моей услуге. Спроси, в чём польза, кто клиент и куда он должен обратиться. Подготовь три коротких варианта с разными первыми строками. Цены и обещания используй только из моих ответов.",
-      "en": "Help me write an ad for my service. Ask who it is for, what it helps with and how to get in touch. Write three short versions with different opening lines. Use only the prices and promises I provide."
+      "en": "Help me write an ad for my service. Ask who it is for, what it helps with and how to get in touch. Write three short versions with different opening lines. Use only the prices and promises I provide.",
+      "ro": "Vreau să scriu o ofertă scurtă pentru serviciul meu. Întreabă-mă cine o va citi, ce problemă rezolv și ce poate face clientul după ce o citește."
     },
     "file": {
       "label": {
@@ -317,7 +329,8 @@
     },
     "prompt": {
       "ru": "Помоги поставить одну задачу по исправлению моего сайта. Сначала спроси, что я делаю, что происходит и что должно происходить. Запиши задачу простыми словами и предложи проверку, которую я сам смогу повторить.",
-      "en": "Help me describe one fix for my website. Ask what I do, what happens now and what I expected. Write the task plainly and give me a check I can repeat myself."
+      "en": "Help me describe one fix for my website. Ask what I do, what happens now and what I expected. Write the task plainly and give me a check I can repeat myself.",
+      "ro": "Pe site-ul meu există un lucru care îi încurcă pe vizitatori. Întreabă-mă ce se întâmplă. Ajută-mă să descriu schimbarea și să spun cum voi verifica rezultatul."
     },
     "file": {
       "label": {
@@ -338,7 +351,8 @@
     },
     "prompt": {
       "ru": "Я приложу три экрана приложения. Помоги сделать 15-секундный обзор в Huashu Motion. Для каждого экрана предложи подпись, длительность и одну деталь, которую выделить. Сначала покажи порядок кадров.",
-      "en": "I will attach three app screens. Help me make a 15-second overview with Huashu Motion. Give each screen a caption, a duration and one detail to highlight. Show the shot order first."
+      "en": "I will attach three app screens. Help me make a 15-second overview with Huashu Motion. Give each screen a caption, a duration and one detail to highlight. Show the shot order first.",
+      "ro": "Am câteva capturi de ecran ale unui produs. Ajută-mă să le pun în ordinea unei demonstrații scurte și să notez o corecție la un cadru precis."
     },
     "file": {
       "label": {
@@ -359,7 +373,8 @@
     },
     "prompt": {
       "ru": "Я приложу свой рисунок. Спроси, какую часть оживить, и предложи для неё направление, скорость и короткий повтор. Остальные части должны остаться на месте. Опиши, как посмотреть пробу.",
-      "en": "I will attach my illustration. Ask which part should move. Suggest a direction, speed and short loop while the rest stays still. Explain how to preview it."
+      "en": "I will attach my illustration. Ask which part should move. Suggest a direction, speed and short loop while the rest stays still. Explain how to preview it.",
+      "ro": "Vreau să mișc o singură parte dintr-un desen. Întreabă-mă ce parte și în ce direcție. Propune o probă scurtă, pe care o pot opri și compara cu desenul."
     },
     "file": {
       "label": {
@@ -380,7 +395,8 @@
     },
     "prompt": {
       "ru": "Помоги собрать первый монтаж из моих кадров с Take One. Спроси, кому нужен ролик и какой длины он должен быть. Предложи порядок, места склеек и подписи. Если файлов не видно, попроси их приложить.",
-      "en": "Help me make a rough cut with Take One using my footage. Ask who will watch and how long the video should be. Suggest shot order, cut points and captions. Ask for the files if you cannot see them."
+      "en": "Help me make a rough cut with Take One using my footage. Ask who will watch and how long the video should be. Suggest shot order, cut points and captions. Ask for the files if you cannot see them.",
+      "ro": "Vreau un film de 15 secunde pentru un serviciu de rezervări imaginar. Prezintă mai întâi ideea și trei cadre. Așteaptă să aleg varianta înainte de montaj."
     },
     "file": {
       "label": {
@@ -401,7 +417,8 @@
     },
     "prompt": {
       "ru": "Я приложу свой короткий пример движения. Разбери его по этапам и укажи, что меняется в начале, середине и конце. Предложи, как повторить этот ритм с моим изображением в Reanimate.",
-      "en": "I will attach a short motion example I own. Break it down into the start, middle and end. Suggest how to recreate that rhythm with my own image using Reanimate."
+      "en": "I will attach a short motion example I own. Break it down into the start, middle and end. Suggest how to recreate that rhythm with my own image using Reanimate.",
+      "ro": "Am o animație proprie și vreau să înțeleg mișcarea unui buton. Ajută-mă să aleg începutul, mijlocul și sfârșitul mișcării și să le compar cu o probă."
     },
     "file": {
       "label": {
@@ -422,7 +439,8 @@
     },
     "prompt": {
       "ru": "Помоги объяснить одно действие в моём приложении с помощью Argo. Спроси, что должен сделать зритель. Составь короткую последовательность экранов с местами нажатий, подписями и результатом последнего шага.",
-      "en": "Help me explain one action in my app using Argo. Ask what the viewer needs to do. Suggest screens, tap locations, captions and the result of the last step."
+      "en": "Help me explain one action in my app using Argo. Ask what the viewer needs to do. Suggest screens, tap locations, captions and the result of the last step.",
+      "ro": "Vreau să arăt cum se face o rezervare în aplicația mea. Întreabă-mă ce butoane trebuie apăsate. Scrie câte o frază scurtă pentru fiecare acțiune de pe ecran."
     },
     "file": {
       "label": {
@@ -443,7 +461,8 @@
     },
     "prompt": {
       "ru": "Я пришлю текст озвучки и список рисунков. Составь для Explainroo таблицу из трёх колонок: фраза, рисунок и момент смены. Если рисунка к фразе нет, отметь это.",
-      "en": "I will send my narration and a list of illustrations. Make a table for Explainroo with the phrase, the picture and when it changes. Flag any line that has no matching picture."
+      "en": "I will send my narration and a list of illustrations. Make a table for Explainroo with the phrase, the picture and when it changes. Flag any line that has no matching picture.",
+      "ro": "Vreau să explic printr-un desen cum trece o comandă prin aplicație. Întreabă-mă care este drumul ei. Potrivește fiecare desen cu fraza care îl explică."
     },
     "file": {
       "label": {
@@ -464,7 +483,8 @@
     },
     "prompt": {
       "ru": "Помоги подготовить съёмку короткого ролика о моём проекте. Спроси цель, длительность и какие материалы у меня уже есть. Дай план сцен и короткий список того, что осталось снять.",
-      "en": "Help me plan a short video about my project. Ask about its purpose, length and the material I already have. Give me a scene plan and a short list of what I still need to film."
+      "en": "Help me plan a short video about my project. Ask about its purpose, length and the material I already have. Give me a scene plan and a short list of what I still need to film.",
+      "ro": "Pregătesc un clip scurt din scene create în cod. Ajută-mă să planific imaginile și sunetul. La final vreau să verific primul cadru, ultimul cadru și durata."
     },
     "file": {
       "label": {
@@ -485,7 +505,8 @@
     },
     "prompt": {
       "ru": "Хочу короткий негромкий звук успешного сохранения в Earshot. Предложи два варианта и объясни, как их прослушать. Если можешь создать звуковые файлы в моём проекте, приложи оба.",
-      "en": "I want a short, quiet save confirmation sound in Earshot. Suggest two versions and tell me how to listen to them. If you can create sound files in my project, include both."
+      "en": "I want a short, quiet save confirmation sound in Earshot. Suggest two versions and tell me how to listen to them. If you can create sound files in my project, include both.",
+      "ro": "Caut un sunet scurt pentru confirmarea unei rezervări. Întreabă-mă ce senzație trebuie să dea. Propune un exemplu și o metodă simplă ca să îl ascult în pagină."
     },
     "file": {
       "label": {
@@ -506,7 +527,8 @@
     },
     "prompt": {
       "ru": "Помоги подобрать оформление моей страницы. Спроси, что должен сделать посетитель и какие примеры мне нравятся. Покажи два направления и объясни, где в каждом будут заголовок, фотография и главная кнопка.",
-      "en": "Help me choose a visual direction for my page. Ask what visitors need to do and which examples I like. Show two directions and explain where the headline, photo and main button would go."
+      "en": "Help me choose a visual direction for my page. Ask what visitors need to do and which examples I like. Show two directions and explain where the headline, photo and main button would go.",
+      "ro": "Vreau ca pagina mea să se citească ușor și să aibă un stil coerent. Întreabă-mă cine o folosește. Alege un singur ecran și arată-mi ce să verific pe calculator și pe telefon."
     },
     "file": {
       "label": {
@@ -527,7 +549,8 @@
     },
     "prompt": {
       "ru": "Помоги превратить мою идею в задание по подходу Ouroboros. Задавай по одному вопросу. Когда поймёшь цель, запиши, для кого мы это делаем, что должно получиться и по какому признаку я приму результат.",
-      "en": "Help me turn my idea into a brief using the Ouroboros approach. Ask one question at a time. Then write down who it serves, what should be delivered and how I will decide it worked."
+      "en": "Help me turn my idea into a brief using the Ouroboros approach. Ask one question at a time. Then write down who it serves, what should be delivered and how I will decide it worked.",
+      "ro": "Am o idee de aplicație, dar încă nu știu ce ar trebui să facă prima versiune. Pune-mi câte o întrebare. La sfârșit, propune un exemplu după care aș putea accepta rezultatul."
     },
     "file": {
       "label": {
@@ -548,7 +571,8 @@
     },
     "prompt": {
       "ru": "Я приложу фото своего предмета. Помоги подготовить модель для просмотра в браузере через img2threejs. Опиши видимые части и спроси, какие дополнительные ракурсы нужны, прежде чем додумывать скрытые детали.",
-      "en": "I will attach a photo of an object I own. Help me prepare a browser-viewable model with img2threejs. Describe the visible parts and ask for additional views before guessing hidden details."
+      "en": "I will attach a photo of an object I own. Help me prepare a browser-viewable model with img2threejs. Describe the visible parts and ask for additional views before guessing hidden details.",
+      "ro": "Am fotografia unui obiect și vreau să îl pot roti pe un site. Întreabă-mă ce se vede în fotografie. Arată-mi cum verific forma modelului din două unghiuri diferite."
     },
     "file": {
       "label": {
@@ -569,7 +593,8 @@
     },
     "prompt": {
       "ru": "Помоги проверить запись на моём тестовом сайте через Reticle. Спроси адрес и какое подтверждение должен увидеть клиент. Проверь путь тестовой записи и покажи, где появился результат. Используй только тестовые данные.",
-      "en": "Help me check bookings on my test site with Reticle. Ask for the address and the confirmation a customer should see. Check the test booking journey and show where the result appears. Use test data only."
+      "en": "Help me check bookings on my test site with Reticle. Ask for the address and the confirmation a customer should see. Check the test booking journey and show where the result appears. Use test data only.",
+      "ro": "Vreau să știu dacă un vizitator poate trimite un formular pe site-ul meu. Ajută-mă să descriu pașii, confirmarea pe care ar trebui să o vadă și locul unde s-a oprit proba."
     },
     "file": {
       "label": {
@@ -590,7 +615,8 @@
     },
     "prompt": {
       "ru": "Я пришлю фрагмент отчёта без паролей и личных данных. Помоги найти первую существенную ошибку, объясни её простыми словами и подскажи, какую одну проверку попросить выполнить разработчика.",
-      "en": "I will share a report excerpt with passwords and personal details removed. Find the first meaningful error, explain it plainly and suggest one check I can ask my developer to run."
+      "en": "I will share a report excerpt with passwords and personal details removed. Find the first meaningful error, explain it plainly and suggest one check I can ask my developer to run.",
+      "ro": "Am un jurnal lung din care am scos datele personale. Ajută-mă să găsesc prima eroare relevantă și spune-mi pe scurt ce ar trebui să verific."
     },
     "file": {
       "label": {
@@ -611,7 +637,8 @@
     },
     "prompt": {
       "ru": "Я приложу снимок страницы. Спроси, что на ней должен сделать посетитель. Выбери подходящее правило из UI Skills и предложи одну конкретную правку. Подскажи, как проверить её на телефоне.",
-      "en": "I will attach a screenshot. Ask what a visitor should do on this page. Choose a suitable rule from UI Skills, suggest one specific change and explain how to check it on a phone."
+      "en": "I will attach a screenshot. Ask what a visitor should do on this page. Choose a suitable rule from UI Skills, suggest one specific change and explain how to check it on a phone.",
+      "ro": "Vreau să refac meniul unui site. Întreabă-mă unde se încurcă vizitatorii. Ajută-mă să aleg din catalog o instrucțiune potrivită pentru această schimbare."
     },
     "file": {
       "label": {
@@ -632,7 +659,8 @@
     },
     "prompt": {
       "ru": "Я приложу экран своего приложения. По рекомендациям FWC SwiftUI Skills предложи расположение кнопок на узком и широком экране. Покажи, какое действие главное и что изменится при повороте телефона или сужении окна на iPad.",
-      "en": "I will attach an app screen. Using FWC SwiftUI Skills, suggest where the controls should go at narrow and wide widths. Identify the main action and show what changes on rotation or when the iPad window gets narrower."
+      "en": "I will attach an app screen. Using FWC SwiftUI Skills, suggest where the controls should go at narrow and wide widths. Identify the main action and show what changes on rotation or when the iPad window gets narrower.",
+      "ro": "Am același ecran pe iPhone și iPad. Ajută-mă să aleg controale Apple potrivite și să verific dacă toate butoanele încap pe ecranul mai îngust."
     },
     "file": {
       "label": {
@@ -653,7 +681,8 @@
     },
     "prompt": {
       "ru": "Я пришлю две версии задания и три примера с правильными ответами. Помоги сравнить их с Caliper. Согласуй критерий до проверки и верни таблицу результатов с конкретными расхождениями.",
-      "en": "I will send two versions of an instruction and three examples with correct answers. Help me compare them with Caliper. Agree on a criterion first, then return a table with the specific differences."
+      "en": "I will send two versions of an instruction and three examples with correct answers. Help me compare them with Caliper. Agree on a criterion first, then return a table with the specific differences.",
+      "ro": "Am două variante ale aceleiași instrucțiuni pentru un asistent. Ajută-mă să aleg trei sarcini și un criteriu de verificare înainte să compar răspunsurile."
     },
     "file": {
       "label": {
@@ -674,7 +703,8 @@
     },
     "prompt": {
       "ru": "Я покажу изменение в своём проекте. Проверь его с Anti-Slop и укажи только места, где есть конкретное последствие для работы или поддержки. Для каждого приведи пример и предложи понятную правку.",
-      "en": "I will show a change in my project. Review it with Anti-Slop and point out only issues with a concrete effect on behaviour or maintenance. Give an example and a clear fix for each."
+      "en": "I will show a change in my project. Review it with Anti-Slop and point out only issues with a concrete effect on behaviour or maintenance. Give an example and a clear fix for each.",
+      "ro": "Vreau să verific o modificare scrisă în JavaScript înainte de publicare. Ajută-mă să citesc un rezultat al verificării și să decid ce linie trebuie revăzută."
     },
     "file": {
       "label": {
@@ -695,7 +725,8 @@
     },
     "prompt": {
       "ru": "Я задам вопрос. Ответь в трёх коротких строках: решение, важное условие и ближайшее действие. Сохрани числа и ограничения. Если сведений не хватает, задай один вопрос.",
-      "en": "I will ask a question. Reply in three short lines with the decision, the important condition and what to do next. Keep the numbers and limits. If you need information, ask one question."
+      "en": "I will ask a question. Reply in three short lines with the decision, the important condition and what to do next. Keep the numbers and limits. If you need information, ask one question.",
+      "ro": "Vreau un răspuns scurt de la asistent. Cere-mi întrebarea, apoi dă-mi faptul principal și următorul pas. Păstrează detaliile de care depinde decizia."
     },
     "file": {
       "label": {
@@ -716,7 +747,8 @@
     },
     "prompt": {
       "ru": "Я опишу изменение, которое хочу внести. Сначала проверь, есть ли уже подходящая настройка или функция. Предложи самое небольшое рабочее решение и объясни, как я могу убедиться в результате.",
-      "en": "I will describe a change I want. First check for an existing setting or feature that already does it. Suggest the smallest workable change and explain how I can verify it."
+      "en": "I will describe a change I want. First check for an existing setting or feature that already does it. Suggest the smallest workable change and explain how I can verify it.",
+      "ro": "Trebuie să adaug o funcție pe site. Întreabă-mă ce există deja în proiect. Ajută-mă să verific dacă pot refolosi o componentă înainte să adaug alta."
     },
     "file": {
       "label": {
@@ -737,7 +769,8 @@
     },
     "prompt": {
       "ru": "Помоги составить задание разработчику. Хочу спрашивать в чате число открытых заявок из моей программы через mcp-use. Спроси, где они хранятся. Предложи пробу на трёх вымышленных заявках с доступом только для чтения.",
-      "en": "Help me brief a developer. I want to ask in chat how many requests are open in my software using mcp-use. Ask where the requests are stored. Propose a read-only trial with three fictional requests."
+      "en": "Help me brief a developer. I want to ask in chat how many requests are open in my software using mcp-use. Ask where the requests are stored. Propose a read-only trial with three fictional requests.",
+      "ro": "Vreau să întreb asistentul despre date dintr-o aplicație a mea. Întreabă-mă ce aplicație folosesc. Propune o primă probă în care asistentul doar citește o informație."
     },
     "file": {
       "label": {
@@ -758,7 +791,8 @@
     },
     "prompt": {
       "ru": "Я пришлю текст на румынском. Отредактируй его так, как написал бы человек для этой аудитории. Сохрани имена, суммы, даты и смысл. Верни готовый текст на румынском и кратко объясни мне основные правки по-русски.",
-      "en": "I will paste a Romanian text. Edit it so it reads naturally for the intended audience. Keep names, amounts, dates and meaning. Return the edited text in Romanian and briefly explain the main changes in English."
+      "en": "I will paste a Romanian text. Edit it so it reads naturally for the intended audience. Keep names, amounts, dates and meaning. Return the edited text in Romanian and briefly explain the main changes in English.",
+      "ro": "Rescrie acest text în română firească. Păstrează numele, cifrele și promisiunile exact cum sunt. Arată-mi apoi o frază pe care ai simplificat-o."
     },
     "file": {
       "label": {
@@ -779,7 +813,8 @@
     },
     "prompt": {
       "ru": "Я пришлю русский черновик и скажу, кто его прочитает. Перепиши живым, понятным языком, сохрани мою интонацию, имена, даты, цены и обещания. Покажи готовую версию и отметь одно место, где смысл нужно уточнить.",
-      "en": "I will send a Russian draft and say who will read it. Rewrite it in natural Russian, keeping my tone, names, dates, prices and promises. Show the finished version and flag any point where the meaning is unclear."
+      "en": "I will send a Russian draft and say who will read it. Rewrite it in natural Russian, keeping my tone, names, dates, prices and promises. Show the finished version and flag any point where the meaning is unclear.",
+      "ro": "Am un text în rusă care sună prea oficial. Rescrie-l în rusă simplă și păstrează numele, cifrele și sensul. Arată-mi o frază înainte și după schimbare."
     },
     "file": {
       "label": {
@@ -800,7 +835,8 @@
     },
     "prompt": {
       "en": "I run a workshop site. Help me split the booking button and photo work between two assistants. Which changes can I review independently?",
-      "ru": "Я веду сайт мастерской. Помоги раздать задачи по кнопке записи и фотографиям двум помощникам. Какие изменения я могу проверить по отдельности?"
+      "ru": "Я веду сайт мастерской. Помоги раздать задачи по кнопке записи и фотографиям двум помощникам. Какие изменения я могу проверить по отдельности?",
+      "ro": "Vreau să lucrez cu doi asistenți la același proiect. Ajută-mă să dau fiecăruia o copie separată și să compar schimbările înainte de a le uni."
     }
   },
   "claude-bughunter": {
@@ -814,7 +850,8 @@
     },
     "prompt": {
       "en": "I own the site. Help me read the redacted report my reviewer already prepared. Explain the effect on customers and suggest questions to ask when accepting the fix.",
-      "ru": "Я владелец сайта. Помоги прочитать обезличенный отчёт, который уже подготовил специалист. Объясни последствия для клиентов и предложи вопросы для приёмки исправления."
+      "ru": "Я владелец сайта. Помоги прочитать обезличенный отчёт, который уже подготовил специалист. Объясни последствия для клиентов и предложи вопросы для приёмки исправления.",
+      "ro": "Am un raport despre site-ul meu din care am scos datele personale. Ajută-mă să înțeleg o constatare, efectul asupra clienților și dovada pe care să o cer la verificarea remedierii."
     },
     "open": {
       "label": {
@@ -835,7 +872,8 @@
     },
     "prompt": {
       "en": "I am making a menu and order page for a café. Help me choose colours, text and button sizes and record them in one DESIGN.md file.",
-      "ru": "Я делаю меню и страницу заказа для кофейни. Помоги выбрать базовые цвета, размеры текста и кнопок и записать их в один файл DESIGN.md."
+      "ru": "Я делаю меню и страницу заказа для кофейни. Помоги выбрать базовые цвета, размеры текста и кнопок и записать их в один файл DESIGN.md.",
+      "ro": "Vreau ca paginile site-ului meu să aibă același stil. Întreabă-mă ce culori și litere folosesc. Ajută-mă să scriu în DESIGN.md reguli pe care le pot verifica pe o pagină."
     }
   },
   "superpowers": {
@@ -849,7 +887,8 @@
     },
     "prompt": {
       "en": "Our calendar sometimes double-books. Clarify the intended behaviour, propose a check with two simultaneous requests and explain how I can see the result.",
-      "ru": "В расписании бывает двойная запись. Уточни нужное поведение, предложи проверку для двух одновременных заявок и объясни, как я увижу результат."
+      "ru": "В расписании бывает двойная запись. Уточни нужное поведение, предложи проверку для двух одновременных заявок и объясни, как я увижу результат.",
+      "ro": "Vreau să cer o schimbare mică la site. Întreabă-mă ce rezultat aștept, propune un plan scurt și spune-mi cum verific fiecare pas."
     }
   },
   "last30days": {
@@ -863,7 +902,8 @@
     },
     "prompt": {
       "en": "I am choosing a booking app. Collect recent reviews from the past month, link the originals and flag accounts that repeat the same experience.",
-      "ru": "Я выбираю программу онлайн-записи. Собери свежие отзывы за месяц, дай прямые ссылки и отметь, где несколько публикаций пересказывают один и тот же опыт."
+      "ru": "Я выбираю программу онлайн-записи. Собери свежие отзывы за месяц, дай прямые ссылки и отметь, где несколько публикаций пересказывают один и тот же опыт.",
+      "ro": "Vreau să aflu ce s-a discutat despre un subiect în ultimele 30 de zile. Întreabă-mă care este subiectul. Separă ce se repetă în mai multe surse de o părere izolată și dă-mi linkurile."
     }
   },
   "autoclip": {
@@ -877,7 +917,8 @@
     },
     "prompt": {
       "en": "I have a recording of my hour-long class. Help me pick one complete tip for a short vertical video. What should I check in the framing and captions?",
-      "ru": "Есть запись моего часового урока. Помоги выбрать один самостоятельный совет для короткого вертикального видео. Что проверить в кадре и в субтитрах?"
+      "ru": "Есть запись моего часового урока. Помоги выбрать один самостоятельный совет для короткого вертикального видео. Что проверить в кадре и в субтитрах?",
+      "ro": "Am înregistrarea unei lecții și vreau un clip vertical de un minut. Ajută-mă să aleg un fragment care se înțelege singur. Verifică dacă se vede vorbitorul și dacă subtitrările sunt corecte."
     }
   },
   "openui": {
@@ -891,7 +932,8 @@
     },
     "prompt": {
       "en": "I want to show Saturday availability in a chat. Which data and interface elements do I need, and how do I show that a slot has not been booked?",
-      "ru": "Я хочу показывать субботнее расписание в чате. Какие данные нужны, какие элементы экрана разрешить и как обозначить, что запись ещё не оформлена?"
+      "ru": "Я хочу показывать субботнее расписание в чате. Какие данные нужны, какие элементы экрана разрешить и как обозначить, что запись ещё не оформлена?",
+      "ro": "Am un răspuns cu date despre trei produse. Ajută-mă să îl arăt ca tabel în conversație. Întreabă-mă ce coloane îmi trebuie și arată-mi o primă versiune."
     }
   },
   "stitch-skills": {
@@ -905,7 +947,8 @@
     },
     "prompt": {
       "en": "I have a design for a stylist’s profile. Help me turn it into a web page and check on a phone that the booking button is visible and works when tapped.",
-      "ru": "Есть макет визитки мастера. Помоги перенести экран в сайт и проверь на телефоне, видна ли кнопка записи и что происходит после нажатия."
+      "ru": "Есть макет визитки мастера. Помоги перенести экран в сайт и проверь на телефоне, видна ли кнопка записи и что происходит после нажатия.",
+      "ro": "Am aprobat un ecran în Google Stitch. Ajută-mă să îl transform într-o pagină. Înainte să continui, vreau să compar culorile, literele și spațiile dintre butoane."
     }
   },
   "crossdesk": {
@@ -919,7 +962,8 @@
     },
     "prompt": {
       "en": "The owner has asked for help with their printer. Explain how to agree on a session, print one test page and end access.",
-      "ru": "Мне с разрешения владельца нужно помочь ему с принтером. Объясни, как согласовать сеанс, распечатать одну пробную страницу и завершить доступ."
+      "ru": "Мне с разрешения владельца нужно помочь ему с принтером. Объясни, как согласовать сеанс, распечатать одну пробную страницу и завершить доступ.",
+      "ro": "Vreau să ajut un părinte la calculator cu acordul lui. Explică-ne cum deschidem o singură sesiune, cum verificăm împreună setarea și cum închidem conexiunea la final."
     }
   }
 }

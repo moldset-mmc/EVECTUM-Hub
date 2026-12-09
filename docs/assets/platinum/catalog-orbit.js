@@ -97,7 +97,7 @@
       status.textContent = index < 0
         ? root.getAttribute('data-orbit-empty-label') || ''
         : root.dataset.orbitKind === 'collections'
-          ? (doc.documentElement.lang === 'ru' ? `Папка ${index + 1} из ${cards.length}` : `Folder ${index + 1} of ${cards.length}`)
+          ? (doc.documentElement.lang === 'ru' ? `Папка ${index + 1} из ${cards.length}` : doc.documentElement.lang === 'ro' ? `Colecția ${index + 1} din ${cards.length}` : `Folder ${index + 1} of ${cards.length}`)
           : `${title} · ${index + 1} / ${cards.length}`;
     }
     function checkVisibility() {

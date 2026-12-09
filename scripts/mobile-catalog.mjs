@@ -1,5 +1,5 @@
 import {existsSync, readFileSync} from 'node:fs';
-import {productPath, visualModel} from './catalog-visuals.mjs';
+import {infinity, productPath, visualModel} from './catalog-visuals.mjs';
 
 const actions = JSON.parse(readFileSync(new URL('./mobile-actions.json', import.meta.url), 'utf8'));
 const products = visualModel.products;
@@ -114,7 +114,7 @@ export function enhanceMobile(html, path, catalog) {
   const c=context(lang,catalog.base), other=lang==='ru'?'en':'ru';
   const otherUrl=catalog.base+(other==='ru'?'ru/':'')+route;
   const back=page.kind==='home'?'':`<a class="qc-back" href="${page.kind==='tool'?c.root+'tools/':c.root+'#catalog'}" data-quick-back>${icon('left')}${page.kind==='tool'?c.tr('К инструментам','Back to tools'):c.tr('К папкам','Back to folders')}</a>`;
-  const body=`<div id="quick-catalog" lang="${lang}" data-kind="${page.kind}" data-base="${esc(catalog.base)}"><a class="qc-skip" href="#quick-main">${c.tr('К содержанию','Skip to content')}</a><header class="qc-header"><div><a class="qc-brand" href="${c.root}" aria-label="EVECTUM Hub"><img src="${c.base}assets/platinum/evectum-signature.svg" alt="EVECTUM" width="106" height="25"><span>Hub</span></a><a class="qc-language" href="${otherUrl}" lang="${other}" hreflang="${other}" aria-label="${other==='en'?'English':'Русский'}">${other.toUpperCase()}</a></div></header><main id="quick-main" class="qc-shell" tabindex="-1">${back}${page.kind==='home'?home(c):page.kind==='tool'?productPage(page.product,c):listPage(page,c)}</main></div>`;
+  const body=`<div id="quick-catalog" lang="${lang}" data-kind="${page.kind}" data-base="${esc(catalog.base)}"><a class="qc-skip" href="#quick-main">${c.tr('К содержанию','Skip to content')}</a><header class="qc-header"><div><a class="qc-brand" href="${c.root}" aria-label="EVECTUM Hub">${infinity}<strong>EVECTUM <span>Hub</span></strong></a><a class="qc-language" href="${otherUrl}" lang="${other}" hreflang="${other}" aria-label="${other==='en'?'English':'Русский'}">${other.toUpperCase()}</a></div></header><main id="quick-main" class="qc-shell" tabindex="-1">${back}${page.kind==='home'?home(c):page.kind==='tool'?productPage(page.product,c):listPage(page,c)}</main></div>`;
   const assets=c.base+'assets/platinum/';
   const head=`<script>if(new URLSearchParams(location.search).get('view')==='guide'||${page.kind==='tool'?'true':'false'}&&location.hash&&!['#quick-main','#catalog'].includes(location.hash))document.documentElement.setAttribute('data-full-guide','');</script><link rel="stylesheet" href="${assets}mobile-catalog.css?v=quick-1">`;
   // Keep the original IDs and deep links in the complete reading view. Only one main is displayed.

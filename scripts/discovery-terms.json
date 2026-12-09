@@ -1,0 +1,1082 @@
+{
+  "voice": {
+    "terms": {
+      "en": [
+        "dictate a message offline",
+        "speech to text",
+        "voice typing"
+      ],
+      "ru": [
+        "диктовка без интернета",
+        "надиктовать сообщение",
+        "голос в текст"
+      ],
+      "ro": [
+        "dictează un mesaj fără internet",
+        "scriere după dictare",
+        "voce în text"
+      ]
+    },
+    "art": {
+      "en": "A microphone and a sculptural transition from a sound wave to lines above a document tray.",
+      "ru": "Микрофон и объёмная иллюстрация превращения звуковой волны в строки документа.",
+      "ro": "Un microfon lângă o undă albastră care se transformă în rânduri de text pe hârtie."
+    },
+    "imageTerms": {
+      "en": [
+        "microphone",
+        "blue sound wave"
+      ],
+      "ru": [
+        "микрофон",
+        "синяя звуковая волна"
+      ],
+      "ro": [
+        "microfon",
+        "undă sonoră albastră"
+      ]
+    }
+  },
+  "sherlock": {
+    "terms": {
+      "en": [
+        "find my own public profiles",
+        "check my username"
+      ],
+      "ru": [
+        "найти свои публичные профили",
+        "проверить свой ник"
+      ],
+      "ro": [
+        "găsește profilurile mele publice",
+        "verifică numele meu de utilizator"
+      ]
+    },
+    "art": {
+      "en": "A precision lens examining connected neutral glass tiles.",
+      "ru": "Оптическая линза над связанными стеклянными элементами.",
+      "ro": "O lupă pe stativ mărește una dintre plăcuțele verzi de sticlă legate între ele."
+    },
+    "imageTerms": {
+      "en": [
+        "magnifying glass",
+        "glass squares"
+      ],
+      "ru": [
+        "лупа",
+        "стеклянные квадраты"
+      ],
+      "ro": [
+        "lupă",
+        "pătrate de sticlă"
+      ]
+    }
+  },
+  "pencil": {
+    "terms": {
+      "en": [
+        "edit a design with a coding assistant",
+        "read a mockup"
+      ],
+      "ru": [
+        "передать макет помощнику",
+        "рисовать интерфейс"
+      ],
+      "ro": [
+        "editează o machetă cu un asistent",
+        "desenează un ecran"
+      ]
+    },
+    "art": {
+      "en": "A stylus, an editable glass design sheet and connected modular panels.",
+      "ru": "Стилус, стеклянный макет и связанные с ним сменные панели.",
+      "ro": "Un creion digital lângă o foaie de sticlă și panouri transparente cu dreptunghiuri albastre."
+    }
+  },
+  "drama": {
+    "terms": {
+      "en": [
+        "plan a short film",
+        "storyboard before filming"
+      ],
+      "ru": [
+        "раскадровка короткого фильма",
+        "сценарий до съёмки"
+      ],
+      "ro": [
+        "pregătește un film scurt",
+        "desenează scenele înainte de filmare"
+      ]
+    },
+    "art": {
+      "en": "Three connected storyboard scenes beside a film spotlight and blank script paper.",
+      "ru": "Три связанные сцены раскадровки, кинопрожектор и бумага для сценария.",
+      "ro": "Un reflector de film luminează trei scene desenate și o foaie de scenariu."
+    }
+  },
+  "zotero": {
+    "terms": {
+      "en": [
+        "ask about my PDF papers",
+        "search a reference library"
+      ],
+      "ru": [
+        "спросить о статье PDF",
+        "найти ответ в библиотеке книг"
+      ],
+      "ro": [
+        "întreabă despre un articol PDF",
+        "caută răspunsul în bibliotecă"
+      ]
+    },
+    "art": {
+      "en": "Research volumes and notes inspected through a clear lens.",
+      "ru": "Исследовательские материалы и заметки под прозрачной линзой.",
+      "ro": "Cărți și notițe pe birou. O lupă mărește o pagină deschisă."
+    }
+  },
+  "fde": {
+    "terms": {
+      "en": [
+        "introduce software at a client's business",
+        "check a pilot"
+      ],
+      "ru": [
+        "внедрить программу у клиента",
+        "проверить пилот на месте"
+      ],
+      "ro": [
+        "introdu o aplicație la client",
+        "verifică proiectul-pilot"
+      ]
+    },
+    "art": {
+      "en": "An open field manual beside a small fitted bridge and a measuring gauge.",
+      "ru": "Открытое практическое руководство, собранный мост и измерительный инструмент.",
+      "ro": "Un manual deschis lângă o machetă de pod și un șubler."
+    }
+  },
+  "omniget": {
+    "terms": {
+      "en": [
+        "save a lesson for offline viewing",
+        "download course material"
+      ],
+      "ru": [
+        "сохранить урок без интернета",
+        "скачать учебное видео"
+      ],
+      "ro": [
+        "descarcă un curs",
+        "păstrează lecția pentru drum"
+      ]
+    },
+    "art": {
+      "en": "A silver hub branches to four download and media buttons.",
+      "ru": "Четыре кнопки загрузки и медиа соединены с серебристым блоком.",
+      "ro": "Patru butoane pentru descărcări și fișiere sunt legate de o cutie argintie."
+    }
+  },
+  "scrapling": {
+    "terms": {
+      "en": [
+        "extract a table from a web page",
+        "collect product prices"
+      ],
+      "ru": [
+        "собрать цены в таблицу",
+        "перенести данные со страницы"
+      ],
+      "ro": [
+        "extrage un tabel dintr-o pagină",
+        "adună prețurile produselor"
+      ]
+    },
+    "art": {
+      "en": "A blue scanner passes over a stack of clear glass sheets.",
+      "ru": "Синий сканер освещает стопку стеклянных листов.",
+      "ro": "Un scaner albastru luminează un teanc de foi de sticlă."
+    }
+  },
+  "radiant": {
+    "terms": {
+      "en": [
+        "animated background for my website",
+        "moving light"
+      ],
+      "ru": [
+        "живой фон сайта",
+        "переливающийся свет на странице"
+      ],
+      "ro": [
+        "fundal animat pentru site",
+        "lumină în mișcare"
+      ]
+    },
+    "art": {
+      "en": "A translucent silver ribbon ripples on a pale background.",
+      "ru": "Серебристая прозрачная лента изгибается волной на светлом фоне.",
+      "ro": "O panglică argintie, aproape transparentă, se unduiește pe un fond deschis."
+    }
+  },
+  "animation-handbook": {
+    "terms": {
+      "en": [
+        "preview a button animation",
+        "choose a page transition"
+      ],
+      "ru": [
+        "подобрать анимацию кнопки",
+        "посмотреть переходы страниц"
+      ],
+      "ro": [
+        "alege animația unui buton",
+        "încearcă o tranziție între pagini"
+      ]
+    },
+    "art": {
+      "en": "A fan of metal flipbook cards shows a shape moving frame by frame.",
+      "ru": "Веер металлических карточек показывает движение по кадрам.",
+      "ro": "Un evantai de cartonașe metalice arată mișcarea cadru cu cadru."
+    }
+  },
+  "diagram-design": {
+    "terms": {
+      "en": [
+        "draw a workflow",
+        "turn steps into a diagram"
+      ],
+      "ru": [
+        "нарисовать схему процесса",
+        "превратить шаги в диаграмму"
+      ],
+      "ro": [
+        "desenează o schemă",
+        "arată pașii unui proces"
+      ]
+    },
+    "art": {
+      "en": "Two hand-drawn flowcharts, a pen and a single blue block.",
+      "ru": "Схемы из прямоугольников на бумаге, ручка и один синий блок.",
+      "ro": "Două scheme desenate pe hârtie, un pix și un dreptunghi albastru."
+    }
+  },
+  "marketing-skills": {
+    "terms": {
+      "en": [
+        "write marketing copy",
+        "improve a landing page"
+      ],
+      "ru": [
+        "составить рекламный текст",
+        "улучшить посадочную страницу"
+      ],
+      "ro": [
+        "scrie un text de promovare",
+        "îmbunătățește pagina unei oferte"
+      ]
+    },
+    "art": {
+      "en": "Two proofs of the same page, a red pencil and a magnifier.",
+      "ru": "Два варианта печатной страницы, красный карандаш и лупа.",
+      "ro": "Două versiuni ale unei pagini tipărite, un creion roșu și o lupă."
+    }
+  },
+  "100x-engineer": {
+    "terms": {
+      "en": [
+        "ask for a website fix",
+        "specify acceptance checks"
+      ],
+      "ru": [
+        "составить задание программисту",
+        "проверить исправление сайта"
+      ],
+      "ro": [
+        "cere o corecție pe site",
+        "stabilește cum o verifici"
+      ]
+    },
+    "art": {
+      "en": "A magnifying lens checks a fitted metal part on a workbench.",
+      "ru": "Лупа на стойке над металлической деталью в зажиме.",
+      "ro": "O lupă pe stativ deasupra unei piese metalice prinse pe bancul de lucru."
+    }
+  },
+  "huashu-motion": {
+    "terms": {
+      "en": [
+        "film a product walkthrough",
+        "comment on a video frame"
+      ],
+      "ru": [
+        "снять ролик о продукте",
+        "оставить замечание к кадру"
+      ],
+      "ro": [
+        "pregătește un film despre produs",
+        "lasă o observație la un cadru"
+      ]
+    },
+    "art": {
+      "en": "A strip of coloured film, a reel and a silver metronome.",
+      "ru": "Цветная киноплёнка, катушка и серебристый метроном.",
+      "ro": "O peliculă colorată, o rolă de film și un metronom argintiu."
+    }
+  },
+  "rossark-motion": {
+    "terms": {
+      "en": [
+        "animate parts of a drawing",
+        "make an illustration move"
+      ],
+      "ru": [
+        "оживить рисунок по частям",
+        "анимация иллюстрации"
+      ],
+      "ro": [
+        "animează părțile unui desen",
+        "pune o ilustrație în mișcare"
+      ]
+    },
+    "art": {
+      "en": "Three jointed artist mannequins hold different poses beside a pencil.",
+      "ru": "Три шарнирных манекена в разных позах и карандаш.",
+      "ro": "Trei manechine de desen, fiecare în altă poziție, lângă un creion."
+    }
+  },
+  "take-one": {
+    "terms": {
+      "en": [
+        "review a first cut of a film",
+        "revise my short film"
+      ],
+      "ru": [
+        "разобрать черновой монтаж",
+        "доработать короткий фильм"
+      ],
+      "ro": [
+        "verifică primul montaj",
+        "revizuiește un scurtmetraj"
+      ]
+    },
+    "art": {
+      "en": "A clapperboard and a reel above three storyboard frames.",
+      "ru": "Кинохлопушка и катушка над тремя кадрами раскадровки.",
+      "ro": "O clachetă și o rolă de film deasupra a trei cadre desenate."
+    }
+  },
+  "reanimate": {
+    "terms": {
+      "en": [
+        "study motion frame by frame",
+        "reproduce an animation's timing"
+      ],
+      "ru": [
+        "разобрать движение по кадрам",
+        "повторить ритм анимации"
+      ],
+      "ro": [
+        "studiază mișcarea cadru cu cadru",
+        "refă ritmul unei animații"
+      ]
+    },
+    "art": {
+      "en": "Two metal pendulums over a row of photographs of the swinging weight.",
+      "ru": "Два маятника над рядом фотографий движущегося груза.",
+      "ro": "Două pendule metalice și fotografii cu greutatea în mișcare."
+    }
+  },
+  "argo": {
+    "terms": {
+      "en": [
+        "record a narrated app demo",
+        "explain what to click"
+      ],
+      "ru": [
+        "записать демонстрацию приложения с голосом",
+        "показать куда нажать"
+      ],
+      "ro": [
+        "înregistrează o demonstrație cu voce",
+        "arată unde să apeși"
+      ]
+    },
+    "art": {
+      "en": "Transparent browser windows with a blue play button and a cursor.",
+      "ru": "Стеклянные окна браузера, синяя кнопка воспроизведения и курсор.",
+      "ro": "Ferestre transparente de browser, o săgeată albastră de redare și un cursor."
+    }
+  },
+  "explainroo": {
+    "terms": {
+      "en": [
+        "explain code with drawings and narration",
+        "illustrated lesson"
+      ],
+      "ru": [
+        "объяснить код рисунками и голосом",
+        "нарисовать объяснение"
+      ],
+      "ro": [
+        "explică un program cu desene și voce",
+        "lecție ilustrată"
+      ]
+    },
+    "art": {
+      "en": "A desk microphone and a waveform beneath three illustrated panels.",
+      "ru": "Настольный микрофон и звуковая волна под тремя рисунками.",
+      "ro": "Un microfon de birou și o undă sonoră sub trei ilustrații."
+    }
+  },
+  "video-director": {
+    "terms": {
+      "en": [
+        "direct a video built with code",
+        "check the final cut"
+      ],
+      "ru": [
+        "поставить сцены видео из кода",
+        "проверить готовый фильм"
+      ],
+      "ro": [
+        "planifică scenele unui film creat din cod",
+        "verifică montajul"
+      ]
+    },
+    "art": {
+      "en": "A magnifying lens over a filmstrip beside a pencil and a slider.",
+      "ru": "Лупа над полосой киноплёнки, карандаш и ползунок.",
+      "ro": "O lupă deasupra unei pelicule, un creion și un glisor."
+    }
+  },
+  "earshot": {
+    "terms": {
+      "en": [
+        "make a sound effect",
+        "create a button click sound"
+      ],
+      "ru": [
+        "создать звуковой эффект",
+        "сделать звук кнопки"
+      ],
+      "ro": [
+        "creează un efect sonor",
+        "fă un sunet pentru un buton"
+      ]
+    },
+    "art": {
+      "en": "A black speaker cone sends out a curled silver wave.",
+      "ru": "Чёрный динамик и спиральная серебряная звуковая волна.",
+      "ro": "Un difuzor negru și o undă argintie în spirală."
+    }
+  },
+  "taste-skill": {
+    "terms": {
+      "en": [
+        "choose a visual style for a website",
+        "review a site's look"
+      ],
+      "ru": [
+        "подобрать стиль сайту",
+        "проверить внешний вид страницы"
+      ],
+      "ro": [
+        "alege un stil pentru site",
+        "verifică aspectul paginii"
+      ]
+    },
+    "art": {
+      "en": "A fan of colour swatches, design proofs and a metal ruler.",
+      "ru": "Веер образцов цвета, листы с макетами и металлическая линейка.",
+      "ro": "Un evantai de mostre de culoare, schițe și o riglă metalică."
+    }
+  },
+  "ouroboros": {
+    "terms": {
+      "en": [
+        "clarify a vague project idea",
+        "agree requirements before coding"
+      ],
+      "ru": [
+        "уточнить идею проекта",
+        "согласовать требования до разработки"
+      ],
+      "ro": [
+        "lămurește ideea unui proiect",
+        "stabilește ce trebuie să facă programul"
+      ]
+    },
+    "art": {
+      "en": "Concept artwork: a platinum loop turns loose drafting sheets into aligned glass panels.",
+      "ru": "Концептуальная иллюстрация: платиновое кольцо превращает разрозненные листы в упорядоченные стеклянные пластины.",
+      "ro": "O buclă metalică unește foi de schițe cu panouri de sticlă aliniate."
+    }
+  },
+  "img2threejs": {
+    "terms": {
+      "en": [
+        "turn a photo into a 3D object",
+        "rotate a product on my website"
+      ],
+      "ru": [
+        "сделать 3D модель по фото",
+        "крутить товар на сайте"
+      ],
+      "ro": [
+        "transformă o fotografie în obiect 3D",
+        "rotește un produs pe site"
+      ]
+    },
+    "art": {
+      "en": "A reusable cup and lid beside a photograph of the same cup.",
+      "ru": "Многоразовый стакан с крышкой рядом со своей фотографией.",
+      "ro": "O cană cu capac lângă fotografia aceleiași căni."
+    }
+  },
+  "reticle": {
+    "terms": {
+      "en": [
+        "check a form as a visitor",
+        "test if a button works"
+      ],
+      "ru": [
+        "проверить форму глазами клиента",
+        "работает ли кнопка"
+      ],
+      "ro": [
+        "verifică un formular ca vizitator",
+        "vezi dacă funcționează butonul"
+      ]
+    },
+    "art": {
+      "en": "A finger presses a service bell next to a paper ticket.",
+      "ru": "Палец нажимает звонок на стойке рядом с бумажным талоном.",
+      "ro": "Un deget apasă un clopoțel de recepție lângă un bilet de hârtie."
+    }
+  },
+  "chisle": {
+    "terms": {
+      "en": [
+        "find an error in a long log",
+        "shorten diagnostic output"
+      ],
+      "ru": [
+        "найти ошибку в длинном журнале",
+        "сократить лог"
+      ],
+      "ro": [
+        "găsește o eroare într-un jurnal lung",
+        "scurtează mesajul de diagnostic"
+      ]
+    },
+    "art": {
+      "en": "A paper cutter and a trimmed stack of proof strips.",
+      "ru": "Бумагорез и аккуратно подрезанная стопка бумажных полос.",
+      "ro": "Un teanc de fâșii de hârtie lângă un aparat de tăiat."
+    }
+  },
+  "ui-skills": {
+    "terms": {
+      "en": [
+        "find design instructions for a website component",
+        "build a menu"
+      ],
+      "ru": [
+        "найти правила оформления меню",
+        "инструкция для элемента сайта"
+      ],
+      "ro": [
+        "găsește reguli pentru un meniu",
+        "caută instrucțiuni de interfață"
+      ]
+    },
+    "art": {
+      "en": "A hand selects a translucent sample from a designer’s drawer.",
+      "ru": "Рука выбирает полупрозрачный образец в ящике с материалами дизайнера.",
+      "ro": "O mână alege o mostră transparentă din sertarul unui designer."
+    }
+  },
+  "fwc-swiftui-skills": {
+    "terms": {
+      "en": [
+        "adapt an Apple app to iPhone and iPad",
+        "native screen sizes"
+      ],
+      "ru": [
+        "разместить кнопки на айфоне и айпаде",
+        "адаптировать экран Apple"
+      ],
+      "ro": [
+        "așază butoanele pe iPhone și iPad",
+        "adaptează ecranul aplicației Apple"
+      ]
+    },
+    "art": {
+      "en": "Two glass samples of different widths with a coloured detail beneath them.",
+      "ru": "Два прозрачных стеклянных образца разной ширины с цветной деталью под ними.",
+      "ro": "Două mostre de sticlă de lățimi diferite, cu un detaliu colorat dedesubt."
+    }
+  },
+  "caliper": {
+    "terms": {
+      "en": [
+        "compare two prompts on the same tasks",
+        "rate assistant replies"
+      ],
+      "ru": [
+        "сравнить два промпта",
+        "оценить ответы помощника"
+      ],
+      "ro": [
+        "compară două instrucțiuni pe aceleași sarcini",
+        "evaluează răspunsurile"
+      ]
+    },
+    "art": {
+      "en": "Two small sets of test cards on the pans of a balance.",
+      "ru": "Две стопки тестовых карточек на чашах механических весов.",
+      "ro": "Două seturi de cartonașe așezate pe talerele unei balanțe."
+    }
+  },
+  "anti-slop": {
+    "terms": {
+      "en": [
+        "review JavaScript or TypeScript before release",
+        "spot loose code"
+      ],
+      "ru": [
+        "проверить JavaScript до выпуска",
+        "найти недочёты в коде"
+      ],
+      "ro": [
+        "verifică JavaScript înainte de publicare",
+        "găsește cod care cere atenție"
+      ]
+    },
+    "art": {
+      "en": "A red pencil marking a printed proof.",
+      "ru": "Правка красным карандашом на печатной корректуре.",
+      "ro": "Un creion roșu marchează o corectură pe o pagină tipărită."
+    }
+  },
+  "caveman": {
+    "terms": {
+      "en": [
+        "get short answers from AI",
+        "reduce verbose explanations"
+      ],
+      "ru": [
+        "сократить ответы ИИ",
+        "получить короткий ответ без воды"
+      ],
+      "ro": [
+        "primește răspunsuri scurte",
+        "cere explicații pe scurt"
+      ]
+    },
+    "art": {
+      "en": "Long and short lines on a clipped sheet of paper.",
+      "ru": "Длинные и короткие строки на листе с зажимом.",
+      "ro": "Rânduri lungi și scurte pe o foaie prinsă cu o clemă."
+    }
+  },
+  "ponytail": {
+    "terms": {
+      "en": [
+        "reuse an existing feature",
+        "simplify a coding solution"
+      ],
+      "ru": [
+        "переиспользовать готовое решение",
+        "упростить разработку"
+      ],
+      "ro": [
+        "refolosește ce există deja",
+        "simplifică soluția din proiect"
+      ]
+    },
+    "art": {
+      "en": "A wooden drawer with a fitted pull and an unopened hardware kit.",
+      "ru": "Деревянный ящик с установленной ручкой и нераспечатанным комплектом деталей.",
+      "ro": "Un sertar de lemn cu mânerul montat și un pachet de piese încă închis."
+    }
+  },
+  "mcp-use": {
+    "terms": {
+      "en": [
+        "connect a chat assistant to another app",
+        "read data through MCP"
+      ],
+      "ru": [
+        "связать чат с программой",
+        "получить данные через MCP"
+      ],
+      "ro": [
+        "leagă un asistent de o aplicație",
+        "citește date prin MCP"
+      ]
+    },
+    "art": {
+      "en": "A brass hardware drawer linked to a desk terminal by a blue cable.",
+      "ru": "Ящик с латунной фурнитурой соединён с настольным устройством синим кабелем.",
+      "ro": "Un cablu albastru leagă un sertar de alamă de un terminal de birou."
+    }
+  },
+  "romanian-humanizer": {
+    "terms": {
+      "en": [
+        "make Romanian sound natural",
+        "edit stiff Romanian text"
+      ],
+      "ru": [
+        "оживить румынский текст",
+        "отредактировать румынский",
+        "румынский гуманайзер"
+      ],
+      "ro": [
+        "rescrie un text în română",
+        "fă o frază să sune firesc"
+      ]
+    },
+    "art": {
+      "en": "A brass pen next to three Romanian letters on cream paper",
+      "ru": "Латунная ручка и три румынские буквы на бумаге",
+      "ro": "Un stilou de alamă lângă trei litere românești, pe hârtie de culoare crem."
+    },
+    "imageTerms": {
+      "en": [
+        "brass fountain pen",
+        "Romanian diacritics"
+      ],
+      "ru": [
+        "латунная ручка",
+        "румынские буквы",
+        "ручка из латуни"
+      ],
+      "ro": [
+        "stilou de alamă",
+        "litere cu diacritice"
+      ]
+    }
+  },
+  "humanizer-ru": {
+    "terms": {
+      "en": [
+        "make Russian sound natural",
+        "edit stiff Russian writing"
+      ],
+      "ru": [
+        "оживить русский текст",
+        "убрать канцелярит",
+        "русский гуманайзер"
+      ],
+      "ro": [
+        "rescrie un text în rusă",
+        "simplifică o frază rusească"
+      ]
+    },
+    "art": {
+      "en": "A graphite pencil and two Cyrillic letterpress blocks",
+      "ru": "Карандаш и две литеры кириллицы",
+      "ro": "Un creion de grafit și două litere chirilice de tipar."
+    },
+    "imageTerms": {
+      "en": [
+        "Cyrillic type blocks",
+        "graphite pencil"
+      ],
+      "ru": [
+        "кириллические литеры",
+        "кириллическими литерами",
+        "кириллица",
+        "печатные буквы"
+      ],
+      "ro": [
+        "litere chirilice",
+        "creion de grafit"
+      ]
+    }
+  },
+  "orca": {
+    "terms": {
+      "en": [
+        "work with several coding assistants",
+        "separate changes in one project"
+      ],
+      "ru": [
+        "несколько помощников в одном проекте",
+        "сравнить правки агентов"
+      ],
+      "ro": [
+        "lucrează cu mai mulți asistenți",
+        "compară modificările în același proiect"
+      ]
+    },
+    "art": {
+      "en": "Three trays on a workbench hold separate revisions of one print project.",
+      "ru": "На столе три лотка с отдельными правками одного печатного проекта.",
+      "ro": "Trei tăvi pe un banc de lucru, fiecare cu altă versiune a aceleiași lucrări tipărite."
+    }
+  },
+  "claude-bughunter": {
+    "terms": {
+      "en": [
+        "read an existing security report",
+        "verify a documented fix"
+      ],
+      "ru": [
+        "разобрать готовый отчёт по безопасности",
+        "проверить описанное исправление"
+      ],
+      "ro": [
+        "citește un raport de securitate existent",
+        "verifică remedierea descrisă"
+      ]
+    },
+    "art": {
+      "en": "A checklist, a pencil and a key on a desk.",
+      "ru": "Список проверок, карандаш и ключ на рабочем столе.",
+      "ro": "O listă de verificare, un creion și o cheie pe birou."
+    }
+  },
+  "awesome-design-md": {
+    "terms": {
+      "en": [
+        "save a website style guide",
+        "choose colours spacing and type"
+      ],
+      "ru": [
+        "сохранить правила дизайна сайта",
+        "палитра шрифты и отступы"
+      ],
+      "ro": [
+        "păstrează regulile de design",
+        "alege culori litere și spațiere"
+      ]
+    },
+    "art": {
+      "en": "A specimen book of colours and spacing sits beside a page sketch.",
+      "ru": "Книга образцов с цветами и отступами рядом с эскизом страницы.",
+      "ro": "Un catalog de mostre de culori și spațiere lângă schița unei pagini."
+    }
+  },
+  "superpowers": {
+    "terms": {
+      "en": [
+        "plan a change with a coding assistant",
+        "check each small step"
+      ],
+      "ru": [
+        "согласовать план разработки",
+        "проверить каждый шаг помощника"
+      ],
+      "ro": [
+        "stabilește un plan cu asistentul",
+        "verifică fiecare schimbare"
+      ]
+    },
+    "art": {
+      "en": "A craftsperson checks a part with a gauge before assembly.",
+      "ru": "Мастер сверяет деталь с калибром перед сборкой.",
+      "ro": "Un meșter verifică dimensiunea unei piese înainte să o monteze."
+    }
+  },
+  "last30days": {
+    "terms": {
+      "en": [
+        "what people said this month",
+        "research recent discussions"
+      ],
+      "ru": [
+        "что обсуждали за последний месяц",
+        "отзывы за 30 дней"
+      ],
+      "ro": [
+        "ce s-a discutat în ultima lună",
+        "păreri din ultimele 30 de zile"
+      ]
+    },
+    "art": {
+      "en": "Research signals pass through a time lens to form a brief.",
+      "ru": "Из разных источников через линзу времени складывается исследовательская сводка.",
+      "ro": "Mai multe indicii trec printr-o lentilă și ajung pe o foaie de sinteză."
+    }
+  },
+  "autoclip": {
+    "terms": {
+      "en": [
+        "make a short clip from a lesson",
+        "vertical reels with captions"
+      ],
+      "ru": [
+        "сделать короткий ролик из урока",
+        "нарезать лекцию",
+        "вертикальные видео с субтитрами"
+      ],
+      "ro": [
+        "fă un clip scurt dintr-o lecție",
+        "taie un curs în clipuri verticale cu subtitrări"
+      ]
+    },
+    "art": {
+      "en": "Three vertical excerpts are selected from a long contact sheet on an editing table.",
+      "ru": "На монтажном столе из длинной фотоленты выделены три вертикальных фрагмента.",
+      "ro": "Trei cadre verticale sunt alese dintr-o bandă lungă de imagini pe masa de montaj."
+    }
+  },
+  "openui": {
+    "terms": {
+      "en": [
+        "show a chart in chat",
+        "turn an AI answer into an interactive table"
+      ],
+      "ru": [
+        "показать график в чате",
+        "превратить ответ ИИ в таблицу"
+      ],
+      "ro": [
+        "arată un grafic în chat",
+        "transformă răspunsul în tabel"
+      ]
+    },
+    "art": {
+      "en": "A hand adds a chart tile to a partly assembled dashboard.",
+      "ru": "Рука добавляет плитку с графиком к уже собранной части панели.",
+      "ro": "O mână așază un grafic într-un panou cu date încă în lucru."
+    }
+  },
+  "stitch-skills": {
+    "terms": {
+      "en": [
+        "turn a Google Stitch design into components",
+        "reuse a screen layout"
+      ],
+      "ru": [
+        "перенести макет Google Stitch на сайт",
+        "собрать компоненты из дизайна"
+      ],
+      "ro": [
+        "transformă macheta Google Stitch în componente",
+        "refolosește un ecran aprobat"
+      ]
+    },
+    "art": {
+      "en": "A paper design is aligned against a second version of the screen.",
+      "ru": "Бумажный макет выровнен по направляющим со второй версией экрана.",
+      "ro": "O schiță pe hârtie este pusă peste a doua versiune a aceluiași ecran."
+    }
+  },
+  "crossdesk": {
+    "terms": {
+      "en": [
+        "help a relative with their computer",
+        "remote desktop with permission"
+      ],
+      "ru": [
+        "помочь родителям за компьютером",
+        "удалённый рабочий стол с разрешения"
+      ],
+      "ro": [
+        "ajută un părinte la calculator",
+        "vezi ecranul de la distanță cu acordul lui"
+      ]
+    },
+    "art": {
+      "en": "People in two rooms see the same landscape on their computer screens.",
+      "ru": "Два человека видят один пейзаж на экранах компьютеров в разных комнатах.",
+      "ro": "În două camere diferite, două persoane văd același peisaj pe monitor."
+    }
+  },
+  "@development": {
+    "art": {
+      "en": "Laptop showing code on a sunlit desk.",
+      "ru": "Ноутбук с кодом на освещённом солнцем столе.",
+      "ro": "Un laptop cu cod pe un birou însorit."
+    }
+  },
+  "@agents": {
+    "art": {
+      "en": "A processor under layers of green glass.",
+      "ru": "Процессор под слоями зелёного стекла.",
+      "ro": "Un procesor sub mai multe straturi de sticlă verde."
+    }
+  },
+  "@design": {
+    "art": {
+      "en": "Purple glass blocks arranged like small buildings.",
+      "ru": "Фиолетовые стеклянные блоки, похожие на здания.",
+      "ro": "Blocuri din sticlă violetă așezate ca niște clădiri."
+    }
+  },
+  "@automation": {
+    "art": {
+      "en": "Silver gears with a brass gear in front.",
+      "ru": "Серебристые шестерёнки, перед ними латунная шестерня.",
+      "ro": "Roți dințate argintii și o roată de alamă în față."
+    }
+  },
+  "@knowledge": {
+    "art": {
+      "en": "Green books stacked next to a magnifying lens.",
+      "ru": "Стопка зелёных книг рядом с лупой.",
+      "ro": "Cărți verzi puse una peste alta, lângă o lupă."
+    }
+  },
+  "@security": {
+    "art": {
+      "en": "A shield with a padlock on a clear base.",
+      "ru": "Щит с замком на прозрачной подставке.",
+      "ro": "Un scut cu lacăt pe un suport transparent."
+    }
+  },
+  "@mcp": {
+    "art": {
+      "en": "Three blue cables connect metal sockets.",
+      "ru": "Три синих кабеля соединяют металлические разъёмы.",
+      "ro": "Trei cabluri albastre leagă mufe metalice."
+    },
+    "imageTerms": {
+      "en": [
+        "blue cables",
+        "three wires"
+      ],
+      "ru": [
+        "синие кабели",
+        "провода и разъёмы"
+      ],
+      "ro": [
+        "cabluri albastre",
+        "trei fire"
+      ]
+    }
+  },
+  "@media": {
+    "art": {
+      "en": "Camera lens and studio microphone on a coral background.",
+      "ru": "Объектив камеры и студийный микрофон на коралловом фоне.",
+      "ro": "Un obiectiv foto și un microfon de studio pe un fundal corai."
+    }
+  },
+  "@data": {
+    "art": {
+      "en": "Green glass bars arranged as a rising chart.",
+      "ru": "Зелёные стеклянные столбцы образуют растущую диаграмму.",
+      "ro": "Bare din sticlă verde formează un grafic în creștere."
+    }
+  },
+  "@infrastructure": {
+    "art": {
+      "en": "Three stacked server units with visible copper cables.",
+      "ru": "Три серверных блока и медные провода.",
+      "ro": "Trei unități de server suprapuse și cabluri de cupru."
+    }
+  },
+  "@applications": {
+    "art": {
+      "en": "A small notebook and controls on a transparent tray.",
+      "ru": "Небольшой блокнот и кнопки на прозрачном лотке.",
+      "ro": "Un carnet mic și câteva butoane pe o tăviță transparentă."
+    }
+  }
+}
