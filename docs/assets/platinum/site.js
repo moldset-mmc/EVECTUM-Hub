@@ -73,8 +73,13 @@ function renderCatalog(){
  collectionOrbit?.destroy();
  $('#catalog-head').innerHTML='<div><h2>'+tr('Catalog folders','Папки каталога')+'</h2><p>'+(lang==='ro'?C.length+' colecții · '+P.length+' de instrumente':tr(C.length+' folders · '+P.length+' tools', C.length+' '+pluralRu(C.length,['папка','папки','папок'])+' · '+P.length+' '+pluralRu(P.length,['инструмент','инструмента','инструментов'])))+'</p></div><div class="hub-catalog-jump"><label for="collection-jump">'+tr('Choose a folder','Выбрать папку')+'</label><select id="collection-jump"><option value="all"'+(!group?' selected':'')+'>'+tr('All tools','Все инструменты')+'</option>'+C.map(c=>'<option value="'+c.id+'"'+(group===c.id?' selected':'')+'>'+esc(loc(c.name))+'</option>').join('')+'</select></div>';
  $('#groups').innerHTML=orbitMarkup('collection-orbit',C.map(collectionCard).join(''),tr('Catalog folders','Папки каталога'),'collections');
- collectionOrbit=window.EvectumOrbit?.mount($('#collection-orbit'),{initialId:group||C[0].id,onChange:id=>setGroup(id)});
  renderCollection();
+ collectionOrbit=window.EvectumOrbit?.mount($('#collection-orbit'),{
+  initialId:group||C[0].id,
+  autoplay:initial.get('autoplay')!=='0',
+  pauseWhileVisible:$('#collection'),
+  onChange:(id,{source})=>{if(source!=='autoplay')setGroup(id);}
+ });
 }
 function renderCollection(){
  toolOrbit?.destroy();toolOrbit=null;

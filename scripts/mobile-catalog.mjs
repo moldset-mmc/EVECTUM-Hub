@@ -10,8 +10,13 @@ const folderCovers = new Map(folders.map(folder => {
   return [folder.id, existsSync(new URL('../docs/' + small, import.meta.url)) ? small : cover];
 }));
 const byRoute = new Map(products.map(p => [productPath(p, 'en'), p]));
+const thumbnails = new Map(products.map(({id}) => {
+  const sources = [104, 156].map(width => `assets/platinum/thumbs/${id}-${width}.webp`);
+  return [id, sources.every(src => existsSync(new URL('../docs/' + src, import.meta.url))) ? sources : null];
+}));
 const stories = ['voice', 'drama', 'radiant'];
 const compactMedia = '(max-width: 1100px), (pointer: coarse)';
+const compactVersion = 'quick-2';
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const paths = {
   left:'m14 6-6 6 6 6', right:'m10 6 6 6-6 6', arrow:'M5 12h14m-6-6 6 6-6 6',
@@ -55,24 +60,43 @@ function context(lang, base) {
     ? n+' '+forms[n%100>=11&&n%100<=14?2:n%10===1?0:n%10>=2&&n%10<=4?1:2]
     : n+' '+(n===1?singular:plural);
   return {lang,base,root,tr,tool:p=>base+productPath(p,lang),count:n=>number(n,['инструмент','инструмента','инструментов'],'tool','tools'),
-    folderCount:n=>number(n,['папка','папки','папок'],'folder','folders'),url:u=>u.startsWith('@')?base+u.slice(1).replace('{lang}',lang):u};
+    url:u=>u.startsWith('@')?base+u.slice(1).replace('{lang}',lang):u};
 }
 
 function row(p, c, searchable=false) {
   const a=actions[p.id]; const caption=a?.task[c.lang] || p.lead[c.lang];
   const search=searchable?` data-quick-row data-tool="${esc(p.id)}" data-terms="${esc([p.name,caption,a?.description[c.lang],p.lead[c.lang],...p.categories.map(id=>{const f=folders.find(f=>f.id===id);return f?folderName(f,c.lang):''})].join(' '))}" data-groups="${esc(p.categories.join(' '))}"`:'';
-  return `<a class="qc-row" href="${c.tool(p)}"${search}><img src="${esc(c.base+(p.visual.small||p.visual.src))}" alt="" width="52" height="46" loading="lazy"><span><strong>${esc(caption)}</strong><small>${esc(p.name)}</small></span>${icon('right')}</a>`;
+  const thumb = thumbnails.get(p.id);
+  const src = c.base + (thumb?.[0] || p.visual.small || p.visual.src);
+  const srcset = thumb ? ` srcset="${esc(src)} 104w, ${esc(c.base+thumb[1])} 156w" sizes="52px"` : '';
+  return `<a class="qc-row" href="${c.tool(p)}"${search}><img src="${esc(src)}"${srcset} alt="" width="52" height="46" loading="lazy" decoding="async"><span><strong>${esc(caption)}</strong><small>${esc(p.name)}</small></span>${icon('right')}</a>`;
 }
-function searchBox(c) {
-  return `<label class="qc-search">${icon('search')}<span class="qc-sr">${c.tr('Поиск по задачам и названиям','Search by task or name')}</span><input type="search" data-quick-search placeholder="${c.tr('Например, ролик или текст','Try video or writing')}" autocomplete="off" enterkeyhint="search"></label>`;
+function searchBox(c, inFolder=false) {
+  const scope = c.tr('Поиск в этой папке','Search this folder');
+  const label = inFolder ? scope : c.tr('Поиск по задачам и названиям','Search by task or name');
+  const placeholder = inFolder ? scope : c.tr('Например, ролик или текст','Try video or writing');
+  return `<label class="qc-search">${icon('search')}<span class="qc-sr">${label}</span><input type="search" data-quick-search placeholder="${placeholder}" autocomplete="off" enterkeyhint="search"></label>`;
 }
 function directory(list,c,home=false,all=false) {
   const filters=all?`<label class="qc-filter"><span>${c.tr('Тема','Topic')}</span><select data-quick-filter><option value="">${c.tr('Все темы','All topics')}</option>${folders.filter(f=>f.tools.length).map(f=>`<option value="${esc(f.id)}">${esc(folderName(f,c.lang))}</option>`).join('')}</select></label>`:'';
-  return `<section class="qc-results" data-results ${home?'hidden':''}>${filters}<p class="qc-result-count" role="status" data-found>${c.count(list.length)}</p><div class="qc-rows">${list.map(p=>row(p,c,true)).join('')}</div><p class="qc-empty" data-no-results ${list.length?'hidden':''}>${c.tr('По этому запросу ничего не нашлось. Попробуйте другое слово.','No results for that search. Try another word.')}</p></section>`;
+  const empty = home || all
+    ? `<p>${c.tr('По этому запросу ничего не нашлось. Попробуйте другое слово.','No results for that search. Try another word.')}</p>`
+    : `<p>${c.tr('В этой папке ничего не нашлось.','No results in this folder.')}</p><a class="qc-link-button" data-search-catalog href="${c.root}">${c.tr('Искать по всему каталогу','Search the whole catalog')}${icon('arrow')}</a>`;
+  return `<section class="qc-results" data-results ${home?'hidden':''}>${filters}<p class="qc-result-count" role="status" data-found>${c.count(list.length)}</p><div class="qc-rows">${list.map(p=>row(p,c,true)).join('')}</div><div class="qc-empty" data-no-results ${list.length?'hidden':''}>${empty}</div></section>`;
 }
 function carousel(c) {
   const card=(f,i)=>`<a class="qc-slide" data-folder="${esc(f.id)}" href="${c.root}topics/${f.id}/"><div class="qc-face"><div class="qc-cover"><img src="${esc(c.base+folderCovers.get(f.id))}" alt="" width="640" height="340" decoding="async" loading="${i<2?'eager':'lazy'}"></div><div class="qc-slide-copy"><span><strong>${esc(folderName(f,c.lang))}</strong><small>${c.count(f.tools.length)}</small></span>${icon('arrow')}</div></div></a>`;
-  return `<section id="quick-folders" class="qc-folders" aria-labelledby="quick-folder-title"><div class="qc-section-title"><h2 id="quick-folder-title">${c.tr('Папки каталога','Browse folders')}</h2><span>${c.folderCount(folders.length)}</span></div><div class="qc-carousel" data-deck><div class="qc-track" data-track tabindex="0" role="region" aria-roledescription="${c.tr('карусель','carousel')}" aria-label="${c.tr('Папки каталога','Catalog folders')}">${folders.map(card).join('')}</div><div class="qc-controls" data-deck-controls hidden><span data-deck-status>1 / ${folders.length}</span><div class="qc-buttons"><button type="button" data-prev aria-label="${c.tr('Предыдущая папка','Previous folder')}">${icon('left')}</button><button type="button" data-play aria-pressed="false" aria-label="${c.tr('Включить автопрокрутку','Start autoplay')}">${icon('play')}</button><button type="button" data-next aria-label="${c.tr('Следующая папка','Next folder')}">${icon('right')}</button></div></div></div></section>`;
+  return `<section id="quick-folders" class="qc-folders qc-carousel" data-deck aria-labelledby="quick-folder-title" aria-roledescription="${c.tr('карусель','carousel')}">
+    <div class="qc-controls">
+      <div class="qc-carousel-heading"><h2 id="quick-folder-title">${c.tr('Папки каталога','Browse folders')}</h2><span data-deck-status hidden>1 / ${folders.length}</span></div>
+      <div class="qc-buttons" data-deck-controls hidden>
+        <button type="button" data-play aria-label="${c.tr('Включить автопрокрутку','Start autoplay')}">${icon('play')}</button>
+        <button type="button" data-prev aria-label="${c.tr('Предыдущая папка','Previous folder')}">${icon('left')}</button>
+        <button type="button" data-next aria-label="${c.tr('Следующая папка','Next folder')}">${icon('right')}</button>
+      </div>
+    </div>
+    <div class="qc-track" data-track tabindex="0" role="group" aria-labelledby="quick-folder-title">${folders.map(card).join('')}</div>
+  </section>`;
 }
 function home(c) {
   return `<div class="qc-home"><div class="qc-home-intro"><h1>${c.tr('Что хотите сделать?','What would you like to do?')}</h1>${searchBox(c)}<section class="qc-choices" data-home-section aria-label="${c.tr('Выбрать задачу','Choose a task')}">${stories.map(id=>row(products.find(p=>p.id===id),c)).join('')}<a class="qc-all" href="${c.root}tools/">${c.tr('Все инструменты','All tools')} <span>${products.length}</span>${icon('arrow')}</a></section>${directory(products,c,true)}</div><div data-home-section>${carousel(c)}</div></div>`;
@@ -105,7 +129,7 @@ function productPage(p,c) {
 }
 function listPage(page,c) {
   const isAll=page.kind==='directory', title=page.title?.[c.lang] || (page.folder?folderName(page.folder,c.lang):c.tr('Все инструменты','All tools'));
-  return `<div class="qc-list-page"><h1>${esc(title)}</h1>${page.items.length?searchBox(c)+directory(page.items,c,false,isAll):`<p>${c.tr('В этой папке пока нет инструментов.','This folder has no tools yet.')}</p><a class="qc-action" href="${c.root}tools/">${c.tr('Посмотреть все инструменты','Browse all tools')}</a>`}</div>`;
+  return `<div class="qc-list-page"><h1>${esc(title)}</h1>${page.items.length?searchBox(c,!isAll)+directory(page.items,c,false,isAll):`<p>${c.tr('В этой папке пока нет инструментов.','This folder has no tools yet.')}</p><a class="qc-action" href="${c.root}tools/">${c.tr('Посмотреть все инструменты','Browse all tools')}</a>`}</div>`;
 }
 export function enhanceMobile(html, path, catalog) {
   if(!path.endsWith('/index.html'))return html;
@@ -113,12 +137,14 @@ export function enhanceMobile(html, path, catalog) {
   const page=resolvePage(route,catalog);if(!page)return html;
   const c=context(lang,catalog.base), other=lang==='ru'?'en':'ru';
   const otherUrl=catalog.base+(other==='ru'?'ru/':'')+route;
-  const back=page.kind==='home'?'':`<a class="qc-back" href="${page.kind==='tool'?c.root+'tools/':c.root+'#catalog'}" data-quick-back>${icon('left')}${page.kind==='tool'?c.tr('К инструментам','Back to tools'):c.tr('К папкам','Back to folders')}</a>`;
+  const fromTool = page.kind === 'tool';
+  const backFolder = page.folder ? `?collection=${encodeURIComponent(page.folder.id)}&autoplay=0#catalog` : '#catalog';
+  const back=page.kind==='home'?'':`<a class="qc-back" href="${esc(c.root+(fromTool?'tools/':backFolder))}" data-quick-back>${icon('left')}${fromTool?c.tr('К инструментам','Back to tools'):c.tr('К папкам','Back to folders')}</a>`;
   const body=`<div id="quick-catalog" lang="${lang}" data-kind="${page.kind}" data-base="${esc(catalog.base)}"><a class="qc-skip" href="#quick-main">${c.tr('К содержанию','Skip to content')}</a><header class="qc-header"><div><a class="qc-brand" href="${c.root}" aria-label="EVECTUM Hub">${infinity}<strong>EVECTUM <span>Hub</span></strong></a><a class="qc-language" href="${otherUrl}" lang="${other}" hreflang="${other}" aria-label="${other==='en'?'English':'Русский'}">${other.toUpperCase()}</a></div></header><main id="quick-main" class="qc-shell" tabindex="-1">${back}${page.kind==='home'?home(c):page.kind==='tool'?productPage(page.product,c):listPage(page,c)}</main></div>`;
   const assets=c.base+'assets/platinum/';
-  const head=`<script>if(new URLSearchParams(location.search).get('view')==='guide'||${page.kind==='tool'?'true':'false'}&&location.hash&&!['#quick-main','#catalog'].includes(location.hash))document.documentElement.setAttribute('data-full-guide','');</script><link rel="stylesheet" href="${assets}mobile-catalog.css?v=quick-1">`;
+  const head=`<script>if(new URLSearchParams(location.search).get('view')==='guide'||${page.kind==='tool'?'true':'false'}&&location.hash&&!['#quick-main','#catalog'].includes(location.hash))document.documentElement.setAttribute('data-full-guide','');</script><link rel="stylesheet" href="${assets}mobile-catalog.css?v=${compactVersion}">`;
   // Keep the original IDs and deep links in the complete reading view. Only one main is displayed.
   html=html.replace(/(name="viewport" content=")([^"]+)(")/,(_,a,b,end)=>a+(b.includes('viewport-fit=')?b:b+',viewport-fit=cover')+end).replace('</head>',head+'</head>').replace(/<body[^>]*>/,match=>match+body+'<div class="qc-original">').replace('<footer class="ev-publisher">','</div><footer class="ev-publisher">');
   html=html.replace(/<script src="([^"]*\/assets\/(?:app|platinum\/(?:data|catalog-orbit|site|guide|catalog-directory))\.js[^"]*)"[^>]*><\/script>/g,'<script type="application/x-catalog-script" data-reading-src="$1"></script>');
-  return html.replace('</body>',`<script src="${assets}mobile-catalog.js?v=quick-1" data-compact="${compactMedia}"></script></body>`);
+  return html.replace('</body>',`<script src="${assets}mobile-catalog.js?v=${compactVersion}" data-compact="${compactMedia}"></script></body>`);
 }

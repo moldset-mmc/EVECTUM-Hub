@@ -35,6 +35,7 @@
   let deckChanged = () => {};
   if (search && results) {
     const rows = [...results.querySelectorAll('[data-quick-row]')];
+    const searchCatalog = results.querySelector('[data-search-catalog]');
     const normalize = text => (text || '').toLocaleLowerCase().normalize('NFKD').replace(/\p{Diacritic}/gu,'').replaceAll('ё','е');
     const record = rows.map(row => ({row, terms:normalize(row.dataset.terms), groups:row.dataset.groups.split(' ')}));
     if (filter && [...filter.options].some(opt=>opt.value===params.get('collection'))) filter.value=params.get('collection');
@@ -53,6 +54,11 @@
       }
       results.querySelector('[data-found]').textContent = tr('Найдено','Found')+' · '+count;
       results.querySelector('[data-no-results]').hidden = count!==0;
+      if (count === 0 && searchCatalog) {
+        const url = new URL(searchCatalog.href);
+        url.searchParams.set('q', search.value.trim());
+        searchCatalog.href = url.href;
+      }
       deckChanged();
     }
     search.addEventListener('input',apply); filter?.addEventListener('change',apply);apply();
@@ -62,11 +68,11 @@
   if (deck) {
     const track = deck.querySelector('[data-track]'), controls = deck.querySelector('[data-deck-controls]');
     const items = [...track.children], total = items.length;
-    const play = controls.querySelector('[data-play]'), status=controls.querySelector('[data-deck-status]');
+    const play = controls.querySelector('[data-play]'), status=deck.querySelector('[data-deck-status]');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const indexFor = name=>Math.max(0,items.findIndex(el=>el.dataset.folder===name));
-    let index=indexFor(params.get('collection')), requested=null, wanted=!reduced.matches;
-    let visible=false, initialized=false, first=true, startTimer, restTimer, oldWidth=0, isScrolling=false, touchOrigin=null;
+    let index=indexFor(params.get('collection')), requested=null, wanted=!reduced.matches && params.get('autoplay')!=='0';
+    let initialized=false, first=true, startTimer, restTimer, oldWidth=0, isScrolling=false, touchOrigin=null, hovered=false;
     let motionFrame=0, queuedSteps=0, swipeTarget=null;
     const clone = item => {
       const el=item.cloneNode(true); el.dataset.wrap='';el.tabIndex=-1;el.setAttribute('aria-hidden','true');return el;
@@ -86,17 +92,27 @@
     const align = node => track.scrollTo({left:at(node),behavior:'instant'});
     const label = on=>on?tr('Приостановить автопрокрутку','Pause autoplay'):tr('Включить автопрокрутку','Start autoplay');
     const iconPath = on=>on?'M9 5v14m6-14v14':'m8 5 11 7-11 7z';
-    function paint() {
-      const on=wanted && visible && simple() && !document.hidden;
-      play.setAttribute('aria-label',label(on));play.title=label(on);play.setAttribute('aria-pressed',String(on));
-      play.querySelector('path').setAttribute('d',iconPath(on));
-      status.textContent=tr('Папка ','Folder ')+(index+1)+tr(' из ',' of ')+total;
+    function canPlay() {
+      if (!wanted || !initialized || hovered || !simple() || document.hidden) return false;
+      const button = play.getBoundingClientRect();
+      const rail = track.getBoundingClientRect();
+      const railOnScreen = Math.min(rail.bottom,innerHeight) - Math.max(rail.top,0);
+      return button.height>0 && button.top>=0 && button.bottom<=innerHeight && railOnScreen>=rail.height/2;
+    }
+    function paint(on=canPlay()) {
+      play.setAttribute('aria-label',label(wanted));play.title=label(wanted);play.dataset.playing=String(on);
+      play.querySelector('path').setAttribute('d',iconPath(wanted));
       status.setAttribute('aria-live',on?'off':'polite');
+      const position = tr('Папка ','Folder ')+(index+1)+tr(' из ',' of ')+total;
+      if (status.textContent !== position) status.textContent=position;
+      items.forEach((item,i) => { item.tabIndex=i===index?0:-1; });
     }
     function schedule() {
-      clearTimeout(startTimer);paint();
-      if (wanted && visible && simple() && !document.hidden && requested===null && !isScrolling && !touchOrigin) {
-        startTimer=setTimeout(()=>{first=false;advance(1);},first?0:4800);
+      clearTimeout(startTimer);
+      const on = canPlay();
+      paint(on);
+      if (on && requested===null && !isScrolling && !touchOrigin) {
+        startTimer=setTimeout(()=>{if(canPlay()){first=false;advance(1);}},first?0:4800);
       }
     }
     function stop() {wanted=false;schedule();}
@@ -167,7 +183,7 @@
       if(!initialized || oldWidth!==track.clientWidth) {
         cancelMotion();queuedSteps=0;swipeTarget=null;initialized=true;oldWidth=track.clientWidth;requested=null;
         spacing=slides[2].offsetLeft-slides[1].offsetLeft;firstOffset=at(slides[0]);
-        align(items[index]);updateDepth();track.dataset.depth='';controls.hidden=false;
+        align(items[index]);updateDepth();track.dataset.depth='';controls.hidden=false;status.hidden=false;
       }
       schedule();
     }
@@ -199,10 +215,18 @@
     },{passive:true});
     track.addEventListener('touchcancel',()=>{touchOrigin=null;track.style.removeProperty('scroll-snap-type');restTimer=setTimeout(finish,160);},{passive:true});
     track.addEventListener('wheel',event=>{if(Math.abs(event.deltaX)>Math.abs(event.deltaY)||event.shiftKey)stop();},{passive:true});
-    track.addEventListener('focusin',stop);
+    deck.addEventListener('focusin',event=>{
+      if (event.target!==play || play.matches(':focus-visible')) stop();
+    });
+    deck.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovered=true;schedule();}});
+    deck.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'){hovered=false;schedule();}});
     track.addEventListener('keydown',event=>{
+      if (event.key==='Tab' && requested!==null) {
+        queuedSteps=0;cancelMotion();align(slides[requested]);finish();return;
+      }
       if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
       event.preventDefault();stop();
+      if (event.target!==track) track.focus({preventScroll:true});
       if(event.key==='Home'||event.key==='End'){queuedSteps=0;goTo(event.key==='Home'?1:total);}
       else advance(event.key==='ArrowRight'?1:-1);
     });
@@ -212,13 +236,17 @@
     reduced.addEventListener('change',()=>{if(reduced.matches){wanted=false;if(requested!==null)goTo(requested);}schedule();});
     document.addEventListener('visibilitychange',schedule);
     if ('IntersectionObserver' in window){
-      new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;measure();schedule();},{threshold:0.05}).observe(track);
-    }else{visible=true;}
+      const observer = new IntersectionObserver(schedule,{threshold:[0,.5,1]});
+      observer.observe(track);observer.observe(play);
+    }else{
+      window.addEventListener('scroll',schedule,{passive:true});
+      window.addEventListener('resize',schedule);
+    }
     if('ResizeObserver' in window)new ResizeObserver(measure).observe(track);else window.addEventListener('resize',measure);
     compact.addEventListener('change',measure);
-    deckChanged=()=>{if(track.offsetWidth)measure();else {visible=false;schedule();}};
+    deckChanged=()=>{if(track.offsetWidth)measure();else schedule();};
     measure();
-    if(location.hash==='#catalog') requestAnimationFrame(()=>view.querySelector('#quick-folders').scrollIntoView());
+    if(simple() && location.hash==='#catalog') requestAnimationFrame(()=>deck.scrollIntoView({block:'start'}));
   }
 
   const select=view.querySelector('[data-platform]'), download=view.querySelector('[data-download]');

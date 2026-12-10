@@ -22,6 +22,7 @@
     const toggle = root.querySelector('[data-orbit-toggle]');
     const status = root.querySelector('[data-orbit-status]');
     const toggleText = toggle?.querySelector('[data-orbit-toggle-label]');
+    const pauseRegion = options.pauseWhileVisible;
     const doc = root.ownerDocument;
     const win = doc.defaultView || window;
     const reduced = win.matchMedia?.('(prefers-reduced-motion: reduce)') || {matches:false};
@@ -34,7 +35,7 @@
     const initialPlayLabel = toggle?.getAttribute('aria-label') || toggleText?.textContent || '';
     let cards = [], allCards = [], activeId = null, targetIndex = -1;
     let pending = null, settleTimer = null, autoTimer = null, frame = null, dragFrame = null, measureFrame = null;
-    let playing = false, autoWanted = options.autoplay !== false && !reduced.matches, firstAdvance = true, destroyed = false, inView = true;
+    let playing = false, autoWanted = options.autoplay !== false && !reduced.matches, firstAdvance = true, destroyed = false, inView = true, reading = false;
     let pointer = null, suppressClick = false, suppressTimer = null;
     let wheelDelta = 0, wheelLocked = false, wheelTimer = null, ignoreTouchWheelUntil = 0, measureKey = null;
     let cardWidth = 300, radius = 300, visibleSides = 3, compact = false, stride = 260;
@@ -70,7 +71,7 @@
     function id(card) { return card?.getAttribute('data-orbit-id') ?? null; }
     function controls() {
       for (const button of [prev,next]) attr(button, 'disabled', cards.length < 2 ? '' : null);
-      attr(toggle, 'disabled', cards.length < 2 ? '' : null);
+      attr(toggle, 'disabled', cards.length < 2 || reading ? '' : null);
       attr(toggle, 'aria-pressed', playing);
       const label = root.getAttribute(playing ? 'data-orbit-pause-label' : 'data-orbit-play-label') || initialPlayLabel;
       if (toggleText && toggleText.textContent !== label) toggleText.textContent = label;
@@ -86,7 +87,7 @@
       autoWanted = false; suspend();
     }
     function syncPlayback() {
-      if (!autoWanted || pointer || destroyed || doc.hidden || !inView || cards.length < 2) { suspend(); return; }
+      if (!autoWanted || pointer || destroyed || doc.hidden || !inView || reading || cards.length < 2) { suspend(); return; }
       if (!playing) { playing = true; controls(); }
       if (!pending) schedule();
     }
@@ -100,9 +101,13 @@
           ? (doc.documentElement.lang === 'ru' ? `Папка ${index + 1} из ${cards.length}` : doc.documentElement.lang === 'ro' ? `Colecția ${index + 1} din ${cards.length}` : `Folder ${index + 1} of ${cards.length}`)
           : `${title} · ${index + 1} / ${cards.length}`;
     }
+    function isOnScreen(element) {
+      const rect = element?.getBoundingClientRect();
+      return !!rect && rect.width>0 && rect.height>0 && rect.bottom>0 && rect.right>0 && rect.top<win.innerHeight && rect.left<win.innerWidth;
+    }
     function checkVisibility() {
-      const rect = root.getBoundingClientRect();
-      inView = rect.bottom > 0 && rect.right > 0 && rect.top < win.innerHeight && rect.left < win.innerWidth;
+      inView = isOnScreen(root);
+      reading = isOnScreen(pauseRegion);
       syncPlayback();
     }
     function semantics() {
@@ -196,7 +201,7 @@
     }
     function schedule() {
       if (autoTimer !== null) return;
-      if (!playing || destroyed || !inView || doc.hidden || cards.length < 2) { suspend(); return; }
+      if (!playing || destroyed || !inView || reading || doc.hidden || cards.length < 2) { suspend(); return; }
       const requested = Number(root.getAttribute('data-orbit-interval')) || 4000;
       autoTimer = win.setTimeout(() => {
         autoTimer = null; firstAdvance = false;
@@ -247,7 +252,9 @@
       stop();
       if (pending || id(card) !== activeId) {
         event.preventDefault(); event.stopPropagation();
-        choose(cards.indexOf(card), {source:'card'});
+        const index = cards.indexOf(card);
+        if (pending && index===targetIndex) pending.source = 'card';
+        else choose(index, {source:'card'});
       }
     }
     function keydown(event) {
@@ -405,10 +412,17 @@
     else if (reduced.addListener) { reduced.addListener(reduceChange); listeners.push(() => reduced.removeListener(reduceChange)); }
     const resizeObserver = win.ResizeObserver ? new win.ResizeObserver(requestMeasure) : null;
     const intersectionObserver = win.IntersectionObserver ? new win.IntersectionObserver(entries => {
-      for (const entry of entries) if (entry.target === root) { inView = entry.isIntersecting; syncPlayback(); }
+      for (const entry of entries) {
+        if (entry.target === root) inView = entry.isIntersecting;
+        if (entry.target === pauseRegion) reading = entry.isIntersecting;
+      }
+      syncPlayback();
     }, {threshold:0}) : null;
     if (resizeObserver) resizeObserver.observe(viewport); else listen(win,'resize',requestMeasure);
-    if (intersectionObserver) intersectionObserver.observe(root);
+    if (intersectionObserver) {
+      intersectionObserver.observe(root);
+      if (pauseRegion) intersectionObserver.observe(pauseRegion);
+    }
     else { listen(win,'scroll',checkVisibility,{passive:true}); listen(win,'resize',checkVisibility); }
     const api = {select(value,settings = {}) { return choose(cards.findIndex(card => id(card) === value),{notify:settings.notify,source:'api'}); }, pause:stop, refresh() { refresh(false); }, destroy};
     instances.set(root,api); refresh(true);
