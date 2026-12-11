@@ -4504,6 +4504,23 @@
         "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/guides/ai-labs/",
         "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/guides/ai-labs/"
       }
+    },
+    {
+      "name": {
+        "en": "Competitor SEO research",
+        "ru": "CEO-разведка конкурентов",
+        "ro": "Analiza SEO a concurenței"
+      },
+      "description": {
+        "en": "A guide to advertools, SEOnaut and Lighthouse.",
+        "ru": "Руководство по advertools, SEOnaut и Lighthouse.",
+        "ro": "Un ghid pentru advertools, SEOnaut și Lighthouse."
+      },
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/guides/seo-competitor-research/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/guides/seo-competitor-research/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/guides/seo-competitor-research/"
+      }
     }
   ],
   "legacyCollections": [

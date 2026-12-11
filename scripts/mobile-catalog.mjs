@@ -1,5 +1,6 @@
 import {existsSync, readFileSync} from 'node:fs';
 import {infinity, productPath, visualModel} from './catalog-visuals.mjs';
+import {seoResearchRoute, seoResearchTitle} from './seo-research-guide.mjs';
 
 const actions = JSON.parse(readFileSync(new URL('./mobile-actions.json', import.meta.url), 'utf8'));
 const products = visualModel.products;
@@ -129,7 +130,8 @@ function productPage(p,c) {
 }
 function listPage(page,c) {
   const isAll=page.kind==='directory', title=page.title?.[c.lang] || (page.folder?folderName(page.folder,c.lang):c.tr('Все инструменты','All tools'));
-  return `<div class="qc-list-page"><h1>${esc(title)}</h1>${page.items.length?searchBox(c,!isAll)+directory(page.items,c,false,isAll):`<p>${c.tr('В этой папке пока нет инструментов.','This folder has no tools yet.')}</p><a class="qc-action" href="${c.root}tools/">${c.tr('Посмотреть все инструменты','Browse all tools')}</a>`}</div>`;
+  const seoGuide = isAll ? `<a class="qc-action" href="${c.root + seoResearchRoute}">${esc(seoResearchTitle[c.lang])}${icon('arrow')}</a>` : '';
+  return `<div class="qc-list-page"><h1>${esc(title)}</h1>${seoGuide}${page.items.length?searchBox(c,!isAll)+directory(page.items,c,false,isAll):`<p>${c.tr('В этой папке пока нет инструментов.','This folder has no tools yet.')}</p><a class="qc-action" href="${c.root}tools/">${c.tr('Посмотреть все инструменты','Browse all tools')}</a>`}</div>`;
 }
 export function enhanceMobile(html, path, catalog) {
   if(!path.endsWith('/index.html'))return html;

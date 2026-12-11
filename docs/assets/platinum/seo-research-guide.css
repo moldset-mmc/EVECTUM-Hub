@@ -1,0 +1,62 @@
+.seo-guide {
+  --seo-ink: #1b2e33;
+  --seo-accent: #174f4c;
+  --seo-line: #ccd8d5;
+  color: var(--seo-ink);
+}
+
+.seo-guide :is(#repositories, #workflow, .seo-card) { scroll-margin-top: 1.5rem; }
+.seo-hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 72px); align-items: center; margin: 28px 0 70px; }
+.seo-hero h1 { max-width: 16ch; font-size: clamp(2.35rem, 4.6vw, 4.75rem); line-height: 1.02; }
+.seo-hero p { max-width: 39ch; margin-top: 1.25rem; font-size: clamp(1rem, 1.5vw, 1.2rem); }
+.seo-hero figure { margin: 0; min-width: 0; }
+.seo-hero img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.seo-hero figcaption { color: #52646a; font-size: .8125rem; padding-top: .5rem; }
+.seo-hero-links, .seo-card-links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; }
+.seo-hero-links { margin-top: 1.5rem; }
+.seo-guide .seo-hero-links a, .seo-guide .seo-card-links a { min-height: 44px; display: inline-flex; align-items: center; gap: .45rem; }
+.seo-guide .seo-hero-links a:not(.primary), .seo-guide .seo-card-links a { color: var(--seo-accent); text-decoration: underline; text-underline-offset: .24em; }
+.seo-guide .seo-hero-links a:hover, .seo-guide .seo-card-links a:hover { text-decoration-thickness: .13em; }
+.seo-guide :is(.seo-card-links, .seo-step-map) svg { flex: none; width: 17px; height: 17px; }
+
+.seo-section { margin-bottom: 70px; }
+.seo-section h2 { font-size: clamp(1.78rem, 3vw, 2.65rem); line-height: 1.1; margin-bottom: .7rem; }
+.seo-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 20px; margin-top: 1.5rem; }
+.seo-card { border: 1px solid var(--seo-line); border-radius: 16px; background: #fff; overflow: hidden; }
+.seo-card img { display: block; width: 100%; height: auto; }
+.seo-card-copy { padding: 20px; }
+.seo-card h3 { margin-bottom: .35rem; font-size: 1.55rem; }
+.seo-tool-job { margin-bottom: .35rem; font-weight: 650; }
+.seo-card details { margin-top: .85rem; border-block: 1px solid var(--seo-line); }
+.seo-card summary { min-height: 44px; padding-block: 10px; cursor: pointer; color: var(--seo-accent); font-weight: 600; }
+.seo-card details h4 { margin: .85rem 0 .2rem; }
+.seo-card details p:last-child { margin-bottom: .85rem; }
+.seo-credit, .seo-note { color: #52646a; font-size: .875rem; margin-top: .8rem; }
+
+.seo-guide .seo-walkthrough { padding: clamp(18px, 4vw, 40px); border: 1px solid var(--seo-line); border-radius: 16px; background: #f0f5f3; color: var(--seo-ink); }
+.seo-walkthrough .demo-top { flex-wrap: wrap; gap: .65rem; }
+.seo-walkthrough .demo-tabs { flex-wrap: wrap; }
+.seo-walkthrough :is(.demo-control, .demo-tab) { min-height: 44px; }
+.seo-walkthrough .demo-panel { padding: clamp(14px, 3vw, 24px); background: #fff; color: var(--seo-ink); border: 1px solid var(--seo-line); border-radius: 12px; }
+.seo-walkthrough .demo-panel:not([hidden]) + .demo-panel:not([hidden]) { margin-top: 12px; }
+.seo-walkthrough .demo-panel h3 { margin-bottom: .5rem; line-height: 1.2; }
+.seo-guide .seo-walkthrough .demo-panel p { color: var(--seo-ink); }
+.seo-guide .seo-walkthrough .demo-tab { background: #fff; border: 1px solid var(--seo-line); color: var(--seo-accent); }
+.seo-guide .seo-walkthrough .demo-tab[aria-pressed="true"] { background: #d6eae4; border-color: #5b8b7d; color: var(--seo-ink); }
+.seo-step-map { display: flex; gap: .75rem; align-items: center; color: var(--seo-accent); font-size: .875rem; margin-bottom: .85rem; font-weight: 650; }
+.seo-step-map svg { align-self: center; }
+.seo-guide :is(a, summary, button):focus-visible { outline: 2px solid #1d6ab9; outline-offset: 3px; }
+
+@media (max-width: 790px) {
+  .seo-hero { grid-template-columns: 1fr; gap: 1.25rem; margin: 1.25rem 0 2.75rem; }
+  .seo-hero h1 { max-width: 18ch; }
+  .seo-hero img { max-height: 360px; object-fit: cover; }
+  .seo-cards { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .seo-card img { max-height: 290px; object-fit: cover; }
+  .seo-section { margin-bottom: 2.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.seo-guide) { scroll-behavior: auto; }
+  .seo-guide :is(a, button) { transition: none; }
+}

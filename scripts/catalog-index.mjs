@@ -73,7 +73,8 @@ export function catalogIndex() {
     ['', 'EVECTUM Hub','EVECTUM Hub','EVECTUM Hub','Choose a tool by task or collection.','Выберите инструмент по задаче или коллекции.','Alege un instrument după sarcină sau colecție.'],
     ['tools/','All tools','Все инструменты','Toate instrumentele','Search all tools and filter by topic.','Поиск по всем инструментам с фильтром по теме.','Caută în toate instrumentele și alege un subiect.'],
     ['about/','About the catalog','О каталоге','Despre catalog','Read how EVECTUM selects and describes tools.','Как EVECTUM выбирает и описывает инструменты.','Află cum alege și descrie EVECTUM instrumentele.'],
-    ['guides/ai-labs/','AI LABS','AI LABS','AI LABS','A guide to the AI LABS selection and examples.','Разбор подборки AI LABS с примерами.','Un ghid pentru selecția AI LABS, cu exemple.']
+    ['guides/ai-labs/','AI LABS','AI LABS','AI LABS','A guide to the AI LABS selection and examples.','Разбор подборки AI LABS с примерами.','Un ghid pentru selecția AI LABS, cu exemple.'],
+    ['guides/seo-competitor-research/','Competitor SEO research','CEO-разведка конкурентов','Analiza SEO a concurenței','A guide to advertools, SEOnaut and Lighthouse.','Руководство по advertools, SEOnaut и Lighthouse.','Un ghid pentru advertools, SEOnaut și Lighthouse.']
   ].map(([path,en,ru,ro,dEn,dRu,dRo])=>({name:{en,ru,ro},description:{en:dEn,ru:dRu,ro:dRo},pages:urls(path)}));
   return {schemaVersion:1,title:'EVECTUM Hub',languages,site:catalog.base,count:items.length,categoryCount:categories.length,tools:items,categories,navigation,legacyCollections:legacy};
 
