@@ -149,7 +149,8 @@ def style_and_index(source, lang, route, example=False):
     head=alternates+'<link rel="alternate" type="application/json" title="EVECTUM catalog index" href="'+base+'catalog-index.json">'
     head+='<link rel="stylesheet" href="'+base+'assets/platinum/catalog-language.css">'
     if lang=='ro':
-        head+='<script src="'+base+'assets/platinum/ro-ui.js"></script>'
+        version='?v=compact-3' if not route and not example else ''
+        head+='<script src="'+base+'assets/platinum/ro-ui.js'+version+'"></script>'
     head+='<script defer src="'+base+'assets/platinum/catalog-language.js"></script>'
     source=source.replace('</head>',head+'</head>')
     item=by_route.get(route)

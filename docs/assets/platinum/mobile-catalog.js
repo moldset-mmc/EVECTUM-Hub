@@ -64,189 +64,252 @@
     search.addEventListener('input',apply); filter?.addEventListener('change',apply);apply();
   }
 
-  const deck = view.querySelector('[data-deck]');
-  if (deck) {
-    const track = deck.querySelector('[data-track]'), controls = deck.querySelector('[data-deck-controls]');
-    const items = [...track.children], total = items.length;
-    const play = controls.querySelector('[data-play]'), status=deck.querySelector('[data-deck-status]');
+  const picker = view.querySelector('[data-picker]');
+  if (picker) {
+    const ribbon = picker.querySelector('[data-tabs]');
+    const tabs = [...ribbon.querySelectorAll('[data-folder]')];
+    const pages = picker.querySelector('[data-pages]');
+    const paging = picker.querySelector('[data-paging]');
+    const status = picker.querySelector('[data-position]');
+    const play = picker.querySelector('[data-play]');
+    const folderPage = picker.querySelector('[data-folder-page]');
+    const rows = new Map([...view.querySelectorAll('[data-quick-row]')].map(row => [row.dataset.tool, row]));
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const indexFor = name=>Math.max(0,items.findIndex(el=>el.dataset.folder===name));
-    let index=indexFor(params.get('collection')), requested=null, wanted=!reduced.matches && params.get('autoplay')!=='0';
-    let initialized=false, first=true, startTimer, restTimer, oldWidth=0, isScrolling=false, touchOrigin=null, hovered=false;
-    let motionFrame=0, queuedSteps=0, swipeTarget=null;
-    const clone = item => {
-      const el=item.cloneNode(true); el.dataset.wrap='';el.tabIndex=-1;el.setAttribute('aria-hidden','true');return el;
-    };
-    const startClone=clone(items[total-1]),endClone=clone(items[0]);
-    track.prepend(startClone);track.append(endClone);
-    const slides=[...track.children];
-    slides.forEach((slide,slot)=>slide.style.setProperty('--slot',String(slot)));
-    let spacing=0, firstOffset=0, depthFrame=0;
-    function updateDepth() {
-      depthFrame=0;
-      if (!spacing || reduced.matches) return;
-      const position=(track.scrollLeft-firstOffset)/spacing;
-      track.style.setProperty('--deck-at',position.toFixed(3));
-    }
-    const at = node=>node.offsetLeft-(track.clientWidth-node.offsetWidth)/2;
-    const align = node => track.scrollTo({left:at(node),behavior:'instant'});
-    const label = on=>on?tr('Приостановить автопрокрутку','Pause autoplay'):tr('Включить автопрокрутку','Start autoplay');
-    const iconPath = on=>on?'M9 5v14m6-14v14':'m8 5 11 7-11 7z';
-    function canPlay() {
-      if (!wanted || !initialized || hovered || !simple() || document.hidden) return false;
-      const button = play.getBoundingClientRect();
-      const rail = track.getBoundingClientRect();
-      const railOnScreen = Math.min(rail.bottom,innerHeight) - Math.max(rail.top,0);
-      return button.height>0 && button.top>=0 && button.bottom<=innerHeight && railOnScreen>=rail.height/2;
-    }
-    function paint(on=canPlay()) {
-      play.setAttribute('aria-label',label(wanted));play.title=label(wanted);play.dataset.playing=String(on);
-      play.querySelector('path').setAttribute('d',iconPath(wanted));
-      status.setAttribute('aria-live',on?'off':'polite');
-      const position = tr('Папка ','Folder ')+(index+1)+tr(' из ',' of ')+total;
-      if (status.textContent !== position) status.textContent=position;
-      items.forEach((item,i) => { item.tabIndex=i===index?0:-1; });
+    const smooth = () => reduced.matches ? 'instant' : 'smooth';
+    let folder, cards = [], index = 0, browseIndex = 0, timer = 0, settleTimer = 0;
+    let wantsMotion = !reduced.matches && params.get('autoplay') !== '0', firstTurn = true, lastWidth = 0;
+    let visible = false, controlVisible = false, hovered = false;
+    let pendingIndex = null, previousTouch = null;
+
+    const toolIds = tab => tab.dataset.items.split(' ').filter(id => rows.has(id));
+    function revealTab(tab, behavior, lead=0) {
+      const desired = tab.offsetLeft - 1 - lead;
+      ribbon.scrollTo({left:desired, behavior});
     }
     function schedule() {
-      clearTimeout(startTimer);
-      const on = canPlay();
-      paint(on);
-      if (on && requested===null && !isScrolling && !touchOrigin) {
-        startTimer=setTimeout(()=>{if(canPlay()){first=false;advance(1);}},first?0:4800);
+      clearTimeout(timer);
+      play.hidden = ribbon.scrollWidth <= ribbon.clientWidth;
+      const on = wantsMotion && visible && controlVisible && !hovered && !document.hidden && !play.hidden;
+      const label = on ? tr('Приостановить прокрутку папок','Pause scrolling folders') : tr('Включить автопрокрутку папок','Start scrolling folders');
+      play.title = label;
+      play.setAttribute('aria-label',label);
+      play.setAttribute('aria-pressed',String(on));
+      play.dataset.playing = String(on);
+      play.querySelector('path').setAttribute('d',on ? 'M8 4v16m8-16v16' : 'm7 4 12 8-12 8z');
+      if (on) timer = setTimeout(() => {
+        if (!firstTurn || browseIndex === 0) browseIndex = (browseIndex + 1) % tabs.length;
+        firstTurn = false;
+        revealTab(tabs[browseIndex],smooth());
+        schedule();
+      },firstTurn ? 0 : 4600);
+    }
+    function pauseRibbon() {
+      wantsMotion = false;
+      ribbon.scrollTo({left:ribbon.scrollLeft,behavior:'instant'});
+      schedule();
+    }
+    function shareSelection(write) {
+      const current = new URL(location.href);
+      current.searchParams.set('collection',folder.dataset.folder);
+      const id = cards[index]?.dataset.card;
+      if (id) current.searchParams.set('product',id);
+      else current.searchParams.delete('product');
+      if (write && /^https?:$/.test(location.protocol) && current.href !== location.href) history.replaceState(history.state,'',current);
+      if (write && full && picker.offsetWidth) {
+        window.dispatchEvent(new CustomEvent('hub:catalog-selection',{detail:{folder:folder.dataset.folder,product:id}}));
       }
     }
-    function stop() {wanted=false;schedule();}
-    function cancelMotion(restoreSnap=true) {
-      if (motionFrame) cancelAnimationFrame(motionFrame);
-      motionFrame=0;
-      if (restoreSnap) track.style.removeProperty('scroll-snap-type');
-    }
-    function nearestSlot() {
-      const position=track.scrollLeft;
-      let nearest=0, distance=Infinity;
-      slides.forEach((slide,slot)=>{
-        const delta=Math.abs(at(slide)-position);
-        if(delta<distance){distance=delta;nearest=slot;}
+    function paintIndex(next, write=false, focus=false) {
+      index = next;
+      cards.forEach((card,i) => {
+        card.tabIndex = i === index ? 0 : -1;
+        card.setAttribute('aria-hidden',String(i !== index));
       });
-      return nearest;
+      status.textContent = cards.length ? (index + 1) + ' / ' + cards.length : '';
+      status.setAttribute('aria-label', cards.length ? tr('Инструмент ','Tool ') + (index + 1) + tr(' из ',' of ') + cards.length : '');
+      if (focus) cards[index]?.focus({preventScroll:true});
+      shareSelection(write);
     }
-    function goTo(next) {
-      cancelMotion(false);clearTimeout(startTimer);swipeTarget=null;requested=next;
-      const origin=track.scrollLeft, target=Math.round(at(slides[next])), distance=target-origin;
-      if (reduced.matches || Math.abs(distance)<3) {
-        align(slides[next]);track.style.removeProperty('scroll-snap-type');finish();return;
+    function makeCard(id) {
+      const row = rows.get(id);
+      const card = document.createElement('a');
+      card.className = 'qc-tool-card';
+      card.href = row.href;
+      card.dataset.card = id;
+      const art = row.querySelector('img').cloneNode(true);
+      art.width = 130; art.height = 130;
+      if (row.dataset.cardCover && art.srcset) {
+        art.srcset += ', '+row.dataset.cardCover+' 768w';
+        art.sizes = '(max-width: 535px) 30vw, 150px';
       }
-      // Keep a native scroll surface under the finger. A timed turn only moves its offset.
-      // Capping a late frame keeps a busy browser from jumping across most of a cover.
-      track.style.scrollSnapType='none';
-      const duration=Math.min(440,Math.max(200,Math.abs(distance)*1.35));
-      let elapsed=0,previous;
-      function step(time) {
-        if (previous!==undefined) elapsed+=Math.max(0,Math.min(time-previous,32));
-        previous=time;
-        const p=Math.min(1,elapsed/duration);
-        track.scrollLeft=origin+distance*p*p*(3-2*p);
-        if (p<1) motionFrame=requestAnimationFrame(step);
-        else {
-          motionFrame=0;track.style.removeProperty('scroll-snap-type');finish();
-        }
-      }
-      motionFrame=requestAnimationFrame(step);
+      const copy = document.createElement('span');
+      copy.className = 'qc-tool-copy';
+      const name = document.createElement('strong');
+      name.textContent = row.querySelector('small').textContent;
+      const task = document.createElement('span');
+      task.textContent = row.querySelector('strong').textContent;
+      const action = document.createElement('span');
+      action.className = 'qc-read';
+      action.append(document.createTextNode(tr('Открыть','Open')),folderPage.querySelector('svg').cloneNode(true));
+      copy.append(name,task,action);
+      card.append(art,copy);
+      return card;
     }
-    function advance(direction) {
-      if (motionFrame || requested!==null) {
-        queuedSteps=Math.max(-total,Math.min(total,queuedSteps+direction));
-        return;
-      }
-      goTo(index+1+direction);
+    function alignCard(i, behavior) {
+      if (cards[i] && pages.clientWidth) pages.scrollTo({left:cards[i].offsetLeft,behavior});
     }
-    function finish() {
-      clearTimeout(restTimer);
-      if (motionFrame || touchOrigin || !initialized || !track.clientWidth) return;
-      // Let the native swipe settle before correcting a short drag or rebasing a wrap.
-      if (swipeTarget!==null) {
-        const target=swipeTarget;swipeTarget=null;
-        if(Math.abs(track.scrollLeft-at(slides[target]))>2){goTo(target);return;}
+    function showFolder(tab, id, write=false) {
+      clearTimeout(settleTimer);
+      previousTouch = null;
+      pages.style.removeProperty('scroll-snap-type');
+      folder = tab;
+      browseIndex = tabs.indexOf(tab);
+      for (const entry of tabs) {
+        if (entry === tab) entry.setAttribute('aria-current','true');
+        else entry.removeAttribute('aria-current');
       }
-      if (requested!==null && Math.abs(track.scrollLeft-at(slides[requested]))>2) return;
-      isScrolling=false;
-      const nearest=nearestSlot();
-      index=(nearest-1+total)%total;requested=null;
-      if(nearest===0 || nearest===total+1) {align(items[index]);updateDepth();}
-      if(queuedSteps){
-        const direction=Math.sign(queuedSteps);queuedSteps-=direction;paint();advance(direction);return;
+      cards = toolIds(tab).map(makeCard);
+      const chosen = Math.max(0,cards.findIndex(card => card.dataset.card === id));
+      const shelf = picker.querySelector('[data-shelf]');
+      shelf.hidden = false;
+      picker.querySelector('[data-empty]').hidden = Boolean(cards.length);
+      paging.hidden = cards.length < 2;
+      pages.hidden = !cards.length;
+      folderPage.href = tab.href;
+      folderPage.firstChild.textContent = tab.textContent + ' ';
+      folderPage.setAttribute('aria-label',tr('Открыть папку «','Open folder “')+tab.textContent+tr('»','”'));
+      pages.replaceChildren(...cards);
+      if (cards[chosen]) cards[chosen].querySelector('img').loading = 'eager';
+      pendingIndex = chosen;
+      paintIndex(chosen,write);
+      alignCard(chosen,'instant');
+      revealTab(tab,'instant',firstTurn && wantsMotion && !write ? 24 : 0);
+    }
+    function step(direction,focus) {
+      if (cards.length < 2) return;
+      pauseRibbon();
+      const indexBefore = index;
+      const next = (index + direction + cards.length) % cards.length;
+      pendingIndex = next;
+      paintIndex(next,true,focus);
+      alignCard(next,Math.abs(next-indexBefore)>1 ? 'instant' : smooth());
+    }
+    function settled() {
+      if (!pages.clientWidth || cards.length < 2 || previousTouch) return;
+      const next = Math.min(cards.length-1,Math.max(0,Math.round(pages.scrollLeft / pages.clientWidth)));
+      if (pendingIndex !== null && (pendingIndex !== next || Math.abs(pages.scrollLeft-cards[next].offsetLeft)>1)) return;
+      pages.style.removeProperty('scroll-snap-type');
+      pendingIndex = null;
+      if (next !== index) paintIndex(next,true,pages.contains(document.activeElement));
+    }
+    pages.addEventListener('scroll',() => {
+      clearTimeout(settleTimer); settleTimer = setTimeout(settled,130);
+    },{passive:true});
+    pages.addEventListener('scrollend',settled);
+    let swallowClick = false;
+    pages.addEventListener('pointerdown',e => {
+      if (!e.isPrimary || e.button !== 0 || cards.length < 2) return;
+      swallowClick = false;
+      pendingIndex = null;
+      previousTouch = {id:e.pointerId,x:e.clientX,y:e.clientY,offset:pages.scrollLeft,
+        start:Math.round(pages.scrollLeft/pages.clientWidth),dragging:false};
+    });
+    pages.addEventListener('pointermove', e => {
+      const finger = previousTouch;
+      if (!finger || e.pointerId !== finger.id) return;
+      const dx = e.clientX-finger.x, dy = e.clientY-finger.y;
+      if (!finger.dragging) {
+        if (Math.abs(dy)>8 && Math.abs(dy)>Math.abs(dx)) {previousTouch=null;return;}
+        if (Math.abs(dx)<7 || Math.abs(dx)<Math.abs(dy)*1.2) return;
+        finger.dragging = true;
+        pages.style.scrollSnapType = 'none';
+        pages.setPointerCapture(e.pointerId);
+      }
+      e.preventDefault();
+      pages.scrollLeft = finger.offset-dx;
+    });
+    function release(e) {
+      const finger = previousTouch;
+      if (!finger || e.pointerId !== finger.id) return;
+      previousTouch = null;
+      if (!finger.dragging) return;
+      swallowClick = true;
+      const dx = finger.x-e.clientX;
+      const enough = e.type === 'pointerup' && Math.abs(dx) >= Math.min(42,pages.clientWidth*.1);
+      const next = Math.max(0,Math.min(cards.length-1,finger.start+(enough ? Math.sign(dx) : 0)));
+      pendingIndex = next;
+      paintIndex(next,true);
+      alignCard(next,smooth());
+      clearTimeout(settleTimer); settleTimer = setTimeout(settled,180);
+    }
+    pages.addEventListener('pointerup',release);
+    pages.addEventListener('pointercancel',release);
+    pages.addEventListener('dragstart', e => e.preventDefault());
+    pages.addEventListener('click',e => {
+      if (swallowClick && e.detail !== 0) {e.preventDefault();swallowClick=false;}
+    },true);
+    picker.addEventListener('pointerdown',e => {if (!play.contains(e.target)) pauseRibbon();},{passive:true});
+    picker.addEventListener('focusin',e => {if (!play.contains(e.target)) pauseRibbon();});
+    play.addEventListener('click',() => {
+      if (wantsMotion) pauseRibbon();
+      else {wantsMotion = true; firstTurn = true; schedule();}
+    });
+    ribbon.addEventListener('click',e => {
+      const tab = e.target.closest('[data-folder]');
+      if (!tab || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); pauseRibbon(); showFolder(tab,tab === folder ? cards[index]?.dataset.card : null,true);
+    });
+    ribbon.addEventListener('keydown',e => {
+      const target = e.target.closest('[data-folder]');
+      const i = tabs.indexOf(target);
+      const n = {ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+      if (i < 0 || n === undefined) return;
+      e.preventDefault(); pauseRibbon();
+      const tab = tabs[(n+tabs.length)%tabs.length];
+      tab.focus({preventScroll:true}); showFolder(tab,null,true);
+    });
+    paging.querySelector('[data-prev]').addEventListener('click',() => step(-1,false));
+    paging.querySelector('[data-next]').addEventListener('click',() => step(1,false));
+    pages.addEventListener('keydown',e => {
+      if (!['ArrowLeft','ArrowRight'].includes(e.key)) return;
+      e.preventDefault(); step(e.key === 'ArrowRight' ? 1 : -1,true);
+    });
+    function fromUrl() {
+      if (!picker.clientWidth) return;
+      const query = new URLSearchParams(location.search);
+      const id = query.get('product') || picker.dataset.initialProduct;
+      const requested = tabs.find(tab => tab.dataset.folder === (query.get('collection') || picker.dataset.initialFolder));
+      const match = rows.has(id) && tabs.find(tab => toolIds(tab).includes(id));
+      const selected = (requested && (!match || toolIds(requested).includes(id))) ? requested : match;
+      showFolder(selected || tabs[0],id);
+    }
+    fromUrl();
+    window.addEventListener('popstate',fromUrl);
+    const observeMotion = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.target === ribbon) visible = entry.isIntersecting;
+        if (entry.target === play) controlVisible = entry.intersectionRatio >= .5;
       }
       schedule();
-    }
-    function measure() {
-      if(!track.clientWidth||!simple()) return;
-      if(!initialized || oldWidth!==track.clientWidth) {
-        cancelMotion();queuedSteps=0;swipeTarget=null;initialized=true;oldWidth=track.clientWidth;requested=null;
-        spacing=slides[2].offsetLeft-slides[1].offsetLeft;firstOffset=at(slides[0]);
-        align(items[index]);updateDepth();track.dataset.depth='';controls.hidden=false;status.hidden=false;
+    },{threshold:[0,.5,1]});
+    observeMotion.observe(ribbon);
+    observeMotion.observe(play);
+    ribbon.addEventListener('pointerenter',e => {if (e.pointerType === 'mouse') {hovered = true; schedule();}});
+    ribbon.addEventListener('pointerleave',e => {if (e.pointerType === 'mouse') {hovered = false; schedule();}});
+    let collapsed = !picker.clientWidth;
+    new ResizeObserver(() => {
+      if (picker.clientWidth && collapsed) fromUrl();
+      collapsed = !picker.clientWidth;
+      if (pages.clientWidth && lastWidth !== pages.clientWidth) {
+        lastWidth = pages.clientWidth;
+        pendingIndex = index; alignCard(index,'instant');
       }
       schedule();
-    }
-    track.addEventListener('scroll',()=>{
-      isScrolling=true;clearTimeout(startTimer);clearTimeout(restTimer);
-      if(!depthFrame && !reduced.matches)depthFrame=requestAnimationFrame(updateDepth);
-      restTimer=setTimeout(finish,160);
-    },{passive:true});
-    if ('onscrollend' in track) track.addEventListener('scrollend',finish);
-    track.addEventListener('pointerdown',event=>{
-      cancelMotion(event.pointerType!=='touch');queuedSteps=0;requested=null;swipeTarget=null;stop();
-    },{passive:true});
-    track.addEventListener('touchstart',event=>{
-      if (event.touches.length!==1) {touchOrigin=null;track.style.removeProperty('scroll-snap-type');return;}
-      const finger=event.touches[0];
-      // A finger can interrupt a turn after the next cover has crossed the centre.
-      const slot=nearestSlot(), realSlot=(slot-1+total)%total+1;
-      if(slot!==realSlot) track.scrollBy({left:at(slides[realSlot])-at(slides[slot]),behavior:'instant'});
-      touchOrigin={x:finger.clientX,y:finger.clientY,slide:realSlot};
-    },{passive:true});
-    track.addEventListener('touchend',event=>{
-      const origin=touchOrigin;touchOrigin=null;
-      if (!origin || event.touches.length) return;
-      const finger=event.changedTouches[0], dx=finger.clientX-origin.x, dy=finger.clientY-origin.y;
-      if (Math.abs(dx)>Math.max(28,track.clientWidth*.13) && Math.abs(dx)>Math.abs(dy)*1.35) {
-        swipeTarget=origin.slide+(dx<0?1:-1);
-      }
-      track.style.removeProperty('scroll-snap-type');clearTimeout(restTimer);restTimer=setTimeout(finish,160);
-    },{passive:true});
-    track.addEventListener('touchcancel',()=>{touchOrigin=null;track.style.removeProperty('scroll-snap-type');restTimer=setTimeout(finish,160);},{passive:true});
-    track.addEventListener('wheel',event=>{if(Math.abs(event.deltaX)>Math.abs(event.deltaY)||event.shiftKey)stop();},{passive:true});
-    deck.addEventListener('focusin',event=>{
-      if (event.target!==play || play.matches(':focus-visible')) stop();
-    });
-    deck.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovered=true;schedule();}});
-    deck.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'){hovered=false;schedule();}});
-    track.addEventListener('keydown',event=>{
-      if (event.key==='Tab' && requested!==null) {
-        queuedSteps=0;cancelMotion();align(slides[requested]);finish();return;
-      }
-      if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
-      event.preventDefault();stop();
-      if (event.target!==track) track.focus({preventScroll:true});
-      if(event.key==='Home'||event.key==='End'){queuedSteps=0;goTo(event.key==='Home'?1:total);}
-      else advance(event.key==='ArrowRight'?1:-1);
-    });
-    controls.querySelector('[data-prev]').addEventListener('click',()=>{stop();advance(-1);});
-    controls.querySelector('[data-next]').addEventListener('click',()=>{stop();advance(1);});
-    play.addEventListener('click',()=>{wanted=!wanted;first=false;schedule();});
-    reduced.addEventListener('change',()=>{if(reduced.matches){wanted=false;if(requested!==null)goTo(requested);}schedule();});
+    }).observe(picker);
+    reduced.addEventListener('change',() => {if (reduced.matches) pauseRibbon();});
     document.addEventListener('visibilitychange',schedule);
-    if ('IntersectionObserver' in window){
-      const observer = new IntersectionObserver(schedule,{threshold:[0,.5,1]});
-      observer.observe(track);observer.observe(play);
-    }else{
-      window.addEventListener('scroll',schedule,{passive:true});
-      window.addEventListener('resize',schedule);
-    }
-    if('ResizeObserver' in window)new ResizeObserver(measure).observe(track);else window.addEventListener('resize',measure);
-    compact.addEventListener('change',measure);
-    deckChanged=()=>{if(track.offsetWidth)measure();else schedule();};
-    measure();
-    if(simple() && location.hash==='#catalog') requestAnimationFrame(()=>deck.scrollIntoView({block:'start'}));
+    deckChanged = schedule;
+    if (['#catalog','#collection'].includes(location.hash) && picker.offsetWidth) requestAnimationFrame(() => picker.scrollIntoView());
   }
 
   const select=view.querySelector('[data-platform]'), download=view.querySelector('[data-download]');

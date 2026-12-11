@@ -3265,5 +3265,13 @@
   "What to inspect": "Ce verifici",
   "What to keep": "Ce păstrezi",
   "With Python installed, run the documented pip installation. Start with sitemap_to_df() on a public sitemap. Use crawl() if you need status codes, page titles or links as well. Save snapshots separately and keep the scope the same.": "După ce ai instalat Python, urmează pașii de instalare prin pip din documentație. Începe cu sitemap_to_df() pe o hartă publică a site-ului. Pentru coduri de răspuns, titluri sau linkuri, folosește crawl(). Salvează separat listele și compară aceeași secțiune.",
-  "advertools": "advertools"
+  "advertools": "advertools",
+  "Catalog by folder": "Catalog pe colecții",
+  "Open folder “": "Deschide colecția „",
+  "Pause scrolling folders": "Oprește derularea colecțiilor",
+  "Start scrolling folders": "Pornește derularea colecțiilor",
+  "Tool catalog": "Catalog de instrumente",
+  "Tools in this folder": "Instrumente din această colecție",
+  "View folder": "Deschide colecția",
+  "”": "”"
 }
