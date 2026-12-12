@@ -2,6 +2,7 @@
 import json
 import re
 import sys
+from home import render_home
 from html import escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -302,3 +303,4 @@ def main():
 
 if __name__=='__main__':
     main()
+    render_home(DOCS, index)

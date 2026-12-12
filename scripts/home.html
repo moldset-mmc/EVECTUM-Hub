@@ -1,0 +1,32 @@
+<body>
+<a class="skip" href="#catalog" data-t="skip"></a>
+<header><div class="wrap flex">
+<a class="logo flex" href="#" id="home" aria-label="EVECTUM Hub"><svg viewBox="0 0 44 30" aria-hidden="true"><path d="M22 15C12 0 3 6 3 15s9 15 19 0 19-15 19 0-9 15-19 0Z"/></svg>EVECTUM <span>Hub</span></a>
+<nav class="flex"><a href="#catalog" data-t="catalog" id="toc"></a><a id="about" href="@@about" data-t="about"></a></nav>
+<button id="saved" class="flex saveNav" aria-pressed="false"><i data-i="mark"></i><span data-t="saved"></span></button>
+<div class="lang flex" role="group"><button lang="en" aria-label="EN · English">EN</button><button lang="ru" aria-label="RU · Русский">RU</button><button lang="ro" aria-label="RO · Română">RO</button></div>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div>
+<h1>@@heading</h1>
+<p class="intro" data-t="intro"></p>
+<form class="search flex" role="search"><i data-i="search"></i>
+<input type="search" id="q" maxlength="130" autocomplete="off" spellcheck="false" enterkeyhint="search">
+<button type="button" id="clear" class="ico" hidden><i data-i="close"></i></button>
+<button class="flex go" type="submit"><i data-i="arrow"></i></button></form>
+<div class="hint flex"><span data-t="try"></span><button>PDF</button><button data-t="video"></button><button data-t="design"></button></div>
+</div>
+<a class="feature" id="feature" href="@@voice"><img src="@@assets/platinum/e-voice-768.webp" alt="" width="768" height="512"><div class="caption"><div><strong>E-Voice</strong><small data-t="voice"></small></div><div class="round"><i data-i="up"></i></div></div></a>
+</div></div>
+<section id="catalog" class="wrap" aria-labelledby="heading">
+<div class="bar flex"><h2 id="heading" tabindex="-1"><span id="title"></span><span id="total"></span></h2>
+<div class="actions flex"><label class="filter"><i data-i="filter"></i><select id="cat"></select><i data-i="down"></i></label>
+<div class="flex modes"><button id="list" class="ico"><i data-i="list"></i></button><button id="grid" class="ico"><i data-i="grid"></i></button></div></div></div>
+<div id="active" hidden><span></span><a class="link" hidden></a><button class="link" data-t="reset"></button></div>
+<p id="storage" hidden></p><div id="results" class="list"></div>
+<div class="empty" hidden><h3></h3><p></p><button class="link" data-t="reset"></button></div>
+<button id="more" class="flex"><span></span><i data-i="down"></i></button>
+<div class="sr" role="status" id="status"></div>
+</section></main>
+<footer><div class="wrap flex"><div><a href="https://evectum.online/"><img src="@@assets/platinum/evectum-signature.svg" alt="EVECTUM">evectum.online</a><p data-t="publisher"></p></div><div class="links flex"></div></div></footer>
