@@ -34,6 +34,11 @@ const priority=x=>lead.includes(x.id)?lead.indexOf(x.id):lead.length;
 tools.sort((a,b)=>priority(a)-priority(b));
 const params=new URLSearchParams(location.search),q=$('#q'),cat=$('#cat'),results=$('#results'),statusNode=$('#status');
 let lang=Math.max(0,languages.indexOf(params.get('lang')||document.documentElement.lang)), favorites=new Set(),onlySaved=false,grid=false,limit=10;
+// The guide's back link uses the referring URL. Preserve expanded pages there too.
+const requestedLimit=Number(params.get('limit'));
+if(Number.isSafeInteger(requestedLimit)&&requestedLimit>10){
+ limit=Math.min(Math.ceil(requestedLimit/10),Math.ceil(tools.length/10))*10;
+}
 const t=k=>k==='intro'?words[k][lang].replace('44',String(tools.length)):words[k][lang], key='evectum.hub.saved.v1';
 try{favorites=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(id=>tools.some(x=>x.id===id)))}catch{}
 const normalize=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -79,7 +84,11 @@ function updateMark(btn,x){
 function makeItem(x){
  const el=document.createElement('article');el.className='item';
  el.innerHTML='<a><img alt="" width="104" height="78" loading="lazy"><div><h3></h3><small></small></div></a><button class="ico bookmark">'+icon('mark')+'</button>';
- el.querySelector('a').href=x.pages[lang];el.querySelector('img').src=x.img;
+ const link=el.querySelector('a'),image=el.querySelector('img');
+ link.href=x.pages[lang];
+ el.dataset.tool=x.id;
+ if(grid)image.onerror=()=>{image.onerror=null;image.src=x.img};
+ image.src=grid?x.cover:x.img;
  el.querySelector('h3').textContent=x.task[lang];el.querySelector('small').textContent=x.name;
  const btn=el.querySelector('button');updateMark(btn,x);
  btn.onclick=()=>{
@@ -95,7 +104,7 @@ function makeItem(x){
  return el
 }
 function render(){
- const text=normalize(q.value),keys=text.split(' ').filter(Boolean);
+ const text=normalize(q.value).split(' ').map(token=>token==='пдф'?'pdf':token).join(' '),keys=text.split(' ').filter(Boolean);
  const exact=text&&tools.find(x=>[x.id,x.name,...x.alias].some(v=>normalize(v)===text));
  const list=tools.filter(x=>(!exact||x===exact)&&(!onlySaved||favorites.has(x.id))&&(!cat.value||x.cats.includes(cat.value))&&keys.every(k=>x.words.includes(k)));
  if(text)list.sort((a,b)=>rank(b)-rank(a));
@@ -106,6 +115,9 @@ function render(){
  const desc=[q.value.trim(),cats.find(c=>c.id===cat.value)?.name[lang]].filter(Boolean).join(' · ');
  $('#active').hidden=!list.length||(!desc&&!onlySaved);$('#active span').textContent=desc;
  const current=cats.find(c=>c.id===cat.value);
+ // Keep the native picker, but never truncate its count with the name.
+ $('#category-name').textContent=current?current.name[lang]:t('topics');
+ $('#category-count').textContent=current?tools.filter(x=>x.cats.includes(current.id)).length:'';
  const sectionLink=$('#active a'); sectionLink.hidden=!current;
  if(current){sectionLink.href=current.pages[lang];sectionLink.textContent=t('section')}
  $('.empty').hidden=!!list.length;const emptySaved=onlySaved&&!favorites.size;
@@ -113,6 +125,9 @@ function render(){
  $('#more').hidden=list.length<=limit;$('#more span').textContent=t('more')+' · '+Math.min(10,list.length-limit);
  results.replaceChildren(...list.slice(0,limit).map(makeItem));
  statusNode.textContent=$('#title').textContent+' · '+list.length;
+ syncUrl();
+}
+function syncUrl(returnTo=''){
  if(location.protocol.startsWith('http')){
   const u=new URL(location.href);
   const target=new URL(nav[0].pages[lang]);
@@ -121,13 +136,18 @@ function render(){
    u.searchParams.delete('lang');
    document.querySelector('link[rel=canonical]').href=target.href;
   }
-  for(const [k,v] of Object.entries({q:q.value,collection:cat.value,saved:onlySaved?'1':'',layout:grid?'grid':''})){
+  for(const [k,v] of Object.entries({q:q.value,collection:cat.value,saved:onlySaved?'1':'',layout:grid?'grid':'',limit:limit>10?limit:'',returnTo})){
    if(v)u.searchParams.set(k,v);else u.searchParams.delete(k)
   }
   u.searchParams.delete('product');u.searchParams.delete('section');u.hash='';
   try{history.replaceState(null,'',u)}catch{}
  }
 }
+results.addEventListener('click',event=>{
+ const link=event.target.closest('.item a');
+ if(!link||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ syncUrl(link.closest('.item').dataset.tool);
+});
 function reset(){q.value='';cat.value='';onlySaved=false;limit=10;render()}
 $('#home').onclick=e=>{e.preventDefault();reset();window.scrollTo(0,0)};
 $('#toc').onclick=e=>{e.preventDefault();reset();jump()};
@@ -151,5 +171,14 @@ translate();if(section&&(!product||product.cats.includes(section.id))){cat.value
 if(product&&(hash==='#feature'||params.get('view')==='guide'))location.replace(product.pages[lang]);
 else if(sub&&!product)location.replace(sub.pages[lang]);
 else if(section&&hash==='#collection')location.replace(section.pages[lang]);
-else if(q.value||section||onlySaved||hash==='#catalog')jump();
+else {
+ const anchor=all('.item').find(el=>el.dataset.tool===params.get('returnTo'));
+ if(anchor){
+  const restore=()=>{
+   anchor.querySelector('a').focus({preventScroll:true});
+   anchor.scrollIntoView({block:'center',behavior:'instant'});
+  };
+  window.addEventListener('pageshow',()=>requestAnimationFrame(restore),{once:true});
+ }else if(q.value||section||onlySaved||hash==='#catalog')jump();
+}
 })();

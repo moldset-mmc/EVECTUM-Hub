@@ -38,6 +38,7 @@ def render_home(docs, index):
         if not (docs / thumb).is_file():
             raise ValueError(f'Missing homepage image for {tool_id}')
         tools.append(dict(id=tool_id, name=entry['name'], task=labels, img=index['site'] + thumb,
+                          cover=entry['image']['thumbnail'],
                           pages=pages, cats=entry['categories'], alias=entry['aliases'], terms=terms))
     cats = [dict(id=c['id'], name=localized(c['name']), pages=localized(c['pages']))
             for c in index['categories']]

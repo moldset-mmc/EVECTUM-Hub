@@ -12,7 +12,7 @@
 <h1>@@heading</h1>
 <p class="intro" data-t="intro"></p>
 <form class="search flex" role="search"><i data-i="search"></i>
-<input type="search" id="q" maxlength="130" autocomplete="off" spellcheck="false" enterkeyhint="search">
+<input type="text" inputmode="search" role="searchbox" id="q" maxlength="130" autocomplete="off" spellcheck="false" enterkeyhint="search">
 <button type="button" id="clear" class="ico" hidden><i data-i="close"></i></button>
 <button class="flex go" type="submit"><i data-i="arrow"></i></button></form>
 <div class="hint flex"><span data-t="try"></span><button>PDF</button><button data-t="video"></button><button data-t="design"></button></div>
@@ -21,7 +21,7 @@
 </div></div>
 <section id="catalog" class="wrap" aria-labelledby="heading">
 <div class="bar flex"><h2 id="heading" tabindex="-1"><span id="title"></span><span id="total"></span></h2>
-<div class="actions flex"><label class="filter"><i data-i="filter"></i><select id="cat"></select><i data-i="down"></i></label>
+<div class="actions flex"><label class="filter"><i data-i="filter"></i><select id="cat"></select><span class="filter-value" aria-hidden="true"><span id="category-name"></span><span id="category-count"></span></span><i data-i="down"></i></label>
 <div class="flex modes"><button id="list" class="ico"><i data-i="list"></i></button><button id="grid" class="ico"><i data-i="grid"></i></button></div></div></div>
 <div id="active" hidden><span></span><a class="link" hidden></a><button class="link" data-t="reset"></button></div>
 <p id="storage" hidden></p><div id="results" class="list"></div>
