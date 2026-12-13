@@ -965,5 +965,27 @@
       "ru": "Мне с разрешения владельца нужно помочь ему с принтером. Объясни, как согласовать сеанс, распечатать одну пробную страницу и завершить доступ.",
       "ro": "Vreau să ajut un părinte la calculator cu acordul lui. Explică-ne cum deschidem o singură sesiune, cum verificăm împreună setarea și cum închidem conexiunea la final."
     }
+  },
+  "voicebox": {
+    "task": {
+      "en": "Choose a narrator",
+      "ru": "Выбрать голос для рассказа"
+    },
+    "description": {
+      "en": "Choose a paragraph that takes about 20 seconds to read. Keep the words and volume the same for each take.",
+      "ru": "Начните с отрывка на 20 секунд. Во всех дублях сохраните текст и одинаковую громкость."
+    },
+    "prompt": {
+      "en": "Help me compare three Russian voiceovers with Voicebox and Qwen CustomVoice 0.6B. Ask for my text first, mark pauses and give me a listening checklist.",
+      "ru": "Помоги сравнить три голоса на русском в Voicebox с Qwen CustomVoice 0.6B. Сначала попроси мой текст, затем наметь паузы и подскажи, что проверить на слух.",
+      "ro": "Ajută-mă să compar trei voci în rusă în Voicebox cu Qwen CustomVoice 0.6B. Cere-mi întâi textul, marchează pauzele și spune-mi ce să ascult."
+    },
+    "file": {
+      "label": {
+        "en": "Choose an installer",
+        "ru": "Выбрать установщик"
+      },
+      "url": "https://github.com/jamiepine/voicebox/releases/tag/v0.7.3"
+    }
   }
 }

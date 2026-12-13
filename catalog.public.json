@@ -124,7 +124,8 @@
           },
           "tools": [
             "drama-skills",
-            "autoclip"
+            "autoclip",
+            "voicebox"
           ]
         }
       ]
@@ -10861,6 +10862,250 @@
               "ru": "Выпуск Full Stack"
             },
             "url": "https://www.youtube.com/watch?v=Ms5iLOWovCY"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "voicebox",
+      "id": "EH-000054",
+      "art": "voicebox",
+      "name": "Voicebox",
+      "type": {
+        "en": "Local text to speech",
+        "ru": "Локальная озвучка текста"
+      },
+      "license": "MIT / GPL-3.0",
+      "version": "0.7.3",
+      "status": "documented",
+      "url": "https://github.com/jamiepine/voicebox",
+      "docs": "https://github.com/jamiepine/voicebox/blob/bb38a11a1bdbcc01103a3c6312baf8af767e3ac4/README.md",
+      "lead": {
+        "en": "Hear the same scene in three voices before you record a whole chapter.",
+        "ru": "Послушайте одну сцену тремя голосами, прежде чем озвучивать целую главу."
+      },
+      "summary": {
+        "en": "Voicebox reads a script aloud on your computer. Pick a preset voice, listen to a take and save the audio for your video. Qwen CustomVoice supports Russian and needs no sample recording.",
+        "ru": "Voicebox озвучивает текст на вашем компьютере. Выберите голос, прослушайте дубль и сохраните звук для монтажа. Qwen CustomVoice читает по-русски без образца голоса."
+      },
+      "verification": {
+        "en": "We reviewed the 0.7.3 release and model documentation on 13 December 2026. The scene below is an example.",
+        "ru": "13 декабря 2026 года мы сверили выпуск 0.7.3 и описание модели. Ниже приведён учебный пример."
+      },
+      "why": {
+        "en": "A voice can sound right in one sentence and rush the next. Before you commit to a narrator, try a line with a number, a pause and a surprise.",
+        "ru": "Голос может хорошо открыть рассказ и торопиться уже на второй фразе. Проверьте его на короткой сцене, где есть число, пауза и неожиданный поворот."
+      },
+      "features": {
+        "en": [
+          "Compare preset voices without asking a narrator for a recording.",
+          "Keep your voice settings for the next scene.",
+          "Arrange the lines on a timeline and export the audio for editing."
+        ],
+        "ru": [
+          "Сравните готовые голоса без записи диктора.",
+          "Сохраните настройки голоса для следующей сцены.",
+          "Расставьте реплики по времени и выгрузите звук для монтажа."
+        ]
+      },
+      "start": {
+        "en": "Choose a paragraph that takes about 20 seconds to read. Keep the words and volume the same for each take.",
+        "ru": "Начните с отрывка на 20 секунд. Во всех дублях сохраните текст и одинаковую громкость."
+      },
+      "limits": {
+        "en": "Local speech with this model has no per-character fee. Speed depends on your hardware. The code uses MIT, the packaged app uses GPL-3.0 and this Qwen model uses Apache-2.0. Check the terms for any other model you use. Get permission before copying a person’s voice.",
+        "ru": "При локальной озвучке этой моделью нет платы за символы. Скорость зависит от компьютера. У кода лицензия MIT, у готовой программы GPL-3.0, у этой модели Qwen Apache-2.0. Для другой модели проверьте её условия. Используйте чужой голос только с согласия владельца."
+      },
+      "guide": {
+        "description": {
+          "en": "Choose a paragraph that takes about 20 seconds to read. Keep the words and volume the same for each take.",
+          "ru": "Начните с отрывка на 20 секунд. Во всех дублях сохраните текст и одинаковую громкость."
+        },
+        "requirements": {
+          "en": [
+            "A Windows, macOS or Linux computer, disk space for the app and model, and an internet connection for the first download.",
+            "Headphones and a short script. This preset voice test needs no microphone or paid API key."
+          ],
+          "ru": [
+            "Компьютер с Windows, macOS или Linux, место на диске для программы и модели, интернет для первой загрузки.",
+            "Наушники и короткий текст. Для готовых голосов микрофон и ключ платного сервиса не нужны."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Install Voicebox",
+              "ru": "Установите Voicebox"
+            },
+            "body": {
+              "en": "Open the official release link below. Choose the installer for your system and check its published checksum before you run it.",
+              "ru": "Откройте страницу выпуска по ссылке ниже. Выберите установщик для своей системы и перед запуском сверьте контрольную сумму файла с указанной в релизе."
+            }
+          },
+          {
+            "title": {
+              "en": "Download one model",
+              "ru": "Скачайте одну модель"
+            },
+            "body": {
+              "en": "In the model list, choose Qwen3-TTS 0.6B CustomVoice. All three voices use the same download.",
+              "ru": "В списке моделей выберите Qwen3-TTS 0.6B CustomVoice. Одной загрузки хватит для всех трёх голосов."
+            }
+          },
+          {
+            "title": {
+              "en": "Set the language",
+              "ru": "Укажите язык"
+            },
+            "body": {
+              "en": "Select Russian for a Russian script. Start with a preset voice such as Ryan and check one sentence.",
+              "ru": "Для русского текста укажите Russian. Выберите готовый голос, например Ryan, и прослушайте одно предложение."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Mark the pause",
+              "ru": "Наметьте паузу"
+            },
+            "body": {
+              "en": "Write numbers in words and put a full stop where the listener needs a moment to picture the scene.",
+              "ru": "Напишите числа словами. Поставьте точку там, где слушателю нужно время, чтобы представить сцену."
+            }
+          },
+          {
+            "title": {
+              "en": "Change only the voice",
+              "ru": "Меняйте только голос"
+            },
+            "body": {
+              "en": "Generate separate takes with Uncle Fu, Ryan and Aiden. Save each under the voice name. Leave music and effects off.",
+              "ru": "Запишите отдельные дубли с Uncle Fu, Ryan и Aiden. Назовите файлы по голосам. Пока оставьте музыку и эффекты выключенными."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the final line",
+              "ru": "Проверьте последнюю фразу"
+            },
+            "body": {
+              "en": "Listen at the same volume on headphones and on your phone. Add the soundtrack and check whether the last word still comes through.",
+              "ru": "Прослушайте дубли при одинаковой громкости в наушниках и на телефоне. Добавьте фон и проверьте, слышно ли последнее слово."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "The ticket window",
+            "ru": "Билетная касса"
+          },
+          "task": {
+            "en": "Read this scene in Russian. “В семь утра кассир открыл окно. За стеклом стоял его отец.”",
+            "ru": "Озвучьте две фразы. «В семь утра кассир открыл окно. За стеклом стоял его отец»."
+          },
+          "result": {
+            "en": "Keep the take where you can hear the time clearly and the pause gives the last word its weight.",
+            "ru": "Оставьте дубль, где чётко слышно время, а пауза помогает выделить слово «отец»."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "A name sounds wrong",
+              "ru": "Неверное ударение в имени"
+            },
+            "body": {
+              "en": "Check the language and try the entire sentence with the full name. Listen again before recording the next scene.",
+              "ru": "Проверьте язык и попробуйте полную форму имени в предложении. Прослушайте фразу ещё раз до записи следующей сцены."
+            }
+          },
+          {
+            "title": {
+              "en": "The voice rushes",
+              "ru": "Голос торопится"
+            },
+            "body": {
+              "en": "Split the line at the pause. Regenerate just the second sentence and adjust the gap in your editor.",
+              "ru": "Разделите реплику в месте паузы. Перезапишите только второе предложение и отрегулируйте интервал в редакторе."
+            }
+          },
+          {
+            "title": {
+              "en": "Generation takes too long",
+              "ru": "Долго приходится ждать"
+            },
+            "body": {
+              "en": "Confirm the download has finished. Time a ten-second sample before you queue a whole chapter.",
+              "ru": "Проверьте, завершилась ли загрузка модели. Засеките время на десятисекундной пробе перед озвучкой всей главы."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Script",
+              "ru": "Текст"
+            },
+            "value": {
+              "en": "At seven in the morning…",
+              "ru": "В семь утра…"
+            },
+            "body": {
+              "en": "Start with two sentences. Leave a pause before the surprise.",
+              "ru": "Возьмите две фразы. Оставьте паузу перед развязкой."
+            }
+          },
+          {
+            "title": {
+              "en": "Takes",
+              "ru": "Дубли"
+            },
+            "value": {
+              "en": "Uncle Fu · Ryan · Aiden",
+              "ru": "Uncle Fu · Ryan · Aiden"
+            },
+            "body": {
+              "en": "Keep the script and language fixed. Change the preset voice.",
+              "ru": "Сохраните текст и язык. По очереди выберите три голоса."
+            }
+          },
+          {
+            "title": {
+              "en": "Selection",
+              "ru": "Выбор"
+            },
+            "value": {
+              "en": "One take for the edit",
+              "ru": "Один дубль для монтажа"
+            },
+            "body": {
+              "en": "Check the number, the pause and the last word against the soundtrack.",
+              "ru": "На фоне музыки проверьте число, паузу и последнее слово."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Voicebox 0.7.3 installers",
+              "ru": "Установщики Voicebox 0.7.3"
+            },
+            "url": "https://github.com/jamiepine/voicebox/releases/tag/v0.7.3"
+          },
+          {
+            "label": {
+              "en": "Guide and licenses",
+              "ru": "Руководство и лицензии"
+            },
+            "url": "https://github.com/jamiepine/voicebox/blob/bb38a11a1bdbcc01103a3c6312baf8af767e3ac4/README.md"
+          },
+          {
+            "label": {
+              "en": "Qwen CustomVoice model and voices",
+              "ru": "Модель и голоса Qwen CustomVoice"
+            },
+            "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
           }
         ]
       }

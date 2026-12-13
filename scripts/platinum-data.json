@@ -65,7 +65,8 @@
     "autoclip": "assets/platinum/autoclip-768.webp",
     "openui": "assets/platinum/openui-768.webp",
     "stitch-skills": "assets/platinum/stitch-skills-768.webp",
-    "crossdesk": "assets/platinum/crossdesk-768.webp"
+    "crossdesk": "assets/platinum/crossdesk-768.webp",
+    "voicebox": "assets/platinum/voicebox-768.webp"
   },
   "categories": [
     {
@@ -697,7 +698,8 @@
           },
           "tools": [
             "voice",
-            "earshot"
+            "earshot",
+            "voicebox"
           ]
         }
       ],
@@ -921,7 +923,8 @@
           },
           "tools": [
             "voice",
-            "crossdesk"
+            "crossdesk",
+            "voicebox"
           ]
         }
       ],
@@ -8270,6 +8273,190 @@
           "ru": "Два человека видят один пейзаж на экранах компьютеров в разных комнатах."
         }
       }
+    },
+    {
+      "id": "voicebox",
+      "name": "Voicebox",
+      "art": "voicebox",
+      "poster": "voicebox",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000054 · MIT / GPL-3.0",
+      "type": {
+        "en": "Local text to speech",
+        "ru": "Локальная озвучка текста"
+      },
+      "lead": {
+        "en": "Hear the same scene in three voices before you record a whole chapter.",
+        "ru": "Послушайте одну сцену тремя голосами, прежде чем озвучивать целую главу."
+      },
+      "desc": {
+        "en": "Voicebox reads a script aloud on your computer. Pick a preset voice, listen to a take and save the audio for your video. Qwen CustomVoice supports Russian and needs no sample recording.",
+        "ru": "Voicebox озвучивает текст на вашем компьютере. Выберите голос, прослушайте дубль и сохраните звук для монтажа. Qwen CustomVoice читает по-русски без образца голоса."
+      },
+      "repo": "https://github.com/jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "route": "creative-ai/video-storytelling/voicebox",
+      "categories": [
+        "media",
+        "applications"
+      ],
+      "evidence": {
+        "en": "We reviewed the 0.7.3 release and model documentation on 13 December 2026. The scene below is an example.",
+        "ru": "13 декабря 2026 года мы сверили выпуск 0.7.3 и описание модели. Ниже приведён учебный пример."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "At seven in the morning…",
+            "ru": "В семь утра…"
+          },
+          "desc": {
+            "en": "Start with two sentences. Leave a pause before the surprise.",
+            "ru": "Возьмите две фразы. Оставьте паузу перед развязкой."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Uncle Fu · Ryan · Aiden",
+            "ru": "Uncle Fu · Ryan · Aiden"
+          },
+          "desc": {
+            "en": "Keep the script and language fixed. Change the preset voice.",
+            "ru": "Сохраните текст и язык. По очереди выберите три голоса."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "One take for the edit",
+            "ru": "Один дубль для монтажа"
+          },
+          "desc": {
+            "en": "Check the number, the pause and the last word against the soundtrack.",
+            "ru": "На фоне музыки проверьте число, паузу и последнее слово."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install Voicebox",
+            "ru": "Установите Voicebox"
+          },
+          "desc": {
+            "en": "Open the official release link below. Choose the installer for your system and check its published checksum before you run it.",
+            "ru": "Откройте страницу выпуска по ссылке ниже. Выберите установщик для своей системы и перед запуском сверьте контрольную сумму файла с указанной в релизе."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Download one model",
+            "ru": "Скачайте одну модель"
+          },
+          "desc": {
+            "en": "In the model list, choose Qwen3-TTS 0.6B CustomVoice. All three voices use the same download.",
+            "ru": "В списке моделей выберите Qwen3-TTS 0.6B CustomVoice. Одной загрузки хватит для всех трёх голосов."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Set the language",
+            "ru": "Укажите язык"
+          },
+          "desc": {
+            "en": "Select Russian for a Russian script. Start with a preset voice such as Ryan and check one sentence.",
+            "ru": "Для русского текста укажите Russian. Выберите готовый голос, например Ryan, и прослушайте одно предложение."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Mark the pause",
+            "ru": "Наметьте паузу"
+          },
+          "desc": {
+            "en": "Write numbers in words and put a full stop where the listener needs a moment to picture the scene.",
+            "ru": "Напишите числа словами. Поставьте точку там, где слушателю нужно время, чтобы представить сцену."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Change only the voice",
+            "ru": "Меняйте только голос"
+          },
+          "desc": {
+            "en": "Generate separate takes with Uncle Fu, Ryan and Aiden. Save each under the voice name. Leave music and effects off.",
+            "ru": "Запишите отдельные дубли с Uncle Fu, Ryan и Aiden. Назовите файлы по голосам. Пока оставьте музыку и эффекты выключенными."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check the final line",
+            "ru": "Проверьте последнюю фразу"
+          },
+          "desc": {
+            "en": "Listen at the same volume on headphones and on your phone. Add the soundtrack and check whether the last word still comes through.",
+            "ru": "Прослушайте дубли при одинаковой громкости в наушниках и на телефоне. Добавьте фон и проверьте, слышно ли последнее слово."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "At seven in the morning…",
+            "ru": "В семь утра…"
+          },
+          "desc": {
+            "en": "Start with two sentences. Leave a pause before the surprise.",
+            "ru": "Возьмите две фразы. Оставьте паузу перед развязкой."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Uncle Fu · Ryan · Aiden",
+            "ru": "Uncle Fu · Ryan · Aiden"
+          },
+          "desc": {
+            "en": "Keep the script and language fixed. Change the preset voice.",
+            "ru": "Сохраните текст и язык. По очереди выберите три голоса."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "One take for the edit",
+            "ru": "Один дубль для монтажа"
+          },
+          "desc": {
+            "en": "Check the number, the pause and the last word against the soundtrack.",
+            "ru": "На фоне музыки проверьте число, паузу и последнее слово."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/voicebox.webp",
+        "small": "assets/platinum/voicebox-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Copper sound waves rise from an open book beside a pair of headphones.",
+          "ru": "Медная звуковая волна над разворотом книги. Рядом лежат наушники."
+        }
+      }
     }
   ],
   "icons": {
@@ -8584,6 +8771,10 @@
       "height": 512
     },
     "crossdesk": {
+      "width": 768,
+      "height": 512
+    },
+    "voicebox": {
       "width": 768,
       "height": 512
     }

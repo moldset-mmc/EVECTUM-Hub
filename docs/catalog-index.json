@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 44,
+  "count": 45,
   "categoryCount": 11,
   "tools": [
     {
@@ -3208,6 +3208,88 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "voicebox",
+      "catalogId": "EH-000054",
+      "name": "Voicebox",
+      "aliases": [
+        "Voicebox",
+        "voicebox",
+        "jamiepine/voicebox"
+      ],
+      "description": {
+        "en": "Voicebox reads a script aloud on your computer. Pick a preset voice, listen to a take and save the audio for your video. Qwen CustomVoice supports Russian and needs no sample recording.",
+        "ru": "Voicebox озвучивает текст на вашем компьютере. Выберите голос, прослушайте дубль и сохраните звук для монтажа. Qwen CustomVoice читает по-русски без образца голоса.",
+        "ro": "Voicebox îți citește scenariul pe calculator. Poți asculta aceeași scenă cu voci diferite."
+      },
+      "how": {
+        "en": "Voicebox reads a script aloud on your computer. Pick a preset voice, listen to a take and save the audio for your video. Qwen CustomVoice supports Russian and needs no sample recording.",
+        "ru": "Voicebox озвучивает текст на вашем компьютере. Выберите голос, прослушайте дубль и сохраните звук для монтажа. Qwen CustomVoice читает по-русски без образца голоса.",
+        "ro": "Descarci modelul Qwen CustomVoice, alegi limba textului și încerci vocile din listă. Salvezi separat fiecare probă."
+      },
+      "example": {
+        "en": "Read this scene in Russian. “В семь утра кассир открыл окно. За стеклом стоял его отец.”",
+        "ru": "Озвучьте две фразы. «В семь утра кассир открыл окно. За стеклом стоял его отец».",
+        "ro": "Pregătești o poveste în rusă. Asculți aceeași replică în trei variante și alegi vocea care face o pauză chiar înainte de surpriză."
+      },
+      "advice": {
+        "en": "Choose a paragraph that takes about 20 seconds to read. Keep the words and volume the same for each take.",
+        "ru": "Начните с отрывка на 20 секунд. Во всех дублях сохраните текст и одинаковую громкость.",
+        "ro": "Încearcă întâi 20 de secunde pe telefon, cu muzica de fundal pornită. Verifică dacă înțelegi ultimul cuvânt."
+      },
+      "tasks": {
+        "en": [
+          "narrate a video locally",
+          "Russian voiceover",
+          "text to speech",
+          "compare preset voices",
+          "Qwen3-TTS",
+          "Choose a narrator"
+        ],
+        "ru": [
+          "озвучить видео бесплатно",
+          "русская озвучка",
+          "синтез речи на компьютере",
+          "сравнить голоса для рассказа",
+          "диктор для ролика",
+          "голос из текста",
+          "Qwen3-TTS",
+          "Выбрать голос для рассказа"
+        ],
+        "ro": [
+          "voce pentru un film",
+          "narațiune în rusă",
+          "transformă textul în voce",
+          "compară vocile pe calculator",
+          "Qwen3-TTS"
+        ]
+      },
+      "categories": [
+        "media",
+        "applications"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/voicebox/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/creative-ai/video-storytelling/voicebox/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/creative-ai/video-storytelling/voicebox/"
+      },
+      "source": {
+        "url": "https://github.com/jamiepine/voicebox",
+        "kind": "github",
+        "documentation": "https://github.com/jamiepine/voicebox/blob/bb38a11a1bdbcc01103a3c6312baf8af767e3ac4/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/voicebox.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/voicebox-768.webp",
+        "caption": {
+          "en": "Copper sound waves rise from an open book beside a pair of headphones.",
+          "ru": "Медная звуковая волна над разворотом книги. Рядом лежат наушники.",
+          "ro": "O undă sonoră din cupru se ridică deasupra unei cărți deschise. Alături se află o pereche de căști."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4105,7 +4187,8 @@
           },
           "tools": [
             "voice",
-            "earshot"
+            "earshot",
+            "voicebox"
           ],
           "imageFrom": "media"
         }
@@ -4429,7 +4512,8 @@
           },
           "tools": [
             "voice",
-            "crossdesk"
+            "crossdesk",
+            "voicebox"
           ],
           "imageFrom": "applications"
         }
@@ -4693,7 +4777,8 @@
           },
           "tools": [
             "drama",
-            "autoclip"
+            "autoclip",
+            "voicebox"
           ]
         }
       ]

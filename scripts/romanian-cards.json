@@ -262,5 +262,11 @@
     "how": "Deschideți aplicația pe cele două dispozitive și aprobați legătura. Vedeți același ecran. Dacă dispozitivele nu se pot conecta direct, legătura poate trece printr-un server intermediar.",
     "example": "Tatăl tău vrea să tipărească o fotografie, dar imprimanta o întoarce pe o parte. El îți cere ajutorul și acceptă conexiunea. Alegeți împreună orientarea potrivită și tipăriți o singură foaie de probă.",
     "tip": "Stabiliți înainte ce aveți de făcut. După foaia de probă, închideți sesiunea și verificați pe ambele dispozitive că s-a încheiat."
+  },
+  "voicebox": {
+    "lead": "Voicebox îți citește scenariul pe calculator. Poți asculta aceeași scenă cu voci diferite.",
+    "how": "Descarci modelul Qwen CustomVoice, alegi limba textului și încerci vocile din listă. Salvezi separat fiecare probă.",
+    "example": "Pregătești o poveste în rusă. Asculți aceeași replică în trei variante și alegi vocea care face o pauză chiar înainte de surpriză.",
+    "tip": "Încearcă întâi 20 de secunde pe telefon, cu muzica de fundal pornită. Verifică dacă înțelegi ultimul cuvânt."
   }
 }

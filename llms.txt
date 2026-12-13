@@ -1,6 +1,6 @@
 # EVECTUM Hub
 
-Public catalog of 44 tools and 11 collections. Languages: EN, RU, RO.
+Public catalog of 45 tools and 11 collections. Languages: EN, RU, RO.
 
 - [Catalog JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-index.json): names, aliases, tasks, descriptions, examples, sources, and images with searchable captions in three languages.
 - [Browse tools](https://moldset-mmc.github.io/EVECTUM-Hub/tools/) · [Русский](https://moldset-mmc.github.io/EVECTUM-Hub/ru/tools/) · [Română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/tools/)
@@ -53,6 +53,7 @@ In a checkout, use node scripts/find-tool.mjs "your task". For cover art, add --
 - [OpenUI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/) — show a chart in chat.
 - [Stitch Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/stitch-skills/) — turn a Google Stitch design into components.
 - [CrossDesk](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/crossdesk/) — help a relative with their computer.
+- [Voicebox](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/voicebox/) — narrate a video locally.
 
 ## Collections
 

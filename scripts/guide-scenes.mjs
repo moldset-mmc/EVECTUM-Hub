@@ -4,6 +4,21 @@ const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&
 export function guideScene(slug, lang, phase) {
   const T = (en,ru) => lang === 'ru' ? ru : en;
   let title = '', content = '';
+  if (slug === 'voicebox') {
+    // A short script, three possible takes and a cut ready for the editor.
+    // The bars are illustrative and do not encode an audio recording.
+    const ink = '#2c5266', copper = '#9e522b';
+    const bars = (y, take, color) => Array.from({length: 65}, (_, i) => {
+      const h = Math.round(2 + 10 * Math.abs(Math.sin(i * .31 + take) * Math.cos(i * .79 + take * 2)));
+      return `<path d="M${111 + 4*i} ${y-h}v${2*h}" stroke="${color}" stroke-width="2.6" stroke-linecap="round"/>`;
+    }).join('');
+    const states = [
+      '<rect x="112" y="10" width="166" height="99" rx="8" fill="#fff" stroke="#c9d7de"/><path d="M134 35h108m-108 12h119m-119 12h57m-57 22h108m-108 12h77" stroke="#476679" stroke-width="4" stroke-linecap="round"/><path d="M276 54h30m0 0v36m-30 0h30" stroke="#9e522b" stroke-width="2.5" fill="none"/><path d="M296 67v10m7-10v10" stroke="#9e522b" stroke-width="3"/>',
+      ['Uncle Fu','Ryan','Aiden'].map((name,i) => `<text x="17" y="${29+i*36}" font-size="16" font-weight="600" fill="${ink}">${name}</text>${bars(24+i*36,i,ink)}`).join(''),
+      `<rect x="12" y="31" width="366" height="58" rx="9" fill="#fff" stroke="#bdcfd9"/><path d="M29 60l6 6 13-15" fill="none" stroke="#2a6954" stroke-linecap="round" stroke-width="3"/><text x="57" y="66" font-size="16" font-weight="600" fill="${ink}">WAV</text>${bars(60,1,copper)}<path d="M234 17v86" stroke="#354f61" stroke-width="1.8"/><path d="M228 16h12l-6 10z" fill="#354f61"/>`
+    ];
+    return `<svg aria-hidden="true" viewBox="0 0 390 120" style="display:block;width:100%;max-width:480px;margin:0 auto 16px">${states[phase]}</svg>`;
+  }
   if (slug === 'pencil') {
     title = T('A button you can measure','Кнопка с проверяемыми размерами');
     content = `<div class="guide-pencil-example"><div class="guide-design-canvas" data-example-phase="${phase}"><span class="guide-file-name">${T('Test .pen file','Тестовый файл .pen')}</span><div class="guide-button-measure"><span class="guide-measure-width">160 px</span><div class="guide-sample-button">${T('Continue','Продолжить')}</div><span class="guide-measure-height">48 px</span></div><span class="guide-design-state">${[T('Describe the button','Опишите кнопку'),T('Inspect the editable layer','Проверьте редактируемый слой'),T('Compare the layer with the task','Сверьте слой с заданием')][phase]}</span></div><dl class="guide-properties"><div><dt>${T('Input','Задание')}</dt><dd>${T('A button in a test file','Кнопка в тестовом файле')}</dd></div><div class="${phase === 1 ? 'is-current' : ''}"><dt>${T('Connection','Подключение')}</dt><dd>${T('Assistant → MCP → design','Помощник → MCP → макет')}</dd></div><div class="${phase === 2 ? 'is-current' : ''}"><dt>${T('Check','Проверка')}</dt><dd>160 × 48 px</dd></div></dl></div>`;
