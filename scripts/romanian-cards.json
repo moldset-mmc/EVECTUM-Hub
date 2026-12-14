@@ -274,5 +274,11 @@
     "how": "Proprietarul unei firme de montaj de ferestre vrea să afle ce firme recomandă AI cumpărătorilor din oraș. Oferă site-ul, zona și serviciile, apoi verifică răspunsurile salvate și paginile citate. Este un exemplu de lucru, nu rezultatul verificării unei firme reale.",
     "tip": "Începe cu un site, un grup de clienți și țara în care vinzi.",
     "example": "Exemplu: verifică site-ul nostru de montaj de ferestre pentru cumpărătorii din Chișinău. Pregătește întrebări în română și rusă fără numele firmei. Notează firmele recomandate și paginile care susțin răspunsul. Propune corecturi fără să le publici."
+  },
+  "optimizerduck": {
+    "lead": "Alege ce programe pornesc odată cu Windows și schimbă setările sistemului dintr-un singur loc.",
+    "how": "optimizerDuck este un utilitar gratuit pentru Windows 10 și 11. Adună programele de pornire, sarcinile programate, curățarea discului, eliminarea aplicațiilor preinstalate alese și setările sistemului. Tu alegi fiecare schimbare. Programul arată starea curentă, iar fișele setărilor explică efectele lor.",
+    "example": "Exemplu: la fiecare conectare pe calculatorul de lucru pornește o aplicație pentru jocuri, de care ai nevoie doar în weekend. Găsește-o în Startup Manager, verifică unde se află fișierul și oprește pornirea automată. La următoarea conectare, verifică dacă a rămas închisă și dacă o poți deschide manual.",
+    "tip": "Descarcă fișierul x64 sau ARM64 din pagina oficială de versiuni și rulează-l cu drepturi de administrator. Înainte să schimbi setările sistemului, creează un punct de restaurare Windows. Începe cu o singură schimbare pe care o înțelegi."
   }
 }

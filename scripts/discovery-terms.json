@@ -1137,5 +1137,36 @@
       "ru": "Концептуальная иллюстрация: стеклянные панели ответов, медная метка и документы-источники.",
       "ro": "Ilustrație conceptuală: panouri de sticlă, un marcaj de cupru și documente-sursă."
     }
+  },
+  "optimizerduck": {
+    "terms": {
+      "en": [
+        "Windows 10 Windows 11 optimization",
+        "disable startup apps",
+        "clean temporary files",
+        "remove built-in Windows apps",
+        "optimizer duck"
+      ],
+      "ru": [
+        "оптимизация Windows",
+        "отключить автозапуск программ",
+        "очистка диска",
+        "удалить встроенные приложения Windows",
+        "оптимайзер утка"
+      ],
+      "ro": [
+        "optimizare Windows",
+        "oprește programele de pornire",
+        "program cu pornire automată în Windows",
+        "curățare disc",
+        "elimină aplicații preinstalate Windows",
+        "optimizer duck"
+      ]
+    },
+    "art": {
+      "en": "A yellow ceramic duck beside three metal switches on a platinum control console. Concept artwork.",
+      "ru": "Жёлтая керамическая утка рядом с тремя металлическими переключателями на платиновом пульте. Концептуальная иллюстрация.",
+      "ro": "O rață galbenă din ceramică lângă trei comutatoare metalice pe un pupitru de culoarea platinei. Ilustrație conceptuală."
+    }
   }
 }

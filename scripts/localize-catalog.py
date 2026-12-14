@@ -109,7 +109,9 @@ def plain(lang,item,has_how=False):
     titles = labels[lang]
     values = [item[k][lang] for k in ("how","example","advice")]
     if values[0] == item["description"][lang] and lang != "ro":
-        values[0] = " ".join(step["desc"][lang] for step in next(p for p in model["products"] if p["id"]==item["id"])["overview"])
+        overview = " ".join(step["desc"][lang] for step in next(p for p in model["products"] if p["id"]==item["id"])["overview"])
+        if norm(overview) != norm(values[1]):
+            values[0] = overview
     return '<details class="ev-plain"><summary>'+titles[1]+'</summary><dl>'+''.join(
         '<dt>'+name+'</dt><dd>'+escape(value)+'</dd>' for name,value in zip(titles[4:] if has_how else titles[3:],values[1:] if has_how else values) if value)+'</dl></details>'
 
@@ -149,12 +151,22 @@ def style_and_index(source, lang, route, example=False):
     alternates=''.join('<link rel="alternate" hreflang="'+l+'" href="'+t+'">' for l,t in {**targets,'x-default':targets['en']}.items())
     head=alternates+'<link rel="alternate" type="application/json" title="EVECTUM catalog index" href="'+base+'catalog-index.json">'
     head+='<link rel="stylesheet" href="'+base+'assets/platinum/catalog-language.css">'
+    if by_route.get(route, {}).get('id') == 'optimizerduck':
+        head+='<link rel="stylesheet" href="'+base+'assets/platinum/optimizerduck.css">'
+        back = {'en': 'Back to the summary', 'ru': 'К краткой карточке', 'ro': 'Înapoi la rezumat'}[lang]
+        guide_title = '<h1 id="guide-top"'
+        source = source.replace(guide_title, '<a class="od-back" href="'+targets[lang]+'">← '+back+'</a>'+guide_title, 1)
     if lang=='ro':
         version='?v=compact-3' if not route and not example else ''
         head+='<script src="'+base+'assets/platinum/ro-ui.js'+version+'"></script>'
     head+='<script defer src="'+base+'assets/platinum/catalog-language.js"></script>'
     source=source.replace('</head>',head+'</head>')
     item=by_route.get(route)
+    if item and item['id'] == 'optimizerduck':
+        # Resolve the complete cascade from this build even when previewed offline.
+        prefix = '../' * (len(Path(route).parts) + int(lang != 'en'))
+        stylesheet = '<link rel="stylesheet" href="'
+        source = source.replace(stylesheet + base + 'assets/', stylesheet + prefix + 'assets/')
     if item:
         if lang=="ro":
             for token, value in (("qc-description",item["description"][lang]),("hub-product-lead",item["description"][lang])):

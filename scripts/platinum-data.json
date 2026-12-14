@@ -67,7 +67,8 @@
     "stitch-skills": "assets/platinum/stitch-skills-768.webp",
     "crossdesk": "assets/platinum/crossdesk-768.webp",
     "voicebox": "assets/platinum/voicebox-768.webp",
-    "openaeo": "assets/platinum/openaeo.webp"
+    "openaeo": "assets/platinum/openaeo.webp",
+    "optimizerduck": "assets/platinum/optimizerduck.webp"
   },
   "categories": [
     {
@@ -927,13 +928,15 @@
           "tools": [
             "voice",
             "crossdesk",
-            "voicebox"
+            "voicebox",
+            "optimizerduck"
           ]
         }
       ],
       "tools": [
         "voice",
-        "crossdesk"
+        "crossdesk",
+        "optimizerduck"
       ]
     }
   ],
@@ -8643,6 +8646,180 @@
           "ru": "Концептуальная иллюстрация: стеклянные панели ответов, медная метка и документы-источники."
         }
       }
+    },
+    {
+      "id": "optimizerduck",
+      "name": "optimizerDuck",
+      "art": "optimizerduck",
+      "poster": "optimizerduck",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена",
+        "ro": "Documentație consultată"
+      },
+      "meta": "EH-000056 · GPL v3",
+      "type": {
+        "en": "Windows settings utility",
+        "ru": "Утилита настройки Windows",
+        "ro": "Utilitar pentru setările Windows"
+      },
+      "lead": {
+        "en": "Choose which apps start with Windows and adjust system settings in one place.",
+        "ru": "Выберите, какие программы запускаются вместе с Windows, и настройте систему в одном окне.",
+        "ro": "Alege ce programe pornesc odată cu Windows și schimbă setările sistemului dintr-un singur loc."
+      },
+      "desc": {
+        "en": "optimizerDuck is a free utility for Windows 10 and 11. It brings together startup apps, scheduled tasks, disk cleanup, removal of selected built-in apps and system settings. You choose each change. The app shows its current state and, for optimization cards, its trade-offs.",
+        "ru": "optimizerDuck — бесплатная утилита для Windows 10 и 11. В ней собраны автозагрузка, планировщик заданий, очистка диска, удаление выбранных встроенных приложений и системные настройки. Каждое изменение выбираете вы. Программа показывает текущее состояние, а в карточках настроек объясняет последствия.",
+        "ro": "optimizerDuck este un utilitar gratuit pentru Windows 10 și 11. Adună programele de pornire, sarcinile programate, curățarea discului, eliminarea aplicațiilor preinstalate alese și setările sistemului. Tu alegi fiecare schimbare. Programul arată starea curentă, iar fișele setărilor explică efectele lor."
+      },
+      "repo": "https://github.com/itsfatduck/optimizerDuck",
+      "url": "https://github.com/itsfatduck/optimizerDuck",
+      "route": "applications/desktop/optimizerduck",
+      "categories": [
+        "applications"
+      ],
+      "evidence": {
+        "en": "Reviewed the README, licence, v2.30.0 release notes and selected source code. We have not run optimizerDuck or measured its effect on a PC.",
+        "ru": "Изучили README, лицензию, описание выпуска v2.30.0 и отдельные файлы кода. optimizerDuck не запускали, влияние на скорость компьютера не измеряли.",
+        "ro": "Am citit README, licența, notele versiunii v2.30.0 și câteva fișiere de cod. Nu am rulat optimizerDuck și nu am măsurat efectul asupra unui calculator."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Stop an unneeded app opening at sign-in",
+            "ru": "Уберите лишнюю программу из автозагрузки",
+            "ro": "Oprește un program care pornește fără rost"
+          },
+          "desc": {
+            "en": "Example: a game launcher opens every time you sign in to your work PC. You use it only at weekends. Find that launcher in Startup Manager, check its file location and turn off its startup entry. After the next sign-in, check that it stays closed and still opens when you launch it yourself.",
+            "ru": "Пример: при каждом входе в рабочий компьютер открывается игровой лаунчер, который нужен только по выходным. Найдите его в Startup Manager, проверьте расположение файла и отключите его запись автозагрузки. После следующего входа убедитесь, что он сам не открылся, но запускается вручную.",
+            "ro": "Exemplu: la fiecare conectare pe calculatorul de lucru pornește o aplicație pentru jocuri, de care ai nevoie doar în weekend. Găsește-o în Startup Manager, verifică unde se află fișierul și oprește pornirea automată. La următoarea conectare, verifică dacă a rămas închisă și dacă o poți deschide manual."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Choose the right download",
+            "ru": "Выберите нужный файл",
+            "ro": "Alege fișierul potrivit"
+          },
+          "desc": {
+            "en": "In Windows Settings, open System > About and check System type. Use the x64 release for Intel/AMD x64 PCs or ARM64 for an ARM PC. Download only from the official GitHub repository or optimizerduck.app.",
+            "ru": "В параметрах Windows откройте «Система → О системе» и посмотрите тип системы. Для Intel/AMD x64 нужен выпуск x64, для ARM — ARM64. Скачивайте с официального GitHub или optimizerduck.app.",
+            "ro": "În setările Windows, deschide System > About și verifică tipul sistemului. Alege x64 pentru un PC Intel/AMD x64 sau ARM64 pentru un PC ARM. Descarcă doar din depozitul GitHub oficial ori de pe optimizerduck.app."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Prepare a way back",
+            "ru": "Подготовьте восстановление",
+            "ro": "Pregătește revenirea"
+          },
+          "desc": {
+            "en": "Create a Windows restore point before changing system settings. Save your work and read the selected setting’s Details, including what it disables and whether a restart is required.",
+            "ru": "Перед изменением системных настроек создайте точку восстановления Windows. Сохраните работу и прочитайте Details выбранной настройки: что она отключает и нужна ли перезагрузка.",
+            "ro": "Creează un punct de restaurare Windows înainte să schimbi setările sistemului. Salvează ce lucrezi și citește Details pentru setarea aleasă: ce dezactivează și dacă cere repornirea."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "The app does not open",
+            "ru": "Программа не открывается",
+            "ro": "Programul nu se deschide"
+          },
+          "desc": {
+            "en": "Check the processor architecture and administrator rights. Read the project troubleshooting guide. SmartScreen may warn about the unsigned executable; verify the source before deciding whether to run it.",
+            "ru": "Проверьте архитектуру процессора и права администратора. Откройте раздел Troubleshooting в руководстве автора. SmartScreen может предупредить об отсутствии подписи; сначала проверьте источник файла.",
+            "ro": "Verifică arhitectura procesorului și drepturile de administrator. Citește secțiunea Troubleshooting din ghidul autorului. SmartScreen poate avertiza că fișierul nu este semnat; verifică întâi sursa."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A change did not help",
+            "ru": "Изменение не помогло",
+            "ro": "Schimbarea nu a ajutat"
+          },
+          "desc": {
+            "en": "Review the reported result and any restart requirement. For system optimizations, use the available saved backup to attempt a revert. Do not apply more tweaks to hide an unexplained problem.",
+            "ru": "Посмотрите результат операции и требование перезагрузки. Для системных настроек используйте сохранённую резервную запись, если она доступна. Если причина проблемы непонятна, не добавляйте новые изменения.",
+            "ro": "Citește rezultatul operației și cerința de repornire. Pentru setările sistemului, încearcă revenirea folosind copia salvată, dacă există. Dacă nu înțelegi problema, nu adăuga alte schimbări."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Cost and limits",
+            "ru": "Стоимость и ограничения",
+            "ro": "Cost și limite"
+          },
+          "desc": {
+            "en": "Changes can affect Windows features, power use and system stability. A backup can restore only the settings it recorded; deleted files are not covered by a universal undo. Performance gains depend on the PC and workload. The executable is not code-signed, according to the author.",
+            "ru": "Изменения могут повлиять на функции Windows, расход энергии и стабильность. Резервная запись восстанавливает только сохранённые настройки; общей отмены удаления файлов нет. Прирост скорости зависит от компьютера и задачи. По данным автора, исполняемый файл не имеет цифровой подписи.",
+            "ro": "Schimbările pot afecta funcțiile Windows, consumul și stabilitatea. O copie de siguranță poate restabili doar setările pe care le-a salvat; nu există o anulare generală a ștergerii fișierelor. Câștigul de viteză depinde de calculator și de sarcină. Autorul spune că executabilul nu este semnat digital."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Find the app",
+            "ru": "Найдите программу",
+            "ro": "Găsește programul"
+          },
+          "desc": {
+            "en": "In Startup Manager, locate the game launcher from this example. Check its name and file location before selecting it.",
+            "ru": "В Startup Manager найдите игровой лаунчер из примера. Перед выбором проверьте название и расположение файла.",
+            "ro": "În Startup Manager, găsește aplicația pentru jocuri din exemplu. Verifică numele și locul fișierului înainte să o alegi."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Turn off startup",
+            "ru": "Отключите автозапуск",
+            "ro": "Oprește pornirea automată"
+          },
+          "desc": {
+            "en": "Disable only that startup entry. The program stays installed and can still be opened manually.",
+            "ru": "Отключите только эту запись автозагрузки. Программа останется на компьютере, её можно открыть вручную.",
+            "ro": "Dezactivează doar acea intrare de pornire. Programul rămâne pe calculator și îl poți deschide manual."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Check the next sign-in",
+            "ru": "Проверьте следующий вход",
+            "ro": "Verifică următoarea conectare"
+          },
+          "desc": {
+            "en": "At your next Windows sign-in, check that the launcher did not open. Open it manually to confirm it still works. Re-enable its entry if you need automatic startup again.",
+            "ru": "При следующем входе в Windows убедитесь, что лаунчер не открылся. Запустите его вручную и проверьте работу. Если автозапуск снова понадобится, включите запись обратно.",
+            "ro": "La următoarea conectare în Windows, verifică dacă aplicația a rămas închisă. Deschide-o manual și verifică dacă merge. Reactivează intrarea dacă vei avea din nou nevoie de pornire automată."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/optimizerduck.webp",
+        "small": "assets/platinum/optimizerduck-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A yellow ceramic duck beside three metal switches on a platinum control console. Concept artwork.",
+          "ru": "Жёлтая керамическая утка рядом с тремя металлическими переключателями на платиновом пульте. Концептуальная иллюстрация.",
+          "ro": "O rață galbenă din ceramică lângă trei comutatoare metalice pe un pupitru de culoarea platinei. Ilustrație conceptuală."
+        }
+      }
     }
   ],
   "icons": {
@@ -8965,6 +9142,10 @@
       "height": 512
     },
     "openaeo": {
+      "width": 1536,
+      "height": 1024
+    },
+    "optimizerduck": {
       "width": 1536,
       "height": 1024
     }

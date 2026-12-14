@@ -1002,5 +1002,22 @@
       "ru": "Учебное задание: проверь наш сайт по установке окон для покупателей в Кишинёве. Подготовь вопросы на румынском и русском без названия компании. Запиши, какие фирмы рекомендуют и какими страницами подтверждён ответ. Предложи правки без публикации.",
       "ro": "Exemplu: verifică site-ul nostru de montaj de ferestre pentru cumpărătorii din Chișinău. Pregătește întrebări în română și rusă fără numele firmei. Notează firmele recomandate și paginile care susțin răspunsul. Propune corecturi fără să le publici."
     }
+  },
+  "optimizerduck": {
+    "task": {
+      "en": "Stop an unneeded app opening at sign-in",
+      "ru": "Уберите лишнюю программу из автозагрузки",
+      "ro": "Oprește un program care pornește fără rost"
+    },
+    "description": {
+      "en": "Choose which apps start with Windows and adjust system settings in one place.",
+      "ru": "Выберите, какие программы запускаются вместе с Windows, и настройте систему в одном окне.",
+      "ro": "Alege ce programe pornesc odată cu Windows și schimbă setările sistemului dintr-un singur loc."
+    },
+    "prompt": {
+      "en": "Help me review Windows startup apps. Explain what one selected entry does and how to verify it. Ask for approval before changing system settings.",
+      "ru": "Помоги проверить автозагрузку Windows. Объясни назначение одной выбранной записи и способ проверки. Перед изменением системных настроек запроси подтверждение.",
+      "ro": "Ajută-mă să verific programele care pornesc cu Windows. Explică rolul unei singure intrări și cum o verific. Cere acordul înainte să schimbi setările sistemului."
+    }
   }
 }

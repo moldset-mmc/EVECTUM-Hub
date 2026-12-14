@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 46,
+  "count": 47,
   "categoryCount": 11,
   "tools": [
     {
@@ -3366,6 +3366,86 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "optimizerduck",
+      "catalogId": "EH-000056",
+      "name": "optimizerDuck",
+      "aliases": [
+        "optimizerDuck",
+        "optimizerduck",
+        "itsfatduck/optimizerDuck"
+      ],
+      "description": {
+        "en": "optimizerDuck is a free utility for Windows 10 and 11. It brings together startup apps, scheduled tasks, disk cleanup, removal of selected built-in apps and system settings. You choose each change. The app shows its current state and, for optimization cards, its trade-offs.",
+        "ru": "optimizerDuck — бесплатная утилита для Windows 10 и 11. В ней собраны автозагрузка, планировщик заданий, очистка диска, удаление выбранных встроенных приложений и системные настройки. Каждое изменение выбираете вы. Программа показывает текущее состояние, а в карточках настроек объясняет последствия.",
+        "ro": "Alege ce programe pornesc odată cu Windows și schimbă setările sistemului dintr-un singur loc."
+      },
+      "how": {
+        "en": "optimizerDuck is a free utility for Windows 10 and 11. It brings together startup apps, scheduled tasks, disk cleanup, removal of selected built-in apps and system settings. You choose each change. The app shows its current state and, for optimization cards, its trade-offs.",
+        "ru": "optimizerDuck — бесплатная утилита для Windows 10 и 11. В ней собраны автозагрузка, планировщик заданий, очистка диска, удаление выбранных встроенных приложений и системные настройки. Каждое изменение выбираете вы. Программа показывает текущее состояние, а в карточках настроек объясняет последствия.",
+        "ro": "optimizerDuck este un utilitar gratuit pentru Windows 10 și 11. Adună programele de pornire, sarcinile programate, curățarea discului, eliminarea aplicațiilor preinstalate alese și setările sistemului. Tu alegi fiecare schimbare. Programul arată starea curentă, iar fișele setărilor explică efectele lor."
+      },
+      "example": {
+        "en": "Example: a game launcher opens every time you sign in to your work PC. You use it only at weekends. Find that launcher in Startup Manager, check its file location and turn off its startup entry. After the next sign-in, check that it stays closed and still opens when you launch it yourself.",
+        "ru": "Пример: при каждом входе в рабочий компьютер открывается игровой лаунчер, который нужен только по выходным. Найдите его в Startup Manager, проверьте расположение файла и отключите его запись автозагрузки. После следующего входа убедитесь, что он сам не открылся, но запускается вручную.",
+        "ro": "Exemplu: la fiecare conectare pe calculatorul de lucru pornește o aplicație pentru jocuri, de care ai nevoie doar în weekend. Găsește-o în Startup Manager, verifică unde se află fișierul și oprește pornirea automată. La următoarea conectare, verifică dacă a rămas închisă și dacă o poți deschide manual."
+      },
+      "advice": {
+        "en": "Download the matching x64 or ARM64 file from the official releases. Run it with administrator rights. Before changing system settings, create a Windows restore point and begin with one understood change.",
+        "ru": "Скачайте x64 или ARM64 со страницы официальных выпусков и запустите с правами администратора. Перед изменением системных настроек создайте точку восстановления Windows. Начните с одного понятного изменения.",
+        "ro": "Descarcă fișierul x64 sau ARM64 din pagina oficială de versiuni și rulează-l cu drepturi de administrator. Înainte să schimbi setările sistemului, creează un punct de restaurare Windows. Începe cu o singură schimbare pe care o înțelegi."
+      },
+      "tasks": {
+        "en": [
+          "Windows 10 Windows 11 optimization",
+          "disable startup apps",
+          "clean temporary files",
+          "remove built-in Windows apps",
+          "optimizer duck",
+          "Stop an unneeded app opening at sign-in"
+        ],
+        "ru": [
+          "оптимизация Windows",
+          "отключить автозапуск программ",
+          "очистка диска",
+          "удалить встроенные приложения Windows",
+          "оптимайзер утка",
+          "Уберите лишнюю программу из автозагрузки"
+        ],
+        "ro": [
+          "optimizare Windows",
+          "oprește programele de pornire",
+          "program cu pornire automată în Windows",
+          "curățare disc",
+          "elimină aplicații preinstalate Windows",
+          "optimizer duck"
+        ]
+      },
+      "categories": [
+        "applications"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/optimizerduck/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/applications/desktop/optimizerduck/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/applications/desktop/optimizerduck/"
+      },
+      "source": {
+        "url": "https://github.com/itsfatduck/optimizerDuck",
+        "kind": "github",
+        "documentation": "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/optimizerduck.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/optimizerduck-768.webp",
+        "caption": {
+          "en": "A yellow ceramic duck beside three metal switches on a platinum control console. Concept artwork.",
+          "ru": "Жёлтая керамическая утка рядом с тремя металлическими переключателями на платиновом пульте. Концептуальная иллюстрация.",
+          "ro": "O rață galbenă din ceramică lângă trei comutatoare metalice pe un pupitru de culoarea platinei. Ilustrație conceptuală."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4526,7 +4606,8 @@
       },
       "tools": [
         "voice",
-        "crossdesk"
+        "crossdesk",
+        "optimizerduck"
       ],
       "sections": [
         {
@@ -4591,7 +4672,8 @@
           "tools": [
             "voice",
             "crossdesk",
-            "voicebox"
+            "voicebox",
+            "optimizerduck"
           ],
           "imageFrom": "applications"
         }
@@ -5126,7 +5208,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/applications/desktop/"
           },
           "tools": [
-            "crossdesk"
+            "crossdesk",
+            "optimizerduck"
           ]
         }
       ]

@@ -318,7 +318,8 @@
             "ru": "Решайте частые задачи небольшими программами."
           },
           "tools": [
-            "crossdesk"
+            "crossdesk",
+            "optimizerduck"
           ]
         }
       ]
@@ -11359,6 +11360,350 @@
               "ru": "Лицензия MIT"
             },
             "url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/LICENSE"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "optimizerduck",
+      "id": "EH-000056",
+      "art": "optimizerduck",
+      "name": "optimizerDuck",
+      "type": {
+        "en": "Windows settings utility",
+        "ru": "Утилита настройки Windows",
+        "ro": "Utilitar pentru setările Windows"
+      },
+      "license": "GPL v3",
+      "version": "2.30.0",
+      "status": "documented",
+      "url": "https://github.com/itsfatduck/optimizerDuck",
+      "docs": "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md",
+      "lead": {
+        "en": "Choose which apps start with Windows and adjust system settings in one place.",
+        "ru": "Выберите, какие программы запускаются вместе с Windows, и настройте систему в одном окне.",
+        "ro": "Alege ce programe pornesc odată cu Windows și schimbă setările sistemului dintr-un singur loc."
+      },
+      "summary": {
+        "en": "optimizerDuck is a free utility for Windows 10 and 11. It brings together startup apps, scheduled tasks, disk cleanup, removal of selected built-in apps and system settings. You choose each change. The app shows its current state and, for optimization cards, its trade-offs.",
+        "ru": "optimizerDuck — бесплатная утилита для Windows 10 и 11. В ней собраны автозагрузка, планировщик заданий, очистка диска, удаление выбранных встроенных приложений и системные настройки. Каждое изменение выбираете вы. Программа показывает текущее состояние, а в карточках настроек объясняет последствия.",
+        "ro": "optimizerDuck este un utilitar gratuit pentru Windows 10 și 11. Adună programele de pornire, sarcinile programate, curățarea discului, eliminarea aplicațiilor preinstalate alese și setările sistemului. Tu alegi fiecare schimbare. Programul arată starea curentă, iar fișele setărilor explică efectele lor."
+      },
+      "verification": {
+        "en": "Reviewed the README, licence, v2.30.0 release notes and selected source code. We have not run optimizerDuck or measured its effect on a PC.",
+        "ru": "Изучили README, лицензию, описание выпуска v2.30.0 и отдельные файлы кода. optimizerDuck не запускали, влияние на скорость компьютера не измеряли.",
+        "ro": "Am citit README, licența, notele versiunii v2.30.0 și câteva fișiere de cod. Nu am rulat optimizerDuck și nu am măsurat efectul asupra unui calculator."
+      },
+      "why": {
+        "en": "Example: a game launcher opens every time you sign in to your work PC. You use it only at weekends. Find that launcher in Startup Manager, check its file location and turn off its startup entry. After the next sign-in, check that it stays closed and still opens when you launch it yourself.",
+        "ru": "Пример: при каждом входе в рабочий компьютер открывается игровой лаунчер, который нужен только по выходным. Найдите его в Startup Manager, проверьте расположение файла и отключите его запись автозагрузки. После следующего входа убедитесь, что он сам не открылся, но запускается вручную.",
+        "ro": "Exemplu: la fiecare conectare pe calculatorul de lucru pornește o aplicație pentru jocuri, de care ai nevoie doar în weekend. Găsește-o în Startup Manager, verifică unde se află fișierul și oprește pornirea automată. La următoarea conectare, verifică dacă a rămas închisă și dacă o poți deschide manual."
+      },
+      "features": {
+        "en": [
+          "Review startup apps and scheduled tasks.",
+          "Clean selected temporary files and remove selected built-in apps.",
+          "Adjust privacy, power, graphics and Windows appearance settings.",
+          "Inspect risk labels and available backups before changing a setting."
+        ],
+        "ru": [
+          "Просмотр автозагрузки и запланированных заданий.",
+          "Очистка выбранных временных файлов и удаление отдельных встроенных приложений.",
+          "Настройки приватности, питания, графики и внешнего вида Windows.",
+          "Оценки риска и доступные резервные записи для системных настроек."
+        ],
+        "ro": [
+          "Verifici programele de pornire și sarcinile programate.",
+          "Cureți fișierele temporare alese și elimini anumite aplicații preinstalate.",
+          "Schimbi setările de confidențialitate, alimentare, grafică și aspect Windows.",
+          "Consulți nivelul de risc și copiile disponibile înainte să schimbi o setare."
+        ]
+      },
+      "start": {
+        "en": "Download the matching x64 or ARM64 file from the official releases. Run it with administrator rights. Before changing system settings, create a Windows restore point and begin with one understood change.",
+        "ru": "Скачайте x64 или ARM64 со страницы официальных выпусков и запустите с правами администратора. Перед изменением системных настроек создайте точку восстановления Windows. Начните с одного понятного изменения.",
+        "ro": "Descarcă fișierul x64 sau ARM64 din pagina oficială de versiuni și rulează-l cu drepturi de administrator. Înainte să schimbi setările sistemului, creează un punct de restaurare Windows. Începe cu o singură schimbare pe care o înțelegi."
+      },
+      "limits": {
+        "en": "Changes can affect Windows features, power use and system stability. A backup can restore only the settings it recorded; deleted files are not covered by a universal undo. Performance gains depend on the PC and workload. The executable is not code-signed, according to the author.",
+        "ru": "Изменения могут повлиять на функции Windows, расход энергии и стабильность. Резервная запись восстанавливает только сохранённые настройки; общей отмены удаления файлов нет. Прирост скорости зависит от компьютера и задачи. По данным автора, исполняемый файл не имеет цифровой подписи.",
+        "ro": "Schimbările pot afecta funcțiile Windows, consumul și stabilitatea. O copie de siguranță poate restabili doar setările pe care le-a salvat; nu există o anulare generală a ștergerii fișierelor. Câștigul de viteză depinde de calculator și de sarcină. Autorul spune că executabilul nu este semnat digital."
+      },
+      "guide": {
+        "description": {
+          "en": "optimizerDuck is a free utility for Windows 10 and 11. It brings together startup apps, scheduled tasks, disk cleanup, removal of selected built-in apps and system settings. You choose each change. The app shows its current state and, for optimization cards, its trade-offs.",
+          "ru": "optimizerDuck — бесплатная утилита для Windows 10 и 11. В ней собраны автозагрузка, планировщик заданий, очистка диска, удаление выбранных встроенных приложений и системные настройки. Каждое изменение выбираете вы. Программа показывает текущее состояние, а в карточках настроек объясняет последствия.",
+          "ro": "optimizerDuck este un utilitar gratuit pentru Windows 10 și 11. Adună programele de pornire, sarcinile programate, curățarea discului, eliminarea aplicațiilor preinstalate alese și setările sistemului. Tu alegi fiecare schimbare. Programul arată starea curentă, iar fișele setărilor explică efectele lor."
+        },
+        "requirements": {
+          "en": [
+            "Windows 10 or 11, 64-bit x64 or ARM64. Available features depend on the Windows build and hardware.",
+            "Administrator rights. The downloaded app runs as a single executable without installation. A Russian interface is available."
+          ],
+          "ru": [
+            "Windows 10 или 11, 64-разрядная x64 либо ARM64. Доступные функции зависят от сборки Windows и оборудования.",
+            "Права администратора. Скачанная программа запускается одним исполняемым файлом без установки. Есть русский интерфейс."
+          ],
+          "ro": [
+            "Windows 10 sau 11, pe x64 ori ARM64, în versiune de 64 de biți. Funcțiile disponibile depind de versiunea Windows și de componente.",
+            "Drepturi de administrator. Programul descărcat pornește dintr-un singur executabil, fără instalare. Are și interfață în rusă."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Choose the right download",
+              "ru": "Выберите нужный файл",
+              "ro": "Alege fișierul potrivit"
+            },
+            "body": {
+              "en": "In Windows Settings, open System > About and check System type. Use the x64 release for Intel/AMD x64 PCs or ARM64 for an ARM PC. Download only from the official GitHub repository or optimizerduck.app.",
+              "ru": "В параметрах Windows откройте «Система → О системе» и посмотрите тип системы. Для Intel/AMD x64 нужен выпуск x64, для ARM — ARM64. Скачивайте с официального GitHub или optimizerduck.app.",
+              "ro": "În setările Windows, deschide System > About și verifică tipul sistemului. Alege x64 pentru un PC Intel/AMD x64 sau ARM64 pentru un PC ARM. Descarcă doar din depozitul GitHub oficial ori de pe optimizerduck.app."
+            }
+          },
+          {
+            "title": {
+              "en": "Prepare a way back",
+              "ru": "Подготовьте восстановление",
+              "ro": "Pregătește revenirea"
+            },
+            "body": {
+              "en": "Create a Windows restore point before changing system settings. Save your work and read the selected setting’s Details, including what it disables and whether a restart is required.",
+              "ru": "Перед изменением системных настроек создайте точку восстановления Windows. Сохраните работу и прочитайте Details выбранной настройки: что она отключает и нужна ли перезагрузка.",
+              "ro": "Creează un punct de restaurare Windows înainte să schimbi setările sistemului. Salvează ce lucrezi și citește Details pentru setarea aleasă: ce dezactivează și dacă cere repornirea."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Find the app",
+              "ru": "Найдите программу",
+              "ro": "Găsește programul"
+            },
+            "body": {
+              "en": "In Startup Manager, locate the game launcher from this example. Check its name and file location before selecting it.",
+              "ru": "В Startup Manager найдите игровой лаунчер из примера. Перед выбором проверьте название и расположение файла.",
+              "ro": "În Startup Manager, găsește aplicația pentru jocuri din exemplu. Verifică numele și locul fișierului înainte să o alegi."
+            }
+          },
+          {
+            "title": {
+              "en": "Turn off startup",
+              "ru": "Отключите автозапуск",
+              "ro": "Oprește pornirea automată"
+            },
+            "body": {
+              "en": "Disable only that startup entry. The program stays installed and can still be opened manually.",
+              "ru": "Отключите только эту запись автозагрузки. Программа останется на компьютере, её можно открыть вручную.",
+              "ro": "Dezactivează doar acea intrare de pornire. Programul rămâne pe calculator și îl poți deschide manual."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the next sign-in",
+              "ru": "Проверьте следующий вход",
+              "ro": "Verifică următoarea conectare"
+            },
+            "body": {
+              "en": "At your next Windows sign-in, check that the launcher did not open. Open it manually to confirm it still works. Re-enable its entry if you need automatic startup again.",
+              "ru": "При следующем входе в Windows убедитесь, что лаунчер не открылся. Запустите его вручную и проверьте работу. Если автозапуск снова понадобится, включите запись обратно.",
+              "ro": "La următoarea conectare în Windows, verifică dacă aplicația a rămas închisă. Deschide-o manual și verifică dacă merge. Reactivează intrarea dacă vei avea din nou nevoie de pornire automată."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Stop an unneeded app opening at sign-in",
+            "ru": "Уберите лишнюю программу из автозагрузки",
+            "ro": "Oprește un program care pornește fără rost"
+          },
+          "task": {
+            "en": "Example: a game launcher opens every time you sign in to your work PC. You use it only at weekends. Find that launcher in Startup Manager, check its file location and turn off its startup entry. After the next sign-in, check that it stays closed and still opens when you launch it yourself.",
+            "ru": "Пример: при каждом входе в рабочий компьютер открывается игровой лаунчер, который нужен только по выходным. Найдите его в Startup Manager, проверьте расположение файла и отключите его запись автозагрузки. После следующего входа убедитесь, что он сам не открылся, но запускается вручную.",
+            "ro": "Exemplu: la fiecare conectare pe calculatorul de lucru pornește o aplicație pentru jocuri, de care ai nevoie doar în weekend. Găsește-o în Startup Manager, verifică unde se află fișierul și oprește pornirea automată. La următoarea conectare, verifică dacă a rămas închisă și dacă o poți deschide manual."
+          },
+          "result": {
+            "en": "Expected result in this example: the launcher stays closed at sign-in and opens on demand. This checks startup behaviour; it is not a measured speed increase.",
+            "ru": "Ожидаемый результат примера: лаунчер не открывается при входе и запускается по запросу. Это проверка автозагрузки, а не измеренный прирост скорости.",
+            "ro": "Rezultatul așteptat în exemplu: aplicația nu pornește la conectare, dar se deschide la cerere. Verificăm comportamentul la pornire, nu o creștere măsurată a vitezei."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The app does not open",
+              "ru": "Программа не открывается",
+              "ro": "Programul nu se deschide"
+            },
+            "body": {
+              "en": "Check the processor architecture and administrator rights. Read the project troubleshooting guide. SmartScreen may warn about the unsigned executable; verify the source before deciding whether to run it.",
+              "ru": "Проверьте архитектуру процессора и права администратора. Откройте раздел Troubleshooting в руководстве автора. SmartScreen может предупредить об отсутствии подписи; сначала проверьте источник файла.",
+              "ro": "Verifică arhitectura procesorului și drepturile de administrator. Citește secțiunea Troubleshooting din ghidul autorului. SmartScreen poate avertiza că fișierul nu este semnat; verifică întâi sursa."
+            }
+          },
+          {
+            "title": {
+              "en": "A change did not help",
+              "ru": "Изменение не помогло",
+              "ro": "Schimbarea nu a ajutat"
+            },
+            "body": {
+              "en": "Review the reported result and any restart requirement. For system optimizations, use the available saved backup to attempt a revert. Do not apply more tweaks to hide an unexplained problem.",
+              "ru": "Посмотрите результат операции и требование перезагрузки. Для системных настроек используйте сохранённую резервную запись, если она доступна. Если причина проблемы непонятна, не добавляйте новые изменения.",
+              "ro": "Citește rezultatul operației și cerința de repornire. Pentru setările sistemului, încearcă revenirea folosind copia salvată, dacă există. Dacă nu înțelegi problema, nu adăuga alte schimbări."
+            }
+          },
+          {
+            "title": {
+              "en": "Cost and limits",
+              "ru": "Стоимость и ограничения",
+              "ro": "Cost și limite"
+            },
+            "body": {
+              "en": "Changes can affect Windows features, power use and system stability. A backup can restore only the settings it recorded; deleted files are not covered by a universal undo. Performance gains depend on the PC and workload. The executable is not code-signed, according to the author.",
+              "ru": "Изменения могут повлиять на функции Windows, расход энергии и стабильность. Резервная запись восстанавливает только сохранённые настройки; общей отмены удаления файлов нет. Прирост скорости зависит от компьютера и задачи. По данным автора, исполняемый файл не имеет цифровой подписи.",
+              "ro": "Schimbările pot afecta funcțiile Windows, consumul și stabilitatea. O copie de siguranță poate restabili doar setările pe care le-a salvat; nu există o anulare generală a ștergerii fișierelor. Câștigul de viteză depinde de calculator și de sarcină. Autorul spune că executabilul nu este semnat digital."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Find the app",
+              "ru": "Найдите программу",
+              "ro": "Găsește programul"
+            },
+            "body": {
+              "en": "In Startup Manager, locate the game launcher from this example. Check its name and file location before selecting it.",
+              "ru": "В Startup Manager найдите игровой лаунчер из примера. Перед выбором проверьте название и расположение файла.",
+              "ro": "În Startup Manager, găsește aplicația pentru jocuri din exemplu. Verifică numele și locul fișierului înainte să o alegi."
+            },
+            "value": {
+              "en": "Startup: enabled",
+              "ru": "Автозапуск включён",
+              "ro": "Pornire automată activă"
+            },
+            "sample": {
+              "title": {
+                "en": "Illustrative game launcher",
+                "ru": "Учебный пример: игровой лаунчер",
+                "ro": "Exemplu: aplicație pentru jocuri"
+              },
+              "label": {
+                "en": "Before the change",
+                "ru": "До изменения",
+                "ro": "Înainte de modificare"
+              },
+              "value": {
+                "en": "Opens with Windows",
+                "ru": "Открывается вместе с Windows",
+                "ro": "Se deschide odată cu Windows"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Turn off startup",
+              "ru": "Отключите автозапуск",
+              "ro": "Oprește pornirea automată"
+            },
+            "body": {
+              "en": "Disable only that startup entry. The program stays installed and can still be opened manually.",
+              "ru": "Отключите только эту запись автозагрузки. Программа останется на компьютере, её можно открыть вручную.",
+              "ro": "Dezactivează doar acea intrare de pornire. Programul rămâne pe calculator și îl poți deschide manual."
+            },
+            "value": {
+              "en": "Startup: disabled",
+              "ru": "Автозапуск выключен",
+              "ro": "Pornire automată oprită"
+            },
+            "sample": {
+              "title": {
+                "en": "Illustrative game launcher",
+                "ru": "Учебный пример: игровой лаунчер",
+                "ro": "Exemplu: aplicație pentru jocuri"
+              },
+              "label": {
+                "en": "After the change",
+                "ru": "После изменения",
+                "ro": "După modificare"
+              },
+              "value": {
+                "en": "Stays installed on the PC",
+                "ru": "Остаётся на компьютере",
+                "ro": "Rămâne instalată pe calculator"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Check the next sign-in",
+              "ru": "Проверьте следующий вход",
+              "ro": "Verifică următoarea conectare"
+            },
+            "body": {
+              "en": "At your next Windows sign-in, check that the launcher did not open. Open it manually to confirm it still works. Re-enable its entry if you need automatic startup again.",
+              "ru": "При следующем входе в Windows убедитесь, что лаунчер не открылся. Запустите его вручную и проверьте работу. Если автозапуск снова понадобится, включите запись обратно.",
+              "ro": "La următoarea conectare în Windows, verifică dacă aplicația a rămas închisă. Deschide-o manual și verifică dacă merge. Reactivează intrarea dacă vei avea din nou nevoie de pornire automată."
+            },
+            "value": {
+              "en": "Manual launch still works",
+              "ru": "Ручной запуск работает",
+              "ro": "Pornirea manuală funcționează"
+            },
+            "sample": {
+              "title": {
+                "en": "Illustrative game launcher",
+                "ru": "Учебный пример: игровой лаунчер",
+                "ro": "Exemplu: aplicație pentru jocuri"
+              },
+              "label": {
+                "en": "At the next sign-in",
+                "ru": "При следующем входе",
+                "ro": "La următoarea conectare"
+              },
+              "value": {
+                "en": "Opens only when you start it",
+                "ru": "Открывается только по команде",
+                "ro": "Se deschide doar când o pornești"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Official repository and README",
+              "ru": "Официальный репозиторий и README",
+              "ro": "Depozitul oficial și README"
+            },
+            "url": "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/README.md"
+          },
+          {
+            "label": {
+              "en": "Download official releases",
+              "ru": "Скачать официальный выпуск",
+              "ro": "Descarcă o versiune oficială"
+            },
+            "url": "https://github.com/itsfatduck/optimizerDuck/releases/latest"
+          },
+          {
+            "label": {
+              "en": "Version 2.30.0 release notes",
+              "ru": "Что изменилось в версии 2.30.0",
+              "ro": "Noutățile versiunii 2.30.0"
+            },
+            "url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.30.0"
+          },
+          {
+            "label": {
+              "en": "GPL v3 licence",
+              "ru": "Лицензия GPL v3",
+              "ro": "Licența GPL v3"
+            },
+            "url": "https://github.com/itsfatduck/optimizerDuck/blob/41a2913d14e8532c8667973af52d41c44eb033b1/LICENSE"
           }
         ]
       }
