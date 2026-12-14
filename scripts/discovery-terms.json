@@ -1110,5 +1110,32 @@
       "ru": "Медная звуковая волна над разворотом книги. Рядом лежат наушники.",
       "ro": "O undă sonoră din cupru se ridică deasupra unei cărți deschise. Alături se află o pereche de căști."
     }
+  },
+  "openaeo": {
+    "terms": {
+      "en": [
+        "check AI search visibility",
+        "AEO SEO audit",
+        "does ChatGPT recommend my business",
+        "compare AI recommendations"
+      ],
+      "ru": [
+        "проверить видимость бизнеса в ответах ИИ",
+        "AEO SEO аудит",
+        "рекомендует ли ChatGPT мою компанию",
+        "продвижение в ИИ поиске"
+      ],
+      "ro": [
+        "verifică prezența firmei în răspunsurile AI",
+        "audit AEO SEO",
+        "recomandă ChatGPT afacerea mea",
+        "compară recomandările AI"
+      ]
+    },
+    "art": {
+      "en": "Concept artwork: glass answer panels, a copper marker and source documents.",
+      "ru": "Концептуальная иллюстрация: стеклянные панели ответов, медная метка и документы-источники.",
+      "ro": "Ilustrație conceptuală: panouri de sticlă, un marcaj de cupru și documente-sursă."
+    }
   }
 }

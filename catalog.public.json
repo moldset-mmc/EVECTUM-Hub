@@ -273,7 +273,8 @@
             "ponytail",
             "romanian-humanizer",
             "humanizer-ru",
-            "superpowers"
+            "superpowers",
+            "openaeo"
           ]
         },
         {
@@ -11106,6 +11107,258 @@
               "ru": "Модель и голоса Qwen CustomVoice"
             },
             "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "openaeo",
+      "id": "EH-000055",
+      "art": "openaeo",
+      "name": "OpenAEO",
+      "license": "MIT",
+      "version": "1.2.1",
+      "status": "documented",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "docs": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/README.md",
+      "type": {
+        "en": "AI search visibility audit",
+        "ru": "Проверка видимости бизнеса в ответах ИИ"
+      },
+      "lead": {
+        "en": "Find out whether AI recommends your business.",
+        "ru": "Проверьте, рекомендует ли ИИ ваш бизнес."
+      },
+      "summary": {
+        "en": "OpenAEO guides an AI assistant through a review of how your product appears in AI answers. It helps collect customer questions, compare recommendations with competitors and turn source evidence into a list of website fixes.",
+        "ru": "OpenAEO задаёт ИИ-помощнику порядок проверки: как ваш продукт выглядит в ответах ИИ. Он помогает собрать вопросы клиентов, сравнить рекомендации с конкурентами и составить список правок сайта со ссылками на источники."
+      },
+      "verification": {
+        "en": "On 14 December 2026 we reviewed the README, version 1.2.1 manifest and MIT license at the linked revision. We have not installed OpenAEO or run a business audit. The walkthrough is an example.",
+        "ru": "14 декабря 2026 года сверили README, манифест версии 1.2.1 и лицензию MIT по указанной ревизии. OpenAEO не устанавливали, аудит бизнеса не запускали. Демонстрация показывает учебный пример."
+      },
+      "why": {
+        "en": "A window installer wants to know which companies an AI assistant suggests to local buyers. The owner supplies the website, area and services, then checks the saved answers and the pages those answers cite. This is an illustrative task, not a result from a real company.",
+        "ru": "Владелец компании по установке окон хочет узнать, кого ИИ советует покупателям в его городе. Он указывает сайт, район работы и услуги, затем сверяет сохранённые ответы и страницы, на которые они ссылаются. Это пример задачи, а не результат проверки реальной компании."
+      },
+      "features": {
+        "en": [
+          "Build 20–30 buyer questions and separate a mention, a citation and an actual recommendation.",
+          "Check prices and features in AI answers against the live website, and inspect pages cited for competitors.",
+          "Review crawler access, readable page content and attribution, then save evidence and prioritized fixes."
+        ],
+        "ru": [
+          "Собрать 20–30 вопросов покупателей и отличить упоминание от ссылки и прямой рекомендации.",
+          "Сверить цены и свойства продукта в ответах ИИ с сайтом, изучить страницы, на которые ИИ ссылается у конкурентов.",
+          "Проверить доступ поисковых роботов, читаемость страниц и учёт переходов; сохранить доказательства и правки по важности."
+        ]
+      },
+      "start": {
+        "en": "Begin with one website, one customer group and the country where you sell.",
+        "ru": "Начните с одного сайта, одной группы клиентов и страны, где вы работаете."
+      },
+      "limits": {
+        "en": "The skill and knowledge base are MIT licensed. No API keys are required by the documented workflow; access to your AI assistant may have its own cost and limits. Most engines use a manual question-and-answer pack. OpenAEO does not provide continuous monitoring or guarantee recommendations. Responses vary between runs. Jam is a separate commercial service; the report includes a labeled advertisement for it.",
+        "ru": "Навык и база знаний доступны по лицензии MIT. Описанный процесс не требует ключей API; у ИИ-помощника могут быть свои тарифы и лимиты. Для большинства систем вопросы переносят вручную. OpenAEO не ведёт постоянный мониторинг и не гарантирует рекомендации: ответы меняются от запуска к запуску. Jam — отдельный коммерческий сервис, в отчёте есть помеченная реклама."
+      },
+      "guide": {
+        "description": {
+          "en": "Use the same buyer questions before and after a website change, keeping the answers and sources so you can check what changed.",
+          "ru": "Задайте одинаковые вопросы до и после правки сайта. Сохраните ответы и источники, чтобы сравнить изменения."
+        },
+        "requirements": {
+          "en": [
+            "A public website and a description of the product, customer and target country. A browser is enough to read the knowledge base.",
+            "Claude Code for the documented plugin setup, or another coding assistant that can follow skills/openaeo/SKILL.md. The helper scripts need Python 3."
+          ],
+          "ru": [
+            "Публичный сайт и описание продукта, клиента и страны. Для чтения базы знаний достаточно браузера.",
+            "Claude Code для установки плагина по инструкции автора либо другой помощник для программирования, способный прочитать skills/openaeo/SKILL.md. Вспомогательным скриптам нужен Python 3."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Read the method",
+              "ru": "Прочитайте методику"
+            },
+            "body": {
+              "en": "Open the README and common findings checklist. AEO means improving how a product is represented in AI-generated answers.",
+              "ru": "Откройте README и список частых проблем. AEO — работа над тем, как продукт представлен в ответах ИИ."
+            }
+          },
+          {
+            "title": {
+              "en": "Add the Claude Code plugin",
+              "ru": "Добавьте плагин в Claude Code"
+            },
+            "body": {
+              "en": "Enter these commands inside Claude Code. They install the current repository version; compare it with the reviewed version 1.2.1. This page does not run the commands.",
+              "ru": "Введите эти команды внутри Claude Code. Они установят текущую версию из репозитория; сверьте её с изученной версией 1.2.1. Эта страница команды не запускает."
+            },
+            "code": "/plugin marketplace add wespreadjam/openaeo\n/plugin install openaeo@jam"
+          },
+          {
+            "title": {
+              "en": "Start with a clear brief",
+              "ru": "Дайте понятное задание"
+            },
+            "body": {
+              "en": "Ask for an OpenAEO audit of your website, or use /openaeo:openaeo. Name the customer and region. With another agent, obtain the repository and point it to skills/openaeo/SKILL.md as the README explains.",
+              "ru": "Попросите провести OpenAEO-аудит своего сайта либо вызовите /openaeo:openaeo. Укажите клиента и регион. Для другого агента получите репозиторий и укажите путь skills/openaeo/SKILL.md, как описано в README."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Keep the question set",
+              "ru": "Сохраните вопросы"
+            },
+            "body": {
+              "en": "Use buyer questions without the brand name for the score. Keep country, language and audience consistent.",
+              "ru": "Для оценки используйте вопросы покупателей без названия бренда. Сохраняйте страну, язык и аудиторию одинаковыми."
+            }
+          },
+          {
+            "title": {
+              "en": "Collect answers and evidence",
+              "ru": "Соберите ответы и подтверждения"
+            },
+            "body": {
+              "en": "The documented workflow runs questions in Claude and prepares a pack to paste into other engines. Save dates, answers and source links. Repeat important questions to see variation.",
+              "ru": "По документации вопросы запускаются в Claude; для других систем готовится набор для ручного ввода. Сохраняйте даты, ответы и ссылки. Повторяйте важные вопросы, чтобы увидеть разброс."
+            }
+          },
+          {
+            "title": {
+              "en": "Review fixes and rerun",
+              "ru": "Проверьте правки и повторите"
+            },
+            "body": {
+              "en": "Read aeo/report.md for prioritized fixes and aeo/fixes/ for requested drafts. Check each claim against its source, approve website edits separately, then rerun the same questions.",
+              "ru": "Откройте aeo/report.md со списком правок и aeo/fixes/ с запрошенными черновиками. Сверьте выводы с источниками, отдельно согласуйте изменения сайта и повторите те же вопросы."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A window company in Chișinău",
+            "ru": "Оконная компания в Кишинёве"
+          },
+          "task": {
+            "en": "Illustrative brief: audit our window installation website for buyers in Chișinău. Prepare questions in Romanian and Russian without the company name. Record which businesses are recommended and which pages support each recommendation. Propose fixes without publishing them.",
+            "ru": "Учебное задание: проверь наш сайт по установке окон для покупателей в Кишинёве. Подготовь вопросы на румынском и русском без названия компании. Запиши, какие фирмы рекомендуют и какими страницами подтверждён ответ. Предложи правки без публикации."
+          },
+          "result": {
+            "en": "An evidence-backed report and drafts to review. A suggestion such as clarifying the service area is a hypothesis to check; it is not proof that AI will recommend the company.",
+            "ru": "Отчёт с источниками и черновики для проверки. Например, предложение уточнить район обслуживания — гипотеза для проверки, а не доказательство будущих рекомендаций ИИ."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "Answers disagree",
+              "ru": "Ответы расходятся"
+            },
+            "body": {
+              "en": "Save each answer with the engine, date and question. Repeat the same question instead of treating one response as a stable ranking.",
+              "ru": "Запишите систему, дату и вопрос для каждого ответа. Повторите тот же вопрос: один ответ не доказывает устойчивое место в рекомендациях."
+            }
+          },
+          {
+            "title": {
+              "en": "An engine is unavailable",
+              "ru": "Система недоступна"
+            },
+            "body": {
+              "en": "Mark that part as not checked. Use the prepared paste pack when access is available; do not replace missing answers with invented examples.",
+              "ru": "Отметьте этот участок как непроверенный. Когда появится доступ, используйте подготовленные вопросы; не заменяйте отсутствующие ответы вымышленными."
+            }
+          },
+          {
+            "title": {
+              "en": "A price or feature is wrong",
+              "ru": "ИИ ошибся в цене или услуге"
+            },
+            "body": {
+              "en": "Compare the answer with the live page and follow its cited source. Check that the answer refers to your company before proposing a correction.",
+              "ru": "Сверьте ответ с действующей страницей и откройте указанный источник. Прежде чем предлагать правку, убедитесь, что речь о вашей компании."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Buyer question",
+              "ru": "Вопрос клиента"
+            },
+            "value": {
+              "en": "Who installs windows in Chișinău?",
+              "ru": "Кто устанавливает окна в Кишинёве?"
+            },
+            "body": {
+              "en": "Start with a customer need and a location. Leave the company name out so the question does not suggest the answer.",
+              "ru": "Начните с потребности клиента и города. Не включайте название компании, чтобы вопрос не подсказывал ответ."
+            }
+          },
+          {
+            "title": {
+              "en": "Answer and source",
+              "ru": "Ответ и источник"
+            },
+            "value": {
+              "en": "Mention, citation or recommendation?",
+              "ru": "Упоминание, ссылка или рекомендация?"
+            },
+            "body": {
+              "en": "Record what the answer actually says and open the source page. A company name alone is not a recommendation.",
+              "ru": "Запишите точную формулировку и откройте источник. Одно название фирмы в ответе ещё не означает рекомендацию."
+            }
+          },
+          {
+            "title": {
+              "en": "Fix and recheck",
+              "ru": "Правка и повторная проверка"
+            },
+            "value": {
+              "en": "One evidence-backed change",
+              "ru": "Одна правка с подтверждением"
+            },
+            "body": {
+              "en": "Draft a correction linked to the evidence. After approval and publication, ask the same questions again. No ranking is simulated here.",
+              "ru": "Подготовьте правку со ссылкой на подтверждение. После согласования и публикации повторите те же вопросы. Здесь не показан вымышленный рейтинг."
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Project overview and installation",
+              "ru": "Описание и установка"
+            },
+            "url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/README.md"
+          },
+          {
+            "label": {
+              "en": "Audit instructions",
+              "ru": "Инструкция проведения аудита"
+            },
+            "url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/skills/openaeo/SKILL.md"
+          },
+          {
+            "label": {
+              "en": "Common findings checklist",
+              "ru": "Частые проблемы"
+            },
+            "url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/knowledge/playbooks/common-findings-checklist.md"
+          },
+          {
+            "label": {
+              "en": "MIT license",
+              "ru": "Лицензия MIT"
+            },
+            "url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/LICENSE"
           }
         ]
       }

@@ -66,7 +66,8 @@
     "openui": "assets/platinum/openui-768.webp",
     "stitch-skills": "assets/platinum/stitch-skills-768.webp",
     "crossdesk": "assets/platinum/crossdesk-768.webp",
-    "voicebox": "assets/platinum/voicebox-768.webp"
+    "voicebox": "assets/platinum/voicebox-768.webp",
+    "openaeo": "assets/platinum/openaeo.webp"
   },
   "categories": [
     {
@@ -216,7 +217,8 @@
             "humanizer-ru",
             "awesome-design-md",
             "superpowers",
-            "stitch-skills"
+            "stitch-skills",
+            "openaeo"
           ]
         },
         {
@@ -280,7 +282,8 @@
         "orca",
         "awesome-design-md",
         "superpowers",
-        "stitch-skills"
+        "stitch-skills",
+        "openaeo"
       ]
     },
     {
@@ -8457,6 +8460,189 @@
           "ru": "Медная звуковая волна над разворотом книги. Рядом лежат наушники."
         }
       }
+    },
+    {
+      "id": "openaeo",
+      "name": "OpenAEO",
+      "art": "openaeo",
+      "poster": "openaeo",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена"
+      },
+      "meta": "EH-000055 · 1.2.1 · MIT",
+      "type": {
+        "en": "AI search visibility audit",
+        "ru": "Проверка видимости бизнеса в ответах ИИ"
+      },
+      "lead": {
+        "en": "Find out whether AI recommends your business.",
+        "ru": "Проверьте, рекомендует ли ИИ ваш бизнес."
+      },
+      "desc": {
+        "en": "OpenAEO guides an AI assistant through a review of how your product appears in AI answers. It helps collect customer questions, compare recommendations with competitors and turn source evidence into a list of website fixes.",
+        "ru": "OpenAEO задаёт ИИ-помощнику порядок проверки: как ваш продукт выглядит в ответах ИИ. Он помогает собрать вопросы клиентов, сравнить рекомендации с конкурентами и составить список правок сайта со ссылками на источники."
+      },
+      "repo": "https://github.com/wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "route": "agents/skills/openaeo",
+      "categories": [
+        "agents"
+      ],
+      "evidence": {
+        "en": "On 14 December 2026 we reviewed the README, version 1.2.1 manifest and MIT license at the linked revision. We have not installed OpenAEO or run a business audit. The walkthrough is an example.",
+        "ru": "14 декабря 2026 года сверили README, манифест версии 1.2.1 и лицензию MIT по указанной ревизии. OpenAEO не устанавливали, аудит бизнеса не запускали. Демонстрация показывает учебный пример."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Who installs windows in Chișinău?",
+            "ru": "Кто устанавливает окна в Кишинёве?"
+          },
+          "desc": {
+            "en": "Start with a customer need and a location. Leave the company name out so the question does not suggest the answer.",
+            "ru": "Начните с потребности клиента и города. Не включайте название компании, чтобы вопрос не подсказывал ответ."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Mention, citation or recommendation?",
+            "ru": "Упоминание, ссылка или рекомендация?"
+          },
+          "desc": {
+            "en": "Record what the answer actually says and open the source page. A company name alone is not a recommendation.",
+            "ru": "Запишите точную формулировку и откройте источник. Одно название фирмы в ответе ещё не означает рекомендацию."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "One evidence-backed change",
+            "ru": "Одна правка с подтверждением"
+          },
+          "desc": {
+            "en": "Draft a correction linked to the evidence. After approval and publication, ask the same questions again. No ranking is simulated here.",
+            "ru": "Подготовьте правку со ссылкой на подтверждение. После согласования и публикации повторите те же вопросы. Здесь не показан вымышленный рейтинг."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Read the method",
+            "ru": "Прочитайте методику"
+          },
+          "desc": {
+            "en": "Open the README and common findings checklist. AEO means improving how a product is represented in AI-generated answers.",
+            "ru": "Откройте README и список частых проблем. AEO — работа над тем, как продукт представлен в ответах ИИ."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Add the Claude Code plugin",
+            "ru": "Добавьте плагин в Claude Code"
+          },
+          "desc": {
+            "en": "Enter these commands inside Claude Code. They install the current repository version; compare it with the reviewed version 1.2.1. This page does not run the commands.",
+            "ru": "Введите эти команды внутри Claude Code. Они установят текущую версию из репозитория; сверьте её с изученной версией 1.2.1. Эта страница команды не запускает."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Start with a clear brief",
+            "ru": "Дайте понятное задание"
+          },
+          "desc": {
+            "en": "Ask for an OpenAEO audit of your website, or use /openaeo:openaeo. Name the customer and region. With another agent, obtain the repository and point it to skills/openaeo/SKILL.md as the README explains.",
+            "ru": "Попросите провести OpenAEO-аудит своего сайта либо вызовите /openaeo:openaeo. Укажите клиента и регион. Для другого агента получите репозиторий и укажите путь skills/openaeo/SKILL.md, как описано в README."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Keep the question set",
+            "ru": "Сохраните вопросы"
+          },
+          "desc": {
+            "en": "Use buyer questions without the brand name for the score. Keep country, language and audience consistent.",
+            "ru": "Для оценки используйте вопросы покупателей без названия бренда. Сохраняйте страну, язык и аудиторию одинаковыми."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Collect answers and evidence",
+            "ru": "Соберите ответы и подтверждения"
+          },
+          "desc": {
+            "en": "The documented workflow runs questions in Claude and prepares a pack to paste into other engines. Save dates, answers and source links. Repeat important questions to see variation.",
+            "ru": "По документации вопросы запускаются в Claude; для других систем готовится набор для ручного ввода. Сохраняйте даты, ответы и ссылки. Повторяйте важные вопросы, чтобы увидеть разброс."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Review fixes and rerun",
+            "ru": "Проверьте правки и повторите"
+          },
+          "desc": {
+            "en": "Read aeo/report.md for prioritized fixes and aeo/fixes/ for requested drafts. Check each claim against its source, approve website edits separately, then rerun the same questions.",
+            "ru": "Откройте aeo/report.md со списком правок и aeo/fixes/ с запрошенными черновиками. Сверьте выводы с источниками, отдельно согласуйте изменения сайта и повторите те же вопросы."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Who installs windows in Chișinău?",
+            "ru": "Кто устанавливает окна в Кишинёве?"
+          },
+          "desc": {
+            "en": "Start with a customer need and a location. Leave the company name out so the question does not suggest the answer.",
+            "ru": "Начните с потребности клиента и города. Не включайте название компании, чтобы вопрос не подсказывал ответ."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Mention, citation or recommendation?",
+            "ru": "Упоминание, ссылка или рекомендация?"
+          },
+          "desc": {
+            "en": "Record what the answer actually says and open the source page. A company name alone is not a recommendation.",
+            "ru": "Запишите точную формулировку и откройте источник. Одно название фирмы в ответе ещё не означает рекомендацию."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "One evidence-backed change",
+            "ru": "Одна правка с подтверждением"
+          },
+          "desc": {
+            "en": "Draft a correction linked to the evidence. After approval and publication, ask the same questions again. No ranking is simulated here.",
+            "ru": "Подготовьте правку со ссылкой на подтверждение. После согласования и публикации повторите те же вопросы. Здесь не показан вымышленный рейтинг."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/openaeo.webp",
+        "small": "assets/platinum/openaeo-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Concept artwork: glass answer panels, a copper marker and source documents.",
+          "ru": "Концептуальная иллюстрация: стеклянные панели ответов, медная метка и документы-источники."
+        }
+      }
     }
   ],
   "icons": {
@@ -8777,6 +8963,10 @@
     "voicebox": {
       "width": 768,
       "height": 512
+    },
+    "openaeo": {
+      "width": 1536,
+      "height": 1024
     }
   }
 }

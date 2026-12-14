@@ -19,7 +19,15 @@ export function guideScene(slug, lang, phase) {
     ];
     return `<svg aria-hidden="true" viewBox="0 0 390 120" style="display:block;width:100%;max-width:480px;margin:0 auto 16px">${states[phase]}</svg>`;
   }
-  if (slug === 'pencil') {
+  if (slug === 'openaeo') {
+    title = [T('Question set','Набор вопросов'),T('Evidence sheet','Таблица подтверждений'),T('Reviewable fixes','Правки для проверки')][phase];
+    const rows = [
+      [[T('Buyer','Покупатель'),T('Homeowner in Chișinău','Владелец квартиры в Кишинёве')],[T('Question','Вопрос'),T('Who installs windows locally?','Кто устанавливает окна в городе?')],[T('Brand name','Название фирмы'),T('Omitted from the question','Не включено в вопрос')]],
+      [[T('AI answer','Ответ ИИ'),T('Save the exact wording','Сохранить точную формулировку')],[T('Recommendation','Рекомендация'),T('Check whether it is explicit','Проверить, есть ли прямой совет')],[T('Cited page','Источник ответа'),T('Open and verify the source','Открыть и сверить источник')]],
+      [[T('Proposed change','Предложение'),T('Clarify the service area','Уточнить район обслуживания')],[T('Approval','Согласование'),T('Review the draft before publishing','Проверить черновик до публикации')],[T('Rerun','Повторная проверка'),T('Same questions, saved answers','Те же вопросы, сохранённые ответы')]]
+    ][phase];
+    content = `<div class="guide-evidence-table">${rows.map(([label,value])=>`<div><span>${esc(label)}</span><strong>${esc(value)}</strong></div>`).join('')}</div>`;
+  } else if (slug === 'pencil') {
     title = T('A button you can measure','Кнопка с проверяемыми размерами');
     content = `<div class="guide-pencil-example"><div class="guide-design-canvas" data-example-phase="${phase}"><span class="guide-file-name">${T('Test .pen file','Тестовый файл .pen')}</span><div class="guide-button-measure"><span class="guide-measure-width">160 px</span><div class="guide-sample-button">${T('Continue','Продолжить')}</div><span class="guide-measure-height">48 px</span></div><span class="guide-design-state">${[T('Describe the button','Опишите кнопку'),T('Inspect the editable layer','Проверьте редактируемый слой'),T('Compare the layer with the task','Сверьте слой с заданием')][phase]}</span></div><dl class="guide-properties"><div><dt>${T('Input','Задание')}</dt><dd>${T('A button in a test file','Кнопка в тестовом файле')}</dd></div><div class="${phase === 1 ? 'is-current' : ''}"><dt>${T('Connection','Подключение')}</dt><dd>${T('Assistant → MCP → design','Помощник → MCP → макет')}</dd></div><div class="${phase === 2 ? 'is-current' : ''}"><dt>${T('Check','Проверка')}</dt><dd>160 × 48 px</dd></div></dl></div>`;
   } else if (slug === 'drama-skills') {

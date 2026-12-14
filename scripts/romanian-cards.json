@@ -268,5 +268,11 @@
     "how": "Descarci modelul Qwen CustomVoice, alegi limba textului și încerci vocile din listă. Salvezi separat fiecare probă.",
     "example": "Pregătești o poveste în rusă. Asculți aceeași replică în trei variante și alegi vocea care face o pauză chiar înainte de surpriză.",
     "tip": "Încearcă întâi 20 de secunde pe telefon, cu muzica de fundal pornită. Verifică dacă înțelegi ultimul cuvânt."
+  },
+  "openaeo": {
+    "lead": "OpenAEO îi arată asistentului AI cum să verifice prezența produsului tău în răspunsuri. Te ajută să aduni întrebările clienților, să compari recomandările cu cele ale concurenților și să pregătești o listă de corecturi pentru site, cu surse.",
+    "how": "Proprietarul unei firme de montaj de ferestre vrea să afle ce firme recomandă AI cumpărătorilor din oraș. Oferă site-ul, zona și serviciile, apoi verifică răspunsurile salvate și paginile citate. Este un exemplu de lucru, nu rezultatul verificării unei firme reale.",
+    "tip": "Începe cu un site, un grup de clienți și țara în care vinzi.",
+    "example": "Exemplu: verifică site-ul nostru de montaj de ferestre pentru cumpărătorii din Chișinău. Pregătește întrebări în română și rusă fără numele firmei. Notează firmele recomandate și paginile care susțin răspunsul. Propune corecturi fără să le publici."
   }
 }

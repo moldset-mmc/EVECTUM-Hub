@@ -987,5 +987,20 @@
       },
       "url": "https://github.com/jamiepine/voicebox/releases/tag/v0.7.3"
     }
+  },
+  "openaeo": {
+    "task": {
+      "en": "Check AI recommendations",
+      "ru": "Проверить рекомендации ИИ"
+    },
+    "description": {
+      "en": "OpenAEO guides an AI assistant through a review of how your product appears in AI answers. It helps collect customer questions, compare recommendations with competitors and turn source evidence into a list of website fixes.",
+      "ru": "OpenAEO задаёт ИИ-помощнику порядок проверки: как ваш продукт выглядит в ответах ИИ. Он помогает собрать вопросы клиентов, сравнить рекомендации с конкурентами и составить список правок сайта со ссылками на источники."
+    },
+    "prompt": {
+      "en": "Illustrative brief: audit our window installation website for buyers in Chișinău. Prepare questions in Romanian and Russian without the company name. Record which businesses are recommended and which pages support each recommendation. Propose fixes without publishing them.",
+      "ru": "Учебное задание: проверь наш сайт по установке окон для покупателей в Кишинёве. Подготовь вопросы на румынском и русском без названия компании. Запиши, какие фирмы рекомендуют и какими страницами подтверждён ответ. Предложи правки без публикации.",
+      "ro": "Exemplu: verifică site-ul nostru de montaj de ferestre pentru cumpărătorii din Chișinău. Pregătește întrebări în română și rusă fără numele firmei. Notează firmele recomandate și paginile care susțin răspunsul. Propune corecturi fără să le publici."
+    }
   }
 }

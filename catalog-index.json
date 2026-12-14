@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 45,
+  "count": 46,
   "categoryCount": 11,
   "tools": [
     {
@@ -3290,6 +3290,82 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "openaeo",
+      "catalogId": "EH-000055",
+      "name": "OpenAEO",
+      "aliases": [
+        "OpenAEO",
+        "openaeo",
+        "wespreadjam/openaeo"
+      ],
+      "description": {
+        "en": "OpenAEO guides an AI assistant through a review of how your product appears in AI answers. It helps collect customer questions, compare recommendations with competitors and turn source evidence into a list of website fixes.",
+        "ru": "OpenAEO задаёт ИИ-помощнику порядок проверки: как ваш продукт выглядит в ответах ИИ. Он помогает собрать вопросы клиентов, сравнить рекомендации с конкурентами и составить список правок сайта со ссылками на источники.",
+        "ro": "OpenAEO îi arată asistentului AI cum să verifice prezența produsului tău în răspunsuri. Te ajută să aduni întrebările clienților, să compari recomandările cu cele ale concurenților și să pregătești o listă de corecturi pentru site, cu surse."
+      },
+      "how": {
+        "en": "OpenAEO guides an AI assistant through a review of how your product appears in AI answers. It helps collect customer questions, compare recommendations with competitors and turn source evidence into a list of website fixes.",
+        "ru": "OpenAEO задаёт ИИ-помощнику порядок проверки: как ваш продукт выглядит в ответах ИИ. Он помогает собрать вопросы клиентов, сравнить рекомендации с конкурентами и составить список правок сайта со ссылками на источники.",
+        "ro": "Proprietarul unei firme de montaj de ferestre vrea să afle ce firme recomandă AI cumpărătorilor din oraș. Oferă site-ul, zona și serviciile, apoi verifică răspunsurile salvate și paginile citate. Este un exemplu de lucru, nu rezultatul verificării unei firme reale."
+      },
+      "example": {
+        "en": "Illustrative brief: audit our window installation website for buyers in Chișinău. Prepare questions in Romanian and Russian without the company name. Record which businesses are recommended and which pages support each recommendation. Propose fixes without publishing them.",
+        "ru": "Учебное задание: проверь наш сайт по установке окон для покупателей в Кишинёве. Подготовь вопросы на румынском и русском без названия компании. Запиши, какие фирмы рекомендуют и какими страницами подтверждён ответ. Предложи правки без публикации.",
+        "ro": "Exemplu: verifică site-ul nostru de montaj de ferestre pentru cumpărătorii din Chișinău. Pregătește întrebări în română și rusă fără numele firmei. Notează firmele recomandate și paginile care susțin răspunsul. Propune corecturi fără să le publici."
+      },
+      "advice": {
+        "en": "Begin with one website, one customer group and the country where you sell.",
+        "ru": "Начните с одного сайта, одной группы клиентов и страны, где вы работаете.",
+        "ro": "Începe cu un site, un grup de clienți și țara în care vinzi."
+      },
+      "tasks": {
+        "en": [
+          "check AI search visibility",
+          "AEO SEO audit",
+          "does ChatGPT recommend my business",
+          "compare AI recommendations",
+          "Check AI recommendations"
+        ],
+        "ru": [
+          "проверить видимость бизнеса в ответах ИИ",
+          "AEO SEO аудит",
+          "рекомендует ли ChatGPT мою компанию",
+          "продвижение в ИИ поиске",
+          "Проверить рекомендации ИИ"
+        ],
+        "ro": [
+          "verifică prezența firmei în răspunsurile AI",
+          "audit AEO SEO",
+          "recomandă ChatGPT afacerea mea",
+          "compară recomandările AI"
+        ]
+      },
+      "categories": [
+        "agents"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/openaeo/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/skills/openaeo/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/skills/openaeo/"
+      },
+      "source": {
+        "url": "https://github.com/wespreadjam/openaeo",
+        "kind": "github",
+        "documentation": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/openaeo.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/openaeo-768.webp",
+        "caption": {
+          "en": "Concept artwork: glass answer panels, a copper marker and source documents.",
+          "ru": "Концептуальная иллюстрация: стеклянные панели ответов, медная метка и документы-источники.",
+          "ro": "Ilustrație conceptuală: panouri de sticlă, un marcaj de cupru și documente-sursă."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -3471,7 +3547,8 @@
         "orca",
         "awesome-design-md",
         "superpowers",
-        "stitch-skills"
+        "stitch-skills",
+        "openaeo"
       ],
       "sections": [
         {
@@ -3517,7 +3594,8 @@
             "humanizer-ru",
             "awesome-design-md",
             "superpowers",
-            "stitch-skills"
+            "stitch-skills",
+            "openaeo"
           ],
           "imageFrom": "agents"
         },
@@ -4984,7 +5062,8 @@
             "ponytail",
             "romanian-humanizer",
             "humanizer-ru",
-            "superpowers"
+            "superpowers",
+            "openaeo"
           ]
         },
         {
