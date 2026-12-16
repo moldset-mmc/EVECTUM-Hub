@@ -1,0 +1,111 @@
+/* Only the Secure MCP Tunnel client guide and its compact card load this stylesheet. */
+.hub-guide .hub-guide-steps > li:last-child { padding-bottom: 12px; }
+.hub-guide-checks { padding-top: 12px; }
+.hub-guide-checks > details:first-child > summary { padding-top: 8px; }
+.hub-guide :is(p, li, dd, blockquote) { text-wrap: pretty; }
+.hub-guide .hub-guide-content p,
+.hub-guide .hub-guide-content dd { max-width: 64ch; }
+.hub-guide-content > .ev-plain {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #d7dfe2;
+  border-radius: 0;
+  margin: 0 -12px 20px;
+  padding: 0 12px 12px;
+}
+.hub-guide-content > .ev-plain summary { min-height: 44px; padding: 10px 0; }
+.hub-guide-content > .ev-plain summary:hover { color: #225b60; }
+.hub-guide .hub-product-art figcaption { font-size: 12px; }
+.hub-guide .hub-guide-scene { margin-inline: 0; }
+.hub-guide .demo-panel p { line-height: 1.65; }
+.hub-guide .ev-languages a { min-width: 44px; min-height: 44px; }
+.hub-guide .hub-walkthrough.demo-ready .hub-workflow-map { display: none; }
+.hub-guide .demo-tabs { counter-reset: step; }
+.hub-guide .demo-tab:not([hidden]) { display: flex; align-items: center; gap: 10px; counter-increment: step; padding-inline: 12px; }
+.hub-guide .demo-tab::before {
+  content: counter(step);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding-right: 10px;
+  border-right: 1px solid currentColor;
+}
+.hub-guide .tunnel-back { display: none; }
+
+@media (max-width: 1100px), (pointer: coarse) {
+  /* One set of outer gutters keeps the header, art and controls aligned. */
+  #quick-catalog {
+    padding: 8px 18px 16px;
+    margin-left: env(safe-area-inset-left);
+    margin-right: env(safe-area-inset-right);
+  }
+  #quick-catalog .qc-header { background: var(--qc-paper); }
+  #quick-catalog .qc-header > div, #quick-catalog .qc-shell { padding-inline: 0; }
+  #quick-catalog .qc-header > div { flex-wrap: wrap; gap: 4px 8px; padding-bottom: 8px; }
+  #quick-catalog .qc-shell { padding-bottom: max(16px, env(safe-area-inset-bottom)); }
+  #quick-catalog .qc-product-art { height: auto; aspect-ratio: 1.7; object-position: center; }
+  #quick-catalog .qc-product h1 { font-size: clamp(28px, 5vw, 38px); text-wrap: balance; }
+  html[data-full-guide] .hub-guide .tunnel-back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #225b60;
+  }
+  .hub-guide #guide-top { scroll-margin-top: 84px; }
+  .hub-guide #guide-top:focus-visible { outline: 2px solid #45667e; outline-offset: 4px; border-radius: 3px; }
+  #quick-catalog .ev-plain {
+    background: #f1f5f6;
+    padding: 10px 16px;
+    margin: 0 0 20px;
+    border-radius: 12px;
+  }
+  #quick-catalog .ev-plain summary { padding-block: 8px; }
+  #quick-catalog .ev-plain dd { line-height: 1.6; }
+  #quick-catalog .qc-more { margin-top: 18px; }
+}
+@media (max-width: 600px) {
+  .hub-guide .hub-guide-demo .hub-walkthrough { padding: 18px 14px; }
+  .hub-guide .demo-tabs { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .hub-guide .demo-tab { min-width: 0; text-align: left; }
+  .hub-guide .hub-guide-scene { padding: 16px; }
+  .hub-guide .hub-guide-checks summary svg { flex-shrink: 0; }
+}
+@media (max-width: 370px) {
+  #quick-catalog { padding-inline: 12px; }
+  .hub-guide .hub-brand { font-size: 15px; gap: 5px; }
+  .hub-guide .hub-brand svg { width: 24px; }
+  .hub-guide .hub-header-inner { column-gap: 6px; }
+}
+
+.hub-guide .demo-panel .hub-guide-scene {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 24px;
+  padding: 20px 24px;
+  border: 0;
+  background: #fff;
+  color: #1d3436;
+}
+.hub-guide .hub-guide-scene .labs-example-facts,
+.hub-guide .hub-guide-scene .hub-guide-scene-title { margin: 0; }
+.hub-guide .hub-guide-scene .labs-example-facts > div { margin: 0; padding: 0; text-align: right; }
+.hub-guide .hub-guide-scene .labs-example-facts dd {
+  font-size: 1.625rem;
+  line-height: 1.3;
+  font-weight: 650;
+  color: #793e11;
+  margin: 0;
+}
+.hub-guide .hub-guide-steps p { overflow-wrap: anywhere; }
+.hub-guide .hub-guide-section code { overflow-wrap: normal; }
+.hub-guide .hub-product-copy h1 { text-wrap: balance; }
+@media (max-width: 600px) {
+  .hub-guide .demo-panel .hub-guide-scene { grid-template-columns: minmax(0,1fr); padding: 14px 16px; }
+  .hub-guide .hub-guide-scene .labs-example-facts > div { text-align: left; }
+}
+@media (scripting: none) {
+  html:not([data-full-guide]) #quick-catalog { display: none; }
+  html:not([data-full-guide]) .qc-original { display: contents !important; }
+}

@@ -280,5 +280,11 @@
     "how": "optimizerDuck este un utilitar gratuit pentru Windows 10 și 11. Adună programele de pornire, sarcinile programate, curățarea discului, eliminarea aplicațiilor preinstalate alese și setările sistemului. Tu alegi fiecare schimbare. Programul arată starea curentă, iar fișele setărilor explică efectele lor.",
     "example": "Exemplu: la fiecare conectare pe calculatorul de lucru pornește o aplicație pentru jocuri, de care ai nevoie doar în weekend. Găsește-o în Startup Manager, verifică unde se află fișierul și oprește pornirea automată. La următoarea conectare, verifică dacă a rămas închisă și dacă o poți deschide manual.",
     "tip": "Descarcă fișierul x64 sau ARM64 din pagina oficială de versiuni și rulează-l cu drepturi de administrator. Înainte să schimbi setările sistemului, creează un punct de restaurare Windows. Începe cu o singură schimbare pe care o înțelegi."
+  },
+  "tunnel-client": {
+    "lead": "Conectează ChatGPT sau Codex la un server MCP din rețeaua ta fără să expui serverul pe internet.",
+    "how": "Un coleg întreabă în ChatGPT dacă o comandă e gata. Serverul MCP din rețeaua firmei poate verifica starea comenzii în CRM. Clientul OpenAI inițiază conexiunea din interiorul rețelei, preia cererea, o trimite serverului și transmite răspunsul înapoi.",
+    "example": "Scrie într-o conversație de probă „Apelează instrumentul uppercase prin tunelul ales. Trimite-i textul hub”.",
+    "tip": "Întreabă administratorul dacă organizația are acces la Tunnels. Încearcă uppercase cu un cuvânt de probă înainte de a conecta aplicațiile firmei."
   }
 }

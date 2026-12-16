@@ -1019,5 +1019,22 @@
       "ru": "Помоги проверить автозагрузку Windows. Объясни назначение одной выбранной записи и способ проверки. Перед изменением системных настроек запроси подтверждение.",
       "ro": "Ajută-mă să verific programele care pornesc cu Windows. Explică rolul unei singure intrări și cum o verific. Cere acordul înainte să schimbi setările sistemului."
     }
+  },
+  "tunnel-client": {
+    "task": {
+      "en": "Connect a private MCP server",
+      "ru": "Подключить частный MCP-сервер",
+      "ro": "Conectează un server MCP privat"
+    },
+    "description": {
+      "en": "Connect ChatGPT or Codex to a private MCP server without putting the server on the public internet.",
+      "ru": "Подключите ChatGPT или Codex к MCP-серверу внутри вашей сети без открытого доступа из интернета.",
+      "ro": "Conectează ChatGPT sau Codex la un server MCP din rețeaua ta fără să expui serverul pe internet."
+    },
+    "prompt": {
+      "en": "Explain how to test an OpenAI MCP tunnel with the built-in uppercase tool. Use the word hub and tell me how to verify the tool call. Do not ask for keys.",
+      "ru": "Объясни, как проверить MCP-туннель OpenAI встроенным инструментом uppercase на слове hub. Покажи, как убедиться, что инструмент сработал. Не запрашивай ключи.",
+      "ro": "Explică-mi cum să verific un tunel MCP de la OpenAI cu instrumentul inclus uppercase și cuvântul hub. Cum verific dacă a avut loc apelul? Nu îmi cere chei."
+    }
   }
 }

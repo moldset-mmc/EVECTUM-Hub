@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 47,
+  "count": 48,
   "categoryCount": 11,
   "tools": [
     {
@@ -3446,6 +3446,85 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "tunnel-client",
+      "catalogId": "EH-000057",
+      "name": "Secure MCP Tunnel client",
+      "aliases": [
+        "Secure MCP Tunnel client",
+        "tunnel-client",
+        "openai/tunnel-client"
+      ],
+      "description": {
+        "en": "Say a sales rep asks ChatGPT about an order. An internal MCP server can look up its status in the CRM. The OpenAI client runs inside your network, retrieves the request over an outbound connection and sends the answer back.",
+        "ru": "Менеджер спрашивает в ChatGPT, готов ли заказ. Внутренний MCP-сервер умеет искать статус в CRM. Клиент OpenAI сам устанавливает исходящее соединение, получает вопрос, передаёт его серверу и возвращает ответ.",
+        "ro": "Conectează ChatGPT sau Codex la un server MCP din rețeaua ta fără să expui serverul pe internet."
+      },
+      "how": {
+        "en": "Say a sales rep asks ChatGPT about an order. An internal MCP server can look up its status in the CRM. The OpenAI client runs inside your network, retrieves the request over an outbound connection and sends the answer back.",
+        "ru": "Менеджер спрашивает в ChatGPT, готов ли заказ. Внутренний MCP-сервер умеет искать статус в CRM. Клиент OpenAI сам устанавливает исходящее соединение, получает вопрос, передаёт его серверу и возвращает ответ.",
+        "ro": "Un coleg întreabă în ChatGPT dacă o comandă e gata. Serverul MCP din rețeaua firmei poate verifica starea comenzii în CRM. Clientul OpenAI inițiază conexiunea din interiorul rețelei, preia cererea, o trimite serverului și transmite răspunsul înapoi."
+      },
+      "example": {
+        "en": "Ask in a test chat, “Use the uppercase tool through the selected tunnel. Send it the text hub.”",
+        "ru": "В тестовом чате напишите «Вызови инструмент uppercase через выбранный туннель. Передай ему текст hub».",
+        "ro": "Scrie într-o conversație de probă „Apelează instrumentul uppercase prin tunelul ales. Trimite-i textul hub”."
+      },
+      "advice": {
+        "en": "Ask your administrator whether your organization has access to Tunnels. Try uppercase on a test word before connecting any business tools.",
+        "ru": "Уточните у администратора, доступен ли вашей организации раздел Tunnels. Сначала попробуйте uppercase на учебном слове.",
+        "ro": "Întreabă administratorul dacă organizația are acces la Tunnels. Încearcă uppercase cu un cuvânt de probă înainte de a conecta aplicațiile firmei."
+      },
+      "tasks": {
+        "en": [
+          "OpenAI tunnel client",
+          "Secure MCP Tunnel",
+          "connect private MCP server to ChatGPT",
+          "Codex localhost",
+          "Responses API AgentKit",
+          "Connect a private MCP server"
+        ],
+        "ru": [
+          "OpenAI tunnel client",
+          "туннель MCP",
+          "подключить локальный MCP-сервер к ChatGPT",
+          "Codex частная сеть",
+          "Responses API AgentKit",
+          "Подключить частный MCP-сервер"
+        ],
+        "ro": [
+          "OpenAI tunnel client",
+          "tunel MCP",
+          "conectează un server MCP local la ChatGPT",
+          "Codex în rețea privată",
+          "Responses API AgentKit"
+        ]
+      },
+      "categories": [
+        "mcp"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/tunnel-client/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/mcp/service-connectors/tunnel-client/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/mcp/service-connectors/tunnel-client/"
+      },
+      "source": {
+        "url": "https://github.com/openai/tunnel-client",
+        "kind": "github",
+        "documentation": "https://github.com/openai/tunnel-client/blob/72a71696e39463b60e1b9a9eb87fe98d75c3aec1/docs/onboarding.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/tunnel-client.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/tunnel-client-768.webp",
+        "caption": {
+          "en": "An amber capsule inside a glass tube linking two graphite modules. Concept artwork.",
+          "ru": "Янтарная капсула в стеклянной трубке между двумя графитовыми модулями. Концептуальная иллюстрация.",
+          "ro": "O capsulă de culoarea chihlimbarului într-un tub de sticlă între două module gri. Ilustrație conceptuală."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4166,7 +4245,8 @@
         "pencil",
         "omniget",
         "ui-skills",
-        "mcp-use"
+        "mcp-use",
+        "tunnel-client"
       ],
       "sections": [
         {
@@ -4231,7 +4311,8 @@
           },
           "tools": [
             "omniget",
-            "mcp-use"
+            "mcp-use",
+            "tunnel-client"
           ],
           "imageFrom": "mcp"
         }
@@ -5043,7 +5124,8 @@
           },
           "tools": [
             "omniget",
-            "mcp-use"
+            "mcp-use",
+            "tunnel-client"
           ]
         }
       ]

@@ -1168,5 +1168,35 @@
       "ru": "Жёлтая керамическая утка рядом с тремя металлическими переключателями на платиновом пульте. Концептуальная иллюстрация.",
       "ro": "O rață galbenă din ceramică lângă trei comutatoare metalice pe un pupitru de culoarea platinei. Ilustrație conceptuală."
     }
+  },
+  "tunnel-client": {
+    "terms": {
+      "en": [
+        "OpenAI tunnel client",
+        "Secure MCP Tunnel",
+        "connect private MCP server to ChatGPT",
+        "Codex localhost",
+        "Responses API AgentKit"
+      ],
+      "ru": [
+        "OpenAI tunnel client",
+        "туннель MCP",
+        "подключить локальный MCP-сервер к ChatGPT",
+        "Codex частная сеть",
+        "Responses API AgentKit"
+      ],
+      "ro": [
+        "OpenAI tunnel client",
+        "tunel MCP",
+        "conectează un server MCP local la ChatGPT",
+        "Codex în rețea privată",
+        "Responses API AgentKit"
+      ]
+    },
+    "art": {
+      "en": "An amber capsule inside a glass tube linking two graphite modules. Concept artwork.",
+      "ru": "Янтарная капсула в стеклянной трубке между двумя графитовыми модулями. Концептуальная иллюстрация.",
+      "ro": "O capsulă de culoarea chihlimbarului într-un tub de sticlă între două module gri. Ilustrație conceptuală."
+    }
   }
 }

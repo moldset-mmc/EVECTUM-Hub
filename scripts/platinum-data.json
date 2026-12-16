@@ -68,7 +68,8 @@
     "crossdesk": "assets/platinum/crossdesk-768.webp",
     "voicebox": "assets/platinum/voicebox-768.webp",
     "openaeo": "assets/platinum/openaeo.webp",
-    "optimizerduck": "assets/platinum/optimizerduck.webp"
+    "optimizerduck": "assets/platinum/optimizerduck.webp",
+    "tunnel-client": "assets/platinum/tunnel-client.webp"
   },
   "categories": [
     {
@@ -625,7 +626,8 @@
           },
           "tools": [
             "omniget",
-            "mcp-use"
+            "mcp-use",
+            "tunnel-client"
           ]
         }
       ],
@@ -633,7 +635,8 @@
         "pencil",
         "omniget",
         "ui-skills",
-        "mcp-use"
+        "mcp-use",
+        "tunnel-client"
       ]
     },
     {
@@ -8820,6 +8823,193 @@
           "ro": "O rață galbenă din ceramică lângă trei comutatoare metalice pe un pupitru de culoarea platinei. Ilustrație conceptuală."
         }
       }
+    },
+    {
+      "id": "tunnel-client",
+      "name": "Secure MCP Tunnel client",
+      "art": "tunnel-client",
+      "poster": "tunnel-client",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена",
+        "ro": "Documentație consultată"
+      },
+      "meta": "EH-000057 · Apache-2.0",
+      "type": {
+        "en": "MCP tunnel client by OpenAI",
+        "ru": "Клиент MCP-туннеля от OpenAI",
+        "ro": "Client OpenAI pentru tuneluri MCP"
+      },
+      "lead": {
+        "en": "Connect ChatGPT or Codex to a private MCP server without putting the server on the public internet.",
+        "ru": "Подключите ChatGPT или Codex к MCP-серверу внутри вашей сети без открытого доступа из интернета.",
+        "ro": "Conectează ChatGPT sau Codex la un server MCP din rețeaua ta fără să expui serverul pe internet."
+      },
+      "desc": {
+        "en": "Say a sales rep asks ChatGPT about an order. An internal MCP server can look up its status in the CRM. The OpenAI client runs inside your network, retrieves the request over an outbound connection and sends the answer back.",
+        "ru": "Менеджер спрашивает в ChatGPT, готов ли заказ. Внутренний MCP-сервер умеет искать статус в CRM. Клиент OpenAI сам устанавливает исходящее соединение, получает вопрос, передаёт его серверу и возвращает ответ.",
+        "ro": "Un coleg întreabă în ChatGPT dacă o comandă e gata. Serverul MCP din rețeaua firmei poate verifica starea comenzii în CRM. Clientul OpenAI inițiază conexiunea din interiorul rețelei, preia cererea, o trimite serverului și transmite răspunsul înapoi."
+      },
+      "repo": "https://github.com/openai/tunnel-client",
+      "url": "https://github.com/openai/tunnel-client",
+      "route": "mcp/service-connectors/tunnel-client",
+      "categories": [
+        "mcp"
+      ],
+      "evidence": {
+        "en": "We reviewed the OpenAI v0.0.23 documentation and licence. We have not run the client or tested a live tunnel.",
+        "ru": "Изучили документацию OpenAI и лицензию версии 0.0.23. Клиент не запускали, соединение не проверяли.",
+        "ro": "Am citit documentația OpenAI și licența versiunii 0.0.23. Nu am pornit clientul și nu am testat conexiunea."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Look up a test order",
+            "ru": "Статус учебного заказа",
+            "ro": "Starea unei comenzi de probă"
+          },
+          "desc": {
+            "en": "A team can check order status from a chat if it already has an MCP tool with permission to read that field. Compare the answer for a test order with the record in the CRM.",
+            "ru": "Если в компании есть MCP-инструмент для чтения статуса заказа, менеджер может запросить его из чата. Для проверки возьмите учебный заказ и сверьте результат с записью в CRM.",
+            "ro": "Dacă firma are deja un instrument MCP care poate citi starea comenzilor, colegii pot cere această informație din chat. Alege o comandă de probă și compară răspunsul cu ce apare în CRM."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Get the client",
+            "ru": "Скачайте клиент",
+            "ro": "Descarcă aplicația"
+          },
+          "desc": {
+            "en": "Open Tunnels in OpenAI Platform, download the supported build for your system and open its quickstart help in a terminal.",
+            "ru": "Откройте Tunnels на платформе OpenAI. Скачайте рекомендованную сборку для своей системы и откройте краткую справку в терминале.",
+            "ro": "Deschide Tunnels pe platforma OpenAI. Descarcă versiunea recomandată pentru sistemul tău și deschide ghidul scurt în terminal."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Set the two local variables",
+            "ru": "Задайте две переменные окружения",
+            "ro": "Setează cele două variabile de mediu"
+          },
+          "desc": {
+            "en": "Set CONTROL_PLANE_TUNNEL_ID to the full tunnel ID and CONTROL_PLANE_API_KEY to the runtime key. Keep the key out of chat. Reserve the admin key for management tasks.",
+            "ru": "В CONTROL_PLANE_TUNNEL_ID укажите полный ID туннеля, в CONTROL_PLANE_API_KEY — рабочий ключ. Храните ключ вне чата. Ключ администратора нужен только для управления.",
+            "ro": "Pune ID-ul complet al tunelului în CONTROL_PLANE_TUNNEL_ID și cheia de rulare în CONTROL_PLANE_API_KEY. Nu trimite cheia în chat. Păstrează cheia de administrator pentru gestiunea tunelurilor."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Start the built-in demo",
+            "ru": "Запустите встроенный пример",
+            "ro": "Pornește exemplul inclus"
+          },
+          "desc": {
+            "en": "Run this command and leave the process open. Append /readyz to the local health_url printed at startup. HTTP 200 means the client is ready.",
+            "ru": "Выполните команду и оставьте процесс запущенным. Добавьте /readyz к локальному адресу health_url из сообщения о запуске. Код HTTP 200 означает, что клиент готов.",
+            "ro": "Execută comanda și lasă procesul pornit. Adaugă /readyz la adresa locală health_url afișată la pornire. Codul HTTP 200 arată că aplicația e pregătită."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "The client is not ready",
+            "ru": "Клиент не готов",
+            "ro": "Aplicația nu e pregătită"
+          },
+          "desc": {
+            "en": "Read the startup log. Check the full tunnel ID and outbound connection. For HTTP 401 or 403, check the runtime key and its Read and Use permissions.",
+            "ru": "Откройте журнал запуска. Сверьте полный ID туннеля и проверьте исходящее соединение. При ошибке 401 или 403 проверьте рабочий ключ и права Read и Use.",
+            "ro": "Citește jurnalul de pornire. Verifică ID-ul complet și conexiunea către OpenAI. La eroarea 401 sau 403, verifică cheia de rulare și drepturile Read și Use."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "The tool is missing",
+            "ru": "Инструмента нет в списке",
+            "ro": "Instrumentul lipsește"
+          },
+          "desc": {
+            "en": "Keep the client running, check the organization and tunnel selected in ChatGPT, then reload the list of tools.",
+            "ru": "Убедитесь, что клиент работает. Проверьте организацию и туннель в ChatGPT, затем обновите список инструментов.",
+            "ro": "Verifică dacă aplicația rulează și dacă ai ales organizația și tunelul potrivite în ChatGPT. Reîncarcă lista de instrumente."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "You need a real server",
+            "ru": "Нужен свой сервер",
+            "ro": "Ai nevoie de propriul server"
+          },
+          "desc": {
+            "en": "Stop the demo. Follow the onboarding guide to configure a separate profile for Streamable HTTP or stdio. Test with a read-only tool and sample data.",
+            "ru": "Остановите демонстрацию. По инструкции OpenAI создайте отдельный профиль для Streamable HTTP или stdio. Начните с инструмента только для чтения и учебных данных.",
+            "ro": "Oprește demonstrația. Urmează ghidul OpenAI și creează un profil separat pentru Streamable HTTP sau stdio. Începe cu date de probă și un instrument care permite doar citirea."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Select your tunnel",
+            "ru": "Выберите туннель",
+            "ro": "Alege tunelul"
+          },
+          "desc": {
+            "en": "In ChatGPT connector settings, select your test tunnel and check the tool list for uppercase.",
+            "ru": "В настройках подключений ChatGPT выберите тестовый туннель. Найдите uppercase в списке инструментов.",
+            "ro": "În setările conexiunilor din ChatGPT, alege tunelul de probă și caută uppercase în lista de instrumente."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Call uppercase",
+            "ru": "Вызовите uppercase",
+            "ro": "Apelează uppercase"
+          },
+          "desc": {
+            "en": "Ask ChatGPT to use the connected uppercase tool on the word “hub”. Open the tool call to see which text it received.",
+            "ru": "Попросите ChatGPT вызвать подключённый инструмент uppercase для слова «hub». Откройте сведения о вызове и проверьте переданный текст.",
+            "ro": "Cere-i lui ChatGPT să folosească instrumentul conectat uppercase pentru cuvântul „hub”. Deschide detaliile apelului și verifică textul primit."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Check the reply",
+            "ru": "Сверьте ответ",
+            "ro": "Verifică răspunsul"
+          },
+          "desc": {
+            "en": "Look for “HUB” in the tool response. ChatGPT can change the case on its own, so the chat message alone proves nothing about the connection.",
+            "ru": "В ответе инструмента должно быть «HUB». Сам ChatGPT тоже умеет менять регистр, поэтому одного сообщения в чате для проверки мало.",
+            "ro": "Caută „HUB” în răspunsul instrumentului. ChatGPT poate scrie cu majuscule și singur, așa că mesajul din chat nu confirmă conexiunea."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/tunnel-client.webp",
+        "small": "assets/platinum/tunnel-client-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "An amber capsule inside a glass tube linking two graphite modules. Concept artwork.",
+          "ru": "Янтарная капсула в стеклянной трубке между двумя графитовыми модулями. Концептуальная иллюстрация.",
+          "ro": "O capsulă de culoarea chihlimbarului într-un tub de sticlă între două module gri. Ilustrație conceptuală."
+        }
+      }
     }
   ],
   "icons": {
@@ -9146,6 +9336,10 @@
       "height": 1024
     },
     "optimizerduck": {
+      "width": 1536,
+      "height": 1024
+    },
+    "tunnel-client": {
       "width": 1536,
       "height": 1024
     }
