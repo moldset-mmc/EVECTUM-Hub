@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 48,
+  "count": 49,
   "categoryCount": 11,
   "tools": [
     {
@@ -3525,6 +3525,76 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "trusttunnel",
+      "catalogId": "EH-000059",
+      "name": "TrustTunnel",
+      "aliases": [
+        "TrustTunnel",
+        "trusttunnel",
+        "TrustTunnel/TrustTunnel"
+      ],
+      "description": {
+        "en": "An administrator sets up a Linux server and gives a colleague a client configuration. The colleague imports it on a phone or computer, connects, and checks that the intended traffic uses the server.",
+        "ru": "Администратор настраивает сервер Linux и передаёт коллеге настройки подключения. Коллега импортирует их на телефоне или компьютере, подключается и проверяет, что нужный трафик идёт через сервер.",
+        "ro": "TrustTunnel conectează dispozitivul tău la un server VPN pe care îl administrezi. Protocolul cu sursă deschisă a fost dezvoltat inițial pentru AdGuard VPN."
+      },
+      "how": {
+        "en": "An administrator sets up a Linux server and gives a colleague a client configuration. The colleague imports it on a phone or computer, connects, and checks that the intended traffic uses the server.",
+        "ru": "Администратор настраивает сервер Linux и передаёт коллеге настройки подключения. Коллега импортирует их на телефоне или компьютере, подключается и проверяет, что нужный трафик идёт через сервер.",
+        "ro": "Administratorul configurează un server Linux și îi trimite unui coleg setările de conectare. Colegul le importă pe telefon sau pe calculator, se conectează și verifică dacă traficul dorit trece prin server."
+      },
+      "example": {
+        "en": "An administrator sets up a Linux server and gives a colleague a client configuration. The colleague imports it on a phone or computer, connects, and checks that the intended traffic uses the server.",
+        "ru": "Администратор настраивает сервер Linux и передаёт коллеге настройки подключения. Коллега импортирует их на телефоне или компьютере, подключается и проверяет, что нужный трафик идёт через сервер.",
+        "ro": "Celor care vor să administreze un VPN propriu și pot întreține un server. Exemplu: administratorul pregătește accesul pentru un coleg aflat în deplasare, iar colegul verifică mai întâi ruta pe un dispozitiv de test. Este un scenariu de utilizare, nu un test efectuat de EVECTUM."
+      },
+      "advice": {
+        "en": "Open the official endpoint release, choose the archive for your platform and read the release-signature verification guide before running its binaries.",
+        "ru": "Откройте официальный выпуск сервера, выберите архив для своей системы и прочитайте инструкцию проверки подписи до запуска файлов.",
+        "ro": "Pe propriul dispozitiv de test, compară adresa IP publică înainte și după conectare. Verifică separat DNS-ul și adresele excluse. Schimbarea IP-ului nu dovedește singură confidențialitatea."
+      },
+      "tasks": {
+        "en": [
+          "set up your own VPN server",
+          "connect a phone to your VPN",
+          "Your own VPN endpoint"
+        ],
+        "ru": [
+          "настроить свой VPN-сервер",
+          "подключить телефон к своему VPN",
+          "VPN на своём сервере"
+        ],
+        "ro": [
+          "configurează propriul server VPN",
+          "conectează telefonul la VPN"
+        ]
+      },
+      "categories": [
+        "infrastructure"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/trusttunnel/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/infrastructure/hosting/trusttunnel/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/infrastructure/hosting/trusttunnel/"
+      },
+      "source": {
+        "url": "https://github.com/TrustTunnel/TrustTunnel",
+        "kind": "github",
+        "documentation": "https://github.com/TrustTunnel/TrustTunnel/blob/v1.3.1/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/trusttunnel.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/trusttunnel-768.webp",
+        "caption": {
+          "en": "Concept illustration of a protected communications channel; not a product screenshot.",
+          "ru": "Образ защищённого канала связи. Концептуальная иллюстрация, а не снимок программы.",
+          "ro": "Ilustrație conceptuală a unui canal de comunicații protejat, nu o captură din program."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4592,7 +4662,8 @@
         }
       },
       "tools": [
-        "crossdesk"
+        "crossdesk",
+        "trusttunnel"
       ],
       "sections": [
         {
@@ -4632,7 +4703,9 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/infrastructure/hosting/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/infrastructure/hosting/"
           },
-          "tools": [],
+          "tools": [
+            "trusttunnel"
+          ],
           "imageFrom": "infrastructure"
         },
         {
@@ -5292,6 +5365,47 @@
           "tools": [
             "crossdesk",
             "optimizerduck"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "name": {
+        "en": "Infrastructure",
+        "ru": "Инфраструктура",
+        "ro": "Funcționarea sistemelor"
+      },
+      "description": {
+        "en": "Publish and maintain the services your projects depend on.",
+        "ru": "Публикуйте и обслуживайте сервисы, от которых зависят ваши проекты.",
+        "ro": "Publică și menține serviciile de care depind proiectele tale."
+      },
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/infrastructure/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/infrastructure/"
+      },
+      "sections": [
+        {
+          "id": "hosting",
+          "name": {
+            "en": "Hosting",
+            "ru": "Хостинг",
+            "ro": "Găzduire"
+          },
+          "description": {
+            "en": "Host services and manage who can reach them.",
+            "ru": "Размещайте сервисы и управляйте доступом.",
+            "ro": "Găzduiește servicii și gestionează cine le poate ajunge."
+          },
+          "pages": {
+            "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/",
+            "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/infrastructure/hosting/",
+            "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/infrastructure/hosting/"
+          },
+          "tools": [
+            "trusttunnel"
           ]
         }
       ]

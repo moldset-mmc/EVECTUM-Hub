@@ -1198,5 +1198,26 @@
       "ru": "Янтарная капсула в стеклянной трубке между двумя графитовыми модулями. Концептуальная иллюстрация.",
       "ro": "O capsulă de culoarea chihlimbarului într-un tub de sticlă între două module gri. Ilustrație conceptuală."
     }
+  },
+  "trusttunnel": {
+    "terms": {
+      "en": [
+        "set up your own VPN server",
+        "connect a phone to your VPN"
+      ],
+      "ru": [
+        "настроить свой VPN-сервер",
+        "подключить телефон к своему VPN"
+      ],
+      "ro": [
+        "configurează propriul server VPN",
+        "conectează telefonul la VPN"
+      ]
+    },
+    "art": {
+      "en": "Concept illustration of a protected communications channel; not a product screenshot.",
+      "ru": "Образ защищённого канала связи. Концептуальная иллюстрация, а не снимок программы.",
+      "ro": "Ilustrație conceptuală a unui canal de comunicații protejat, nu o captură din program."
+    }
   }
 }

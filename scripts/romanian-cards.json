@@ -286,5 +286,11 @@
     "how": "Un coleg întreabă în ChatGPT dacă o comandă e gata. Serverul MCP din rețeaua firmei poate verifica starea comenzii în CRM. Clientul OpenAI inițiază conexiunea din interiorul rețelei, preia cererea, o trimite serverului și transmite răspunsul înapoi.",
     "example": "Scrie într-o conversație de probă „Apelează instrumentul uppercase prin tunelul ales. Trimite-i textul hub”.",
     "tip": "Întreabă administratorul dacă organizația are acces la Tunnels. Încearcă uppercase cu un cuvânt de probă înainte de a conecta aplicațiile firmei."
+  },
+  "trusttunnel": {
+    "lead": "TrustTunnel conectează dispozitivul tău la un server VPN pe care îl administrezi. Protocolul cu sursă deschisă a fost dezvoltat inițial pentru AdGuard VPN.",
+    "how": "Administratorul configurează un server Linux și îi trimite unui coleg setările de conectare. Colegul le importă pe telefon sau pe calculator, se conectează și verifică dacă traficul dorit trece prin server.",
+    "example": "Celor care vor să administreze un VPN propriu și pot întreține un server. Exemplu: administratorul pregătește accesul pentru un coleg aflat în deplasare, iar colegul verifică mai întâi ruta pe un dispozitiv de test. Este un scenariu de utilizare, nu un test efectuat de EVECTUM.",
+    "tip": "Pe propriul dispozitiv de test, compară adresa IP publică înainte și după conectare. Verifică separat DNS-ul și adresele excluse. Schimbarea IP-ului nu dovedește singură confidențialitatea."
   }
 }

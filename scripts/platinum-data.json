@@ -69,7 +69,8 @@
     "voicebox": "assets/platinum/voicebox-768.webp",
     "openaeo": "assets/platinum/openaeo.webp",
     "optimizerduck": "assets/platinum/optimizerduck.webp",
-    "tunnel-client": "assets/platinum/tunnel-client.webp"
+    "tunnel-client": "assets/platinum/tunnel-client.webp",
+    "trusttunnel": "assets/platinum/trusttunnel.webp"
   },
   "categories": [
     {
@@ -851,7 +852,9 @@
             "en": "Host services and manage who can reach them.",
             "ru": "Размещайте сервисы и управляйте доступом."
           },
-          "tools": []
+          "tools": [
+            "trusttunnel"
+          ]
         },
         {
           "id": "reliability",
@@ -869,7 +872,8 @@
         }
       ],
       "tools": [
-        "crossdesk"
+        "crossdesk",
+        "trusttunnel"
       ]
     },
     {
@@ -9010,6 +9014,167 @@
           "ro": "O capsulă de culoarea chihlimbarului într-un tub de sticlă între două module gri. Ilustrație conceptuală."
         }
       }
+    },
+    {
+      "id": "trusttunnel",
+      "name": "TrustTunnel",
+      "art": "trusttunnel",
+      "poster": "trusttunnel",
+      "status": {
+        "en": "Documentation reviewed · Runtime not tested",
+        "ru": "Документация проверена · Работа программы не тестировалась",
+        "ro": "Documentație verificată · Programul nu a fost testat"
+      },
+      "meta": "EH-000059 · Apache-2.0",
+      "type": {
+        "en": "Self-hosted VPN",
+        "ru": "VPN на своём сервере",
+        "ro": "VPN pe propriul server"
+      },
+      "lead": {
+        "en": "TrustTunnel connects your device to a VPN server you control. The open-source protocol was originally developed for AdGuard VPN.",
+        "ru": "TrustTunnel соединяет ваше устройство с VPN-сервером, которым вы управляете. Открытый протокол первоначально разработали для AdGuard VPN.",
+        "ro": "TrustTunnel conectează dispozitivul tău la un server VPN pe care îl administrezi. Protocolul cu sursă deschisă a fost dezvoltat inițial pentru AdGuard VPN."
+      },
+      "desc": {
+        "en": "An administrator sets up a Linux server and gives a colleague a client configuration. The colleague imports it on a phone or computer, connects, and checks that the intended traffic uses the server.",
+        "ru": "Администратор настраивает сервер Linux и передаёт коллеге настройки подключения. Коллега импортирует их на телефоне или компьютере, подключается и проверяет, что нужный трафик идёт через сервер.",
+        "ro": "Administratorul configurează un server Linux și îi trimite unui coleg setările de conectare. Colegul le importă pe telefon sau pe calculator, se conectează și verifică dacă traficul dorit trece prin server."
+      },
+      "repo": "https://github.com/TrustTunnel/TrustTunnel",
+      "url": "https://github.com/TrustTunnel/TrustTunnel",
+      "route": "infrastructure/hosting/trusttunnel",
+      "categories": [
+        "infrastructure"
+      ],
+      "evidence": {
+        "en": "The software was not installed or connected. The three-stage walkthrough illustrates a process; it is not a live result. EVECTUM publishes this guide; TrustTunnel remains the work of its original authors.",
+        "ru": "Программа не устанавливалась и не подключалась. Демонстрация из трёх этапов объясняет порядок работы, а не показывает настоящий результат. EVECTUM выпускает руководство; авторство TrustTunnel принадлежит разработчикам проекта.",
+        "ro": "Programul nu a fost instalat sau conectat. Cele trei etape explică un proces; nu sunt rezultatul unei rulări reale. EVECTUM publică ghidul, iar TrustTunnel aparține autorilor proiectului."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Who it is for",
+            "ru": "Кому пригодится",
+            "ro": "Cui îi este util"
+          },
+          "desc": {
+            "en": "For people who want to operate their own VPN endpoint and can maintain a server. Example: an administrator prepares access for a travelling colleague, who checks the route on a test device before relying on it. This is a proposed workflow, not a test performed by EVECTUM.",
+            "ru": "Тем, кто хочет управлять собственным VPN и готов обслуживать сервер. Пример: администратор готовит доступ для коллеги в поездке, а коллега сначала проверяет маршрут на тестовом устройстве. Это сценарий применения, а не проведённый EVECTUM тест.",
+            "ro": "Celor care vor să administreze un VPN propriu și pot întreține un server. Exemplu: administratorul pregătește accesul pentru un coleg aflat în deplasare, iar colegul verifică mai întâi ruta pe un dispozitiv de test. Este un scenariu de utilizare, nu un test efectuat de EVECTUM."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Set up the endpoint",
+            "ru": "Как настроить сервер",
+            "ro": "Configurează serverul"
+          },
+          "desc": {
+            "en": "Open the official endpoint release, choose the archive for your platform and read the release-signature verification guide before running its binaries. Extract the archive and open its directory. Review the wizard options, then configure the endpoint. The wizard creates separate files for network settings, TLS, credentials and filtering rules. Start the endpoint with its generated settings. Export a configuration for a real account you created, using your own endpoint address. Share that configuration privately; it can contain credentials.",
+            "ru": "Откройте официальный выпуск сервера, выберите архив для своей системы и прочитайте инструкцию проверки подписи до запуска файлов. Распакуйте архив и перейдите в его каталог. Посмотрите справку мастера, затем выполните настройку. Мастер создаст отдельные файлы параметров сети, TLS, учётных данных и правил доступа. Запустите сервер с созданными настройками. Экспортируйте конфигурацию для реально созданного пользователя и своего адреса сервера. Передавайте её приватно: она может содержать пароль.",
+            "ro": "Deschide versiunea oficială a serverului, alege arhiva potrivită sistemului și citește ghidul de verificare a semnăturii înainte de a executa fișierele. Dezarhivează fișierele și deschide directorul lor. Consultă opțiunile asistentului, apoi configurează serverul. Acesta creează fișiere separate pentru rețea, TLS, datele de autentificare și regulile de acces. Pornește serverul cu setările create. Exportă configurația pentru un utilizator pe care l-ai creat și pentru adresa propriului server. Trimite configurația în privat: poate conține parola."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Connect a client",
+            "ru": "Как подключить устройство",
+            "ro": "Conectează dispozitivul"
+          },
+          "desc": {
+            "en": "Get the official client for your platform. Import the connection settings exported by the endpoint, using the relevant client guide. For the CLI, generate the client settings and start it as described in the upstream instructions; administrator privileges are needed for the system tunnel. Start with one test device. Choose whether all traffic or only selected destinations should use the endpoint. Keep an independent way to manage the server while testing routing.",
+            "ru": "Получите официальный клиент для своей системы. Импортируйте настройки, экспортированные сервером, по инструкции выбранного клиента. Для версии командной строки сначала создайте конфигурацию клиента, затем запустите его по документации. Системный туннель требует прав администратора. Начните с одного тестового устройства. Выберите, пойдёт через сервер весь трафик или только обращения к отдельным адресам. Во время проверки маршрутов сохраняйте независимый доступ к управлению сервером.",
+            "ro": "Descarcă clientul oficial pentru sistemul tău. Importă setările exportate de server, urmând ghidul clientului ales. Pentru versiunea în linie de comandă, creează mai întâi configurația clientului, apoi pornește-l conform documentației. Tunelul de sistem necesită drepturi de administrator. Începe cu un singur dispozitiv de test. Alege dacă tot traficul sau doar anumite destinații vor folosi serverul. Păstrează o cale separată de administrare a serverului cât timp verifici rutele."
+          },
+          "kind": "document"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Check and troubleshoot",
+            "ru": "Проверка и типичные проблемы",
+            "ro": "Verificări și probleme frecvente"
+          },
+          "desc": {
+            "en": "No connection: confirm the endpoint is running, its address and port are reachable, and the username, password and certificate match the exported settings. Connected, but the route looks wrong: check whether you chose a system tunnel, a SOCKS5 proxy or selective routing. Test destinations inside and outside your rule list. Certificate error: check the hostname, certificate chain and expiry. For a self-signed certificate, use the exported configuration that includes it. Before routine use, test reconnection and DNS behaviour. If you enable a kill switch in a supported client, test its behaviour when the tunnel stops.",
+            "ru": "Соединения нет: проверьте, запущен ли сервер, доступны ли адрес и порт, совпадают ли имя пользователя, пароль и сертификат с экспортированными настройками. Соединение есть, но маршрут неверный: проверьте режим — системный туннель, SOCKS5-прокси или выборочная маршрутизация. Откройте адреса из списка правил и вне его. Ошибка сертификата: проверьте имя сервера, цепочку доверия и срок действия. При самоподписанном сертификате используйте конфигурацию, в которую он включён. Перед постоянной работой проверьте повторное подключение и DNS. Если включили блокировку сети при обрыве VPN в поддерживаемом клиенте, проверьте её отдельным отключением туннеля.",
+            "ro": "Nu se conectează: verifică dacă serverul rulează, dacă adresa și portul sunt accesibile și dacă utilizatorul, parola și certificatul corespund setărilor exportate. Conexiunea există, dar ruta nu este cea dorită: verifică modul ales — tunel de sistem, proxy SOCKS5 sau rutare selectivă. Testează adrese incluse și excluse din reguli. Eroare de certificat: verifică numele serverului, lanțul de încredere și data expirării. Pentru un certificat autosemnat, folosește configurația exportată care îl include. Înainte de utilizarea curentă, verifică reconectarea și DNS-ul. Dacă activezi blocarea rețelei la întreruperea VPN-ului într-un client compatibil, testează separat această funcție."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Cost and limits",
+            "ru": "Стоимость и ограничения",
+            "ro": "Costuri și limite"
+          },
+          "desc": {
+            "en": "The endpoint is licensed under Apache 2.0. Running your own server can still incur hosting, network and domain costs. A VPN moves trust to the endpoint operator. It does not by itself guarantee anonymity, access through every network restriction or the security of the destination website. We have not measured speed, audited the code or tested a deployment. The upstream roadmap lists peer-to-peer connections between clients as planned. Do not assume it already provides a mesh network.",
+            "ru": "Сервер распространяется по лицензии Apache 2.0. Аренда сервера, трафик и домен могут потребовать оплаты. VPN переносит доверие к оператору сервера. Сам по себе он не гарантирует анонимность, прохождение любых сетевых ограничений или безопасность открываемого сайта. Скорость, код и реальное развёртывание мы не проверяли. Прямое соединение клиентов друг с другом указано в планах проекта. Рассчитывать на готовую ячеистую сеть пока не следует.",
+            "ro": "Serverul este distribuit sub licența Apache 2.0. Găzduirea, traficul și domeniul pot avea costuri. Un VPN transferă încrederea către operatorul serverului. Nu garantează singur anonimatul, trecerea prin orice restricție de rețea sau siguranța site-ului accesat. Nu am măsurat viteza, auditat codul sau testat o instalare. Conexiunile directe între clienți sunt menționate în planurile proiectului. Nu presupune că există deja o rețea de tip mesh."
+          },
+          "kind": "document"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Create the endpoint configuration",
+            "ru": "Подготовить сервер и доступ",
+            "ro": "Pregătește serverul și accesul"
+          },
+          "desc": {
+            "en": "The administrator chooses a listening address, user credentials and a TLS certificate, then exports the client's connection settings.",
+            "ru": "Администратор задаёт адрес и порт, учётную запись и TLS-сертификат, затем экспортирует настройки для клиента.",
+            "ro": "Administratorul alege adresa, portul, contul și certificatul TLS, apoi exportă setările pentru client."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Import settings into the client",
+            "ru": "Импортировать настройки в клиент",
+            "ro": "Importă setările în client"
+          },
+          "desc": {
+            "en": "The client connects to the configured endpoint. A system tunnel or SOCKS5 proxy can route traffic; selective routing depends on the client configuration.",
+            "ru": "Клиент соединяется с указанным сервером. Трафик можно направить через системный туннель или SOCKS5-прокси. Выбор отдельных сайтов зависит от настроек клиента.",
+            "ro": "Clientul se conectează la serverul indicat. Traficul poate trece printr-un tunel de sistem sau printr-un proxy SOCKS5. Rutarea selectivă depinde de configurația clientului."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Check the route you intended",
+            "ru": "Сверить маршрут трафика",
+            "ro": "Verifică traseul traficului"
+          },
+          "desc": {
+            "en": "On your own test device, compare the public IP before and after connecting. Check DNS and excluded destinations separately. An IP change alone does not prove privacy.",
+            "ru": "На своём тестовом устройстве сравните внешний IP до и после подключения. Отдельно проверьте DNS и сайты-исключения. Смена IP сама по себе не доказывает приватность.",
+            "ro": "Pe propriul dispozitiv de test, compară adresa IP publică înainte și după conectare. Verifică separat DNS-ul și adresele excluse. Schimbarea IP-ului nu dovedește singură confidențialitatea."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/trusttunnel.webp",
+        "small": "assets/platinum/trusttunnel-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Concept illustration of a protected communications channel; not a product screenshot.",
+          "ru": "Образ защищённого канала связи. Концептуальная иллюстрация, а не снимок программы.",
+          "ro": "Ilustrație conceptuală a unui canal de comunicații protejat, nu o captură din program."
+        }
+      }
     }
   ],
   "icons": {
@@ -9340,6 +9505,10 @@
       "height": 1024
     },
     "tunnel-client": {
+      "width": 1536,
+      "height": 1024
+    },
+    "trusttunnel": {
       "width": 1536,
       "height": 1024
     }

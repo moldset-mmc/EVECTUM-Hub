@@ -1036,5 +1036,22 @@
       "ru": "Объясни, как проверить MCP-туннель OpenAI встроенным инструментом uppercase на слове hub. Покажи, как убедиться, что инструмент сработал. Не запрашивай ключи.",
       "ro": "Explică-mi cum să verific un tunel MCP de la OpenAI cu instrumentul inclus uppercase și cuvântul hub. Cum verific dacă a avut loc apelul? Nu îmi cere chei."
     }
+  },
+  "trusttunnel": {
+    "task": {
+      "en": "Your own VPN endpoint",
+      "ru": "VPN на своём сервере",
+      "ro": "VPN pe propriul server"
+    },
+    "description": {
+      "en": "TrustTunnel connects your device to a VPN server you control. The open-source protocol was originally developed for AdGuard VPN. An administrator sets up a Linux server and gives a colleague a client configuration. The colleague imports it on a phone or computer, connects, and checks that the intended traffic uses the server.",
+      "ru": "TrustTunnel соединяет ваше устройство с VPN-сервером, которым вы управляете. Открытый протокол первоначально разработали для AdGuard VPN. Администратор настраивает сервер Linux и передаёт коллеге настройки подключения. Коллега импортирует их на телефоне или компьютере, подключается и проверяет, что нужный трафик идёт через сервер.",
+      "ro": "TrustTunnel conectează dispozitivul tău la un server VPN pe care îl administrezi. Protocolul cu sursă deschisă a fost dezvoltat inițial pentru AdGuard VPN. Administratorul configurează un server Linux și îi trimite unui coleg setările de conectare. Colegul le importă pe telefon sau pe calculator, se conectează și verifică dacă traficul dorit trece prin server."
+    },
+    "prompt": {
+      "en": "Help me plan a TrustTunnel setup on my own server. Ask for the server OS and client platform, then explain configuration and connection checks.",
+      "ru": "Помоги спланировать установку TrustTunnel на моём сервере. Уточни систему сервера и клиентского устройства, затем объясни настройку и проверку соединения.",
+      "ro": "Ajută-mă să pregătesc TrustTunnel pe serverul meu. Întreabă ce sistem are serverul și ce dispozitiv voi conecta, apoi explică setările și verificările conexiunii."
+    }
   }
 }

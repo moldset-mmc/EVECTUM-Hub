@@ -1,6 +1,6 @@
 # EVECTUM Hub
 
-Public catalog of 48 tools and 11 collections. Languages: EN, RU, RO.
+Public catalog of 49 tools and 11 collections. Languages: EN, RU, RO.
 
 - [Catalog JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-index.json): names, aliases, tasks, descriptions, examples, sources, and images with searchable captions in three languages.
 - [Browse tools](https://moldset-mmc.github.io/EVECTUM-Hub/tools/) · [Русский](https://moldset-mmc.github.io/EVECTUM-Hub/ru/tools/) · [Română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/tools/)
@@ -57,6 +57,7 @@ In a checkout, use node scripts/find-tool.mjs "your task". For cover art, add --
 - [OpenAEO](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/openaeo/) — check AI search visibility.
 - [optimizerDuck](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/optimizerduck/) — Windows 10 Windows 11 optimization.
 - [Secure MCP Tunnel client](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/tunnel-client/) — OpenAI tunnel client.
+- [TrustTunnel](https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/trusttunnel/) — set up your own VPN server.
 
 ## Collections
 
@@ -69,5 +70,5 @@ In a checkout, use node scripts/find-tool.mjs "your task". For cover art, add --
 - [MCP & connections](https://moldset-mmc.github.io/EVECTUM-Hub/topics/mcp/) — 5 tools.
 - [Media & creative](https://moldset-mmc.github.io/EVECTUM-Hub/topics/media/) — 10 tools.
 - [Data & analytics](https://moldset-mmc.github.io/EVECTUM-Hub/topics/data/) — 5 tools.
-- [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 1 tools.
+- [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 2 tools.
 - [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 3 tools.

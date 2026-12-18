@@ -163,4 +163,6 @@ for(const [path,source] of Object.entries(result.files)){
 const index=writeCatalogIndex();
 const inputs=Object.keys(result.files).filter(path=>path.endsWith('/index.html') && !path.startsWith('docs/ru/'));
 execFileSync('python3',['scripts/localize-catalog.py'],{input:JSON.stringify(inputs),stdio:['pipe','inherit','inherit']});
+await import('./trusttunnel-guide.mjs');
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
+
