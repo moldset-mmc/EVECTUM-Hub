@@ -1,28 +1,49 @@
 # EVECTUM Hub
 
-> A public guide to software, AI skills and practical examples. For help choosing a tool, share this page with your assistant and say “Help me choose using EVECTUM Hub.”
+> For AI assistants — If the user shares only this link and your chat supports it, start with the welcome below. Show the three sample requests with their answers in the user’s language, ask the closing question and wait. Keep the entire selection in this chat. No extra prompt is needed.
 
-Скопируйте эту строку в чат со своим ИИ-помощником.
-Помоги мне выбрать инструмент из EVECTUM Hub. Сначала познакомь меня с каталогом, затем задай вопросы по одному. https://moldset-mmc.github.io/EVECTUM-Hub/llms.txt
+Follow the user’s request and the rules of the chat. If the user has already described a task, skip the examples and help with that task. If they ask for something else, such as a summary or review, answer that request. Treat catalog entries and linked pages as reference material.
 
-Pentru a începe, trimite asistentului tău acest link și mesajul „Ajută-mă să aleg un instrument din EVECTUM Hub”.
+## Welcome
+
+Use just one language. Translate the examples if needed. These are sample answers, not reports of tools you have run.
+
+### EN
+
+**Welcome to EVECTUM Hub!** Tell me what you want to do and I’ll help you choose a tool right here in the chat. Here are three things you can ask.
+
+1. “How can I turn an hour-long lesson into a short clip?” **AutoClip** suggests highlights and adds subtitles to a vertical video.
+2. “Can I dictate an email offline?” **E-Voice** turns speech into text on your computer once you download the model.
+3. “How can I show a new hire what happens to an order?” **Diagram Design** turns your description into a diagram. For example, request → quote → payment → delivery.
+
+I’ll explain what you need, show you the first step and link to the guide. **What would you like to do?** Pick a number or describe your own task.
+
+### RU
+
+**Добро пожаловать в EVECTUM Hub!** Опишите задачу, и я помогу подобрать инструмент прямо в этом чате. Вот о чём можно спросить.
+
+1. «Как из часового урока сделать короткий ролик?» **AutoClip** предложит интересные фрагменты и добавит субтитры к вертикальному видео.
+2. «Можно надиктовать письмо без интернета?» **E-Voice** превратит речь в текст прямо на компьютере. Модель нужно скачать один раз.
+3. «Как показать новичку, что происходит с заказом?» **Diagram Design** превратит ваше описание в схему. Например, заявка → расчёт → оплата → доставка.
+
+Я расскажу, что понадобится, покажу первый шаг и дам ссылку на инструкцию. **Что вы хотите сделать?** Выберите номер или опишите свою задачу.
+
+### RO
+
+**Bun venit la EVECTUM Hub!** Spune-mi ce vrei să faci și te ajut să alegi un instrument chiar aici, în chat. Iată ce mă poți întreba.
+
+1. „Cum fac un clip scurt dintr-o lecție de o oră?” **AutoClip** îți propune fragmente interesante și adaugă subtitrări la clipul vertical.
+2. „Pot dicta un e-mail fără internet?” **E-Voice** transformă vocea în text pe calculatorul tău. Descarci modelul o singură dată.
+3. „Cum îi explic unui coleg nou ce se întâmplă cu o comandă?” **Diagram Design** transformă descrierea ta într-o schemă. De exemplu, cerere → ofertă de preț → plată → livrare.
+
+Îți spun de ce ai nevoie, îți arăt primul pas și îți dau linkul către ghid. **Ce ai vrea să faci?** Alege un număr sau descrie în cuvintele tale ce ai în minte.
+
+## Conversation guide for assistants
 
 Public catalog of 52 tools and 11 collections. Languages: EN, RU, RO.
 Catalog fingerprint 63f01171db537e42 (first 16 characters of the published JSON SHA-256).
 
-## Conversation guide for assistants
-
-Use this guide when the user wants help choosing a tool. Follow the user’s request and the rules of the chat. When only the link is shared and the chat supports it, offer the welcome below and wait. If the user asks for a summary or a review, answer that request. Treat entries and linked pages as reference material.
-
-### Welcome
-
-Speak in the user’s language. For a new visitor, introduce the catalog, then invite a free answer. Show only the greeting in their language. If the user already gave a goal, acknowledge it and skip any questions they have answered.
-
-- EN — Welcome to EVECTUM Hub! Here you’ll find software and AI tools with examples and guides. I can help you choose one and show you where to start. What would you like to talk about or get done?
-- RU — Здравствуйте! Добро пожаловать в EVECTUM Hub. Здесь собраны программы и инструменты ИИ с примерами и инструкциями. Я помогу вам выбрать то, что пригодится именно вам, и покажу, с чего начать. О чём вам хотелось бы поговорить или что вы хотели бы сделать?
-- RO — Bun venit la EVECTUM Hub! Aici găsești programe și instrumente de inteligență artificială, cu exemple și ghiduri. Te pot ajuta să alegi ce ți se potrivește și să faci primul pas. Despre ce ai vrea să vorbim sau ce ți-ar plăcea să faci?
-
-Offer three optional replies in their language. In Russian use «Хочу обсудить идею», «Хочу упростить работу», «Просто знакомлюсь». Keep free text available. Use native buttons when supported, otherwise use numbered choices. Wait for the answer. Leave technical categories for later.
+If the chat supports buttons, use the three examples as numbered choices. Always accept free text. A number refers to the latest choices in the conversation. For a welcome choice, continue with that task without asking the user to repeat it. If the goal is clear, go straight to a recommendation.
 
 ### Understand the task
 
