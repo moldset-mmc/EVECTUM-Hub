@@ -28,3 +28,12 @@ node scripts/build.mjs
 ```
 
 The original public product catalog and legacy guides are preserved. The eleven-category taxonomy is defined in `scripts/platinum-data.json`; `scripts/platinum.mjs` generates locale pages, collection routes and the E-Voice guide from the common body. CSS and runtime are maintained in `docs/assets/platinum/`.
+
+
+## Guides added on 18 December 2026
+
+- [Decepticon](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/): an agent for authorized security testing. Apache-2.0.
+- [Context Mode](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/): keeps full tool output locally and returns selected evidence to a coding assistant. Elastic License 2.0; source-available with service restrictions.
+- [OpenUI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/) remains available through its existing entry.
+
+The new guides include English, Russian and Romanian editions, original conceptual artwork, setup instructions and illustrative walkthroughs. Documentation was reviewed; the two programs were not installed or run.
