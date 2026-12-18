@@ -1,6 +1,6 @@
 # EVECTUM Hub
 
-Public catalog of 51 tools and 11 collections. Languages: EN, RU, RO.
+Public catalog of 52 tools and 11 collections. Languages: EN, RU, RO.
 
 - [Catalog JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-index.json): names, aliases, tasks, descriptions, examples, sources, and images with searchable captions in three languages.
 - [Browse tools](https://moldset-mmc.github.io/EVECTUM-Hub/tools/) · [Русский](https://moldset-mmc.github.io/EVECTUM-Hub/ru/tools/) · [Română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/tools/)
@@ -60,6 +60,7 @@ In a checkout, use node scripts/find-tool.mjs "your task". For cover art, add --
 - [TrustTunnel](https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/trusttunnel/) — set up your own VPN server.
 - [Decepticon](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/) — A review before releasing a training application.
 - [Context Mode](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/) — Find the first build error.
+- [AutoRAG Agent](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/autorag/) — AutoRAG.
 
 ## Collections
 
@@ -67,9 +68,9 @@ In a checkout, use node scripts/find-tool.mjs "your task". For cover art, add --
 - [AI assistants & skills](https://moldset-mmc.github.io/EVECTUM-Hub/topics/agents/) — 32 tools.
 - [Design & UI](https://moldset-mmc.github.io/EVECTUM-Hub/topics/design/) — 13 tools.
 - [Automation](https://moldset-mmc.github.io/EVECTUM-Hub/topics/automation/) — 3 tools.
-- [Knowledge & memory](https://moldset-mmc.github.io/EVECTUM-Hub/topics/knowledge/) — 4 tools.
+- [Knowledge & memory](https://moldset-mmc.github.io/EVECTUM-Hub/topics/knowledge/) — 5 tools.
 - [Security & privacy](https://moldset-mmc.github.io/EVECTUM-Hub/topics/security/) — 3 tools.
-- [MCP & connections](https://moldset-mmc.github.io/EVECTUM-Hub/topics/mcp/) — 6 tools.
+- [MCP & connections](https://moldset-mmc.github.io/EVECTUM-Hub/topics/mcp/) — 7 tools.
 - [Media & creative](https://moldset-mmc.github.io/EVECTUM-Hub/topics/media/) — 10 tools.
 - [Data & analytics](https://moldset-mmc.github.io/EVECTUM-Hub/topics/data/) — 5 tools.
 - [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 2 tools.

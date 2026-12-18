@@ -304,5 +304,11 @@
     "how": "Comenzile și fișierele pot produce mai mult text decât îi trebuie asistentului. Pluginul păstrează răspunsul complet într-un index SQLite local. Asistentul caută în index sau prelucrează datele prin cod și primește un răspuns mai scurt.",
     "example": "Exemplu: un dezvoltator are un jurnal lung de compilare și caută prima eroare cu liniile din jur. Asistentul caută în rezultatul păstrat, fără să pună întregul jurnal în conversație.",
     "tip": "Alege secțiunea de instalare pentru asistentul tău din README. La prima verificare folosește un jurnal mic, fără date confidențiale."
+  },
+  "autorag": {
+    "lead": "Găsește documentul după ce scrie în el.",
+    "how": "AutoRAG caută în documentele locale și întoarce fragmente cu sursa indicată. Prin MCP, un asistent AI poate folosi aceeași căutare.",
+    "example": "Un manager își amintește o condiție de livrare, dar nu găsește fișierul. AutoRAG caută după cuvinte și sens în dosarul ales. Managerul deschide fragmentul găsit și verifică originalul înainte să răspundă clientului. Este un exemplu de încercat, nu un test făcut de noi.",
+    "tip": "Începe cu două fișiere de probă și verifică fiecare fragment în original. Testează separat căutările în română și rusă."
   }
 }

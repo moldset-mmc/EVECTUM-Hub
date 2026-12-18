@@ -1087,5 +1087,22 @@
       "ru": "Пример: у разработчика длинный журнал сборки, а нужна первая ошибка и соседние строки. Помощник ищет в сохранённом выводе, не помещая весь журнал в разговор.",
       "ro": "Exemplu: un dezvoltator are un jurnal lung de compilare și caută prima eroare cu liniile din jur. Asistentul caută în rezultatul păstrat, fără să pună întregul jurnal în conversație."
     }
+  },
+  "autorag": {
+    "task": {
+      "en": "Find a document by its contents",
+      "ru": "Найти документ по содержанию",
+      "ro": "Găsește un document după conținut"
+    },
+    "description": {
+      "en": "AutoRAG searches local documents and returns source passages. Its MCP server lets an AI assistant use the same search.",
+      "ru": "AutoRAG ищет в локальных документах и возвращает отрывки с указанием источника. Через MCP этим поиском может пользоваться ИИ-помощник.",
+      "ro": "AutoRAG caută în documentele locale și întoarce fragmente cu sursa indicată. Prin MCP, un asistent AI poate folosi aceeași căutare."
+    },
+    "prompt": {
+      "en": "Explain how to try AutoRAG Lite on a small sample folder. Start with the requirements, then show how to verify a source passage. Do not install or connect anything without asking.",
+      "ru": "Объясни, как попробовать AutoRAG Lite на небольшой учебной папке. Начни с требований и покажи, как сверить найденный отрывок с оригиналом. Ничего не устанавливай и не подключай без согласования.",
+      "ro": "Explică-mi cum să încerc AutoRAG Lite pe un dosar mic de probă. Începe cu cerințele, apoi arată-mi cum verific fragmentul în original. Nu instala și nu conecta nimic fără acord."
+    }
   }
 }

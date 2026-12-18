@@ -1,0 +1,18 @@
+/* AutoRAG guide: readable captions, generous controls and source-checking steps. */
+.hub-guide .hub-product-art figcaption { font-size: 12px; }
+.hub-guide .hub-guide-steps > li:last-child { padding-bottom: 12px; }
+.hub-guide .hub-guide-checks { padding-top: 12px; }
+.hub-guide .hub-guide-content > .ev-plain { padding-inline: 16px; }
+.hub-guide :is(p,li,dd) { text-wrap: pretty; }
+.hub-guide .ev-languages a { min-height: 44px; min-width: 44px; }
+.hub-guide .hub-walkthrough.demo-ready .hub-workflow-map { display: none; }
+@media (max-width:1100px), (pointer:coarse) {
+  #quick-catalog .qc-header > div { padding: 12px 18px; }
+  #quick-catalog .ev-plain { padding: 10px 16px; }
+  #quick-catalog .qc-product-art { height:auto; aspect-ratio: 2; }
+}
+@media (max-width:600px) {
+  .hub-guide .demo-tabs { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; }
+  .hub-guide .demo-tab { text-align:left; }
+  .hub-guide .hub-guide-demo .hub-walkthrough { padding:18px 14px; }
+}

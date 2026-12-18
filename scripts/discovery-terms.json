@@ -1261,5 +1261,35 @@
       "ru": "Архив бумажных записей и три отобранные карточки на платиновом столе; концептуальная иллюстрация.",
       "ro": "O arhivă de înregistrări pe hârtie și trei fișe selectate pe un birou platinat; ilustrație conceptuală."
     }
+  },
+  "autorag": {
+    "terms": {
+      "en": [
+        "AutoRAG",
+        "find local documents by meaning",
+        "MCP file search",
+        "Dazzi engine",
+        "search PDF Word spreadsheets"
+      ],
+      "ru": [
+        "AutoRAG",
+        "найти документ по смыслу",
+        "локальный поиск MCP",
+        "движок Dazzi",
+        "поиск PDF Word таблиц"
+      ],
+      "ro": [
+        "AutoRAG",
+        "găsește documente după sens",
+        "căutare locală MCP",
+        "motorul Dazzi",
+        "caută PDF Word tabele"
+      ]
+    },
+    "art": {
+      "en": "Concept illustration: a lens selects a passage among paper documents.",
+      "ru": "Концептуальная иллюстрация: лупа выделяет отрывок среди бумажных документов.",
+      "ro": "Ilustrație conceptuală: o lupă evidențiază un fragment dintre documente."
+    }
   }
 }

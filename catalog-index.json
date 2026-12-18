@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 51,
+  "count": 52,
   "categoryCount": 11,
   "tools": [
     {
@@ -3734,6 +3734,87 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "autorag",
+      "catalogId": "EH-000062",
+      "name": "AutoRAG Agent",
+      "aliases": [
+        "AutoRAG Agent",
+        "autorag",
+        "AutoRAG",
+        "Marker-Inc-Korea/AutoRAG"
+      ],
+      "description": {
+        "en": "AutoRAG searches local documents and returns source passages. Its MCP server lets an AI assistant use the same search.",
+        "ru": "AutoRAG ищет в локальных документах и возвращает отрывки с указанием источника. Через MCP этим поиском может пользоваться ИИ-помощник.",
+        "ro": "Găsește documentul după ce scrie în el."
+      },
+      "how": {
+        "en": "AutoRAG searches local documents and returns source passages. Its MCP server lets an AI assistant use the same search.",
+        "ru": "AutoRAG ищет в локальных документах и возвращает отрывки с указанием источника. Через MCP этим поиском может пользоваться ИИ-помощник.",
+        "ro": "AutoRAG caută în documentele locale și întoarce fragmente cu sursa indicată. Prin MCP, un asistent AI poate folosi aceeași căutare."
+      },
+      "example": {
+        "en": "A manager remembers a delivery condition but cannot find the right file. AutoRAG searches a chosen folder by words and meaning. The manager opens the suggested passage and checks the original before answering a customer. This is an example to try, not a test we performed.",
+        "ru": "Менеджер помнит условие поставки, но не может найти нужный файл. AutoRAG ищет в выбранной папке по словам и смыслу. Менеджер открывает найденный отрывок и сверяет оригинал перед ответом клиенту. Это пример применения, а не проведённый нами тест.",
+        "ro": "Un manager își amintește o condiție de livrare, dar nu găsește fișierul. AutoRAG caută după cuvinte și sens în dosarul ales. Managerul deschide fragmentul găsit și verifică originalul înainte să răspundă clientului. Este un exemplu de încercat, nu un test făcut de noi."
+      },
+      "advice": {
+        "en": "Check Node.js, install the version described in this guide, then check its version and help. These commands are instructions; this page does not run them.",
+        "ru": "Проверьте Node.js, установите описанную в руководстве версию, затем откройте сведения о версии и справку. Это инструкция: страница не выполняет команды.",
+        "ro": "Începe cu două fișiere de probă și verifică fiecare fragment în original. Testează separat căutările în română și rusă."
+      },
+      "tasks": {
+        "en": [
+          "AutoRAG",
+          "find local documents by meaning",
+          "MCP file search",
+          "Dazzi engine",
+          "search PDF Word spreadsheets",
+          "Find a document by its contents"
+        ],
+        "ru": [
+          "AutoRAG",
+          "найти документ по смыслу",
+          "локальный поиск MCP",
+          "движок Dazzi",
+          "поиск PDF Word таблиц",
+          "Найти документ по содержанию"
+        ],
+        "ro": [
+          "AutoRAG",
+          "găsește documente după sens",
+          "căutare locală MCP",
+          "motorul Dazzi",
+          "caută PDF Word tabele"
+        ]
+      },
+      "categories": [
+        "knowledge",
+        "mcp"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/autorag/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/knowledge/research-assistants/autorag/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/knowledge/research-assistants/autorag/"
+      },
+      "source": {
+        "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+        "kind": "github",
+        "documentation": "https://github.com/Marker-Inc-Korea/AutoRAG/blob/df44efdd1918788d643611db0540246e3a5a2c97/docs/guide/installation.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/autorag.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/autorag-768.webp",
+        "caption": {
+          "en": "Concept illustration: a lens selects a passage among paper documents.",
+          "ru": "Концептуальная иллюстрация: лупа выделяет отрывок среди бумажных документов.",
+          "ro": "Ilustrație conceptuală: o lupă evidențiază un fragment dintre documente."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4268,7 +4349,8 @@
         "zotero",
         "fde",
         "last30days",
-        "context-mode"
+        "context-mode",
+        "autorag"
       ],
       "sections": [
         {
@@ -4290,7 +4372,8 @@
           },
           "tools": [
             "zotero",
-            "last30days"
+            "last30days",
+            "autorag"
           ],
           "imageFrom": "knowledge"
         },
@@ -4465,7 +4548,8 @@
         "ui-skills",
         "mcp-use",
         "tunnel-client",
-        "context-mode"
+        "context-mode",
+        "autorag"
       ],
       "sections": [
         {
@@ -4532,7 +4616,8 @@
             "omniget",
             "mcp-use",
             "tunnel-client",
-            "context-mode"
+            "context-mode",
+            "autorag"
           ],
           "imageFrom": "mcp"
         }
@@ -5285,7 +5370,8 @@
           },
           "tools": [
             "zotero",
-            "last30days"
+            "last30days",
+            "autorag"
           ]
         },
         {

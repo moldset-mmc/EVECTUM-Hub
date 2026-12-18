@@ -72,7 +72,8 @@
     "tunnel-client": "assets/platinum/tunnel-client.webp",
     "trusttunnel": "assets/platinum/trusttunnel.webp",
     "decepticon": "assets/platinum/decepticon-768.webp",
-    "context-mode": "assets/platinum/context-mode-768.webp"
+    "context-mode": "assets/platinum/context-mode-768.webp",
+    "autorag": "assets/platinum/autorag.webp"
   },
   "categories": [
     {
@@ -484,7 +485,8 @@
           },
           "tools": [
             "zotero",
-            "last30days"
+            "last30days",
+            "autorag"
           ]
         },
         {
@@ -520,7 +522,8 @@
         "zotero",
         "fde",
         "last30days",
-        "context-mode"
+        "context-mode",
+        "autorag"
       ]
     },
     {
@@ -640,7 +643,8 @@
             "omniget",
             "mcp-use",
             "tunnel-client",
-            "context-mode"
+            "context-mode",
+            "autorag"
           ]
         }
       ],
@@ -650,7 +654,8 @@
         "ui-skills",
         "mcp-use",
         "tunnel-client",
-        "context-mode"
+        "context-mode",
+        "autorag"
       ]
     },
     {
@@ -9539,6 +9544,207 @@
           "ro": "O arhivă de înregistrări pe hârtie și trei fișe selectate pe un birou platinat; ilustrație conceptuală."
         }
       }
+    },
+    {
+      "id": "autorag",
+      "name": "AutoRAG Agent",
+      "art": "autorag",
+      "poster": "autorag",
+      "status": {
+        "en": "Docs reviewed · Not run",
+        "ru": "Документация изучена · Запуск не проверен",
+        "ro": "Documentație verificată · Programul nu a fost testat"
+      },
+      "meta": "EH-000062 · Apache-2.0",
+      "type": {
+        "en": "Local search · CLI · MCP",
+        "ru": "Локальный поиск · CLI · MCP",
+        "ro": "Căutare locală · CLI · MCP"
+      },
+      "lead": {
+        "en": "Find the document you remember by its contents.",
+        "ru": "Найдите документ по тому, что в нём написано.",
+        "ro": "Găsește documentul după ce scrie în el."
+      },
+      "desc": {
+        "en": "AutoRAG searches local documents and returns source passages. Its MCP server lets an AI assistant use the same search.",
+        "ru": "AutoRAG ищет в локальных документах и возвращает отрывки с указанием источника. Через MCP этим поиском может пользоваться ИИ-помощник.",
+        "ro": "AutoRAG caută în documentele locale și întoarce fragmente cu sursa indicată. Prin MCP, un asistent AI poate folosi aceeași căutare."
+      },
+      "repo": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "route": "knowledge/research-assistants/autorag",
+      "categories": [
+        "knowledge",
+        "mcp"
+      ],
+      "evidence": {
+        "en": "README, package metadata, licence and setup documentation reviewed at commit df44efdd. AutoRAG was not installed or run.",
+        "ru": "Проверены README, параметры пакета, лицензия и инструкции на коммите df44efdd. AutoRAG не устанавливали и не запускали.",
+        "ro": "Am verificat README, datele pachetului, licența și instrucțiunile la commitul df44efdd. Nu am instalat și nu am rulat AutoRAG."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Find a document",
+            "ru": "Найти документ",
+            "ro": "Găsește un document"
+          },
+          "desc": {
+            "en": "A manager remembers a delivery condition but cannot find the right file. AutoRAG searches a chosen folder by words and meaning. The manager opens the suggested passage and checks the original before answering a customer. This is an example to try, not a test we performed.",
+            "ru": "Менеджер помнит условие поставки, но не может найти нужный файл. AutoRAG ищет в выбранной папке по словам и смыслу. Менеджер открывает найденный отрывок и сверяет оригинал перед ответом клиенту. Это пример применения, а не проведённый нами тест.",
+            "ro": "Un manager își amintește o condiție de livrare, dar nu găsește fișierul. AutoRAG caută după cuvinte și sens în dosarul ales. Managerul deschide fragmentul găsit și verifică originalul înainte să răspundă clientului. Este un exemplu de încercat, nu un test făcut de noi."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Install the documented package",
+            "ru": "Установите описанный пакет",
+            "ro": "Instalează pachetul descris"
+          },
+          "desc": {
+            "en": "Check Node.js, install the version described in this guide, then check its version and help. These commands are instructions; this page does not run them.",
+            "ru": "Проверьте Node.js, установите описанную в руководстве версию, затем откройте сведения о версии и справку. Это инструкция: страница не выполняет команды.",
+            "ro": "Verifică Node.js, instalează versiunea descrisă în ghid, apoi verifică versiunea și comenzile disponibile. Acestea sunt instrucțiuni; pagina nu execută comenzile."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Choose a small folder",
+            "ru": "Выберите небольшую папку",
+            "ro": "Alege un dosar mic"
+          },
+          "desc": {
+            "en": "Create sample documents with facts you already know. Read the Lite init help, set search-paths to that folder and workspace to a separate location. Use absolute paths appropriate to your system.",
+            "ru": "Подготовьте учебные документы с известными вам фактами. Откройте справку Lite init, укажите эту папку в search-paths, а отдельную рабочую папку — в workspace. Используйте абсолютные пути своей системы.",
+            "ro": "Pregătește documente de probă cu fapte pe care le cunoști. Citește ajutorul Lite init, indică dosarul în search-paths și un loc separat în workspace. Folosește căi absolute potrivite sistemului tău."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Build and inspect the index",
+            "ru": "Создайте и проверьте индекс",
+            "ro": "Creează și verifică indexul"
+          },
+          "desc": {
+            "en": "After configuring the sample paths, refresh the index and inspect its status. MinSync and the local embedding backend must be ready. Initial downloads can take time; a completed command alone does not prove search quality.",
+            "ru": "После настройки учебных путей обновите индекс и проверьте его состояние. MinSync и локальная модель для поиска должны быть готовы. Первичная загрузка занимает время; завершение команды ещё не доказывает качество поиска.",
+            "ro": "După configurarea căilor de probă, actualizează indexul și verifică-i starea. MinSync și modelul local pentru căutare trebuie să fie pregătite. Prima descărcare poate dura; terminarea comenzii nu dovedește singură calitatea căutării."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Connect MCP when ready",
+            "ru": "Подключите MCP после проверки",
+            "ro": "Conectează MCP după verificare"
+          },
+          "desc": {
+            "en": "Use the official MCP guide to register autorag-mcp in your host with absolute executable and config paths. For stdio, set AUTORAG_MCP_READ_ONLY=1. Build the index with the CLI first. Reconnect the host and discover its actual tool list.",
+            "ru": "По официальной инструкции зарегистрируйте autorag-mcp в своём клиенте, задав абсолютные пути к программе и конфигурации. Для stdio установите AUTORAG_MCP_READ_ONLY=1. Сначала создайте индекс через командную строку. Переподключите клиент и проверьте фактический список инструментов.",
+            "ro": "Urmează ghidul oficial MCP ca să înregistrezi autorag-mcp în client, cu căi absolute către program și configurație. Pentru stdio, setează AUTORAG_MCP_READ_ONLY=1. Creează mai întâi indexul din linia de comandă. Reconectează clientul și verifică lista reală de instrumente."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "No search results",
+            "ru": "Ничего не найдено",
+            "ro": "Nu apar rezultate"
+          },
+          "desc": {
+            "en": "Check configured roots, exclusions and index freshness with lite status. Open a supported sample file and confirm the expected text is really present.",
+            "ru": "Проверьте выбранные папки, исключения и свежесть индекса через lite status. Откройте учебный файл поддерживаемого формата и убедитесь, что нужный текст в нём есть.",
+            "ro": "Verifică dosarele alese, excluderile și starea indexului cu lite status. Deschide un fișier de probă acceptat și confirmă că textul căutat există."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Semantic backend unavailable",
+            "ru": "Модель поиска недоступна",
+            "ro": "Modelul de căutare nu este disponibil"
+          },
+          "desc": {
+            "en": "Follow the installation guide to check MinSync, the local embedding service, memory and model downloads. Do not assume keyword results prove semantic retrieval is working.",
+            "ru": "По инструкции установки проверьте MinSync, локальную службу модели, память и загрузку моделей. Результаты поиска по словам не доказывают, что смысловой поиск работает.",
+            "ro": "Urmează ghidul de instalare și verifică MinSync, serviciul modelului local, memoria și descărcările. Rezultatele după cuvinte nu confirmă că funcționează și căutarea semantică."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "MCP tools missing",
+            "ru": "Нет инструментов MCP",
+            "ro": "Lipsesc instrumentele MCP"
+          },
+          "desc": {
+            "en": "Check absolute paths and the host registration. Read-only mode intentionally omits refresh, report and convert. Refresh with the CLI, then reconnect the host.",
+            "ru": "Проверьте абсолютные пути и настройки клиента. В режиме чтения отсутствуют refresh, report и convert. Обновите индекс через командную строку и переподключите клиент.",
+            "ro": "Verifică căile absolute și configurarea clientului. Modul de citire exclude intenționat refresh, report și convert. Actualizează indexul din linia de comandă, apoi reconectează clientul."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Choose documents",
+            "ru": "Выберите документы",
+            "ro": "Alege documentele"
+          },
+          "desc": {
+            "en": "Start with two sample files. You decide what the search is allowed to read.",
+            "ru": "Начните с двух учебных файлов. Вы определяете, что разрешено читать поиску.",
+            "ro": "Începe cu două fișiere de probă. Tu alegi ce poate citi căutarea."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Search by meaning",
+            "ru": "Задайте вопрос",
+            "ro": "Pune întrebarea"
+          },
+          "desc": {
+            "en": "The example asks for a delivery condition. AutoRAG would retrieve matching passages from the configured index.",
+            "ru": "В примере ищем условие поставки. AutoRAG должен вернуть подходящие отрывки из настроенного индекса.",
+            "ro": "În exemplu căutăm o condiție de livrare. AutoRAG ar trebui să întoarcă fragmente relevante din indexul configurat."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Check the source",
+            "ru": "Сверьте источник",
+            "ro": "Verifică sursa"
+          },
+          "desc": {
+            "en": "The intended result is a file path and supporting passage. Check that the passage answers the question. This prepared scene is not an actual search result.",
+            "ru": "Ожидаемый результат — путь к файлу и подтверждающий отрывок. Убедитесь, что он отвечает на вопрос. Эта сцена подготовлена для объяснения и не является результатом поиска.",
+            "ro": "Rezultatul urmărit este calea fișierului și un fragment care susține răspunsul. Verifică dacă fragmentul răspunde întrebării. Scena este pregătită pentru explicație, nu este rezultatul unei căutări reale."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/autorag.webp",
+        "small": "assets/platinum/autorag-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Concept illustration: a lens selects a passage among paper documents.",
+          "ru": "Концептуальная иллюстрация: лупа выделяет отрывок среди бумажных документов.",
+          "ro": "Ilustrație conceptuală: o lupă evidențiază un fragment dintre documente."
+        }
+      }
     }
   ],
   "icons": {
@@ -9883,6 +10089,10 @@
     "context-mode": {
       "width": 768,
       "height": 512
+    },
+    "autorag": {
+      "width": 1536,
+      "height": 1024
     }
   }
 }
