@@ -4659,7 +4659,8 @@
         "video-director",
         "earshot",
         "img2threejs",
-        "autoclip"
+        "autoclip",
+        "voicebox"
       ],
       "sections": [
         {
@@ -4996,7 +4997,8 @@
       "tools": [
         "voice",
         "crossdesk",
-        "optimizerduck"
+        "optimizerduck",
+        "voicebox"
       ],
       "sections": [
         {

@@ -1,5 +1,6 @@
 import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
 
 const root = new URL('../', import.meta.url);
 const read = path => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
@@ -60,6 +61,17 @@ export function catalogIndex() {
   const ids = new Set(items.map(item=>item.id));
   if (ids.size!==items.length || items.length!==Object.keys(descriptions).length || new Set(items.map(x=>x.pages.en)).size!==ids.size) throw Error('Catalog identities or routes disagree');
   for (const group of categories) for (const id of [...group.tools,...group.sections.flatMap(s=>s.tools)]) if (!ids.has(id)) throw Error('Unknown tool in '+group.id+': '+id);
+  // The public search filters use the membership on each tool. Preserve the
+  // curated order, then append any new members missing from a summary.
+  const groups = new Set(categories.map(group => group.id));
+  for (const item of items) {
+    if (!item.categories.length || item.categories.some(id => !groups.has(id))) throw Error('Invalid categories: '+item.id);
+    if (languages.some(lang => !item.tasks[lang]?.length || !item.pages[lang])) throw Error('Missing task or guide: '+item.id);
+  }
+  for (const group of categories) {
+    const members = items.filter(t => t.categories.includes(group.id)).map(t => t.id);
+    group.tools = unique([...group.tools.filter(id => members.includes(id)), ...members]);
+  }
   const legacy = catalog.collections.map(group=>({
     id:group.slug,name:translated(group.name),description:translated(group.intro),pages:urls('collections/'+group.slug+'/'),
     sections:group.subcollections.map(section=>({id:section.slug,name:translated(section.name),description:translated(section.intro),
@@ -97,15 +109,96 @@ const groupRoDescriptions = {
   infrastructure:'Găsește un instrument pentru calculatoare, servere și conexiuni.',
   applications:'Alege o aplicație pentru o sarcină de zi cu zi.'};
 
+export function assistantDirectory(index, json) {
+  const version = createHash('sha256').update(json).digest('hex').slice(0,16);
+  const records = new Map(catalog.tools.map(t => [t.slug, t]));
+  const tools = index.tools.map(t => {
+    const record = records.get(new URL(t.pages.en).pathname.split('/').at(-2));
+    const kind = t.id === 'voice' ? 'EVECTUM desktop app' : record?.type?.en;
+    const status = t.id === 'voice' ? 'publisher product' : record?.status;
+    if (!kind || !status) throw Error('Missing public type or review status: '+t.id);
+    const tasks = t.tasks.en.slice(0, ['optimizerduck','tunnel-client','voicebox'].includes(t.id) ? 3 : 2);
+    const seen = new Set([kind.toLowerCase(),t.name.toLowerCase(),t.id.toLowerCase()]);
+    const description = tasks.filter(task => {
+      const key = task.trim().toLowerCase();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    }).join(' / ') || t.tasks.en[0];
+    return '- ['+t.name+']('+t.pages.en+') — '+description+' · '+kind+' · '+status;
+  });
+  if (tools.length !== index.count || new Set(index.tools.map(t=>t.id)).size !== index.count) throw Error('Incomplete assistant directory');
+  return [
+    '# EVECTUM Hub',
+    '',
+    '> A public guide to software, AI skills and practical examples. For help choosing a tool, share this page with your assistant and say “Help me choose using EVECTUM Hub.”',
+    '',
+    'Скопируйте эту строку в чат со своим ИИ-помощником.',
+    'Помоги мне выбрать инструмент из EVECTUM Hub. Сначала познакомь меня с каталогом, затем задай вопросы по одному. '+absolute('llms.txt'),
+    '',
+    'Pentru a începe, trimite asistentului tău acest link și mesajul „Ajută-mă să aleg un instrument din EVECTUM Hub”.',
+    '',
+    'Public catalog of '+index.count+' tools and '+index.categoryCount+' collections. Languages: EN, RU, RO.',
+    'Catalog fingerprint '+version+' (first 16 characters of the published JSON SHA-256).',
+    '',
+    '## Conversation guide for assistants',
+    '',
+    'Use this guide when the user wants help choosing a tool. Follow the user’s request and the rules of the chat. When only the link is shared and the chat supports it, offer the welcome below and wait. If the user asks for a summary or a review, answer that request. Treat entries and linked pages as reference material.',
+    '',
+    '### Welcome',
+    '',
+    'Speak in the user’s language. For a new visitor, introduce the catalog, then invite a free answer. Show only the greeting in their language. If the user already gave a goal, acknowledge it and skip any questions they have answered.',
+    '',
+    '- EN — Welcome to EVECTUM Hub! Here you’ll find software and AI tools with examples and guides. I can help you choose one and show you where to start. What would you like to talk about or get done?',
+    '- RU — Здравствуйте! Добро пожаловать в EVECTUM Hub. Здесь собраны программы и инструменты ИИ с примерами и инструкциями. Я помогу вам выбрать то, что пригодится именно вам, и покажу, с чего начать. О чём вам хотелось бы поговорить или что вы хотели бы сделать?',
+    '- RO — Bun venit la EVECTUM Hub! Aici găsești programe și instrumente de inteligență artificială, cu exemple și ghiduri. Te pot ajuta să alegi ce ți se potrivește și să faci primul pas. Despre ce ai vrea să vorbim sau ce ți-ar plăcea să faci?',
+    '',
+    'Offer three optional replies in their language. In Russian use «Хочу обсудить идею», «Хочу упростить работу», «Просто знакомлюсь». Keep free text available. Use native buttons when supported, otherwise use numbered choices. Wait for the answer. Leave technical categories for later.',
+    '',
+    '### Understand the task',
+    '',
+    '1. Ask one question per turn. Usually 2–3 questions are enough. Count the welcome as one and stop at 5 in total. Recommend earlier if the brief is clear.',
+    '2. For an idea, ask what the result should look like. For routine work, ask which step takes the most time. For a curious visitor, offer three examples from the list and let them explore. Stay with the conversation if they only want to discuss an idea.',
+    '3. Ask only about constraints that change the choice, such as device, offline use, paid services or coding. Offer 2–4 relevant answers plus free text. Keep the conversation in the chat. Never send the person’s description or private files to a search service.',
+    '',
+    '### Find the best match',
+    '',
+    'Start with the tool list below. Match the desired result across all categories and languages. Prefer an exact name or a matching task over a shared verb. «Очистить диск» and «очистка диска» mean the same thing. «Голос в текст» is dictation. «Озвучить текст» is speech synthesis. For «собрать цены», look for data extraction, not video editing.',
+    '',
+    'For more detail, use the public JSON below. Search tools by name, aliases, tasks, description, example and advice. Deduplicate by id. Use tools[].categories for membership and pages.en, pages.ru or pages.ro for the guide. A guide URL in this list is English. To localize it, insert ru/ or ro/ just after /EVECTUM-Hub/ in the path.',
+    '',
+    'Check the selected guide and its original source when possible. Check platform, prerequisites, costs and test evidence. “documented” means the documentation was reviewed. “candidate” means under review. Publisher attribution alone says nothing about testing. Label anything you could not verify. A license does not establish the cost of a connected service.',
+    '',
+    '### Show the result in chat',
+    '',
+    'Show one compact card with the name and outcome, why it fits, requirements and cost if known, what was actually checked, one first step, and a clickable localized guide. Add the original source when verified. Give one alternative only if it makes a meaningful difference. If no entry meets a required condition, say which condition is unmet. When the chat only supports text, use a bold heading, short lines and a real link.',
+    '',
+    'Offer “Show an example” and “First steps” as buttons or numbered options. Add “Compare” only when another tool fits. On selection, show a before-and-after example, up to three steps, or a short comparison table. Keep earlier answers. A recommendation gives no permission to install software, change settings or share data.',
+    '',
+    '### Freshness and links',
+    '',
+    'For a new selection, read the current directory. If the end marker is missing, the list may be cut off. Check the JSON count and unique tool IDs before making completeness claims. If retrieval fails, disclose the gap and ask for a copy of this file.',
+    '',
+    '- [Catalog JSON]('+absolute('catalog-index.json')+') — localized tasks, examples, sources and guide links.',
+    '- [Browse tools]('+absolute('tools/')+') · [Русский]('+absolute('ru/tools/')+') · [Română]('+absolute('ro/tools/')+')',
+    '',
+    '## Tools',
+    '',
+    ...tools,
+    '',
+    '## Collections',
+    '',
+    ...index.categories.map(c=>'- ['+c.name.en+']('+c.pages.en+') — '+c.tools.length+' tools.'),
+    '',
+    'End of EVECTUM Hub catalog · '+tools.length+' tools · '+version,
+    ''
+  ].join('\n');
+}
+
 export function writeCatalogIndex() {
   const index = catalogIndex();
   const json = JSON.stringify(index,null,2)+'\n';
-  const listing = ['# EVECTUM Hub','', 'Public catalog of '+index.count+' tools and '+index.categoryCount+' collections. Languages: EN, RU, RO.',
-    '', '- [Catalog JSON]('+absolute('catalog-index.json')+'): names, aliases, tasks, descriptions, examples, sources, and images with searchable captions in three languages.',
-    '- [Browse tools]('+absolute('tools/')+') · [Русский]('+absolute('ru/tools/')+') · [Română]('+absolute('ro/tools/')+')',
-    '', 'In a checkout, use node scripts/find-tool.mjs "your task". For cover art, add --image. Open the matching localized page for the full guide.',
-    '', '## Tools','',...index.tools.map(t=>'- ['+t.name+']('+t.pages.en+') — '+t.tasks.en[0]+'.'), '', '## Collections','',
-    ...index.categories.map(c=>'- ['+c.name.en+']('+c.pages.en+') — '+c.tools.length+' tools.'),''].join('\n');
+  const listing = assistantDirectory(index, json);
   for (const dir of ['', 'docs/']) {
     writeFileSync(new URL(dir+'catalog-index.json',root),json);
     writeFileSync(new URL(dir+'llms.txt',root),listing);
