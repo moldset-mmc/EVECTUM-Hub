@@ -1219,5 +1219,47 @@
       "ru": "Образ защищённого канала связи. Концептуальная иллюстрация, а не снимок программы.",
       "ro": "Ilustrație conceptuală a unui canal de comunicații protejat, nu o captură din program."
     }
+  },
+  "decepticon": {
+    "terms": {
+      "en": [
+        "A review before releasing a training application",
+        "Agent for authorized security testing"
+      ],
+      "ru": [
+        "Проверка учебного приложения перед выпуском",
+        "Агент для согласованной проверки безопасности"
+      ],
+      "ro": [
+        "Verificarea unei aplicații de instruire înainte de lansare",
+        "Agent pentru verificări de securitate autorizate"
+      ]
+    },
+    "art": {
+      "en": "A precision probe inspects a lock mechanism on an isolated laboratory bench; conceptual artwork.",
+      "ru": "Измерительный щуп проверяет механизм замка на лабораторном стенде; концептуальная иллюстрация.",
+      "ro": "O sondă de precizie verifică mecanismul unui lacăt pe un banc de laborator; ilustrație conceptuală."
+    }
+  },
+  "context-mode": {
+    "terms": {
+      "en": [
+        "Find the first build error",
+        "Local context management plugin"
+      ],
+      "ru": [
+        "Найти первую ошибку сборки",
+        "Локальный плагин управления контекстом"
+      ],
+      "ro": [
+        "Găsește prima eroare de compilare",
+        "Plugin local pentru gestionarea contextului"
+      ]
+    },
+    "art": {
+      "en": "A local archive of paper records with three selected cards on a platinum desk; conceptual artwork.",
+      "ru": "Архив бумажных записей и три отобранные карточки на платиновом столе; концептуальная иллюстрация.",
+      "ro": "O arhivă de înregistrări pe hârtie și trei fișe selectate pe un birou platinat; ilustrație conceptuală."
+    }
   }
 }

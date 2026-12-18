@@ -45,7 +45,8 @@
             "ru": "Проверьте доступ к аккаунтам, права и записи о работе."
           },
           "tools": [
-            "claude-bughunter"
+            "claude-bughunter",
+            "decepticon"
           ]
         }
       ]
@@ -198,7 +199,8 @@
           "tools": [
             "omniget",
             "mcp-use",
-            "tunnel-client"
+            "tunnel-client",
+            "context-mode"
           ]
         }
       ]
@@ -12382,6 +12384,667 @@
               "ro": "Licența Apache 2.0"
             },
             "url": "https://github.com/TrustTunnel/TrustTunnel/blob/master/LICENSE"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "decepticon",
+      "id": "EH-000060",
+      "art": "decepticon",
+      "name": "Decepticon",
+      "type": {
+        "en": "Agent for authorized security testing",
+        "ru": "Агент для согласованной проверки безопасности",
+        "ro": "Agent pentru verificări de securitate autorizate"
+      },
+      "license": "Apache-2.0",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "docs": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md",
+      "lead": {
+        "en": "Decepticon helps a security specialist test an agreed system and review the evidence.",
+        "ru": "Decepticon помогает специалисту проверить безопасность согласованной системы и разобрать доказательства.",
+        "ro": "Decepticon ajută un specialist să verifice securitatea unui sistem autorizat și să analizeze dovezile."
+      },
+      "summary": {
+        "en": "An operator sets the target and rules. The agent uses tools in a sandbox and records findings. The installable open-source product is a terminal CLI with Docker Compose services; the desktop app is not released.",
+        "ru": "Оператор задаёт цель и правила проверки. Агент использует инструменты в изолированной среде и сохраняет находки. Доступная для установки открытая версия работает через терминал и Docker Compose; настольное приложение ещё не выпущено.",
+        "ro": "Operatorul stabilește sistemul și regulile verificării. Agentul folosește un mediu izolat și păstrează constatările. Versiunea disponibilă se folosește din terminal, cu servicii Docker Compose; aplicația desktop nu este încă lansată."
+      },
+      "verification": {
+        "en": "Reviewed the official README and license on 18 December 2026. We did not install or run the tool. The example is illustrative.",
+        "ru": "18 декабря 2026 года проверили официальный README и лицензию. Инструмент не устанавливали и не запускали. Пример учебный.",
+        "ro": "Am consultat README și licența oficială la 18 decembrie 2026. Nu am instalat și nu am rulat instrumentul. Exemplul este ilustrativ."
+      },
+      "why": {
+        "en": "Example: a developer prepares a separate training copy of a web application. A security specialist agrees the scope, reviews the proposed work and checks each finding before giving the developer a repair list.",
+        "ru": "Пример: разработчик готовит отдельную учебную копию веб-приложения. Специалист согласует границы проверки, просматривает план и подтверждает каждую находку перед передачей списка исправлений.",
+        "ro": "Exemplu: un dezvoltator pregătește o copie de instruire a unei aplicații web. Specialistul stabilește limitele verificării, citește planul și confirmă fiecare constatare înainte să trimită lista de corecturi."
+      },
+      "features": {
+        "en": [
+          "A terminal workflow with saved sessions and model configuration.",
+          "A sandbox separates tool execution from the management services."
+        ],
+        "ru": [
+          "Работа через терминал, сохранённые сеансы и настройка модели.",
+          "Изолированная среда отделяет выполнение инструментов от управляющих сервисов."
+        ],
+        "ro": [
+          "Lucru din terminal, sesiuni păstrate și configurarea modelului.",
+          "Mediul izolat separă execuția instrumentelor de serviciile de administrare."
+        ]
+      },
+      "start": {
+        "en": "Read the official quick start and choose the installer for your operating system. Begin on a separate training environment with an agreed scope.",
+        "ru": "Прочитайте официальный быстрый старт и выберите установщик для своей системы. Первую пробу проводите в отдельной учебной среде с согласованными границами.",
+        "ro": "Citește ghidul oficial și alege instalatorul pentru sistemul tău. Începe într-un mediu separat de instruire, cu limite stabilite."
+      },
+      "limits": {
+        "en": "Use only with the system owner’s written authorization. Apache-2.0 covers the code; model services and computing resources may cost money. Agent findings need independent validation. No desktop or mobile release is included in the current OSS installer.",
+        "ru": "Используйте только с письменного разрешения владельца системы. Код распространяется по Apache-2.0; модели и вычислительные ресурсы могут быть платными. Находки агента требуют независимой проверки. Текущий открытый установщик не включает настольное или мобильное приложение.",
+        "ro": "Folosește programul doar cu permisiunea scrisă a proprietarului. Codul are licență Apache-2.0; modelele și resursele de calcul pot costa. Constatările cer verificare independentă. Instalatorul actual nu include o aplicație desktop sau mobilă."
+      },
+      "guide": {
+        "description": {
+          "en": "An operator sets the target and rules. The agent uses tools in a sandbox and records findings. The installable open-source product is a terminal CLI with Docker Compose services; the desktop app is not released.",
+          "ru": "Оператор задаёт цель и правила проверки. Агент использует инструменты в изолированной среде и сохраняет находки. Доступная для установки открытая версия работает через терминал и Docker Compose; настольное приложение ещё не выпущено.",
+          "ro": "Operatorul stabilește sistemul și regulile verificării. Agentul folosește un mediu izolat și păstrează constatările. Versiunea disponibilă se folosește din terminal, cu servicii Docker Compose; aplicația desktop nu este încă lansată."
+        },
+        "requirements": {
+          "en": [
+            "Docker and Docker Compose v2; a model provider or a configured local model.",
+            "Written permission from the owner, an exact target list and a specialist who can validate the results."
+          ],
+          "ru": [
+            "Docker и Docker Compose v2; провайдер модели или настроенная локальная модель.",
+            "Письменное разрешение владельца, точный список целей и специалист, который сможет проверить результаты."
+          ],
+          "ro": [
+            "Docker și Docker Compose v2; un furnizor de modele sau un model local configurat.",
+            "Permisiunea scrisă a proprietarului, lista exactă a sistemelor și un specialist care poate verifica rezultatele."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Prepare the environment",
+              "ru": "Подготовить среду",
+              "ro": "Pregătește mediul"
+            },
+            "body": {
+              "en": "Install Docker and Compose v2, then follow Getting Started for your OS. Inspect the official installer before running it.",
+              "ru": "Установите Docker и Compose v2, затем выполните раздел Getting Started для своей ОС. Перед запуском просмотрите официальный установщик.",
+              "ro": "Instalează Docker și Compose v2, apoi urmează Getting Started pentru sistemul tău. Citește instalatorul oficial înainte să îl rulezi."
+            }
+          },
+          {
+            "title": {
+              "en": "Configure the model",
+              "ru": "Настроить модель",
+              "ro": "Configurează modelul"
+            },
+            "body": {
+              "en": "The documented onboarding wizard selects the provider and model profile. Keep credentials in the local setup.",
+              "ru": "Мастер первоначальной настройки выбирает провайдера и профиль модели. Учётные данные вводятся в локальной настройке.",
+              "ro": "Asistentul de configurare alege furnizorul și profilul modelului. Introdu datele de acces doar în configurarea locală."
+            },
+            "code": "decepticon onboard"
+          },
+          {
+            "title": {
+              "en": "Open the terminal client",
+              "ru": "Открыть терминальный клиент",
+              "ro": "Deschide clientul din terminal"
+            },
+            "body": {
+              "en": "The launcher starts the local stack. In the client, use /help and /status to inspect commands and connections before agreeing any work.",
+              "ru": "Команда запускает локальные сервисы. В клиенте откройте /help и /status, чтобы проверить команды и подключения до согласования работы.",
+              "ro": "Comanda pornește serviciile locale. În client, deschide /help și /status ca să verifici comenzile și conexiunile înainte de a aproba lucrul."
+            },
+            "code": "decepticon"
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Agree the scope",
+              "ru": "Согласовать границы",
+              "ro": "Stabilește limitele"
+            },
+            "body": {
+              "en": "Choose only the isolated application owned by the team and record the permitted work.",
+              "ru": "Укажите только изолированное приложение команды и зафиксируйте разрешённые действия.",
+              "ro": "Alege doar aplicația izolată a echipei și notează acțiunile permise."
+            }
+          },
+          {
+            "title": {
+              "en": "Review the work",
+              "ru": "Проверить ход работы",
+              "ro": "Verifică desfășurarea"
+            },
+            "body": {
+              "en": "The specialist supervises the agreed checks and keeps the evidence associated with the training target.",
+              "ru": "Специалист контролирует согласованные проверки и сохраняет доказательства вместе с указанием учебной цели.",
+              "ro": "Specialistul urmărește verificările aprobate și păstrează dovezile împreună cu datele sistemului de instruire."
+            }
+          },
+          {
+            "title": {
+              "en": "Validate the findings",
+              "ru": "Подтвердить находки",
+              "ro": "Confirmă constatările"
+            },
+            "body": {
+              "en": "Recheck each finding manually, reject unsupported claims and give the developer a verified repair list.",
+              "ru": "Перепроверьте каждую находку вручную, исключите неподтверждённые утверждения и передайте разработчику проверенный список исправлений.",
+              "ro": "Verifică manual fiecare constatare, elimină afirmațiile fără dovezi și trimite dezvoltatorului lista confirmată de corecturi."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "A review before releasing a training application",
+            "ru": "Проверка учебного приложения перед выпуском",
+            "ro": "Verificarea unei aplicații de instruire înainte de lansare"
+          },
+          "task": {
+            "en": "Example: a developer prepares a separate training copy of a web application. A security specialist agrees the scope, reviews the proposed work and checks each finding before giving the developer a repair list.",
+            "ru": "Пример: разработчик готовит отдельную учебную копию веб-приложения. Специалист согласует границы проверки, просматривает план и подтверждает каждую находку перед передачей списка исправлений.",
+            "ro": "Exemplu: un dezvoltator pregătește o copie de instruire a unei aplicații web. Specialistul stabilește limitele verificării, citește planul și confirmă fiecare constatare înainte să trimită lista de corecturi."
+          },
+          "result": {
+            "en": "A human-reviewed list of findings with evidence and follow-up checks. This is an expected outcome, not a test performed by EVECTUM.",
+            "ru": "Список подтверждённых человеком находок с доказательствами и повторными проверками. Это ожидаемый результат, а не проведённый EVECTUM тест.",
+            "ro": "O listă de constatări verificate de un om, cu dovezi și pași de reverificare. Acesta este rezultatul urmărit, nu un test efectuat de EVECTUM."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The stack does not start",
+              "ru": "Сервисы не запускаются",
+              "ro": "Serviciile nu pornesc"
+            },
+            "body": {
+              "en": "Check Docker, Compose v2 and the official setup guide. Verify provider configuration before retrying a task.",
+              "ru": "Проверьте Docker, Compose v2 и официальный раздел настройки. Перед повтором задачи проверьте параметры провайдера.",
+              "ro": "Verifică Docker, Compose v2 și ghidul oficial de configurare. Controlează setările furnizorului înainte să repeți sarcina."
+            }
+          },
+          {
+            "title": {
+              "en": "A finding lacks evidence",
+              "ru": "У находки нет доказательства",
+              "ro": "Constatarea nu are dovezi"
+            },
+            "body": {
+              "en": "Keep it unconfirmed until a specialist can reproduce it within the authorized environment.",
+              "ru": "Оставьте её неподтверждённой, пока специалист не воспроизведёт её в разрешённой среде.",
+              "ro": "Las-o neconfirmată până când un specialist o poate reproduce în mediul autorizat."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Agree the scope",
+              "ru": "Согласовать границы",
+              "ro": "Stabilește limitele"
+            },
+            "body": {
+              "en": "Choose only the isolated application owned by the team and record the permitted work.",
+              "ru": "Укажите только изолированное приложение команды и зафиксируйте разрешённые действия.",
+              "ro": "Alege doar aplicația izolată a echipei și notează acțiunile permise."
+            },
+            "value": {
+              "en": "Agree the scope",
+              "ru": "Согласовать границы",
+              "ro": "Stabilește limitele"
+            },
+            "sample": {
+              "title": {
+                "en": "A review before releasing a training application",
+                "ru": "Проверка учебного приложения перед выпуском",
+                "ro": "Verificarea unei aplicații de instruire înainte de lansare"
+              },
+              "label": {
+                "en": "Agree the scope",
+                "ru": "Согласовать границы",
+                "ro": "Stabilește limitele"
+              },
+              "value": {
+                "en": "Choose only the isolated application owned by the team and record the permitted work.",
+                "ru": "Укажите только изолированное приложение команды и зафиксируйте разрешённые действия.",
+                "ro": "Alege doar aplicația izolată a echipei și notează acțiunile permise."
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Review the work",
+              "ru": "Проверить ход работы",
+              "ro": "Verifică desfășurarea"
+            },
+            "body": {
+              "en": "The specialist supervises the agreed checks and keeps the evidence associated with the training target.",
+              "ru": "Специалист контролирует согласованные проверки и сохраняет доказательства вместе с указанием учебной цели.",
+              "ro": "Specialistul urmărește verificările aprobate și păstrează dovezile împreună cu datele sistemului de instruire."
+            },
+            "value": {
+              "en": "Review the work",
+              "ru": "Проверить ход работы",
+              "ro": "Verifică desfășurarea"
+            },
+            "sample": {
+              "title": {
+                "en": "A review before releasing a training application",
+                "ru": "Проверка учебного приложения перед выпуском",
+                "ro": "Verificarea unei aplicații de instruire înainte de lansare"
+              },
+              "label": {
+                "en": "Review the work",
+                "ru": "Проверить ход работы",
+                "ro": "Verifică desfășurarea"
+              },
+              "value": {
+                "en": "The specialist supervises the agreed checks and keeps the evidence associated with the training target.",
+                "ru": "Специалист контролирует согласованные проверки и сохраняет доказательства вместе с указанием учебной цели.",
+                "ro": "Specialistul urmărește verificările aprobate și păstrează dovezile împreună cu datele sistemului de instruire."
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Validate the findings",
+              "ru": "Подтвердить находки",
+              "ro": "Confirmă constatările"
+            },
+            "body": {
+              "en": "Recheck each finding manually, reject unsupported claims and give the developer a verified repair list.",
+              "ru": "Перепроверьте каждую находку вручную, исключите неподтверждённые утверждения и передайте разработчику проверенный список исправлений.",
+              "ro": "Verifică manual fiecare constatare, elimină afirmațiile fără dovezi și trimite dezvoltatorului lista confirmată de corecturi."
+            },
+            "value": {
+              "en": "Validate the findings",
+              "ru": "Подтвердить находки",
+              "ro": "Confirmă constatările"
+            },
+            "sample": {
+              "title": {
+                "en": "A review before releasing a training application",
+                "ru": "Проверка учебного приложения перед выпуском",
+                "ro": "Verificarea unei aplicații de instruire înainte de lansare"
+              },
+              "label": {
+                "en": "Validate the findings",
+                "ru": "Подтвердить находки",
+                "ro": "Confirmă constatările"
+              },
+              "value": {
+                "en": "Recheck each finding manually, reject unsupported claims and give the developer a verified repair list.",
+                "ru": "Перепроверьте каждую находку вручную, исключите неподтверждённые утверждения и передайте разработчику проверенный список исправлений.",
+                "ro": "Verifică manual fiecare constatare, elimină afirmațiile fără dovezi și trimite dezvoltatorului lista confirmată de corecturi."
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Official README",
+              "ru": "Официальный README",
+              "ro": "README oficial"
+            },
+            "url": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md"
+          },
+          {
+            "label": {
+              "en": "Getting Started",
+              "ru": "Быстрый старт",
+              "ro": "Primii pași"
+            },
+            "url": "https://github.com/BitterSecurity/Decepticon/blob/main/docs/getting-started.md"
+          },
+          {
+            "label": {
+              "en": "Apache-2.0 license",
+              "ru": "Лицензия Apache-2.0",
+              "ro": "Licența Apache-2.0"
+            },
+            "url": "https://github.com/BitterSecurity/Decepticon/blob/main/LICENSE"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "context-mode",
+      "id": "EH-000061",
+      "art": "context-mode",
+      "name": "Context Mode",
+      "type": {
+        "en": "Local context management plugin",
+        "ru": "Локальный плагин управления контекстом",
+        "ro": "Plugin local pentru gestionarea contextului"
+      },
+      "license": "Elastic License 2.0",
+      "version": null,
+      "status": "documented",
+      "url": "https://github.com/mksglu/context-mode",
+      "docs": "https://github.com/mksglu/context-mode/blob/main/README.md",
+      "lead": {
+        "en": "Context Mode keeps large tool outputs locally and returns the fragments a coding assistant needs.",
+        "ru": "Context Mode хранит большие ответы инструментов локально и возвращает помощнику по коду нужные фрагменты.",
+        "ro": "Context Mode păstrează local răspunsurile mari ale instrumentelor și îi dă asistentului de programare fragmentele necesare."
+      },
+      "summary": {
+        "en": "Commands and files can produce more text than an assistant needs. The plugin stores full output in a local SQLite index. The assistant searches that index or processes data with code and receives a smaller answer.",
+        "ru": "Команды и файлы могут выдавать больше текста, чем нужно помощнику. Плагин сохраняет полный ответ в локальном индексе SQLite. Помощник ищет в индексе или обрабатывает данные кодом и получает короткий ответ.",
+        "ro": "Comenzile și fișierele pot produce mai mult text decât îi trebuie asistentului. Pluginul păstrează răspunsul complet într-un index SQLite local. Asistentul caută în index sau prelucrează datele prin cod și primește un răspuns mai scurt."
+      },
+      "verification": {
+        "en": "Reviewed the official README and license on 18 December 2026. We did not install or run the tool. The example is illustrative.",
+        "ru": "18 декабря 2026 года проверили официальный README и лицензию. Инструмент не устанавливали и не запускали. Пример учебный.",
+        "ro": "Am consultat README și licența oficială la 18 decembrie 2026. Nu am instalat și nu am rulat instrumentul. Exemplul este ilustrativ."
+      },
+      "why": {
+        "en": "Example: a developer has a long build log and needs the first error with its nearby lines. The assistant searches the saved output instead of placing the entire log in the conversation.",
+        "ru": "Пример: у разработчика длинный журнал сборки, а нужна первая ошибка и соседние строки. Помощник ищет в сохранённом выводе, не помещая весь журнал в разговор.",
+        "ro": "Exemplu: un dezvoltator are un jurnal lung de compilare și caută prima eroare cu liniile din jur. Asistentul caută în rezultatul păstrat, fără să pună întregul jurnal în conversație."
+      },
+      "features": {
+        "en": [
+          "Local execution, indexing and full-text search through MCP tools.",
+          "Documented integrations include Claude Code, Codex, Gemini CLI and other coding agents."
+        ],
+        "ru": [
+          "Локальное выполнение, индексирование и полнотекстовый поиск через инструменты MCP.",
+          "Документированы подключения к Claude Code, Codex, Gemini CLI и другим помощникам по коду."
+        ],
+        "ro": [
+          "Execuție locală, indexare și căutare în text prin instrumente MCP.",
+          "Sunt documentate integrări cu Claude Code, Codex, Gemini CLI și alți asistenți de programare."
+        ]
+      },
+      "start": {
+        "en": "Choose your agent’s installation block in the README. Use a small non-sensitive log for the first check.",
+        "ru": "Выберите раздел установки для своего помощника в README. Для первой проверки используйте небольшой журнал без конфиденциальных данных.",
+        "ro": "Alege secțiunea de instalare pentru asistentul tău din README. La prima verificare folosește un jurnal mic, fără date confidențiale."
+      },
+      "limits": {
+        "en": "The plugin is free and local. Context Mode Gateway is a separate hosted service. Elastic License 2.0 restricts offering the software as a hosted or managed service. The plugin does not make your model free or guarantee correct answers.",
+        "ru": "Плагин бесплатный и локальный. Context Mode Gateway — отдельный размещённый сервис. Elastic License 2.0 ограничивает предоставление программы как размещённого или управляемого сервиса. Плагин не делает модель бесплатной и не гарантирует правильность ответов.",
+        "ro": "Pluginul este gratuit și local. Context Mode Gateway este un serviciu găzduit separat. Elastic License 2.0 limitează oferirea programului ca serviciu găzduit sau administrat. Pluginul nu face modelul gratuit și nu garantează răspunsuri corecte."
+      },
+      "guide": {
+        "description": {
+          "en": "Commands and files can produce more text than an assistant needs. The plugin stores full output in a local SQLite index. The assistant searches that index or processes data with code and receives a smaller answer.",
+          "ru": "Команды и файлы могут выдавать больше текста, чем нужно помощнику. Плагин сохраняет полный ответ в локальном индексе SQLite. Помощник ищет в индексе или обрабатывает данные кодом и получает короткий ответ.",
+          "ro": "Comenzile și fișierele pot produce mai mult text decât îi trebuie asistentului. Pluginul păstrează răspunsul complet într-un index SQLite local. Asistentul caută în index sau prelucrează datele prin cod și primește un răspuns mai scurt."
+        },
+        "requirements": {
+          "en": [
+            "Node.js 24.15.0 or newer, a supported coding agent and local disk space. Windows also needs Git for Windows."
+          ],
+          "ru": [
+            "Node.js 24.15.0 или новее, совместимый помощник по коду и место на диске. В Windows также нужен Git for Windows."
+          ],
+          "ro": [
+            "Node.js 24.15.0 sau mai nou, un asistent compatibil și spațiu pe disc. Pe Windows este necesar și Git for Windows."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Install the local package",
+              "ru": "Установить локальный пакет",
+              "ro": "Instalează pachetul local"
+            },
+            "body": {
+              "en": "The README documents this npm route for supported agents. Check the Node.js requirement first.",
+              "ru": "В README описан этот способ установки через npm для поддерживаемых помощников. Сначала проверьте требуемую версию Node.js.",
+              "ro": "README descrie această instalare prin npm pentru asistenții compatibili. Verifică întâi versiunea necesară de Node.js."
+            },
+            "code": "npm i -g context-mode"
+          },
+          {
+            "title": {
+              "en": "Review the connection plan",
+              "ru": "Проверить план подключения",
+              "ro": "Verifică planul de conectare"
+            },
+            "body": {
+              "en": "Setup shows its plan and backs up the previous configuration. Select your agent and review the proposed hooks and MCP connection.",
+              "ru": "Настройка показывает план и сохраняет прежнюю конфигурацию. Выберите своего помощника и проверьте предлагаемые обработчики событий и подключение MCP.",
+              "ro": "Configurarea arată planul și păstrează o copie a configurației anterioare. Alege asistentul și verifică hook-urile propuse și conexiunea MCP."
+            },
+            "code": "context-mode setup"
+          },
+          {
+            "title": {
+              "en": "Restart and check",
+              "ru": "Перезапустить и проверить",
+              "ro": "Repornește și verifică"
+            },
+            "body": {
+              "en": "Restart the coding agent and run its /ctx-doctor command. Resolve reported setup issues before using real project data.",
+              "ru": "Перезапустите помощника и выполните в нём /ctx-doctor. Исправьте ошибки настройки перед работой с данными проекта.",
+              "ro": "Repornește asistentul și execută în el /ctx-doctor. Rezolvă erorile de configurare înainte să folosești datele proiectului."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Save the output",
+              "ru": "Сохранить вывод",
+              "ro": "Păstrează rezultatul"
+            },
+            "body": {
+              "en": "Use a sample build log. Keep the full result in the local index.",
+              "ru": "Возьмите учебный журнал сборки. Сохраните полный вывод в локальном индексе.",
+              "ro": "Folosește un jurnal de compilare de probă. Păstrează rezultatul complet în indexul local."
+            }
+          },
+          {
+            "title": {
+              "en": "Ask a narrow question",
+              "ru": "Задать точный вопрос",
+              "ro": "Pune o întrebare precisă"
+            },
+            "body": {
+              "en": "Ask for the first error and the lines around it, including a reference to the source.",
+              "ru": "Попросите первую ошибку и соседние строки со ссылкой на источник.",
+              "ro": "Cere prima eroare și liniile din jur, cu trimitere la sursă."
+            }
+          },
+          {
+            "title": {
+              "en": "Check the source",
+              "ru": "Сверить с оригиналом",
+              "ro": "Compară cu originalul"
+            },
+            "body": {
+              "en": "Compare the returned excerpt with the original log. Ask for more context when the snippet is insufficient.",
+              "ru": "Сравните полученный фрагмент с исходным журналом. Если его недостаточно, запросите дополнительные строки.",
+              "ro": "Compară fragmentul primit cu jurnalul original. Cere mai multe linii dacă fragmentul nu este suficient."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Find the first build error",
+            "ru": "Найти первую ошибку сборки",
+            "ro": "Găsește prima eroare de compilare"
+          },
+          "task": {
+            "en": "Example: a developer has a long build log and needs the first error with its nearby lines. The assistant searches the saved output instead of placing the entire log in the conversation.",
+            "ru": "Пример: у разработчика длинный журнал сборки, а нужна первая ошибка и соседние строки. Помощник ищет в сохранённом выводе, не помещая весь журнал в разговор.",
+            "ro": "Exemplu: un dezvoltator are un jurnal lung de compilare și caută prima eroare cu liniile din jur. Asistentul caută în rezultatul păstrat, fără să pună întregul jurnal în conversație."
+          },
+          "result": {
+            "en": "A short source-backed excerpt while the complete log remains available locally. Savings depend on the task; no reduction percentage is guaranteed here.",
+            "ru": "Короткий фрагмент с указанием источника; полный журнал остаётся доступен локально. Экономия зависит от задачи, конкретный процент здесь не обещается.",
+            "ro": "Un fragment scurt, cu sursa indicată; jurnalul complet rămâne disponibil local. Economia depinde de sarcină, fără un procent garantat aici."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "The tools are missing",
+              "ru": "Инструменты не появились",
+              "ro": "Instrumentele nu apar"
+            },
+            "body": {
+              "en": "Restart the agent, run /ctx-doctor and compare its configuration with the agent-specific README instructions.",
+              "ru": "Перезапустите помощника, выполните /ctx-doctor и сравните настройки с разделом README для этого помощника.",
+              "ro": "Repornește asistentul, rulează /ctx-doctor și compară configurarea cu instrucțiunile README pentru acel asistent."
+            }
+          },
+          {
+            "title": {
+              "en": "The excerpt misses the answer",
+              "ru": "В отрывке нет ответа",
+              "ro": "Fragmentul nu conține răspunsul"
+            },
+            "body": {
+              "en": "Refine the search or request a larger source fragment. A smaller context is useful only when it retains the needed evidence.",
+              "ru": "Уточните поиск или запросите более крупный фрагмент. Короткий контекст полезен, только если в нём остаются нужные доказательства.",
+              "ro": "Precizează căutarea sau cere un fragment mai mare. Un context scurt ajută doar dacă păstrează dovezile necesare."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Save the output",
+              "ru": "Сохранить вывод",
+              "ro": "Păstrează rezultatul"
+            },
+            "body": {
+              "en": "Use a sample build log. Keep the full result in the local index.",
+              "ru": "Возьмите учебный журнал сборки. Сохраните полный вывод в локальном индексе.",
+              "ro": "Folosește un jurnal de compilare de probă. Păstrează rezultatul complet în indexul local."
+            },
+            "value": {
+              "en": "Save the output",
+              "ru": "Сохранить вывод",
+              "ro": "Păstrează rezultatul"
+            },
+            "sample": {
+              "title": {
+                "en": "Find the first build error",
+                "ru": "Найти первую ошибку сборки",
+                "ro": "Găsește prima eroare de compilare"
+              },
+              "label": {
+                "en": "Save the output",
+                "ru": "Сохранить вывод",
+                "ro": "Păstrează rezultatul"
+              },
+              "value": {
+                "en": "Use a sample build log. Keep the full result in the local index.",
+                "ru": "Возьмите учебный журнал сборки. Сохраните полный вывод в локальном индексе.",
+                "ro": "Folosește un jurnal de compilare de probă. Păstrează rezultatul complet în indexul local."
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Ask a narrow question",
+              "ru": "Задать точный вопрос",
+              "ro": "Pune o întrebare precisă"
+            },
+            "body": {
+              "en": "Ask for the first error and the lines around it, including a reference to the source.",
+              "ru": "Попросите первую ошибку и соседние строки со ссылкой на источник.",
+              "ro": "Cere prima eroare și liniile din jur, cu trimitere la sursă."
+            },
+            "value": {
+              "en": "Ask a narrow question",
+              "ru": "Задать точный вопрос",
+              "ro": "Pune o întrebare precisă"
+            },
+            "sample": {
+              "title": {
+                "en": "Find the first build error",
+                "ru": "Найти первую ошибку сборки",
+                "ro": "Găsește prima eroare de compilare"
+              },
+              "label": {
+                "en": "Ask a narrow question",
+                "ru": "Задать точный вопрос",
+                "ro": "Pune o întrebare precisă"
+              },
+              "value": {
+                "en": "Ask for the first error and the lines around it, including a reference to the source.",
+                "ru": "Попросите первую ошибку и соседние строки со ссылкой на источник.",
+                "ro": "Cere prima eroare și liniile din jur, cu trimitere la sursă."
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Check the source",
+              "ru": "Сверить с оригиналом",
+              "ro": "Compară cu originalul"
+            },
+            "body": {
+              "en": "Compare the returned excerpt with the original log. Ask for more context when the snippet is insufficient.",
+              "ru": "Сравните полученный фрагмент с исходным журналом. Если его недостаточно, запросите дополнительные строки.",
+              "ro": "Compară fragmentul primit cu jurnalul original. Cere mai multe linii dacă fragmentul nu este suficient."
+            },
+            "value": {
+              "en": "Check the source",
+              "ru": "Сверить с оригиналом",
+              "ro": "Compară cu originalul"
+            },
+            "sample": {
+              "title": {
+                "en": "Find the first build error",
+                "ru": "Найти первую ошибку сборки",
+                "ro": "Găsește prima eroare de compilare"
+              },
+              "label": {
+                "en": "Check the source",
+                "ru": "Сверить с оригиналом",
+                "ro": "Compară cu originalul"
+              },
+              "value": {
+                "en": "Compare the returned excerpt with the original log. Ask for more context when the snippet is insufficient.",
+                "ru": "Сравните полученный фрагмент с исходным журналом. Если его недостаточно, запросите дополнительные строки.",
+                "ro": "Compară fragmentul primit cu jurnalul original. Cere mai multe linii dacă fragmentul nu este suficient."
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Official README",
+              "ru": "Официальный README",
+              "ro": "README oficial"
+            },
+            "url": "https://github.com/mksglu/context-mode/blob/main/README.md"
+          },
+          {
+            "label": {
+              "en": "Installation guide",
+              "ru": "Руководство по установке",
+              "ro": "Ghid de instalare"
+            },
+            "url": "https://github.com/mksglu/context-mode/blob/main/docs/install/README.md"
+          },
+          {
+            "label": {
+              "en": "Elastic License 2.0",
+              "ru": "Elastic License 2.0",
+              "ro": "Elastic License 2.0"
+            },
+            "url": "https://github.com/mksglu/context-mode/blob/main/LICENSE"
           }
         ]
       }

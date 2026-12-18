@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 49,
+  "count": 51,
   "categoryCount": 11,
   "tools": [
     {
@@ -3595,6 +3595,145 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "decepticon",
+      "catalogId": "EH-000060",
+      "name": "Decepticon",
+      "aliases": [
+        "Decepticon",
+        "decepticon",
+        "BitterSecurity/Decepticon"
+      ],
+      "description": {
+        "en": "An operator sets the target and rules. The agent uses tools in a sandbox and records findings. The installable open-source product is a terminal CLI with Docker Compose services; the desktop app is not released.",
+        "ru": "Оператор задаёт цель и правила проверки. Агент использует инструменты в изолированной среде и сохраняет находки. Доступная для установки открытая версия работает через терминал и Docker Compose; настольное приложение ещё не выпущено.",
+        "ro": "Decepticon ajută un specialist să verifice securitatea unui sistem autorizat și să analizeze dovezile."
+      },
+      "how": {
+        "en": "An operator sets the target and rules. The agent uses tools in a sandbox and records findings. The installable open-source product is a terminal CLI with Docker Compose services; the desktop app is not released.",
+        "ru": "Оператор задаёт цель и правила проверки. Агент использует инструменты в изолированной среде и сохраняет находки. Доступная для установки открытая версия работает через терминал и Docker Compose; настольное приложение ещё не выпущено.",
+        "ro": "Operatorul stabilește sistemul și regulile verificării. Agentul folosește un mediu izolat și păstrează constatările. Versiunea disponibilă se folosește din terminal, cu servicii Docker Compose; aplicația desktop nu este încă lansată."
+      },
+      "example": {
+        "en": "Example: a developer prepares a separate training copy of a web application. A security specialist agrees the scope, reviews the proposed work and checks each finding before giving the developer a repair list.",
+        "ru": "Пример: разработчик готовит отдельную учебную копию веб-приложения. Специалист согласует границы проверки, просматривает план и подтверждает каждую находку перед передачей списка исправлений.",
+        "ro": "Exemplu: un dezvoltator pregătește o copie de instruire a unei aplicații web. Specialistul stabilește limitele verificării, citește planul și confirmă fiecare constatare înainte să trimită lista de corecturi."
+      },
+      "advice": {
+        "en": "Read the official quick start and choose the installer for your operating system. Begin on a separate training environment with an agreed scope.",
+        "ru": "Прочитайте официальный быстрый старт и выберите установщик для своей системы. Первую пробу проводите в отдельной учебной среде с согласованными границами.",
+        "ro": "Citește ghidul oficial și alege instalatorul pentru sistemul tău. Începe într-un mediu separat de instruire, cu limite stabilite."
+      },
+      "tasks": {
+        "en": [
+          "A review before releasing a training application",
+          "Agent for authorized security testing"
+        ],
+        "ru": [
+          "Проверка учебного приложения перед выпуском",
+          "Агент для согласованной проверки безопасности"
+        ],
+        "ro": [
+          "Verificarea unei aplicații de instruire înainte de lansare",
+          "Agent pentru verificări de securitate autorizate"
+        ]
+      },
+      "categories": [
+        "security",
+        "agents"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/security/audit/decepticon/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/security/audit/decepticon/"
+      },
+      "source": {
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "kind": "github",
+        "documentation": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/decepticon.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/decepticon-768.webp",
+        "caption": {
+          "en": "A precision probe inspects a lock mechanism on an isolated laboratory bench; conceptual artwork.",
+          "ru": "Измерительный щуп проверяет механизм замка на лабораторном стенде; концептуальная иллюстрация.",
+          "ro": "O sondă de precizie verifică mecanismul unui lacăt pe un banc de laborator; ilustrație conceptuală."
+        },
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "id": "context-mode",
+      "catalogId": "EH-000061",
+      "name": "Context Mode",
+      "aliases": [
+        "Context Mode",
+        "context-mode",
+        "mksglu/context-mode"
+      ],
+      "description": {
+        "en": "Commands and files can produce more text than an assistant needs. The plugin stores full output in a local SQLite index. The assistant searches that index or processes data with code and receives a smaller answer.",
+        "ru": "Команды и файлы могут выдавать больше текста, чем нужно помощнику. Плагин сохраняет полный ответ в локальном индексе SQLite. Помощник ищет в индексе или обрабатывает данные кодом и получает короткий ответ.",
+        "ro": "Context Mode păstrează local răspunsurile mari ale instrumentelor și îi dă asistentului de programare fragmentele necesare."
+      },
+      "how": {
+        "en": "Commands and files can produce more text than an assistant needs. The plugin stores full output in a local SQLite index. The assistant searches that index or processes data with code and receives a smaller answer.",
+        "ru": "Команды и файлы могут выдавать больше текста, чем нужно помощнику. Плагин сохраняет полный ответ в локальном индексе SQLite. Помощник ищет в индексе или обрабатывает данные кодом и получает короткий ответ.",
+        "ro": "Comenzile și fișierele pot produce mai mult text decât îi trebuie asistentului. Pluginul păstrează răspunsul complet într-un index SQLite local. Asistentul caută în index sau prelucrează datele prin cod și primește un răspuns mai scurt."
+      },
+      "example": {
+        "en": "Example: a developer has a long build log and needs the first error with its nearby lines. The assistant searches the saved output instead of placing the entire log in the conversation.",
+        "ru": "Пример: у разработчика длинный журнал сборки, а нужна первая ошибка и соседние строки. Помощник ищет в сохранённом выводе, не помещая весь журнал в разговор.",
+        "ro": "Exemplu: un dezvoltator are un jurnal lung de compilare și caută prima eroare cu liniile din jur. Asistentul caută în rezultatul păstrat, fără să pună întregul jurnal în conversație."
+      },
+      "advice": {
+        "en": "Choose your agent’s installation block in the README. Use a small non-sensitive log for the first check.",
+        "ru": "Выберите раздел установки для своего помощника в README. Для первой проверки используйте небольшой журнал без конфиденциальных данных.",
+        "ro": "Alege secțiunea de instalare pentru asistentul tău din README. La prima verificare folosește un jurnal mic, fără date confidențiale."
+      },
+      "tasks": {
+        "en": [
+          "Find the first build error",
+          "Local context management plugin"
+        ],
+        "ru": [
+          "Найти первую ошибку сборки",
+          "Локальный плагин управления контекстом"
+        ],
+        "ro": [
+          "Găsește prima eroare de compilare",
+          "Plugin local pentru gestionarea contextului"
+        ]
+      },
+      "categories": [
+        "development",
+        "mcp",
+        "knowledge"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/mcp/service-connectors/context-mode/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/mcp/service-connectors/context-mode/"
+      },
+      "source": {
+        "url": "https://github.com/mksglu/context-mode",
+        "kind": "github",
+        "documentation": "https://github.com/mksglu/context-mode/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/context-mode.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/context-mode-768.webp",
+        "caption": {
+          "en": "A local archive of paper records with three selected cards on a platinum desk; conceptual artwork.",
+          "ru": "Архив бумажных записей и три отобранные карточки на платиновом столе; концептуальная иллюстрация.",
+          "ro": "O arhivă de înregistrări pe hârtie și trei fișe selectate pe un birou platinat; ilustrație conceptuală."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -3638,7 +3777,8 @@
         "mcp-use",
         "orca",
         "superpowers",
-        "openui"
+        "openui",
+        "context-mode"
       ],
       "sections": [
         {
@@ -3714,7 +3854,8 @@
             "caliper",
             "anti-slop",
             "mcp-use",
-            "openui"
+            "openui",
+            "context-mode"
           ],
           "imageFrom": "development"
         }
@@ -3777,7 +3918,8 @@
         "awesome-design-md",
         "superpowers",
         "stitch-skills",
-        "openaeo"
+        "openaeo",
+        "decepticon"
       ],
       "sections": [
         {
@@ -3870,7 +4012,8 @@
           },
           "tools": [
             "ouroboros",
-            "orca"
+            "orca",
+            "decepticon"
           ],
           "imageFrom": "agents"
         }
@@ -4124,7 +4267,8 @@
       "tools": [
         "zotero",
         "fde",
-        "last30days"
+        "last30days",
+        "context-mode"
       ],
       "sections": [
         {
@@ -4189,7 +4333,9 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/knowledge/memory/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/knowledge/memory/"
           },
-          "tools": [],
+          "tools": [
+            "context-mode"
+          ],
           "imageFrom": "knowledge"
         }
       ]
@@ -4222,7 +4368,8 @@
       },
       "tools": [
         "sherlock",
-        "claude-bughunter"
+        "claude-bughunter",
+        "decepticon"
       ],
       "sections": [
         {
@@ -4265,7 +4412,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/security/audit/"
           },
           "tools": [
-            "claude-bughunter"
+            "claude-bughunter",
+            "decepticon"
           ],
           "imageFrom": "security"
         }
@@ -4316,7 +4464,8 @@
         "omniget",
         "ui-skills",
         "mcp-use",
-        "tunnel-client"
+        "tunnel-client",
+        "context-mode"
       ],
       "sections": [
         {
@@ -4382,7 +4531,8 @@
           "tools": [
             "omniget",
             "mcp-use",
-            "tunnel-client"
+            "tunnel-client",
+            "context-mode"
           ],
           "imageFrom": "mcp"
         }
@@ -4979,7 +5129,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/security/audit/"
           },
           "tools": [
-            "claude-bughunter"
+            "claude-bughunter",
+            "decepticon"
           ]
         }
       ]
@@ -5198,7 +5349,8 @@
           "tools": [
             "omniget",
             "mcp-use",
-            "tunnel-client"
+            "tunnel-client",
+            "context-mode"
           ]
         }
       ]

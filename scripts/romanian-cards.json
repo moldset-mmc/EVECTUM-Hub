@@ -292,5 +292,17 @@
     "how": "Administratorul configurează un server Linux și îi trimite unui coleg setările de conectare. Colegul le importă pe telefon sau pe calculator, se conectează și verifică dacă traficul dorit trece prin server.",
     "example": "Celor care vor să administreze un VPN propriu și pot întreține un server. Exemplu: administratorul pregătește accesul pentru un coleg aflat în deplasare, iar colegul verifică mai întâi ruta pe un dispozitiv de test. Este un scenariu de utilizare, nu un test efectuat de EVECTUM.",
     "tip": "Pe propriul dispozitiv de test, compară adresa IP publică înainte și după conectare. Verifică separat DNS-ul și adresele excluse. Schimbarea IP-ului nu dovedește singură confidențialitatea."
+  },
+  "decepticon": {
+    "lead": "Decepticon ajută un specialist să verifice securitatea unui sistem autorizat și să analizeze dovezile.",
+    "how": "Operatorul stabilește sistemul și regulile verificării. Agentul folosește un mediu izolat și păstrează constatările. Versiunea disponibilă se folosește din terminal, cu servicii Docker Compose; aplicația desktop nu este încă lansată.",
+    "example": "Exemplu: un dezvoltator pregătește o copie de instruire a unei aplicații web. Specialistul stabilește limitele verificării, citește planul și confirmă fiecare constatare înainte să trimită lista de corecturi.",
+    "tip": "Citește ghidul oficial și alege instalatorul pentru sistemul tău. Începe într-un mediu separat de instruire, cu limite stabilite."
+  },
+  "context-mode": {
+    "lead": "Context Mode păstrează local răspunsurile mari ale instrumentelor și îi dă asistentului de programare fragmentele necesare.",
+    "how": "Comenzile și fișierele pot produce mai mult text decât îi trebuie asistentului. Pluginul păstrează răspunsul complet într-un index SQLite local. Asistentul caută în index sau prelucrează datele prin cod și primește un răspuns mai scurt.",
+    "example": "Exemplu: un dezvoltator are un jurnal lung de compilare și caută prima eroare cu liniile din jur. Asistentul caută în rezultatul păstrat, fără să pună întregul jurnal în conversație.",
+    "tip": "Alege secțiunea de instalare pentru asistentul tău din README. La prima verificare folosește un jurnal mic, fără date confidențiale."
   }
 }

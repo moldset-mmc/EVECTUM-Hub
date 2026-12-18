@@ -1053,5 +1053,39 @@
       "ru": "Помоги спланировать установку TrustTunnel на моём сервере. Уточни систему сервера и клиентского устройства, затем объясни настройку и проверку соединения.",
       "ro": "Ajută-mă să pregătesc TrustTunnel pe serverul meu. Întreabă ce sistem are serverul și ce dispozitiv voi conecta, apoi explică setările și verificările conexiunii."
     }
+  },
+  "decepticon": {
+    "task": {
+      "en": "A review before releasing a training application",
+      "ru": "Проверка учебного приложения перед выпуском",
+      "ro": "Verificarea unei aplicații de instruire înainte de lansare"
+    },
+    "description": {
+      "en": "Decepticon helps a security specialist test an agreed system and review the evidence.",
+      "ru": "Decepticon помогает специалисту проверить безопасность согласованной системы и разобрать доказательства.",
+      "ro": "Decepticon ajută un specialist să verifice securitatea unui sistem autorizat și să analizeze dovezile."
+    },
+    "prompt": {
+      "en": "Example: a developer prepares a separate training copy of a web application. A security specialist agrees the scope, reviews the proposed work and checks each finding before giving the developer a repair list.",
+      "ru": "Пример: разработчик готовит отдельную учебную копию веб-приложения. Специалист согласует границы проверки, просматривает план и подтверждает каждую находку перед передачей списка исправлений.",
+      "ro": "Exemplu: un dezvoltator pregătește o copie de instruire a unei aplicații web. Specialistul stabilește limitele verificării, citește planul și confirmă fiecare constatare înainte să trimită lista de corecturi."
+    }
+  },
+  "context-mode": {
+    "task": {
+      "en": "Find the first build error",
+      "ru": "Найти первую ошибку сборки",
+      "ro": "Găsește prima eroare de compilare"
+    },
+    "description": {
+      "en": "Context Mode keeps large tool outputs locally and returns the fragments a coding assistant needs.",
+      "ru": "Context Mode хранит большие ответы инструментов локально и возвращает помощнику по коду нужные фрагменты.",
+      "ro": "Context Mode păstrează local răspunsurile mari ale instrumentelor și îi dă asistentului de programare fragmentele necesare."
+    },
+    "prompt": {
+      "en": "Example: a developer has a long build log and needs the first error with its nearby lines. The assistant searches the saved output instead of placing the entire log in the conversation.",
+      "ru": "Пример: у разработчика длинный журнал сборки, а нужна первая ошибка и соседние строки. Помощник ищет в сохранённом выводе, не помещая весь журнал в разговор.",
+      "ro": "Exemplu: un dezvoltator are un jurnal lung de compilare și caută prima eroare cu liniile din jur. Asistentul caută în rezultatul păstrat, fără să pună întregul jurnal în conversație."
+    }
   }
 }
