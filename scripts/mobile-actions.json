@@ -1104,5 +1104,22 @@
       "ru": "Объясни, как попробовать AutoRAG Lite на небольшой учебной папке. Начни с требований и покажи, как сверить найденный отрывок с оригиналом. Ничего не устанавливай и не подключай без согласования.",
       "ro": "Explică-mi cum să încerc AutoRAG Lite pe un dosar mic de probă. Începe cu cerințele, apoi arată-mi cum verific fragmentul în original. Nu instala și nu conecta nimic fără acord."
     }
+  },
+  "airglide": {
+    "task": {
+      "en": "Try a desktop command",
+      "ru": "Попробуйте команду компьютеру",
+      "ro": "Încearcă o comandă pentru calculator"
+    },
+    "description": {
+      "en": "Airglide takes spoken or typed requests and works in desktop apps. Built-in commands run locally; complex requests use a model you connect.",
+      "ru": "Airglide принимает голосовые и текстовые команды и выполняет действия в приложениях. Встроенные команды работают локально; для сложных задач нужна подключённая модель.",
+      "ro": "Airglide primește comenzi rostite sau scrise și lucrează în aplicațiile desktop. Comenzile incluse rulează local; pentru cereri mai complexe conectezi un model."
+    },
+    "prompt": {
+      "en": "Explain how to try Airglide on Windows with the built-in command open calculator and add 2 and 2. Start with typing, then check the Calculator window. Separate documented features from actual tests. Ask for approval before installation or account connections.",
+      "ru": "Объясни, как попробовать Airglide на Windows со встроенной командой open calculator and add 2 and 2. Начни с текста и проверки окна калькулятора. Отделяй возможности по документации от реальных тестов. Перед установкой и подключением аккаунтов запроси подтверждение.",
+      "ro": "Explică cum încerc Airglide pe Windows cu comanda inclusă open calculator and add 2 and 2. Începe cu textul și verificarea ferestrei Calculator. Separă documentația de testele reale. Cere acordul înainte de instalare sau conectarea conturilor."
+    }
   }
 }

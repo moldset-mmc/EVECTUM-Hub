@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 52,
+  "count": 53,
   "categoryCount": 11,
   "tools": [
     {
@@ -3815,6 +3815,83 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "airglide",
+      "catalogId": "EH-000063",
+      "name": "Airglide",
+      "aliases": [
+        "Airglide",
+        "airglide",
+        "castor639/airglide"
+      ],
+      "description": {
+        "en": "Airglide takes spoken or typed requests and works in desktop apps. Built-in commands run locally; complex requests use a model you connect.",
+        "ru": "Airglide принимает голосовые и текстовые команды и выполняет действия в приложениях. Встроенные команды работают локально; для сложных задач нужна подключённая модель.",
+        "ro": "Spune-i calculatorului ce să facă."
+      },
+      "how": {
+        "en": "Airglide takes spoken or typed requests and works in desktop apps. Built-in commands run locally; complex requests use a model you connect.",
+        "ru": "Airglide принимает голосовые и текстовые команды и выполняет действия в приложениях. Встроенные команды работают локально; для сложных задач нужна подключённая модель.",
+        "ro": "Airglide primește comenzi rostite sau scrise și lucrează în aplicațiile desktop. Comenzile incluse rulează local; pentru cereri mai complexe conectezi un model."
+      },
+      "example": {
+        "en": "You want to check a quick sum while working in a browser. Ask Airglide to open Calculator and add 2 and 2. Check the actual Calculator window: it should show 4. This is a documented example to try, not a test we performed.",
+        "ru": "Вы работаете в браузере и хотите быстро проверить сумму. Попросите Airglide открыть калькулятор и сложить 2 и 2. Посмотрите на окно калькулятора: в нём должно появиться 4. Это пример из документации, а не проведённый нами тест.",
+        "ro": "Lucrezi în browser și vrei să verifici rapid o sumă. Cere-i lui Airglide să deschidă Calculator și să adune 2 cu 2. Verifică fereastra Calculator: ar trebui să afișeze 4. Este un exemplu din documentație, nu un test făcut de noi."
+      },
+      "advice": {
+        "en": "Download Airglide-Windows.zip from the official Windows 0.1.1 release. Verify the SHA-256 published there. Extract the entire ZIP to a writable folder, keeping runtime beside Airglide.exe.",
+        "ru": "Скачайте Airglide-Windows.zip из официального выпуска Windows 0.1.1. Сверьте опубликованный SHA-256. Распакуйте весь архив в папку с правом записи, сохранив runtime рядом с Airglide.exe.",
+        "ro": "Începe cu o comandă scrisă în engleză. Verifică rezultatul în aplicație, apoi testează vocea separat."
+      },
+      "tasks": {
+        "en": [
+          "Airglide",
+          "voice desktop assistant",
+          "open calculator by voice",
+          "local computer control",
+          "Try a desktop command"
+        ],
+        "ru": [
+          "Airglide",
+          "управление компьютером голосом",
+          "голосовой помощник Windows",
+          "открыть калькулятор",
+          "Попробуйте команду компьютеру"
+        ],
+        "ro": [
+          "Airglide",
+          "asistent vocal pentru calculator",
+          "control local al aplicațiilor",
+          "deschide calculatorul prin voce"
+        ]
+      },
+      "categories": [
+        "applications",
+        "automation"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/airglide/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/applications/desktop/airglide/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/applications/desktop/airglide/"
+      },
+      "source": {
+        "url": "https://github.com/castor639/airglide",
+        "kind": "github",
+        "documentation": "https://github.com/castor639/airglide/releases/tag/windows-v0.1.1"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/airglide.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/airglide-768.webp",
+        "caption": {
+          "en": "Concept illustration: a microphone, emerald sound waves and a metal pointer above a calculator key.",
+          "ru": "Концептуальная иллюстрация: микрофон, изумрудные звуковые волны и металлический указатель над клавишей калькулятора.",
+          "ro": "Ilustrație conceptuală: un microfon, unde sonore verzi și un cursor metalic deasupra unei taste de calculator."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4249,7 +4326,8 @@
       "tools": [
         "fde",
         "drama",
-        "autoclip"
+        "autoclip",
+        "airglide"
       ],
       "sections": [
         {
@@ -4314,7 +4392,9 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/automation/operations/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/automation/operations/"
           },
-          "tools": [],
+          "tools": [
+            "airglide"
+          ],
           "imageFrom": "automation"
         }
       ]
@@ -4998,6 +5078,7 @@
         "voice",
         "crossdesk",
         "optimizerduck",
+        "airglide",
         "voicebox"
       ],
       "sections": [
@@ -5064,7 +5145,8 @@
             "voice",
             "crossdesk",
             "voicebox",
-            "optimizerduck"
+            "optimizerduck",
+            "airglide"
           ],
           "imageFrom": "applications"
         }
@@ -5604,7 +5686,8 @@
           },
           "tools": [
             "crossdesk",
-            "optimizerduck"
+            "optimizerduck",
+            "airglide"
           ]
         }
       ]

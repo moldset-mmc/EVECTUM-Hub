@@ -1291,5 +1291,32 @@
       "ru": "Концептуальная иллюстрация: лупа выделяет отрывок среди бумажных документов.",
       "ro": "Ilustrație conceptuală: o lupă evidențiază un fragment dintre documente."
     }
+  },
+  "airglide": {
+    "terms": {
+      "en": [
+        "Airglide",
+        "voice desktop assistant",
+        "open calculator by voice",
+        "local computer control"
+      ],
+      "ru": [
+        "Airglide",
+        "управление компьютером голосом",
+        "голосовой помощник Windows",
+        "открыть калькулятор"
+      ],
+      "ro": [
+        "Airglide",
+        "asistent vocal pentru calculator",
+        "control local al aplicațiilor",
+        "deschide calculatorul prin voce"
+      ]
+    },
+    "art": {
+      "en": "Concept illustration: a microphone, emerald sound waves and a metal pointer above a calculator key.",
+      "ru": "Концептуальная иллюстрация: микрофон, изумрудные звуковые волны и металлический указатель над клавишей калькулятора.",
+      "ro": "Ilustrație conceptuală: un microfon, unde sonore verzi și un cursor metalic deasupra unei taste de calculator."
+    }
   }
 }

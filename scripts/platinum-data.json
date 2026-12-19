@@ -73,7 +73,8 @@
     "trusttunnel": "assets/platinum/trusttunnel.webp",
     "decepticon": "assets/platinum/decepticon-768.webp",
     "context-mode": "assets/platinum/context-mode-768.webp",
-    "autorag": "assets/platinum/autorag.webp"
+    "autorag": "assets/platinum/autorag.webp",
+    "airglide": "assets/platinum/airglide.webp"
   },
   "categories": [
     {
@@ -444,13 +445,16 @@
             "en": "Pass events and tasks between tools.",
             "ru": "Передавайте события и задачи между инструментами."
           },
-          "tools": []
+          "tools": [
+            "airglide"
+          ]
         }
       ],
       "tools": [
         "fde",
         "drama",
-        "autoclip"
+        "autoclip",
+        "airglide"
       ]
     },
     {
@@ -954,14 +958,16 @@
             "voice",
             "crossdesk",
             "voicebox",
-            "optimizerduck"
+            "optimizerduck",
+            "airglide"
           ]
         }
       ],
       "tools": [
         "voice",
         "crossdesk",
-        "optimizerduck"
+        "optimizerduck",
+        "airglide"
       ]
     }
   ],
@@ -9745,6 +9751,194 @@
           "ro": "Ilustrație conceptuală: o lupă evidențiază un fragment dintre documente."
         }
       }
+    },
+    {
+      "id": "airglide",
+      "name": "Airglide",
+      "art": "airglide",
+      "poster": "airglide",
+      "status": {
+        "en": "Docs reviewed · Not run",
+        "ru": "Документация изучена · Запуск не проверен",
+        "ro": "Documentație verificată · Program netestat"
+      },
+      "meta": "EH-000063 · MIT",
+      "type": {
+        "en": "Desktop assistant",
+        "ru": "Настольный помощник",
+        "ro": "Asistent desktop"
+      },
+      "lead": {
+        "en": "Tell your computer what to do.",
+        "ru": "Скажите компьютеру, что сделать.",
+        "ro": "Spune-i calculatorului ce să facă."
+      },
+      "desc": {
+        "en": "Airglide takes spoken or typed requests and works in desktop apps. Built-in commands run locally; complex requests use a model you connect.",
+        "ru": "Airglide принимает голосовые и текстовые команды и выполняет действия в приложениях. Встроенные команды работают локально; для сложных задач нужна подключённая модель.",
+        "ro": "Airglide primește comenzi rostite sau scrise și lucrează în aplicațiile desktop. Comenzile incluse rulează local; pentru cereri mai complexe conectezi un model."
+      },
+      "repo": "https://github.com/castor639/airglide",
+      "url": "https://github.com/castor639/airglide",
+      "route": "applications/desktop/airglide",
+      "categories": [
+        "applications",
+        "automation"
+      ],
+      "evidence": {
+        "en": "Official README, Windows 0.1.1 release notes and MIT license reviewed on 19 December 2026. Airglide has not been installed or run by us.",
+        "ru": "19 декабря 2026 проверены официальный README, описание выпуска Windows 0.1.1 и лицензия MIT. Airglide мы пока не устанавливали и не запускали.",
+        "ro": "La 19 decembrie 2026 am verificat README, notele versiunii Windows 0.1.1 și licența MIT. Nu am instalat și nu am rulat Airglide."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Check a sum",
+            "ru": "Проверить сумму",
+            "ro": "Verifică o sumă"
+          },
+          "desc": {
+            "en": "You want to check a quick sum while working in a browser. Ask Airglide to open Calculator and add 2 and 2. Check the actual Calculator window: it should show 4. This is a documented example to try, not a test we performed.",
+            "ru": "Вы работаете в браузере и хотите быстро проверить сумму. Попросите Airglide открыть калькулятор и сложить 2 и 2. Посмотрите на окно калькулятора: в нём должно появиться 4. Это пример из документации, а не проведённый нами тест.",
+            "ro": "Lucrezi în browser și vrei să verifici rapid o sumă. Cere-i lui Airglide să deschidă Calculator și să adune 2 cu 2. Verifică fereastra Calculator: ar trebui să afișeze 4. Este un exemplu din documentație, nu un test făcut de noi."
+          },
+          "kind": "mic"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Open the Windows release",
+            "ru": "Откройте выпуск для Windows",
+            "ro": "Deschide versiunea pentru Windows"
+          },
+          "desc": {
+            "en": "Download Airglide-Windows.zip from the official Windows 0.1.1 release. Verify the SHA-256 published there. Extract the entire ZIP to a writable folder, keeping runtime beside Airglide.exe.",
+            "ru": "Скачайте Airglide-Windows.zip из официального выпуска Windows 0.1.1. Сверьте опубликованный SHA-256. Распакуйте весь архив в папку с правом записи, сохранив runtime рядом с Airglide.exe.",
+            "ro": "Descarcă Airglide-Windows.zip din versiunea oficială Windows 0.1.1. Verifică SHA-256 publicat acolo. Extrage întreaga arhivă într-un dosar în care poți scrie și păstrează runtime lângă Airglide.exe."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Start with typing",
+            "ru": "Начните с текстовой команды",
+            "ro": "Începe cu o comandă scrisă"
+          },
+          "desc": {
+            "en": "Run Airglide.exe. The first window explains available permissions. Open the composer with Ctrl+Alt+G and type the example below. No model key is required for this built-in command. If Windows blocks the app, inspect the warning before deciding whether to proceed; do not disable system protection.",
+            "ru": "Запустите Airglide.exe. Первое окно покажет доступные разрешения. Откройте строку ввода через Ctrl+Alt+G и введите пример ниже. Для этой встроенной команды ключ модели не нужен. Если Windows блокирует приложение, сначала изучите сообщение; защиту системы не отключайте.",
+            "ro": "Pornește Airglide.exe. Prima fereastră arată permisiunile disponibile. Deschide câmpul de comandă cu Ctrl+Alt+G și scrie exemplul de mai jos. Pentru această comandă inclusă nu ai nevoie de cheie API. Dacă Windows blochează aplicația, citește avertizarea înainte să decizi; nu dezactiva protecția sistemului."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Add voice or a model separately",
+            "ru": "Отдельно настройте голос и модель",
+            "ro": "Configurează separat vocea și modelul"
+          },
+          "desc": {
+            "en": "For voice, check microphone permission, press the microphone button or Ctrl+D while Airglide is focused, and wait for Listening. For screen explanations, choose a provider, model and endpoint in Models and voice. Screen context and desktop actions are separate settings. Spoken replies require an ElevenLabs key on Windows.",
+            "ru": "Для голоса проверьте разрешение микрофона, нажмите кнопку микрофона или Ctrl+D в активном Airglide и дождитесь Listening. Для объяснения экрана выберите провайдера, модель и адрес сервиса в Models and voice. Доступ к экрану и действия в приложениях включаются отдельно. Для озвучки ответов в Windows нужен ключ ElevenLabs.",
+            "ro": "Pentru voce, verifică permisiunea microfonului, apasă butonul microfonului sau Ctrl+D în Airglide și așteaptă Listening. Pentru explicații despre ecran, alege furnizorul, modelul și adresa serviciului în Models and voice. Accesul la ecran și acțiunile în aplicații au setări separate. Răspunsurile rostite pe Windows cer o cheie ElevenLabs."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "The microphone does not work",
+            "ru": "Не работает микрофон",
+            "ro": "Microfonul nu funcționează"
+          },
+          "desc": {
+            "en": "Open Permissions from the tray and check desktop microphone access in Windows. Wait for the speech model to load. Test typing first; a recognition problem does not prove app control is broken.",
+            "ru": "Откройте Permissions из значка в трее и проверьте доступ настольных приложений к микрофону в Windows. Дождитесь загрузки модели речи. Сначала попробуйте текст: ошибка распознавания ещё не означает, что управление приложениями сломано.",
+            "ro": "Deschide Permissions din pictograma de lângă ceas și verifică accesul aplicațiilor desktop la microfon. Așteaptă încărcarea modelului vocal. Încearcă întâi textul: o eroare de recunoaștere nu dovedește că nu merge controlul aplicațiilor."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "It replies but does not act",
+            "ru": "Отвечает, но не выполняет",
+            "ro": "Răspunde, dar nu execută"
+          },
+          "desc": {
+            "en": "Check the selected model and desktop-action setting. Small local models may return only text. Airglide reports when no action was executed. A model answer is not proof of a completed action.",
+            "ru": "Проверьте выбранную модель и разрешение действий. Небольшие локальные модели могут возвращать только текст. Airglide сообщает, если действие не выполнялось. Ответ модели не доказывает выполнение задачи.",
+            "ro": "Verifică modelul ales și permisiunea pentru acțiuni. Modelele locale mici pot întoarce doar text. Airglide anunță dacă nu a executat nimic. Răspunsul modelului nu dovedește că sarcina a fost făcută."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "A control cannot be found",
+            "ru": "Не найден элемент управления",
+            "ro": "Nu găsește un control"
+          },
+          "desc": {
+            "en": "Use the visible control label and exact app name. Custom-drawn interfaces may not expose controls to Windows UI Automation. Stop rather than repeat a click on an uncertain target.",
+            "ru": "Укажите видимую подпись элемента и точное имя приложения. Нестандартный интерфейс может не отдавать элементы через Windows UI Automation. При неясной цели остановите задачу, а не повторяйте клик.",
+            "ro": "Folosește eticheta vizibilă a controlului și numele exact al aplicației. Interfețele desenate special pot să nu expună controalele prin Windows UI Automation. Oprește sarcina dacă ținta nu este clară, în loc să repeți clicul."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Give the command",
+            "ru": "Задайте команду",
+            "ro": "Dă comanda"
+          },
+          "desc": {
+            "en": "Type or say the documented command. The English wording lets you try the built-in path before testing other languages.",
+            "ru": "Введите или произнесите команду из документации. Английская формулировка позволяет проверить встроенный сценарий до пробы других языков.",
+            "ro": "Scrie sau rostește comanda din documentație. Formularea în engleză permite verificarea scenariului inclus înainte de alte limbi."
+          },
+          "kind": "mic"
+        },
+        {
+          "title": {
+            "en": "Run locally",
+            "ru": "Выполните локально",
+            "ro": "Execută local"
+          },
+          "desc": {
+            "en": "This built-in request opens Calculator and enters the sum without calling a language model. This page only illustrates that sequence.",
+            "ru": "Эта встроенная команда открывает калькулятор и вводит выражение без обращения к языковой модели. Страница только объясняет последовательность.",
+            "ro": "Această comandă inclusă deschide Calculator și introduce suma fără să apeleze un model lingvistic. Pagina doar ilustrează succesiunea."
+          },
+          "kind": "mic"
+        },
+        {
+          "title": {
+            "en": "Verify the window",
+            "ru": "Проверьте окно",
+            "ro": "Verifică fereastra"
+          },
+          "desc": {
+            "en": "Look at the actual Calculator display. The prepared example below is not a screenshot or proof that Airglide ran.",
+            "ru": "Посмотрите на настоящий экран калькулятора. Подготовленный пример ниже — не скриншот и не доказательство запуска Airglide.",
+            "ro": "Privește afișajul real din Calculator. Exemplul pregătit mai jos nu este o captură și nu dovedește că Airglide a rulat."
+          },
+          "kind": "mic"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/airglide.webp",
+        "small": "assets/platinum/airglide-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Concept illustration: a microphone, emerald sound waves and a metal pointer above a calculator key.",
+          "ru": "Концептуальная иллюстрация: микрофон, изумрудные звуковые волны и металлический указатель над клавишей калькулятора.",
+          "ro": "Ilustrație conceptuală: un microfon, unde sonore verzi și un cursor metalic deasupra unei taste de calculator."
+        }
+      }
     }
   ],
   "icons": {
@@ -10091,6 +10285,10 @@
       "height": 512
     },
     "autorag": {
+      "width": 1536,
+      "height": 1024
+    },
+    "airglide": {
       "width": 1536,
       "height": 1024
     }

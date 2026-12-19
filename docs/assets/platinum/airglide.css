@@ -1,0 +1,7 @@
+/* Readability refinements scoped to this guide. */
+.hub-guide .hub-product-art figcaption {font-size:12px;line-height:1.5;padding:8px 12px}
+.hub-guide .hub-walkthrough.demo {padding:24px}
+.hub-guide .hub-walkthrough .demo-tab:hover:not([aria-pressed=true]) {color:#244e70;background:#edf4f8}
+.hub-guide .hub-walkthrough .demo-control:hover {color:#fff;background:#355b83}
+.hub-guide .ev-languages a {min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:760px) {.hub-guide .hub-walkthrough.demo {padding:20px 16px}}

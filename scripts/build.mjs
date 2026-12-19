@@ -165,6 +165,7 @@ const inputs=Object.keys(result.files).filter(path=>path.endsWith('/index.html')
 execFileSync('python3',['scripts/localize-catalog.py'],{input:JSON.stringify(inputs),stdio:['pipe','inherit','inherit']});
 await import('./trusttunnel-guide.mjs');
 await import('./autorag-guide.mjs');
+await import('./airglide-guide.mjs');
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
 
 
