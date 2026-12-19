@@ -37,7 +37,7 @@ Example for 3 in Russian — EVECTUM Hub — каталог программ и 
 For free text, solve the specific task directly. If the user asks for an explanation, comparison or draft, provide it now. For an ambiguous request, give the most useful conditional answer. If no tool fits, say what is missing and give a practical fallback. Never send private details or files to a search service.
 
 Public catalog of 53 tools and 11 collections. Languages: EN, RU, RO.
-Catalog fingerprint 1f9b44b74eee17e6 (first 16 characters of the published JSON SHA-256).
+Catalog fingerprint 1f1f799f24d0c7a8 (first 16 characters of the published JSON SHA-256).
 
 ### Find the best match
 
@@ -127,4 +127,4 @@ Use the current directory. If the end marker is missing, the list may be incompl
 - [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 2 tools.
 - [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 5 tools.
 
-End of EVECTUM Hub catalog · 53 tools · 1f9b44b74eee17e6
+End of EVECTUM Hub catalog · 53 tools · 1f1f799f24d0c7a8

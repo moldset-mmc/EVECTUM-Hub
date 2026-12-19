@@ -3836,8 +3836,8 @@
         "ro": "Airglide primește comenzi rostite sau scrise și lucrează în aplicațiile desktop. Comenzile incluse rulează local; pentru cereri mai complexe conectezi un model."
       },
       "example": {
-        "en": "You want to check a quick sum while working in a browser. Ask Airglide to open Calculator and add 2 and 2. Check the actual Calculator window: it should show 4. This is a documented example to try, not a test we performed.",
-        "ru": "Вы работаете в браузере и хотите быстро проверить сумму. Попросите Airglide открыть калькулятор и сложить 2 и 2. Посмотрите на окно калькулятора: в нём должно появиться 4. Это пример из документации, а не проведённый нами тест.",
+        "en": "You want to check a quick sum while working in a browser. Ask Airglide to open Calculator and add 2 and 2. Check the actual Calculator window: it should show 4. This walkthrough illustrates the expected result; our test has not confirmed it.",
+        "ru": "Вы работаете в браузере и хотите быстро проверить сумму. Попросите Airglide открыть калькулятор и сложить 2 и 2. Посмотрите на окно калькулятора: в нём должно появиться 4. Это учебный пример ожидаемого результата; проведённая проверка его пока не подтвердила.",
         "ro": "Lucrezi în browser și vrei să verifici rapid o sumă. Cere-i lui Airglide să deschidă Calculator și să adune 2 cu 2. Verifică fereastra Calculator: ar trebui să afișeze 4. Este un exemplu din documentație, nu un test făcut de noi."
       },
       "advice": {

@@ -3773,5 +3773,9 @@
   "Airglide | EVECTUM Hub": "Airglide | EVECTUM Hub",
   "EH-000063": "EH-000063",
   "Tool — Airglide": "Instrument — Airglide",
-  "Tools: 53": "Instrumente: 53"
+  "Tools: 53": "Instrumente: 53",
+  "On 19 December 2026 we reviewed the official README, Windows 0.1.1 release notes and MIT license. The Windows archive checksum, installed files and launch were checked. A Calculator command was submitted, but its result was not confirmed in Calculator. Voice, Russian and Romanian recognition, and connected models remain untested.": "Pe 19 decembrie 2026 am verificat README, notele versiunii Windows 0.1.1 și licența MIT. Am verificat suma de control a arhivei, fișierele instalate și pornirea aplicației. Am trimis o comandă pentru Calculator, dar nu am confirmat rezultatul în fereastra lui. Vocea, recunoașterea în română și rusă și modelele conectate nu au fost testate.",
+  "You want to check a quick sum while working in a browser. Ask Airglide to open Calculator and add 2 and 2. Check the actual Calculator window: it should show 4. This walkthrough illustrates the expected result; our test has not confirmed it.": "Lucrezi în browser și vrei să verifici rapid o sumă. Cere-i lui Airglide să deschidă Calculator și să adune 2 cu 2. Verifică fereastra Calculator: ar trebui să afișeze 4. Exemplul arată rezultatul așteptat; verificarea noastră nu l-a confirmat încă.",
+  "Installation checked · Commands unverified": "Instalare verificată · Comenzi neconfirmate",
+  "Calculator should show 4. This is the expected result; our test did not confirm it in the Calculator window.": "Calculator ar trebui să arate 4. Acesta este rezultatul așteptat; nu l-am putut confirma în fereastra Calculator în timpul testului."
 }
