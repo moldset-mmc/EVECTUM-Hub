@@ -739,7 +739,8 @@
         "video-director",
         "earshot",
         "img2threejs",
-        "autoclip"
+        "autoclip",
+        "voicebox"
       ]
     },
     {
@@ -961,7 +962,8 @@
       "tools": [
         "voice",
         "crossdesk",
-        "optimizerduck"
+        "optimizerduck",
+        "voicebox"
       ]
     }
   ],
