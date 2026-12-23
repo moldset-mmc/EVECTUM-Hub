@@ -1291,5 +1291,46 @@
       "ru": "Концептуальная иллюстрация: лупа выделяет отрывок среди бумажных документов.",
       "ro": "Ilustrație conceptuală: o lupă evidențiază un fragment dintre documente."
     }
+  },
+  "cinetic": {
+    "terms": {
+      "en": [
+        "animated product video",
+        "motion design",
+        "editable video from code",
+        "Cinetic Studio"
+      ],
+      "ru": [
+        "анимационный ролик",
+        "моушн дизайн",
+        "ролик из кода",
+        "видеопрезентация"
+      ],
+      "ro": [
+        "clip animat",
+        "animație de produs",
+        "montaj video din cod",
+        "Cinetic Studio"
+      ]
+    },
+    "art": {
+      "en": "A blue ribbon changes shape across transparent storyboard plates on an editing table.",
+      "ru": "Синяя лента меняет форму на прозрачных кадрах раскадровки, разложенных на монтажном столе.",
+      "ro": "O panglică albastră își schimbă forma pe plăcuțe transparente de storyboard, pe masa de montaj."
+    },
+    "imageTerms": {
+      "en": [
+        "blue ribbon",
+        "storyboard plates"
+      ],
+      "ru": [
+        "синяя лента",
+        "кадры раскадровки"
+      ],
+      "ro": [
+        "panglică albastră",
+        "plăcuțe storyboard"
+      ]
+    }
   }
 }

@@ -310,5 +310,11 @@
     "how": "AutoRAG caută în documentele locale și întoarce fragmente cu sursa indicată. Prin MCP, un asistent AI poate folosi aceeași căutare.",
     "example": "Un manager își amintește o condiție de livrare, dar nu găsește fișierul. AutoRAG caută după cuvinte și sens în dosarul ales. Managerul deschide fragmentul găsit și verifică originalul înainte să răspundă clientului. Este un exemplu de încercat, nu un test făcut de noi.",
     "tip": "Începe cu două fișiere de probă și verifică fiecare fragment în original. Testează separat căutările în română și rusă."
+  },
+  "cinetic": {
+    "lead": "Creezi clipuri animate cu un agent AI și păstrezi codul sursă ca să le poți modifica mai târziu.",
+    "how": "Îi dai agentului o temă, imagini ale produsului și durata dorită. Cinetic Studio îl ajută să planifice cadrele, să anime textul și grafica, să potrivească montajul cu muzica și să verifice filmul exportat.",
+    "example": "Cere-i agentului să folosească cinetic-studio pentru un clip de 20 de secunde despre o carte de vizită digitală. Arată întâlnirea, salvarea contactului și îndemnul final. Cere și proiectul editabil, nu doar filmul.",
+    "tip": "Urmărește filmul de la început până la sfârșit. Verifică textul pe telefon, volumul sunetului, creditele și ultimul cadru. Dacă exportul nu merge, verifică Python, FFmpeg, fonturile și bibliotecile opționale. Începe cu o scenă scurtă."
   }
 }

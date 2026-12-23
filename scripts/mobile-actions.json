@@ -1104,5 +1104,22 @@
       "ru": "Объясни, как попробовать AutoRAG Lite на небольшой учебной папке. Начни с требований и покажи, как сверить найденный отрывок с оригиналом. Ничего не устанавливай и не подключай без согласования.",
       "ro": "Explică-mi cum să încerc AutoRAG Lite pe un dosar mic de probă. Începe cu cerințele, apoi arată-mi cum verific fragmentul în original. Nu instala și nu conecta nimic fără acord."
     }
+  },
+  "cinetic": {
+    "task": {
+      "en": "Illustrative example: a 20-second introduction to a digital business card",
+      "ru": "Учебный пример: 20-секундный ролик о цифровой визитке",
+      "ro": "Exemplu didactic: un clip de 20 de secunde despre o carte de vizită digitală"
+    },
+    "description": {
+      "en": "Make an animated product video with a coding agent and keep the source code so you can change the film later. Ask the agent to use cinetic-studio to make a 20-second launch film for a digital business card. Show an introduction, a contact being saved and a final call to action. Deliver an editable project and the rendered film.",
+      "ru": "Создавайте анимационные ролики вместе с ИИ-агентом и сохраняйте исходный код, чтобы позже менять видео. Попросите агента использовать cinetic-studio для 20-секундного ролика о цифровой визитке. Покажите знакомство, сохранение контакта и призыв к действию. На выходе нужен редактируемый проект и готовый ролик.",
+      "ro": "Creezi clipuri animate cu un agent AI și păstrezi codul sursă ca să le poți modifica mai târziu. Cere-i agentului să folosească cinetic-studio pentru un clip de 20 de secunde despre o carte de vizită digitală. Arată întâlnirea, salvarea contactului și îndemnul final. Cere și proiectul editabil, nu doar filmul."
+    },
+    "prompt": {
+      "en": "Ask the agent to use cinetic-studio to make a 20-second launch film for a digital business card. Show an introduction, a contact being saved and a final call to action. Deliver an editable project and the rendered film.",
+      "ru": "Попросите агента использовать cinetic-studio для 20-секундного ролика о цифровой визитке. Покажите знакомство, сохранение контакта и призыв к действию. На выходе нужен редактируемый проект и готовый ролик.",
+      "ro": "Cere-i agentului să folosească cinetic-studio pentru un clip de 20 de secunde despre o carte de vizită digitală. Arată întâlnirea, salvarea contactului și îndemnul final. Cere și proiectul editabil, nu doar filmul."
+    }
   }
 }

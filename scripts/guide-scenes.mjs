@@ -4,7 +4,15 @@ const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&
 export function guideScene(slug, lang, phase) {
   const T = (en,ru) => lang === 'ru' ? ru : en;
   let title = '', content = '';
-  if (slug === 'voicebox') {
+  if (slug === 'cinetic') {
+    title = [T('20-second brief','Задача на 20 секунд'),T('Storyboard and edit','Раскадровка и монтаж'),T('Review before release','Проверка перед публикацией')][phase];
+    const rows = [
+      [[T('Product','Продукт'),T('Digital business card','Цифровая визитка')],[T('Duration','Длительность'),'20 s'],[T('Input','Задание'),T('Own images and message','Свои изображения и основная мысль')]],
+      [['0–6 s',T('Introduction','Знакомство')],['6–14 s',T('Save contact','Сохранение контакта')],['14–20 s',T('Call to action','Призыв к действию')]],
+      [[T('Video','Видео'),T('20-second film','20-секундный ролик')],[T('Source','Исходник'),T('Editable project','Редактируемый проект')],[T('Check','Проверка'),T('Text, sound and credits','Текст, звук и указание авторов')]]
+    ][phase];
+    content = `<div class="guide-evidence-table">${rows.map(([label,value])=>`<div><span>${esc(label)}</span><strong>${esc(value)}</strong></div>`).join('')}</div>`;
+  } else if (slug === 'voicebox') {
     // A short script, three possible takes and a cut ready for the editor.
     // The bars are illustrative and do not encode an audio recording.
     const ink = '#2c5266', copper = '#9e522b';

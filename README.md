@@ -37,3 +37,7 @@ The original public product catalog and legacy guides are preserved. The eleven-
 - [OpenUI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/) remains available through its existing entry.
 
 The new guides include English, Russian and Romanian editions, original conceptual artwork, setup instructions and illustrative walkthroughs. Documentation was reviewed; the two programs were not installed or run.
+
+## Guide prepared on 23 December 2026
+
+- Cinetic Studio v3 — a motion-design skill for coding agents. MIT; documentation reviewed, tool not installed or run.

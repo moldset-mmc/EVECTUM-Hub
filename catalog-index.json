@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 52,
+  "count": 53,
   "categoryCount": 11,
   "tools": [
     {
@@ -3815,6 +3815,97 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "cinetic",
+      "catalogId": "EH-000063",
+      "name": "Cinetic Studio",
+      "aliases": [
+        "Cinetic Studio",
+        "cinetic",
+        "Leonxlnx/cinetic"
+      ],
+      "description": {
+        "en": "Give your agent a brief, a few product images and the target duration. Cinetic Studio helps plan shots, animate type and artwork, match cuts to music and review the export.",
+        "ru": "Дайте агенту задачу, изображения продукта и нужную длительность. Cinetic Studio помогает расписать кадры, оживить текст и графику, подобрать ритм монтажа и проверить экспорт.",
+        "ro": "Creezi clipuri animate cu un agent AI și păstrezi codul sursă ca să le poți modifica mai târziu."
+      },
+      "how": {
+        "en": "Give your agent a brief, a few product images and the target duration. Cinetic Studio helps plan shots, animate type and artwork, match cuts to music and review the export.",
+        "ru": "Дайте агенту задачу, изображения продукта и нужную длительность. Cinetic Studio помогает расписать кадры, оживить текст и графику, подобрать ритм монтажа и проверить экспорт.",
+        "ro": "Îi dai agentului o temă, imagini ale produsului și durata dorită. Cinetic Studio îl ajută să planifice cadrele, să anime textul și grafica, să potrivească montajul cu muzica și să verifice filmul exportat."
+      },
+      "example": {
+        "en": "Ask the agent to use cinetic-studio to make a 20-second launch film for a digital business card. Show an introduction, a contact being saved and a final call to action. Deliver an editable project and the rendered film.",
+        "ru": "Попросите агента использовать cinetic-studio для 20-секундного ролика о цифровой визитке. Покажите знакомство, сохранение контакта и призыв к действию. На выходе нужен редактируемый проект и готовый ролик.",
+        "ro": "Cere-i agentului să folosească cinetic-studio pentru un clip de 20 de secunde despre o carte de vizită digitală. Arată întâlnirea, salvarea contactului și îndemnul final. Cere și proiectul editabil, nu doar filmul."
+      },
+      "advice": {
+        "en": "Choose one method. The commands are from the project documentation. EVECTUM has not executed them.",
+        "ru": "Выберите один способ. Команды взяты из документации проекта. EVECTUM их не выполнял.",
+        "ro": "Urmărește filmul de la început până la sfârșit. Verifică textul pe telefon, volumul sunetului, creditele și ultimul cadru. Dacă exportul nu merge, verifică Python, FFmpeg, fonturile și bibliotecile opționale. Începe cu o scenă scurtă."
+      },
+      "tasks": {
+        "en": [
+          "animated product video",
+          "motion design",
+          "editable video from code",
+          "Cinetic Studio",
+          "Illustrative example: a 20-second introduction to a digital business card"
+        ],
+        "ru": [
+          "анимационный ролик",
+          "моушн дизайн",
+          "ролик из кода",
+          "видеопрезентация",
+          "Учебный пример: 20-секундный ролик о цифровой визитке"
+        ],
+        "ro": [
+          "clip animat",
+          "animație de produs",
+          "montaj video din cod",
+          "Cinetic Studio"
+        ]
+      },
+      "categories": [
+        "media",
+        "agents"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/cinetic/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/creative-ai/video-storytelling/cinetic/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/creative-ai/video-storytelling/cinetic/"
+      },
+      "source": {
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "kind": "github",
+        "documentation": "https://github.com/Leonxlnx/cinetic/blob/3f7836b6b7b49f09c4b9768d8930b1ca8004164b/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/cinetic.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/cinetic-768.webp",
+        "caption": {
+          "en": "A blue ribbon changes shape across transparent storyboard plates on an editing table.",
+          "ru": "Синяя лента меняет форму на прозрачных кадрах раскадровки, разложенных на монтажном столе.",
+          "ro": "O panglică albastră își schimbă forma pe plăcuțe transparente de storyboard, pe masa de montaj."
+        },
+        "keywords": {
+          "en": [
+            "blue ribbon",
+            "storyboard plates"
+          ],
+          "ru": [
+            "синяя лента",
+            "кадры раскадровки"
+          ],
+          "ro": [
+            "panglică albastră",
+            "plăcuțe storyboard"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4000,7 +4091,8 @@
         "superpowers",
         "stitch-skills",
         "openaeo",
-        "decepticon"
+        "decepticon",
+        "cinetic"
       ],
       "sections": [
         {
@@ -4047,7 +4139,8 @@
             "awesome-design-md",
             "superpowers",
             "stitch-skills",
-            "openaeo"
+            "openaeo",
+            "cinetic"
           ],
           "imageFrom": "agents"
         },
@@ -4660,7 +4753,8 @@
         "earshot",
         "img2threejs",
         "autoclip",
-        "voicebox"
+        "voicebox",
+        "cinetic"
       ],
       "sections": [
         {
@@ -4687,7 +4781,8 @@
             "argo",
             "explainroo",
             "video-director",
-            "autoclip"
+            "autoclip",
+            "cinetic"
           ],
           "imageFrom": "media"
         },
@@ -5330,7 +5425,8 @@
           "tools": [
             "drama",
             "autoclip",
-            "voicebox"
+            "voicebox",
+            "cinetic"
           ]
         }
       ]

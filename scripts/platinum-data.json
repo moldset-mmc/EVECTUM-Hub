@@ -73,7 +73,8 @@
     "trusttunnel": "assets/platinum/trusttunnel.webp",
     "decepticon": "assets/platinum/decepticon-768.webp",
     "context-mode": "assets/platinum/context-mode-768.webp",
-    "autorag": "assets/platinum/autorag.webp"
+    "autorag": "assets/platinum/autorag.webp",
+    "cinetic": "assets/platinum/cinetic-768.webp"
   },
   "categories": [
     {
@@ -226,7 +227,8 @@
             "awesome-design-md",
             "superpowers",
             "stitch-skills",
-            "openaeo"
+            "openaeo",
+            "cinetic"
           ]
         },
         {
@@ -293,7 +295,8 @@
         "superpowers",
         "stitch-skills",
         "openaeo",
-        "decepticon"
+        "decepticon",
+        "cinetic"
       ]
     },
     {
@@ -695,7 +698,8 @@
             "argo",
             "explainroo",
             "video-director",
-            "autoclip"
+            "autoclip",
+            "cinetic"
           ]
         },
         {
@@ -740,7 +744,8 @@
         "earshot",
         "img2threejs",
         "autoclip",
-        "voicebox"
+        "voicebox",
+        "cinetic"
       ]
     },
     {
@@ -9747,6 +9752,194 @@
           "ro": "Ilustrație conceptuală: o lupă evidențiază un fragment dintre documente."
         }
       }
+    },
+    {
+      "id": "cinetic",
+      "name": "Cinetic Studio",
+      "art": "cinetic",
+      "poster": "cinetic",
+      "status": {
+        "en": "Documentation reviewed",
+        "ru": "Документация изучена",
+        "ro": "Documentație consultată"
+      },
+      "meta": "EH-000063 · MIT",
+      "type": {
+        "en": "Motion design for coding agents",
+        "ru": "Анимация и монтаж с ИИ-агентом",
+        "ro": "Animație și montaj cu un agent AI"
+      },
+      "lead": {
+        "en": "Make an animated product video with a coding agent and keep the source code so you can change the film later.",
+        "ru": "Создавайте анимационные ролики вместе с ИИ-агентом и сохраняйте исходный код, чтобы позже менять видео.",
+        "ro": "Creezi clipuri animate cu un agent AI și păstrezi codul sursă ca să le poți modifica mai târziu."
+      },
+      "desc": {
+        "en": "Give your agent a brief, a few product images and the target duration. Cinetic Studio helps plan shots, animate type and artwork, match cuts to music and review the export.",
+        "ru": "Дайте агенту задачу, изображения продукта и нужную длительность. Cinetic Studio помогает расписать кадры, оживить текст и графику, подобрать ритм монтажа и проверить экспорт.",
+        "ro": "Îi dai agentului o temă, imagini ale produsului și durata dorită. Cinetic Studio îl ajută să planifice cadrele, să anime textul și grafica, să potrivească montajul cu muzica și să verifice filmul exportat."
+      },
+      "repo": "https://github.com/Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "route": "creative-ai/video-storytelling/cinetic",
+      "categories": [
+        "media",
+        "agents"
+      ],
+      "evidence": {
+        "en": "Documentation at 3f7836b reviewed. Illustrative workflow only; Cinetic was not installed or run.",
+        "ru": "Изучена документация на коммите 3f7836b. Демонстрация учебная; Cinetic не устанавливали и не запускали.",
+        "ro": "Am citit documentația la commitul 3f7836b. Demonstrația este un exemplu; nu am instalat și nu am rulat Cinetic."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Illustrative example: a 20-second introduction to a digital business card",
+            "ru": "Учебный пример: 20-секундный ролик о цифровой визитке",
+            "ro": "Exemplu didactic: un clip de 20 de secunde despre o carte de vizită digitală"
+          },
+          "desc": {
+            "en": "Ask the agent to use cinetic-studio to make a 20-second launch film for a digital business card. Show an introduction, a contact being saved and a final call to action. Deliver an editable project and the rendered film.",
+            "ru": "Попросите агента использовать cinetic-studio для 20-секундного ролика о цифровой визитке. Покажите знакомство, сохранение контакта и призыв к действию. На выходе нужен редактируемый проект и готовый ролик.",
+            "ro": "Cere-i agentului să folosească cinetic-studio pentru un clip de 20 de secunde despre o carte de vizită digitală. Arată întâlnirea, salvarea contactului și îndemnul final. Cere și proiectul editabil, nu doar filmul."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "How it works",
+            "ru": "Как это работает",
+            "ro": "Cum funcționează"
+          },
+          "desc": {
+            "en": "Plan scenes, animate artwork and lettering, match the edit to music and review the rendered export.",
+            "ru": "Планирование сцен, анимация графики и текста, монтаж под музыку и проверка готового ролика.",
+            "ro": "Planifică scenele, animează grafica și textul, potrivește montajul cu muzica și verifică filmul exportat."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Codex CLI",
+            "ru": "Codex CLI",
+            "ro": "Codex CLI"
+          },
+          "desc": {
+            "en": "Choose one method. The commands are from the project documentation. EVECTUM has not executed them.",
+            "ru": "Выберите один способ. Команды взяты из документации проекта. EVECTUM их не выполнял.",
+            "ro": "Alegi o singură metodă. Comenzile provin din documentația proiectului. EVECTUM nu le-a rulat."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Claude Code",
+            "ru": "Claude Code",
+            "ro": "Claude Code"
+          },
+          "desc": {
+            "en": "Alternative for Claude Code. Choose this instead of the Codex method.",
+            "ru": "Вариант для Claude Code. Выберите его вместо способа для Codex.",
+            "ro": "Varianta pentru Claude Code. Alege-o în locul metodei pentru Codex."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Standalone skill",
+            "ru": "Отдельный навык",
+            "ro": "Abilitate separată"
+          },
+          "desc": {
+            "en": "Alternatively, install only the skill with the documented npx command.",
+            "ru": "Можно установить только навык указанной в документации командой npx.",
+            "ro": "Poți instala doar abilitatea, folosind comanda npx din documentație."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Before publishing",
+            "ru": "Перед публикацией",
+            "ro": "Înainte de publicare"
+          },
+          "desc": {
+            "en": "Check the final frame, readability on a phone, audio balance, credits and playback from beginning to end. If the export fails, check Python, FFmpeg, fonts and the optional dependencies. Start with one short test scene.",
+            "ru": "Посмотрите видео от начала до конца. Проверьте читаемость на телефоне, баланс звука, указание авторов и последний кадр. При ошибке экспорта проверьте Python, FFmpeg, шрифты и дополнительные библиотеки. Начните с одной короткой сцены.",
+            "ro": "Urmărește filmul de la început până la sfârșit. Verifică textul pe telefon, volumul sunetului, creditele și ultimul cadru. Dacă exportul nu merge, verifică Python, FFmpeg, fonturile și bibliotecile opționale. Începe cu o scenă scurtă."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "What remains to verify",
+            "ru": "Что ещё нужно проверить",
+            "ro": "Ce mai rămâne de verificat"
+          },
+          "desc": {
+            "en": "MIT covers the code, not every third-party recording or visual. Review audio and asset rights. Agent access or external services may cost money. Windows compatibility and actual rendering speed have not been tested here.",
+            "ru": "MIT распространяется на код, но не на все сторонние записи и изображения. Проверяйте права на звук и графику. Доступ к агенту и внешним сервисам может быть платным. Работу на Windows и скорость сборки пока не проверяли.",
+            "ro": "Licența MIT se aplică codului, nu tuturor înregistrărilor și imaginilor terților. Verifică drepturile pentru sunet și grafică. Accesul la agent și serviciile externe poate costa. Nu am testat funcționarea pe Windows și viteza de randare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Brief",
+            "ru": "Задача",
+            "ro": "Tema"
+          },
+          "desc": {
+            "en": "Describe the card, the audience and the message. Provide your own images and choose a 20-second duration.",
+            "ru": "Опишите визитку, аудиторию и основную мысль. Дайте свои изображения и укажите длительность — 20 секунд.",
+            "ro": "Descrii cartea de vizită, publicul și mesajul. Dai imaginile tale și ceri un clip de 20 de secunde."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Animation and editing",
+            "ru": "Анимация и монтаж",
+            "ro": "Animație și montaj"
+          },
+          "desc": {
+            "en": "The agent plans the shots, animates the text and sets the rhythm of the edit. Review a short preview before committing to the full film.",
+            "ru": "Агент расписывает кадры, анимирует текст и подбирает ритм. Посмотрите короткое превью, прежде чем собирать весь ролик.",
+            "ro": "Agentul planifică scenele, animează textul și alege ritmul montajului. Verifici mai întâi o secvență scurtă, înainte să ceri filmul întreg."
+          },
+          "kind": "dashboard"
+        },
+        {
+          "title": {
+            "en": "Export and review",
+            "ru": "Экспорт и проверка",
+            "ro": "Export și verificare"
+          },
+          "desc": {
+            "en": "Ask for a finished video and its editable project. Check lettering, audio, pacing and asset credits before publishing.",
+            "ru": "Попросите готовый видеоролик и редактируемый проект. Проверьте читаемость, звук, темп и указание авторов материалов.",
+            "ro": "Ceri filmul și proiectul editabil. Verifici dacă textul se citește ușor, sunetul, ritmul și menționarea autorilor materialelor."
+          },
+          "kind": "dashboard"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/cinetic.webp",
+        "small": "assets/platinum/cinetic-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "A blue ribbon changes shape across transparent storyboard plates on an editing table.",
+          "ru": "Синяя лента меняет форму на прозрачных кадрах раскадровки, разложенных на монтажном столе.",
+          "ro": "O panglică albastră își schimbă forma pe plăcuțe transparente de storyboard, pe masa de montaj."
+        }
+      }
     }
   ],
   "icons": {
@@ -10095,6 +10288,10 @@
     "autorag": {
       "width": 1536,
       "height": 1024
+    },
+    "cinetic": {
+      "width": 768,
+      "height": 512
     }
   }
 }
