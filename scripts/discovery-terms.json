@@ -1332,5 +1332,37 @@
         "plăcuțe storyboard"
       ]
     }
+  },
+  "awesome-rea": {
+    "terms": {
+      "en": [
+        "reverse engineering",
+        "software review",
+        "find tools",
+        "inspect own application build",
+        "REA tools",
+        "Awesome-REA"
+      ],
+      "ru": [
+        "обратное проектирование",
+        "реверс-инжиниринг",
+        "анализ приложений",
+        "анализ своего ПО",
+        "каталог REA",
+        "Awesome-REA"
+      ],
+      "ro": [
+        "inginerie inversă",
+        "analiză software",
+        "instrumente REA",
+        "verificare software propriu",
+        "Awesome-REA"
+      ]
+    },
+    "art": {
+      "en": "An open reference notebook, a magnifier, a chip and index cards on a technical workbench; conceptual artwork.",
+      "ru": "Открытая справочная тетрадь, лупа, микросхема и карточки указателя на рабочем столе; концептуальная иллюстрация.",
+      "ro": "Un caiet de referință deschis, o lupă, un cip și fișe de index pe masa de lucru; ilustrație conceptuală."
+    }
   }
 }

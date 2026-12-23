@@ -1121,5 +1121,36 @@
       "ru": "Попросите агента использовать cinetic-studio для 20-секундного ролика о цифровой визитке. Покажите знакомство, сохранение контакта и призыв к действию. На выходе нужен редактируемый проект и готовый ролик.",
       "ro": "Cere-i agentului să folosească cinetic-studio pentru un clip de 20 de secunde despre o carte de vizită digitală. Arată întâlnirea, salvarea contactului și îndemnul final. Cere și proiectul editabil, nu doar filmul."
     }
+  },
+  "awesome-rea": {
+    "task": {
+      "en": "Find the right tools for reverse engineering and software review.",
+      "ru": "Подберите инструмент для обратного проектирования и проверки ПО.",
+      "ro": "Alege instrumentele potrivite pentru inginerie inversă și verificarea software-ului."
+    },
+    "description": {
+      "en": "Awesome-REA is an open collection of tools for examining websites, applications, executable files, firmware and protocols. It brings together case studies, research, learning resources and AI-agent integrations. It is not a new REA release: the original REA is a separate CLI/MCP tool. The catalog does not automatically install the listed software.",
+      "ru": "Awesome-REA — открытая коллекция средств анализа сайтов, приложений, исполняемых файлов, прошивок и протоколов. В ней собраны практические кейсы, исследования, учебные материалы и интеграции ИИ-агентов. Это не новая версия REA: оригинальный REA — отдельный CLI/MCP-инструмент. Каталог не устанавливает программы автоматически.",
+      "ro": "Awesome-REA este o colecție deschisă de instrumente pentru analiza site-urilor, aplicațiilor, fișierelor executabile, firmware-ului și protocoalelor. Reunește studii de caz, cercetări, materiale de învățare și integrări pentru agenți AI. Nu este o versiune nouă a REA: REA original este un instrument CLI/MCP separat. Catalogul nu instalează automat programele enumerate."
+    },
+    "prompt": {
+      "en": "Suggest suitable tools from Awesome-REA for checking metadata in my own application build. Explain the selection criteria, licensing requirements and evidence to collect. Do not install or run any tools.",
+      "ru": "Предложи подходящие инструменты из Awesome-REA для проверки метаданных моей собственной сборки приложения. Объясни критерии выбора, условия лицензий и какие доказательства нужно собрать. Не устанавливай и не запускай инструменты.",
+      "ro": "Propune instrumente potrivite din Awesome-REA pentru verificarea metadatelor din propria mea versiune a aplicației. Explică criteriile de alegere, condițiile licențelor și ce dovezi trebuie să adun. Nu instala și nu rula niciun instrument."
+    },
+    "reviewLabel": {
+      "en": "Documentation reviewed",
+      "ru": "Документация изучена",
+      "ro": "Documentație consultată"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://awesomerea.org/",
+      "label": {
+        "en": "Open catalog",
+        "ru": "Открыть каталог",
+        "ro": "Deschide catalogul"
+      }
+    }
   }
 }

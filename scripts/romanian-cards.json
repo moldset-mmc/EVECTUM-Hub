@@ -316,5 +316,11 @@
     "how": "Îi dai agentului o temă, imagini ale produsului și durata dorită. Cinetic Studio îl ajută să planifice cadrele, să anime textul și grafica, să potrivească montajul cu muzica și să verifice filmul exportat.",
     "example": "Cere-i agentului să folosească cinetic-studio pentru un clip de 20 de secunde despre o carte de vizită digitală. Arată întâlnirea, salvarea contactului și îndemnul final. Cere și proiectul editabil, nu doar filmul.",
     "tip": "Urmărește filmul de la început până la sfârșit. Verifică textul pe telefon, volumul sunetului, creditele și ultimul cadru. Dacă exportul nu merge, verifică Python, FFmpeg, fonturile și bibliotecile opționale. Începe cu o scenă scurtă."
+  },
+  "awesome-rea": {
+    "lead": "Alege instrumentele potrivite pentru inginerie inversă și verificarea software-ului.",
+    "how": "Awesome-REA este o colecție deschisă de instrumente pentru analiza site-urilor, aplicațiilor, fișierelor executabile, firmware-ului și protocoalelor. Reunește studii de caz, cercetări, materiale de învățare și integrări pentru agenți AI. Nu este o versiune nouă a REA: REA original este un instrument CLI/MCP separat. Catalogul nu instalează automat programele enumerate.",
+    "example": "Echipa EVECTUM verifică o versiune a propriei aplicații: alege instrumentele pentru metadate, compară metodele și validează independent fiecare rezultat într-un mediu de testare. Acesta este un scenariu ilustrativ, nu un test efectuat.",
+    "tip": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
   }
 }

@@ -46,7 +46,8 @@
           },
           "tools": [
             "claude-bughunter",
-            "decepticon"
+            "decepticon",
+            "awesome-rea"
           ]
         }
       ]
@@ -13709,6 +13710,365 @@
               "ro": "Licența MIT"
             },
             "url": "https://github.com/Leonxlnx/cinetic/blob/3f7836b6b7b49f09c4b9768d8930b1ca8004164b/LICENSE"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "awesome-rea",
+      "id": "EH-000064",
+      "art": "awesome-rea",
+      "name": "Awesome-REA",
+      "type": {
+        "en": "Reference collection",
+        "ru": "Справочный каталог",
+        "ro": "Colecție de referință"
+      },
+      "license": "MIT",
+      "version": null,
+      "status": "documented",
+      "url": "https://awesomerea.org/",
+      "docs": "https://awesomerea.org/",
+      "lead": {
+        "en": "Find the right tools for reverse engineering and software review.",
+        "ru": "Подберите инструмент для обратного проектирования и проверки ПО.",
+        "ro": "Alege instrumentele potrivite pentru inginerie inversă și verificarea software-ului."
+      },
+      "summary": {
+        "en": "Awesome-REA is an open collection of tools for examining websites, applications, executable files, firmware and protocols. It brings together case studies, research, learning resources and AI-agent integrations. It is not a new REA release: the original REA is a separate CLI/MCP tool. The catalog does not automatically install the listed software.",
+        "ru": "Awesome-REA — открытая коллекция средств анализа сайтов, приложений, исполняемых файлов, прошивок и протоколов. В ней собраны практические кейсы, исследования, учебные материалы и интеграции ИИ-агентов. Это не новая версия REA: оригинальный REA — отдельный CLI/MCP-инструмент. Каталог не устанавливает программы автоматически.",
+        "ro": "Awesome-REA este o colecție deschisă de instrumente pentru analiza site-urilor, aplicațiilor, fișierelor executabile, firmware-ului și protocoalelor. Reunește studii de caz, cercetări, materiale de învățare și integrări pentru agenți AI. Nu este o versiune nouă a REA: REA original este un instrument CLI/MCP separat. Catalogul nu instalează automat programele enumerate."
+      },
+      "verification": {
+        "en": "Documentation reviewed on 2026-12-23. No catalog installation is needed; linked tools were not installed or tested. The catalog is available in English and Chinese; this EVECTUM guide is in EN/RU/RO.",
+        "ru": "Каталог изучен по документации 23.12.2026. Установка не нужна; сторонние инструменты не устанавливались и не испытывались. Каталог доступен на английском и китайском; карточка EVECTUM — RU/RO/EN.",
+        "ro": "Documentația a fost consultată la 23.12.2026. Catalogul nu necesită instalare; instrumentele externe nu au fost instalate sau testate. Catalogul este disponibil în engleză și chineză; ghidul EVECTUM este în RO/EN/RU."
+      },
+      "why": {
+        "en": "An EVECTUM team reviews its own application build: it selects tools for checking metadata, compares methods and independently validates each result in a test environment. This is an illustrative workflow, not a completed test.",
+        "ru": "Команда EVECTUM проверяет собственную сборку приложения: выбирает инструменты для изучения метаданных, сравнивает методы и отдельно подтверждает каждый результат на тестовом стенде. Это учебный сценарий, а не проведённое испытание.",
+        "ro": "Echipa EVECTUM verifică o versiune a propriei aplicații: alege instrumentele pentru metadate, compară metodele și validează independent fiecare rezultat într-un mediu de testare. Acesta este un scenariu ilustrativ, nu un test efectuat."
+      },
+      "features": {
+        "en": [
+          "5 590 — Curated resources",
+          "4 248 — Case studies (included in resources)",
+          "443 — Research papers",
+          "3 309 — Repositories in a separate index",
+          "Figures from the README. Latest stated source review: 2026-12-09. The automatically discovered repository index has not been fully reviewed."
+        ],
+        "ru": [
+          "5 590 — Отобранные ресурсы",
+          "4 248 — Практические кейсы (в составе ресурсов)",
+          "443 — Научные статьи",
+          "3 309 — Репозитории в отдельном индексе",
+          "Числа из README. Дата последней указанной проверки источников: 09.12.2026. Автоматический индекс репозиториев не прошёл полную ручную проверку."
+        ],
+        "ro": [
+          "5 590 — Resurse selectate",
+          "4 248 — Studii de caz (incluse în resurse)",
+          "443 — Lucrări științifice",
+          "3 309 — Depozite într-un index separat",
+          "Cifre din README. Ultima verificare a surselor indicată: 09.12.2026. Indexul depozitelor descoperite automat nu a fost verificat integral."
+        ]
+      },
+      "start": {
+        "en": "Open the catalog, choose a category, review the entry and its primary source.",
+        "ru": "Откройте каталог, выберите раздел, изучите карточку и первичный источник.",
+        "ro": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
+      },
+      "limits": {
+        "en": "Original catalog material and code are MIT-licensed. Linked projects retain their own licenses. Use only for lawful examination of software you own or are authorized to analyze.",
+        "ru": "Оригинальные материалы и код каталога — MIT. У внешних проектов собственные лицензии. Используйте только для законной проверки ПО, принадлежащего вам или разрешённого к анализу.",
+        "ro": "Materialele originale și codul catalogului au licență MIT. Proiectele externe își păstrează licențele proprii. Utilizează numai pentru analiză legală a software-ului propriu sau autorizat."
+      },
+      "guide": {
+        "description": {
+          "en": "Awesome-REA is an open collection of tools for examining websites, applications, executable files, firmware and protocols. It brings together case studies, research, learning resources and AI-agent integrations. It is not a new REA release: the original REA is a separate CLI/MCP tool. The catalog does not automatically install the listed software.",
+          "ru": "Awesome-REA — открытая коллекция средств анализа сайтов, приложений, исполняемых файлов, прошивок и протоколов. В ней собраны практические кейсы, исследования, учебные материалы и интеграции ИИ-агентов. Это не новая версия REA: оригинальный REA — отдельный CLI/MCP-инструмент. Каталог не устанавливает программы автоматически.",
+          "ro": "Awesome-REA este o colecție deschisă de instrumente pentru analiza site-urilor, aplicațiilor, fișierelor executabile, firmware-ului și protocoalelor. Reunește studii de caz, cercetări, materiale de învățare și integrări pentru agenți AI. Nu este o versiune nouă a REA: REA original este un instrument CLI/MCP separat. Catalogul nu instalează automat programele enumerate."
+        },
+        "requirements": {
+          "en": [
+            "Review licenses, limits and runtime requirements. Install selected tools separately after assessment.",
+            "Original catalog material and code are MIT-licensed. Linked projects retain their own licenses. Use only for lawful examination of software you own or are authorized to analyze."
+          ],
+          "ru": [
+            "Сверьте лицензию, ограничения и среду запуска. Устанавливайте выбранные инструменты отдельно, после проверки.",
+            "Оригинальные материалы и код каталога — MIT. У внешних проектов собственные лицензии. Используйте только для законной проверки ПО, принадлежащего вам или разрешённого к анализу."
+          ],
+          "ro": [
+            "Consultă licența, limitele și mediul necesar. Instalează separat instrumentele alese, după evaluare.",
+            "Materialele originale și codul catalogului au licență MIT. Proiectele externe își păstrează licențele proprii. Utilizează numai pentru analiză legală a software-ului propriu sau autorizat."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Open catalog",
+              "ru": "Открыть каталог",
+              "ro": "Deschide catalogul"
+            },
+            "body": {
+              "en": "Open the catalog, choose a category, review the entry and its primary source.",
+              "ru": "Откройте каталог, выберите раздел, изучите карточку и первичный источник.",
+              "ro": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
+            }
+          },
+          {
+            "title": {
+              "en": "Check prerequisites",
+              "ru": "Проверьте условия",
+              "ro": "Verifică cerințele"
+            },
+            "body": {
+              "en": "Review licenses, limits and runtime requirements. Install selected tools separately after assessment.",
+              "ru": "Сверьте лицензию, ограничения и среду запуска. Устанавливайте выбранные инструменты отдельно, после проверки.",
+              "ro": "Consultă licența, limitele și mediul necesar. Instalează separat instrumentele alese, după evaluare."
+            }
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Select a task",
+              "ru": "Выберите задачу",
+              "ro": "Alege sarcina"
+            },
+            "body": {
+              "en": "For example, inspect your own application build or diagnose your own website.",
+              "ru": "Например, анализ собственной сборки или диагностика собственного сайта.",
+              "ro": "De exemplu, analiza versiunii propriei aplicații sau diagnosticarea propriului site."
+            }
+          },
+          {
+            "title": {
+              "en": "Find relevant resources",
+              "ru": "Найдите подходящие ресурсы",
+              "ro": "Găsește resurse potrivite"
+            },
+            "body": {
+              "en": "Open the catalog, choose a category, review the entry and its primary source.",
+              "ru": "Откройте каталог, выберите раздел, изучите карточку и первичный источник.",
+              "ro": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
+            }
+          },
+          {
+            "title": {
+              "en": "Check prerequisites",
+              "ru": "Проверьте условия",
+              "ro": "Verifică cerințele"
+            },
+            "body": {
+              "en": "Review licenses, limits and runtime requirements. Install selected tools separately after assessment.",
+              "ru": "Сверьте лицензию, ограничения и среду запуска. Устанавливайте выбранные инструменты отдельно, после проверки.",
+              "ro": "Consultă licența, limitele și mediul necesar. Instalează separat instrumentele alese, după evaluare."
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "task": {
+            "en": "An EVECTUM team reviews its own application build: it selects tools for checking metadata, compares methods and independently validates each result in a test environment. This is an illustrative workflow, not a completed test.",
+            "ru": "Команда EVECTUM проверяет собственную сборку приложения: выбирает инструменты для изучения метаданных, сравнивает методы и отдельно подтверждает каждый результат на тестовом стенде. Это учебный сценарий, а не проведённое испытание.",
+            "ro": "Echipa EVECTUM verifică o versiune a propriei aplicații: alege instrumentele pentru metadate, compară metodele și validează independent fiecare rezultat într-un mediu de testare. Acesta este un scenariu ilustrativ, nu un test efectuat."
+          },
+          "result": {
+            "en": "A list of selected tools with the reasons for choosing them, limitations, primary-source links and checks to perform separately. This is an expected artifact, not a completed test.",
+            "ru": "Список подходящих инструментов с причинами выбора, ограничениями, ссылками на первоисточники и проверками, которые нужно выполнить отдельно. Это ожидаемый результат, а не проведённое испытание.",
+            "ro": "O listă de instrumente alese, cu motivele alegerii, limitele, legăturile către sursele primare și verificările de făcut separat. Acesta este rezultatul așteptat, nu un test efectuat."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "No suitable resource found",
+              "ru": "Не нашли подходящий ресурс",
+              "ro": "Nu ai găsit un instrument potrivit"
+            },
+            "body": {
+              "en": "Try a specific task or category in the catalog; check the entry against its original source.",
+              "ru": "Попробуйте поиск по конкретной задаче или разделу каталога и сверьте карточку с первоисточником.",
+              "ro": "Încearcă să cauți după o sarcină concretă sau după o categorie și verifică fișa în raport cu sursa primară."
+            }
+          },
+          {
+            "title": {
+              "en": "A listing may be outdated",
+              "ru": "Карточка могла устареть",
+              "ro": "Fișa poate fi depășită"
+            },
+            "body": {
+              "en": "Open the original project and check its current documentation, license and prerequisites. Do not treat a listed entry as a tested result.",
+              "ru": "Откройте оригинальный проект и сверьте актуальную документацию, лицензию и требования. Наличие инструмента в каталоге не означает, что его проверили на практике.",
+              "ro": "Deschide proiectul original și verifică documentația actuală, licența și cerințele. Prezența unui instrument în catalog nu înseamnă că a fost testat."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Select a task",
+              "ru": "Выберите задачу",
+              "ro": "Alege sarcina"
+            },
+            "body": {
+              "en": "For example, inspect your own application build or diagnose your own website.",
+              "ru": "Например, анализ собственной сборки или диагностика собственного сайта.",
+              "ro": "De exemplu, analiza versiunii propriei aplicații sau diagnosticarea propriului site."
+            },
+            "value": {
+              "en": "Select a task",
+              "ru": "Выберите задачу",
+              "ro": "Alege sarcina"
+            },
+            "sample": {
+              "title": {
+                "en": "Example workflow",
+                "ru": "Пример применения",
+                "ro": "Exemplu de utilizare"
+              },
+              "label": {
+                "en": "Select a task",
+                "ru": "Выберите задачу",
+                "ro": "Alege sarcina"
+              },
+              "value": {
+                "en": "For example, inspect your own application build or diagnose your own website.",
+                "ru": "Например, анализ собственной сборки или диагностика собственного сайта.",
+                "ro": "De exemplu, analiza versiunii propriei aplicații sau diagnosticarea propriului site."
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Find relevant resources",
+              "ru": "Найдите подходящие ресурсы",
+              "ro": "Găsește resurse potrivite"
+            },
+            "body": {
+              "en": "Open the catalog, choose a category, review the entry and its primary source.",
+              "ru": "Откройте каталог, выберите раздел, изучите карточку и первичный источник.",
+              "ro": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
+            },
+            "value": {
+              "en": "Find relevant resources",
+              "ru": "Найдите подходящие ресурсы",
+              "ro": "Găsește resurse potrivite"
+            },
+            "sample": {
+              "title": {
+                "en": "Example workflow",
+                "ru": "Пример применения",
+                "ro": "Exemplu de utilizare"
+              },
+              "label": {
+                "en": "Find relevant resources",
+                "ru": "Найдите подходящие ресурсы",
+                "ro": "Găsește resurse potrivite"
+              },
+              "value": {
+                "en": "Open the catalog, choose a category, review the entry and its primary source.",
+                "ru": "Откройте каталог, выберите раздел, изучите карточку и первичный источник.",
+                "ro": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Check prerequisites",
+              "ru": "Проверьте условия",
+              "ro": "Verifică cerințele"
+            },
+            "body": {
+              "en": "Review licenses, limits and runtime requirements. Install selected tools separately after assessment.",
+              "ru": "Сверьте лицензию, ограничения и среду запуска. Устанавливайте выбранные инструменты отдельно, после проверки.",
+              "ro": "Consultă licența, limitele și mediul necesar. Instalează separat instrumentele alese, după evaluare."
+            },
+            "value": {
+              "en": "Check prerequisites",
+              "ru": "Проверьте условия",
+              "ro": "Verifică cerințele"
+            },
+            "sample": {
+              "title": {
+                "en": "Example workflow",
+                "ru": "Пример применения",
+                "ro": "Exemplu de utilizare"
+              },
+              "label": {
+                "en": "Check prerequisites",
+                "ru": "Проверьте условия",
+                "ro": "Verifică cerințele"
+              },
+              "value": {
+                "en": "Review licenses, limits and runtime requirements. Install selected tools separately after assessment.",
+                "ru": "Сверьте лицензию, ограничения и среду запуска. Устанавливайте выбранные инструменты отдельно, после проверки.",
+                "ro": "Consultă licența, limitele și mediul necesar. Instalează separat instrumentele alese, după evaluare."
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Open catalog",
+              "ru": "Открыть каталог",
+              "ro": "Deschide catalogul"
+            },
+            "url": "https://awesomerea.org/"
+          },
+          {
+            "label": {
+              "en": "GitHub",
+              "ru": "GitHub",
+              "ro": "GitHub"
+            },
+            "url": "https://github.com/reacher-z/Awesome-REA"
+          },
+          {
+            "label": {
+              "en": "Original REA",
+              "ru": "Оригинальный REA",
+              "ro": "REA original"
+            },
+            "url": "https://github.com/morluto/rea"
+          },
+          {
+            "label": {
+              "en": "README",
+              "ru": "README",
+              "ro": "README"
+            },
+            "url": "https://github.com/reacher-z/Awesome-REA/blob/main/README.md"
+          },
+          {
+            "label": {
+              "en": "LICENSE",
+              "ru": "LICENSE",
+              "ro": "LICENSE"
+            },
+            "url": "https://github.com/reacher-z/Awesome-REA/blob/main/LICENSE"
+          },
+          {
+            "label": {
+              "en": "llms.txt",
+              "ru": "llms.txt",
+              "ro": "llms.txt"
+            },
+            "url": "https://awesomerea.org/llms.txt"
+          },
+          {
+            "label": {
+              "en": "API",
+              "ru": "API",
+              "ro": "API"
+            },
+            "url": "https://awesomerea.org/api/"
           }
         ]
       }

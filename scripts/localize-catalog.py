@@ -171,7 +171,11 @@ def style_and_index(source, lang, route, example=False):
         source = source.replace(stylesheet + base + 'assets/', stylesheet + prefix + 'assets/')
     if item:
         if lang=="ro":
-            for token, value in (("qc-description",item["description"][lang]),("hub-product-lead",item["description"][lang])):
+            action = mobile.get(item["id"], {})
+            description = action["description"][lang] if action.get("preserveDescription") else item["description"][lang]
+            if action.get("reviewLabel"):
+                source = source.replace('<dd>Docs reviewed</dd>', '<dd>'+escape(action["reviewLabel"][lang])+'</dd>')
+            for token, value in (("qc-description",description),("hub-product-lead",item["description"][lang])):
                 pattern=r'(<p\b[^>]*class="[^"]*\b'+token+r'\b[^"]*"[^>]*>).*?(</p>)'
                 source=re.sub(pattern,lambda m:m[1]+escape(value)+m[2],source,count=1,flags=re.S)
         panel=plain(lang,item)

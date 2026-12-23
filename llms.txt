@@ -36,8 +36,8 @@ Example for 3 in Russian — EVECTUM Hub — каталог программ и 
 
 For free text, solve the specific task directly. If the user asks for an explanation, comparison or draft, provide it now. For an ambiguous request, give the most useful conditional answer. If no tool fits, say what is missing and give a practical fallback. Never send private details or files to a search service.
 
-Public catalog of 53 tools and 11 collections. Languages: EN, RU, RO.
-Catalog fingerprint 4cc78755e3688ca9 (first 16 characters of the published JSON SHA-256).
+Public catalog of 54 tools and 11 collections. Languages: EN, RU, RO.
+Catalog fingerprint f14ed6891e8dfb83 (first 16 characters of the published JSON SHA-256).
 
 ### Find the best match
 
@@ -112,6 +112,7 @@ Use the current directory. If the end marker is missing, the list may be incompl
 - [Context Mode](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/) — Find the first build error · Local context management plugin · documented
 - [AutoRAG Agent](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/autorag/) — find local documents by meaning · Local search · CLI · MCP · documented
 - [Cinetic Studio](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/cinetic/) — animated product video / motion design · Motion design for coding agents · documented
+- [Awesome-REA](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/awesome-rea/) — reverse engineering / software review · Reference collection · documented
 
 ## Collections
 
@@ -120,11 +121,11 @@ Use the current directory. If the end marker is missing, the list may be incompl
 - [Design & UI](https://moldset-mmc.github.io/EVECTUM-Hub/topics/design/) — 13 tools.
 - [Automation](https://moldset-mmc.github.io/EVECTUM-Hub/topics/automation/) — 3 tools.
 - [Knowledge & memory](https://moldset-mmc.github.io/EVECTUM-Hub/topics/knowledge/) — 5 tools.
-- [Security & privacy](https://moldset-mmc.github.io/EVECTUM-Hub/topics/security/) — 3 tools.
+- [Security & privacy](https://moldset-mmc.github.io/EVECTUM-Hub/topics/security/) — 4 tools.
 - [MCP & connections](https://moldset-mmc.github.io/EVECTUM-Hub/topics/mcp/) — 7 tools.
 - [Media & creative](https://moldset-mmc.github.io/EVECTUM-Hub/topics/media/) — 12 tools.
 - [Data & analytics](https://moldset-mmc.github.io/EVECTUM-Hub/topics/data/) — 5 tools.
 - [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 2 tools.
 - [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 4 tools.
 
-End of EVECTUM Hub catalog · 53 tools · 4cc78755e3688ca9
+End of EVECTUM Hub catalog · 54 tools · f14ed6891e8dfb83

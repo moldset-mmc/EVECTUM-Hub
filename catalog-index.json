@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 53,
+  "count": 54,
   "categoryCount": 11,
   "tools": [
     {
@@ -3906,6 +3906,87 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "awesome-rea",
+      "catalogId": "EH-000064",
+      "name": "Awesome-REA",
+      "aliases": [
+        "Awesome-REA",
+        "awesome-rea",
+        "reacher-z/Awesome-REA"
+      ],
+      "description": {
+        "en": "Awesome-REA is an open collection of tools for examining websites, applications, executable files, firmware and protocols. It brings together case studies, research, learning resources and AI-agent integrations. It is not a new REA release: the original REA is a separate CLI/MCP tool. The catalog does not automatically install the listed software.",
+        "ru": "Awesome-REA — открытая коллекция средств анализа сайтов, приложений, исполняемых файлов, прошивок и протоколов. В ней собраны практические кейсы, исследования, учебные материалы и интеграции ИИ-агентов. Это не новая версия REA: оригинальный REA — отдельный CLI/MCP-инструмент. Каталог не устанавливает программы автоматически.",
+        "ro": "Alege instrumentele potrivite pentru inginerie inversă și verificarea software-ului."
+      },
+      "how": {
+        "en": "Awesome-REA is an open collection of tools for examining websites, applications, executable files, firmware and protocols. It brings together case studies, research, learning resources and AI-agent integrations. It is not a new REA release: the original REA is a separate CLI/MCP tool. The catalog does not automatically install the listed software.",
+        "ru": "Awesome-REA — открытая коллекция средств анализа сайтов, приложений, исполняемых файлов, прошивок и протоколов. В ней собраны практические кейсы, исследования, учебные материалы и интеграции ИИ-агентов. Это не новая версия REA: оригинальный REA — отдельный CLI/MCP-инструмент. Каталог не устанавливает программы автоматически.",
+        "ro": "Awesome-REA este o colecție deschisă de instrumente pentru analiza site-urilor, aplicațiilor, fișierelor executabile, firmware-ului și protocoalelor. Reunește studii de caz, cercetări, materiale de învățare și integrări pentru agenți AI. Nu este o versiune nouă a REA: REA original este un instrument CLI/MCP separat. Catalogul nu instalează automat programele enumerate."
+      },
+      "example": {
+        "en": "An EVECTUM team reviews its own application build: it selects tools for checking metadata, compares methods and independently validates each result in a test environment. This is an illustrative workflow, not a completed test.",
+        "ru": "Команда EVECTUM проверяет собственную сборку приложения: выбирает инструменты для изучения метаданных, сравнивает методы и отдельно подтверждает каждый результат на тестовом стенде. Это учебный сценарий, а не проведённое испытание.",
+        "ro": "Echipa EVECTUM verifică o versiune a propriei aplicații: alege instrumentele pentru metadate, compară metodele și validează independent fiecare rezultat într-un mediu de testare. Acesta este un scenariu ilustrativ, nu un test efectuat."
+      },
+      "advice": {
+        "en": "Open the catalog, choose a category, review the entry and its primary source.",
+        "ru": "Откройте каталог, выберите раздел, изучите карточку и первичный источник.",
+        "ro": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
+      },
+      "tasks": {
+        "en": [
+          "reverse engineering",
+          "software review",
+          "find tools",
+          "inspect own application build",
+          "REA tools",
+          "Awesome-REA",
+          "Find the right tools for reverse engineering and software review."
+        ],
+        "ru": [
+          "обратное проектирование",
+          "реверс-инжиниринг",
+          "анализ приложений",
+          "анализ своего ПО",
+          "каталог REA",
+          "Awesome-REA",
+          "Подберите инструмент для обратного проектирования и проверки ПО."
+        ],
+        "ro": [
+          "inginerie inversă",
+          "analiză software",
+          "instrumente REA",
+          "verificare software propriu",
+          "Awesome-REA"
+        ]
+      },
+      "categories": [
+        "security"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/awesome-rea/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/security/audit/awesome-rea/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/security/audit/awesome-rea/"
+      },
+      "source": {
+        "url": "https://github.com/reacher-z/Awesome-REA",
+        "kind": "github",
+        "documentation": "https://awesomerea.org/"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/awesome-rea.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/awesome-rea-768.webp",
+        "caption": {
+          "en": "An open reference notebook, a magnifier, a chip and index cards on a technical workbench; conceptual artwork.",
+          "ru": "Открытая справочная тетрадь, лупа, микросхема и карточки указателя на рабочем столе; концептуальная иллюстрация.",
+          "ro": "Un caiet de referință deschis, o lupă, un cip și fișe de index pe masa de lucru; ilustrație conceptuală."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4545,7 +4626,8 @@
       "tools": [
         "sherlock",
         "claude-bughunter",
-        "decepticon"
+        "decepticon",
+        "awesome-rea"
       ],
       "sections": [
         {
@@ -4589,7 +4671,8 @@
           },
           "tools": [
             "claude-bughunter",
-            "decepticon"
+            "decepticon",
+            "awesome-rea"
           ],
           "imageFrom": "security"
         }
@@ -5312,7 +5395,8 @@
           },
           "tools": [
             "claude-bughunter",
-            "decepticon"
+            "decepticon",
+            "awesome-rea"
           ]
         }
       ]
