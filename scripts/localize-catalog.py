@@ -81,7 +81,8 @@ def assets_for_runtime():
         item = by_id[p["id"]]
         p["visual"]["alt"] = item["image"]["caption"]
         p["lead"]["ro"] = approved[p["id"]]["lead"]
-        p["discovery"] = {lang: " ".join(item["aliases"] + item["tasks"][lang] + [item["image"]["caption"][lang]]) for lang in langs}
+        catalog_ids = [item["catalogId"]] if item.get("catalogId") else []
+        p["discovery"] = {lang: " ".join(catalog_ids + item["aliases"] + item["tasks"][lang] + [item["image"]["caption"][lang]]) for lang in langs}
     for group in model["categories"]:
         group["name"] = groups[group["id"]]["name"]
         group["desc"] = groups[group["id"]]["description"]
@@ -122,7 +123,8 @@ def discover_terms(tag, lang):
     if not item:
         return tag
     attr = 'data-terms' if 'data-terms' in attrs else 'data-search'
-    terms = item['aliases'] + item['tasks'][lang] + [item['description'][lang],item['image']['caption'][lang]]
+    catalog_ids = [item['catalogId']] if item.get('catalogId') else []
+    terms = catalog_ids + item['aliases'] + item['tasks'][lang] + [item['description'][lang],item['image']['caption'][lang]]
     contents = unescape(attrs.get(attr,'')) + ' ' + ' '.join(terms)
     if lang=='ro':
         contents=' '.join(terms)

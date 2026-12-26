@@ -322,5 +322,71 @@
     "how": "Awesome-REA este o colecție deschisă de instrumente pentru analiza site-urilor, aplicațiilor, fișierelor executabile, firmware-ului și protocoalelor. Reunește studii de caz, cercetări, materiale de învățare și integrări pentru agenți AI. Nu este o versiune nouă a REA: REA original este un instrument CLI/MCP separat. Catalogul nu instalează automat programele enumerate.",
     "example": "Echipa EVECTUM verifică o versiune a propriei aplicații: alege instrumentele pentru metadate, compară metodele și validează independent fiecare rezultat într-un mediu de testare. Acesta este un scenariu ilustrativ, nu un test efectuat.",
     "tip": "Deschide catalogul, selectează categoria și consultă fișa resursei și sursa primară."
+  },
+  "plugin-eval": {
+    "lead": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare.",
+    "how": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare. Verificare statică CLI offline: 5 din 5 rezultate identice pe Windows (Node.js 24.16.0) și Linux (24.24.0), 44 de fișiere fixate. Integrarea nativă Codex/T3 și testele live nu au fost verificate.",
+    "example": "Analizează cinci abilități și salvează rapoartele JSON.",
+    "tip": "CLI: Node.js ≥20 și o copie locală a surselor. Pachetul izolat R3: Node.js 24+, fără Codex în PATH. Testarea live necesită Codex CLI și aprobare separată."
+  },
+  "build-web-apps": {
+    "lead": "Construiește interfețe web și verifică-le în browser.",
+    "how": "Construiește interfețe web și verifică-le în browser. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Creează un formular de programare și verifică-l pe telefon.",
+    "tip": "Codex, un proiect web și dependențele lui; browser pentru verificarea vizuală."
+  },
+  "codex-security": {
+    "lead": "Verifică securitatea codului și a modificărilor.",
+    "how": "Verifică securitatea codului și a modificărilor. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Identifică și confirmă probleme într-un formular de test.",
+    "tip": "Acces autorizat la repository; mediu compatibil și autentificare, dacă este necesară."
+  },
+  "openai-developers": {
+    "lead": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI.",
+    "how": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Construiește un flux de test pentru un agent care prelucrează solicitări.",
+    "tip": "Mediu compatibil; cont OpenAI Platform și autorizare separată pentru API, dacă este nevoie."
+  },
+  "product-design": {
+    "lead": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat.",
+    "how": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Compară două variante ale ecranului de lucru CRM.",
+    "tip": "Mediu ChatGPT/Codex compatibil; browser sau instrumente de design, după caz."
+  },
+  "data-analytics": {
+    "lead": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte.",
+    "how": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Verifică de ce s-a schimbat numărul solicitărilor într-o lună.",
+    "tip": "Mediu compatibil și fișiere selectate sau surse de date autorizate."
+  },
+  "build-ios-apps": {
+    "lead": "Creează și depanează interfețe iPhone în SwiftUI.",
+    "how": "Creează și depanează interfețe iPhone în SwiftUI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Verifică ecranul de lectură într-un simulator iPhone.",
+    "tip": "macOS + Xcode/Simulator pentru compilare; SwiftUI; XcodeBuildMCP pentru sarcinile compatibile."
+  },
+  "build-macos-apps": {
+    "lead": "Dezvoltă și testează aplicații native pentru macOS.",
+    "how": "Dezvoltă și testează aplicații native pentru macOS. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Verifică meniul aplicației și permisiunile de sistem.",
+    "tip": "macOS, Xcode; SwiftUI/AppKit în funcție de aplicație."
+  },
+  "remotion": {
+    "lead": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet.",
+    "how": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Pregătește un videoclip cu subtitrări pe baza unui scenariu.",
+    "tip": "Proiect Remotion/React; Node.js și dependențe; licența serviciului se verifică separat."
+  },
+  "hyperframes": {
+    "lead": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări.",
+    "how": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate.",
+    "example": "Creează un videoclip scurt pornind de la o pagină demonstrativă.",
+    "tip": "HyperFrames CLI și dependențele din ghidul oficial; HTML/CSS/GSAP."
+  },
+  "impeccable": {
+    "lead": "Găsește și corectează problemele de design înainte de lansare.",
+    "how": "Pe laptop, formularul de programare arată bine, dar pe telefon găsești greu butonul. Cere-i lui Impeccable să analizeze ecranul, verifică observațiile și compară pagina corectată pe ambele dispozitive.",
+    "example": "Verifică formularul de programare pe calculator și pe telefon.",
+    "tip": "Citește ghidul oficial. După aprobare, pornește instalatorul în proiectul local și alege instalarea doar pentru acel proiect. Redeschide Codex, apoi folosește $impeccable init. Aprobă verificările automate doar dacă ai nevoie de ele."
   }
 }

@@ -106,7 +106,7 @@ page("",u.hero,u.heroDesc,ctx=>`<div class="wrap"><section class="hero vd-hero">
 for(const c of d.collections){
 page(cRoute(c),tx(c.name),tx(c.intro),ctx=>`<div class="wrap">${crumb(ctx,[[tx(c.name),cRoute(c)]])}<section class="detail-hero"><div><h1>${esc(tx(c.name))}</h1><p>${esc(tx(c.intro))}</p></div><div class="art-window">${artImg(ctx,c.art,"eager")}</div></section><section class="section">${sectionHead(u.subHead)}<div class="sub-list">${c.subcollections.map(s=>`<a class="sub-card" href="${ctx.href(sRoute(c,s))}"><div class="art-window">${artImg(ctx,s.art||c.art)}</div><div><span class="count">${esc(count(s.tools.length))}</span><h3>${esc(tx(s.name))}</h3><p>${esc(tx(s.intro))}</p></div><span class="round-link">${arrow}</span></a>`).join("")}</div></section><section class="section divider-top">${sectionHead(u.available)}${catalogToolRing(ctx,all.filter(i=>i.c===c))}</section></div>`);
 for(const s of c.subcollections){
-page(sRoute(c,s),tx(s.name),tx(s.intro),ctx=>`<div class="wrap">${crumb(ctx,[[tx(c.name),cRoute(c)],[tx(s.name),sRoute(c,s)]])}<section class="detail-hero"><div><h1>${esc(tx(s.name))}</h1><p>${esc(tx(s.intro))}</p></div><div class="art-window">${artImg(ctx,s.art||c.art,"eager")}</div></section><section class="section">${sectionHead(u.available)}${catalogToolRing(ctx,all.filter(i=>i.c===c&&i.s===s))}</section><section class="section divider-top"><a class="secondary" href="${ctx.href(cRoute(c))}">${u.back}${arrow}</a></section></div>`);
+page(sRoute(c,s),tx(s.name),tx(s.intro),ctx=>`<div class="wrap">${crumb(ctx,[[tx(c.name),cRoute(c)],[tx(s.name),sRoute(c,s)]])}<section class="detail-hero"><div><h1>${esc(tx(s.name))}</h1><p>${esc(tx(s.intro))}</p></div><div class="art-window">${artImg(ctx,s.art||c.art,"eager")}</div></section><section class="section">${sectionHead(u.available)}${catalogToolRing(ctx,all.filter(i=>i.c===c&&i.s===s))}</section>${s.slug==="openai-plugins"?`<section class="section"><h2>${lang==="en"?"Already in the catalog: Superpowers":"Уже в каталоге: Superpowers"}</h2><a class="secondary" href="${ctx.href("collections/agents/skills/superpowers/")}">${lang==="en"?"See the existing Superpowers guide (no duplicate listing).":"Открыть существующее руководство Superpowers (без дубля)."}</a></section>`:""}<section class="section divider-top"><a class="secondary" href="${ctx.href(cRoute(c))}">${u.back}${arrow}</a></section></div>`);
 for(const item of all.filter(i=>i.c===c&&i.s===s)){
  const t=item.t;
  page(item.route,t.name,tx(t.summary),ctx=>{
@@ -165,6 +165,9 @@ const inputs=Object.keys(result.files).filter(path=>path.endsWith('/index.html')
 execFileSync('python3',['scripts/localize-catalog.py'],{input:JSON.stringify(inputs),stdio:['pipe','inherit','inherit']});
 await import('./trusttunnel-guide.mjs');
 await import('./autorag-guide.mjs');
+const {applyOpenAIPluginsR3}=await import('./openai-plugins-r3.mjs');
+applyOpenAIPluginsR3();
+await import("./impeccable-card.mjs");
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
 
 

@@ -50,7 +50,9 @@ export function catalogIndex() {
     const action = actions[p.id];
     const examples = localized(lang => lang === 'ro' ? ro.example : record?.guide?.example?.task?.[lang] || record?.why?.[lang] || p.example.map(step => step.desc[lang]).join(' '));
     return {id:p.id,...(record?.id ? {catalogId:record.id}:{}), name:p.name,
-      aliases:unique([p.name,p.id,slug,p.art,repo,owner&&owner+'/'+repo,...(extraAliases[p.id]||[])]),
+      aliases:unique([p.name,p.id,slug,p.art,...(record?.marketplace ? ['openai/plugins/'+slug,'OpenAI '+p.name] : [repo,owner&&owner+'/'+repo]),...(extraAliases[p.id]||[])]),
+      ...(record?.marketplace ? {version:record.version,license:record.license,marketplace:record.marketplace,requirements:record.guide.requirements,verification:record.verification} : {}),
+      ...(record?.slug==='impeccable' ? {version:record.version,license:record.license,requirements:record.guide.requirements,verification:record.verification} : {}),
       description:{en:p.desc.en,ru:p.desc.ru,ro:ro.lead}, how:localized(lang=>lang==='ro'?ro.how:record?.summary?.[lang]||p.desc[lang]),
       example:examples, advice:localized(lang=>lang==='ro'?ro.tip:record?.start?.[lang] || p.setup[0].desc[lang]),
       tasks:localized(lang=>unique([...(entry.terms[lang] || []),lang==='ro'?null:action.task[lang]])),
@@ -125,7 +127,7 @@ export function assistantDirectory(index, json) {
       seen.add(key);
       return true;
     }).join(' / ') || t.tasks.en[0];
-    return '- ['+t.name+']('+t.pages.en+') — '+description+' · '+kind+' · '+status;
+    return '- ['+t.name+']('+t.pages.en+') — '+description+' · '+kind+' · '+(t.marketplace ? t.version+' · '+t.license+' · '+t.marketplace.priority+' · '+t.marketplace.reviewStatus : status);
   });
   if (tools.length !== index.count || new Set(index.tools.map(t=>t.id)).size !== index.count) throw Error('Incomplete assistant directory');
   return [

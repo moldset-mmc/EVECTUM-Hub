@@ -1152,5 +1152,346 @@
         "ro": "Deschide catalogul"
       }
     }
+  },
+  "plugin-eval": {
+    "task": {
+      "en": "Review a skill’s structure, links and estimated instruction size before installing it.",
+      "ru": "Проверяйте структуру, ссылки и примерную длину инструкций навыка до его установки.",
+      "ro": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare."
+    },
+    "description": {
+      "en": "Review a skill’s structure, links and estimated instruction size before installing it. Offline static CLI: 5/5 matched on Windows (Node.js 24.16.0) and Linux (24.24.0), 44 pinned files. Native Codex/T3 integration and live benchmarks were not tested.",
+      "ru": "Проверяйте структуру, ссылки и примерную длину инструкций навыка до его установки. Автономная статическая проверка CLI: 5 из 5 совпали на Windows (Node.js 24.16.0) и Linux (24.24.0), 44 закреплённых файла. Нативная интеграция Codex/T3 и живые тесты не проверялись.",
+      "ro": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare. Verificare statică CLI offline: 5 din 5 rezultate identice pe Windows (Node.js 24.16.0) și Linux (24.24.0), 44 de fișiere fixate. Integrarea nativă Codex/T3 și testele live nu au fost verificate."
+    },
+    "prompt": {
+      "en": "Analyze five skills and save JSON reports. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Проверить пять навыков и получить JSON с оценками. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Analizează cinci abilități și salvează rapoartele JSON. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Static CLI tested",
+      "ru": "Статический CLI испытан",
+      "ro": "CLI testat static"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/plugin-eval",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "build-web-apps": {
+    "task": {
+      "en": "Build web interfaces and test them in a browser.",
+      "ru": "Собирайте веб-интерфейсы и проверяйте их в браузере.",
+      "ro": "Construiește interfețe web și verifică-le în browser."
+    },
+    "description": {
+      "en": "Build web interfaces and test them in a browser. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Собирайте веб-интерфейсы и проверяйте их в браузере. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Construiește interfețe web și verifică-le în browser. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Build a booking form and check its fields on mobile. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Собрать форму записи и проверить поля на телефоне. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Creează un formular de programare și verifică-l pe telefon. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-web-apps",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "codex-security": {
+    "task": {
+      "en": "Review code and changes for security issues.",
+      "ru": "Проводите проверку безопасности кода и изменений.",
+      "ro": "Verifică securitatea codului și a modificărilor."
+    },
+    "description": {
+      "en": "Review code and changes for security issues. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Проводите проверку безопасности кода и изменений. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Verifică securitatea codului și a modificărilor. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Find and validate issues in a training form. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Найти и подтвердить проблемы в учебной форме. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Identifică și confirmă probleme într-un formular de test. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/codex-security",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "openai-developers": {
+    "task": {
+      "en": "Build AI apps and agents using OpenAI documentation.",
+      "ru": "Разрабатывайте ИИ-приложения и агентов по документации OpenAI.",
+      "ro": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI."
+    },
+    "description": {
+      "en": "Build AI apps and agents using OpenAI documentation. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Разрабатывайте ИИ-приложения и агентов по документации OpenAI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Build a test agent workflow for handling inquiries. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Собрать тестовый сценарий ИИ-агента для обработки обращений. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Construiește un flux de test pentru un agent care prelucrează solicitări. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/openai-developers",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "product-design": {
+    "task": {
+      "en": "Turn an idea or screenshot into a reviewable prototype.",
+      "ru": "Превращайте идею или скриншот в проверяемый прототип.",
+      "ro": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat."
+    },
+    "description": {
+      "en": "Turn an idea or screenshot into a reviewable prototype. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Превращайте идею или скриншот в проверяемый прототип. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Compare two CRM workspace layouts. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Сравнить два варианта рабочего экрана CRM. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Compară două variante ale ecranului de lucru CRM. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/product-design",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "data-analytics": {
+    "task": {
+      "en": "Investigate business metrics, verify data and prepare reports.",
+      "ru": "Исследуйте показатели бизнеса, сверяйте данные и готовьте отчёты.",
+      "ro": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte."
+    },
+    "description": {
+      "en": "Investigate business metrics, verify data and prepare reports. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Исследуйте показатели бизнеса, сверяйте данные и готовьте отчёты. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Find out why inquiry volume changed over a month. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Проверить, почему число заявок изменилось за месяц. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Verifică de ce s-a schimbat numărul solicitărilor într-o lună. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/data-analytics",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "build-ios-apps": {
+    "task": {
+      "en": "Build and debug iPhone interfaces using SwiftUI.",
+      "ru": "Создавайте и отлаживайте интерфейсы iPhone на SwiftUI.",
+      "ro": "Creează și depanează interfețe iPhone în SwiftUI."
+    },
+    "description": {
+      "en": "Build and debug iPhone interfaces using SwiftUI. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Создавайте и отлаживайте интерфейсы iPhone на SwiftUI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Creează și depanează interfețe iPhone în SwiftUI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Check an ebook reading screen in an iPhone simulator. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Проверить экран чтения книги в симуляторе iPhone. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Verifică ecranul de lectură într-un simulator iPhone. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-ios-apps",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "build-macos-apps": {
+    "task": {
+      "en": "Build and test native macOS apps.",
+      "ru": "Разрабатывайте и проверяйте приложения macOS.",
+      "ro": "Dezvoltă și testează aplicații native pentru macOS."
+    },
+    "description": {
+      "en": "Build and test native macOS apps. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Разрабатывайте и проверяйте приложения macOS. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Dezvoltă și testează aplicații native pentru macOS. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Check an app menu and its system permissions. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Проверить меню приложения и системные разрешения. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Verifică meniul aplicației și permisiunile de sistem. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-macos-apps",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "remotion": {
+    "task": {
+      "en": "Create videos with code, including captions, motion and audio.",
+      "ru": "Создавайте видео программно: титры, анимацию и звук.",
+      "ro": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet."
+    },
+    "description": {
+      "en": "Create videos with code, including captions, motion and audio. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Создавайте видео программно: титры, анимацию и звук. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Prepare a captioned video from a script. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Подготовить ролик с титрами на основе сценария. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Pregătește un videoclip cu subtitrări pe baza unui scenariu. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/remotion",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "hyperframes": {
+    "task": {
+      "en": "Turn HTML compositions into videos with motion and captions.",
+      "ru": "Превращайте HTML-композиции в видео с движением и титрами.",
+      "ro": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări."
+    },
+    "description": {
+      "en": "Turn HTML compositions into videos with motion and captions. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+      "ru": "Превращайте HTML-композиции в видео с движением и титрами. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+      "ro": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+    },
+    "prompt": {
+      "en": "Create a short video from a demo page. Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+      "ru": "Сделать короткий ролик из демонстрационной страницы. Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+      "ro": "Creează un videoclip scurt pornind de la o pagină demonstrativă. Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+    },
+    "reviewLabel": {
+      "en": "Manifest reviewed · not tested",
+      "ru": "Манифест проверен · не испытан",
+      "ro": "Manifest verificat · netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/hyperframes",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
+  },
+  "impeccable": {
+    "task": {
+      "en": "Find interface design problems and fix them before release.",
+      "ru": "Находите и исправляйте недочёты интерфейса до выпуска.",
+      "ro": "Găsește și corectează problemele de design înainte de lansare."
+    },
+    "description": {
+      "en": "A booking form looks fine on a laptop, but the button gets lost on a phone. Ask Impeccable to review that screen, check the reported issues and compare the corrected page on both devices. Earlier detectors were tested at EVECTUM; version 4.13.21 is not tested.",
+      "ru": "На ноутбуке форма записи выглядит нормально, а на телефоне кнопку трудно найти. Попросите Impeccable оценить этот экран, проверьте замечания и сравните исправленную страницу на обоих устройствах. В EVECTUM проверены прежние детекторы; версия 4.13.21 не испытана.",
+      "ro": "Pe laptop, formularul de programare arată bine, dar pe telefon găsești greu butonul. Cere-i lui Impeccable să analizeze ecranul, verifică observațiile și compară pagina corectată pe ambele dispozitive. EVECTUM a testat detectoarele anterioare, nu și versiunea 4.13.21."
+    },
+    "prompt": {
+      "en": "Review this local booking form with $impeccable critique and audit. Do not publish or install anything. List verified issues and compare both viewport sizes.",
+      "ru": "Проверь эту локальную форму записи с помощью $impeccable critique и audit. Ничего не публикуй и не устанавливай. Перечисли подтверждённые проблемы и сравни оба размера экрана.",
+      "ro": "Verifică formularul local cu $impeccable critique și audit. Nu publica și nu instala nimic. Enumeră problemele confirmate și compară cele două dimensiuni ale ecranului."
+    },
+    "reviewLabel": {
+      "en": "Earlier detector tested · current release untested",
+      "ru": "Прежний детектор испытан · новая версия не проверена",
+      "ro": "Detector anterior testat · versiunea actuală netestată"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/pbakaus/impeccable",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
   }
 }

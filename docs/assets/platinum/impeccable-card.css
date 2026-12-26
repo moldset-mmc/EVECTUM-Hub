@@ -1,0 +1,51 @@
+/* Scope only to the new Impeccable guide only. */
+body[data-impeccable-card].hub-guide .hub-product-art figcaption {
+  font-size:12px; line-height:1.5;
+  padding:6px 10px; color:#202b34; background:#fff;
+}
+/* Explicit colors for all demo button states, including selected hover/focus. */
+body[data-impeccable-card].hub-guide .demo-tab,
+body[data-impeccable-card].hub-guide .demo-tab:hover:not([aria-pressed=true]),
+body[data-impeccable-card].hub-guide .demo-tab:focus-visible:not([aria-pressed=true]) {
+  color:#354c5d; background:#fff; border-color:#879dad;
+}
+body[data-impeccable-card].hub-guide .demo-tab[aria-pressed=true],
+body[data-impeccable-card].hub-guide .demo-tab[aria-pressed=true]:hover,
+body[data-impeccable-card].hub-guide .demo-tab[aria-pressed=true]:focus-visible {
+  color:#fff; background:#2e526e; border-color:#2e526e;
+}
+body[data-impeccable-card].hub-guide .demo-control,
+body[data-impeccable-card].hub-guide .demo-control:hover,
+body[data-impeccable-card].hub-guide .demo-control:focus-visible {
+  color:#fff; background:#263c4b; border-color:#263c4b;
+}
+body[data-impeccable-card].hub-guide .demo-control:hover { background:#355b83; }
+body[data-impeccable-card].hub-guide .hub-guide-demo .hub-walkthrough {
+  padding:clamp(20px,3vw,32px); border:1px solid #d7dfe5;
+}
+body[data-impeccable-card].hub-guide .hub-product-hero h1 {
+  font-size:clamp(36px,4.8vw,64px); line-height:1.13;
+}
+body[data-impeccable-card].hub-guide .hub-guide-content>section>h2 {
+  font-size:clamp(25px,2.5vw,34px); line-height:1.2;
+}
+body[data-impeccable-card].hub-guide .hub-guide-demo .demo-top h2 {
+  font-size:clamp(24px,2.4vw,30px); line-height:1.2;
+}
+body[data-impeccable-card].hub-guide .hub-guide-content .hub-guide-section h3 {
+  font-size:clamp(18px,1.45vw,22px); line-height:1.35;
+}
+body[data-impeccable-card].hub-unified .detail-hero:not(.product-hero) {
+  padding-bottom:clamp(32px,4vw,46px);
+}
+@media(max-width:760px){
+  body[data-impeccable-card].hub-guide .hub-guide-demo .hub-walkthrough{padding:20px 16px}
+  body[data-impeccable-card].hub-guide .hub-product-art figcaption{font-size:12px;line-height:1.4;bottom:9px;left:9px;right:9px}
+}
+/* Preserve a breathing space after the final step and before the troubleshooting list. */
+body[data-impeccable-card].hub-guide .hub-guide-steps>li:last-child {
+  padding-bottom:8px;
+}
+body[data-impeccable-card].hub-guide .hub-guide-checks {
+  padding-top:8px;
+}

@@ -75,7 +75,18 @@
     "context-mode": "assets/platinum/context-mode-768.webp",
     "autorag": "assets/platinum/autorag.webp",
     "cinetic": "assets/platinum/cinetic-768.webp",
-    "awesome-rea": "assets/platinum/awesome-rea-768.webp"
+    "awesome-rea": "assets/platinum/awesome-rea-768.webp",
+    "plugin-eval": "assets/platinum/plugin-eval.webp",
+    "build-web-apps": "assets/platinum/build-web-apps.webp",
+    "codex-security": "assets/platinum/codex-security.webp",
+    "openai-developers": "assets/platinum/openai-developers.webp",
+    "product-design": "assets/platinum/product-design.webp",
+    "data-analytics": "assets/platinum/data-analytics.webp",
+    "build-ios-apps": "assets/platinum/build-ios-apps.webp",
+    "build-macos-apps": "assets/platinum/build-macos-apps.webp",
+    "remotion": "assets/platinum/remotion.webp",
+    "hyperframes": "assets/platinum/hyperframes.webp",
+    "impeccable": "assets/platinum/impeccable.webp"
   },
   "categories": [
     {
@@ -116,7 +127,11 @@
             "caveman",
             "ponytail",
             "orca",
-            "superpowers"
+            "superpowers",
+            "build-web-apps",
+            "openai-developers",
+            "build-ios-apps",
+            "build-macos-apps"
           ]
         },
         {
@@ -168,7 +183,11 @@
         "orca",
         "superpowers",
         "openui",
-        "context-mode"
+        "context-mode",
+        "build-web-apps",
+        "openai-developers",
+        "build-ios-apps",
+        "build-macos-apps"
       ]
     },
     {
@@ -262,6 +281,32 @@
             "orca",
             "decepticon"
           ]
+        },
+        {
+          "id": "openai-plugins",
+          "name": {
+            "en": "OpenAI Plugins",
+            "ru": "OpenAI Plugins",
+            "ro": "OpenAI Plugins"
+          },
+          "desc": {
+            "en": "Choose a Codex extension by task and see exactly what was tested.",
+            "ru": "Выберите расширение Codex по задаче и узнайте, что именно проверено.",
+            "ro": "Alege o extensie Codex după sarcină și află exact ce a fost testat."
+          },
+          "tools": [
+            "plugin-eval",
+            "build-web-apps",
+            "codex-security",
+            "openai-developers",
+            "product-design",
+            "data-analytics",
+            "build-ios-apps",
+            "build-macos-apps",
+            "remotion",
+            "hyperframes",
+            "superpowers"
+          ]
         }
       ],
       "tools": [
@@ -297,7 +342,18 @@
         "stitch-skills",
         "openaeo",
         "decepticon",
-        "cinetic"
+        "cinetic",
+        "plugin-eval",
+        "build-web-apps",
+        "codex-security",
+        "openai-developers",
+        "product-design",
+        "data-analytics",
+        "build-ios-apps",
+        "build-macos-apps",
+        "remotion",
+        "hyperframes",
+        "impeccable"
       ]
     },
     {
@@ -335,7 +391,8 @@
             "diagram-design",
             "taste-skill",
             "fwc-swiftui-skills",
-            "stitch-skills"
+            "stitch-skills",
+            "impeccable"
           ]
         },
         {
@@ -369,7 +426,8 @@
             "rossark-motion",
             "reanimate",
             "img2threejs",
-            "openui"
+            "openui",
+            "product-design"
           ]
         }
       ],
@@ -386,7 +444,9 @@
         "fwc-swiftui-skills",
         "awesome-design-md",
         "openui",
-        "stitch-skills"
+        "stitch-skills",
+        "product-design",
+        "impeccable"
       ]
     },
     {
@@ -577,7 +637,8 @@
           "tools": [
             "claude-bughunter",
             "decepticon",
-            "awesome-rea"
+            "awesome-rea",
+            "codex-security"
           ]
         }
       ],
@@ -585,7 +646,8 @@
         "sherlock",
         "claude-bughunter",
         "decepticon",
-        "awesome-rea"
+        "awesome-rea",
+        "codex-security"
       ]
     },
     {
@@ -702,7 +764,9 @@
             "explainroo",
             "video-director",
             "autoclip",
-            "cinetic"
+            "cinetic",
+            "remotion",
+            "hyperframes"
           ]
         },
         {
@@ -748,7 +812,9 @@
         "img2threejs",
         "autoclip",
         "voicebox",
-        "cinetic"
+        "cinetic",
+        "remotion",
+        "hyperframes"
       ]
     },
     {
@@ -826,7 +892,9 @@
             "en": "Read reports and explore structured data.",
             "ru": "Читайте отчёты и разбирайте данные в таблицах."
           },
-          "tools": []
+          "tools": [
+            "data-analytics"
+          ]
         }
       ],
       "tools": [
@@ -834,7 +902,8 @@
         "zotero",
         "fde",
         "caliper",
-        "last30days"
+        "last30days",
+        "data-analytics"
       ]
     },
     {
@@ -10104,6 +10173,1777 @@
           "ro": "Un caiet de referință deschis, o lupă, un cip și fișe de index pe masa de lucru; ilustrație conceptuală."
         }
       }
+    },
+    {
+      "id": "plugin-eval",
+      "name": "Plugin Eval",
+      "art": "plugin-eval",
+      "poster": "plugin-eval",
+      "status": {
+        "en": "Static CLI tested",
+        "ru": "Статический CLI испытан",
+        "ro": "CLI testat static"
+      },
+      "meta": "EH-000065 · MIT · 0.1.2",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Review a skill’s structure, links and estimated instruction size before installing it.",
+        "ru": "Проверяйте структуру, ссылки и примерную длину инструкций навыка до его установки.",
+        "ro": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare."
+      },
+      "desc": {
+        "en": "Review a skill’s structure, links and estimated instruction size before installing it. Offline static CLI: 5/5 matched on Windows (Node.js 24.16.0) and Linux (24.24.0), 44 pinned files. Native Codex/T3 integration and live benchmarks were not tested.",
+        "ru": "Проверяйте структуру, ссылки и примерную длину инструкций навыка до его установки. Автономная статическая проверка CLI: 5 из 5 совпали на Windows (Node.js 24.16.0) и Linux (24.24.0), 44 закреплённых файла. Нативная интеграция Codex/T3 и живые тесты не проверялись.",
+        "ro": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare. Verificare statică CLI offline: 5 din 5 rezultate identice pe Windows (Node.js 24.16.0) și Linux (24.24.0), 44 de fișiere fixate. Integrarea nativă Codex/T3 și testele live nu au fost verificate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/plugin-eval",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/plugin-eval",
+      "route": "agents/openai-plugins/plugin-eval",
+      "categories": [
+        "agents"
+      ],
+      "evidence": {
+        "en": "Offline static CLI: 5/5 matched on Windows (Node.js 24.16.0) and Linux (24.24.0), 44 pinned files. Native Codex/T3 integration and live benchmarks were not tested. Static scores: Writing Plans 86 B; Ponytail 82 C; Caveman 72 C; Romanian Humanizer 72 C; Copywriting 49 F. These are heuristic scores, not skill quality ratings; Markdown triggered false positives.",
+        "ru": "Автономная статическая проверка CLI: 5 из 5 совпали на Windows (Node.js 24.16.0) и Linux (24.24.0), 44 закреплённых файла. Нативная интеграция Codex/T3 и живые тесты не проверялись. Статические оценки: Writing Plans 86 B; Ponytail 82 C; Caveman 72 C; Romanian Humanizer 72 C; Copywriting 49 F. Это эвристика, а не рейтинг качества навыков; разметка Markdown вызвала ложные срабатывания.",
+        "ro": "Verificare statică CLI offline: 5 din 5 rezultate identice pe Windows (Node.js 24.16.0) și Linux (24.24.0), 44 de fișiere fixate. Integrarea nativă Codex/T3 și testele live nu au fost verificate. Scoruri statice: Writing Plans 86 B; Ponytail 82 C; Caveman 72 C; Romanian Humanizer 72 C; Copywriting 49 F. Sunt scoruri euristice, nu evaluări ale calității abilităților; marcajele Markdown au declanșat alerte false."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Analyze five skills and save JSON reports.",
+            "ru": "Проверить пять навыков и получить JSON с оценками.",
+            "ro": "Analizează cinci abilități și salvează rapoartele JSON."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "CLI: Node.js ≥20 and a local source checkout. Isolated R3 runner: Node.js 24+, no Codex on PATH. Live benchmarking requires Codex CLI and separate approval.",
+            "ru": "CLI: Node.js ≥20 и локальная копия исходников. Изолированный запуск R3: Node.js 24+, без Codex в PATH. Для живого теста нужны Codex CLI и отдельное разрешение.",
+            "ro": "CLI: Node.js ≥20 și o copie locală a surselor. Pachetul izolat R3: Node.js 24+, fără Codex în PATH. Testarea live necesită Codex CLI și aprobare separată."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "CLI: Node.js ≥20 and a local source checkout. Isolated R3 runner: Node.js 24+, no Codex on PATH. Live benchmarking requires Codex CLI and separate approval.",
+            "ru": "CLI: Node.js ≥20 и локальная копия исходников. Изолированный запуск R3: Node.js 24+, без Codex в PATH. Для живого теста нужны Codex CLI и отдельное разрешение.",
+            "ro": "CLI: Node.js ≥20 și o copie locală a surselor. Pachetul izolat R3: Node.js 24+, fără Codex în PATH. Testarea live necesită Codex CLI și aprobare separată."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Analyze five skills and save JSON reports.",
+            "ru": "Проверить пять навыков и получить JSON с оценками.",
+            "ro": "Analizează cinci abilități și salvează rapoartele JSON."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Run static analysis on the local skill folders and retain the JSON reports.",
+            "ru": "Запустите статический анализ локальных папок навыков и сохраните JSON-отчёты.",
+            "ro": "Rulează analiza statică a folderelor locale cu abilități și păstrează rapoartele JSON."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "Reports with scores, findings and input checksums; inspect flagged text manually.",
+            "ru": "Отчёты с баллами, замечаниями и контрольными суммами; спорные фрагменты проверьте вручную.",
+            "ro": "Rapoarte cu scoruri, constatări și sume de control; verifică manual fragmentele semnalate."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/plugin-eval.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "A caliper measures a stack of checklist cards on a desk.",
+          "ru": "Штангенциркуль измеряет стопку карточек с чек-листом.",
+          "ro": "Un șubler măsoară un teanc de fișe cu liste de verificare."
+        }
+      }
+    },
+    {
+      "id": "build-web-apps",
+      "name": "Build Web Apps",
+      "art": "build-web-apps",
+      "poster": "build-web-apps",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000066 · MIT · 0.1.2",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Build web interfaces and test them in a browser.",
+        "ru": "Собирайте веб-интерфейсы и проверяйте их в браузере.",
+        "ro": "Construiește interfețe web și verifică-le în browser."
+      },
+      "desc": {
+        "en": "Build web interfaces and test them in a browser. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Собирайте веб-интерфейсы и проверяйте их в браузере. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Construiește interfețe web și verifică-le în browser. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-web-apps",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-web-apps",
+      "route": "agents/openai-plugins/build-web-apps",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Build a booking form and check its fields on mobile.",
+            "ru": "Собрать форму записи и проверить поля на телефоне.",
+            "ro": "Creează un formular de programare și verifică-l pe telefon."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "Codex, a web project and its dependencies; browser for visual testing.",
+            "ru": "Codex, проект веб-приложения, зависимости проекта; браузер для визуальной проверки.",
+            "ro": "Codex, un proiect web și dependențele lui; browser pentru verificarea vizuală."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "Codex, a web project and its dependencies; browser for visual testing.",
+            "ru": "Codex, проект веб-приложения, зависимости проекта; браузер для визуальной проверки.",
+            "ro": "Codex, un proiect web și dependențele lui; browser pentru verificarea vizuală."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Build a booking form and check its fields on mobile.",
+            "ru": "Собрать форму записи и проверить поля на телефоне.",
+            "ro": "Creează un formular de programare și verifică-l pe telefon."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Build the form on a local branch and exercise empty, invalid and valid fields.",
+            "ru": "Соберите форму в локальной ветке и проверьте пустые, ошибочные и заполненные поля.",
+            "ro": "Construiește formularul pe o ramură locală și verifică câmpurile goale, invalide și valide."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "A working local form and a record of desktop and mobile checks.",
+            "ru": "Локальная рабочая форма и протокол проверок на компьютере и телефоне.",
+            "ro": "Un formular local funcțional și un raport de verificare pe desktop și mobil."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/build-web-apps.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "Laptop and tablet display matching web layouts on a desk.",
+          "ru": "Ноутбук и планшет показывают одну веб-страницу в разных размерах.",
+          "ro": "Un laptop și o tabletă afișează aceeași pagină web la dimensiuni diferite."
+        }
+      }
+    },
+    {
+      "id": "codex-security",
+      "name": "Codex Security",
+      "art": "codex-security",
+      "poster": "codex-security",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000067 · Proprietary · 0.1.33",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Review code and changes for security issues.",
+        "ru": "Проводите проверку безопасности кода и изменений.",
+        "ro": "Verifică securitatea codului și a modificărilor."
+      },
+      "desc": {
+        "en": "Review code and changes for security issues. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Проводите проверку безопасности кода и изменений. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Verifică securitatea codului și a modificărilor. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/codex-security",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/codex-security",
+      "route": "agents/openai-plugins/codex-security",
+      "categories": [
+        "agents",
+        "security"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Find and validate issues in a training form.",
+            "ru": "Найти и подтвердить проблемы в учебной форме.",
+            "ro": "Identifică și confirmă probleme într-un formular de test."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "Authorized repository; supported environment and authentication where needed.",
+            "ru": "Доступ к разрешённому репозиторию; поддерживаемая среда и авторизация, при необходимости.",
+            "ro": "Acces autorizat la repository; mediu compatibil și autentificare, dacă este necesară."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "Authorized repository; supported environment and authentication where needed.",
+            "ru": "Доступ к разрешённому репозиторию; поддерживаемая среда и авторизация, при необходимости.",
+            "ro": "Acces autorizat la repository; mediu compatibil și autentificare, dacă este necesară."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Find and validate issues in a training form.",
+            "ru": "Найти и подтвердить проблемы в учебной форме.",
+            "ro": "Identifică și confirmă probleme într-un formular de test."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Review the authorized test form and reproduce suspected findings locally with synthetic inputs.",
+            "ru": "Проверьте разрешённую учебную форму и воспроизведите подозрительные ошибки локально на тестовых данных.",
+            "ro": "Verifică formularul de test autorizat și reproduce local constatările suspecte cu date sintetice."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "A prioritized findings report with evidence, uncertainty and proposed fixes.",
+            "ru": "Отчёт по приоритетам с доказательствами, оговорками и предложениями исправлений.",
+            "ro": "Un raport cu priorități, dovezi, incertitudini și remedieri propuse."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/codex-security.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "A magnifier frames a small padlock beside a circuit board.",
+          "ru": "Лупа обрамляет замок рядом с печатной платой.",
+          "ro": "O lupă încadrează un lacăt lângă o placă electronică."
+        }
+      }
+    },
+    {
+      "id": "openai-developers",
+      "name": "OpenAI Developers",
+      "art": "openai-developers",
+      "poster": "openai-developers",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000068 · Proprietary · 1.2.3",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Build AI apps and agents using OpenAI documentation.",
+        "ru": "Разрабатывайте ИИ-приложения и агентов по документации OpenAI.",
+        "ro": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI."
+      },
+      "desc": {
+        "en": "Build AI apps and agents using OpenAI documentation. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Разрабатывайте ИИ-приложения и агентов по документации OpenAI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/openai-developers",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/openai-developers",
+      "route": "agents/openai-plugins/openai-developers",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Build a test agent workflow for handling inquiries.",
+            "ru": "Собрать тестовый сценарий ИИ-агента для обработки обращений.",
+            "ro": "Construiește un flux de test pentru un agent care prelucrează solicitări."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "Supported environment; OpenAI Platform account and separate API authorization when needed.",
+            "ru": "Поддерживаемая среда; аккаунт и отдельная авторизация OpenAI Platform для API, если нужны.",
+            "ro": "Mediu compatibil; cont OpenAI Platform și autorizare separată pentru API, dacă este nevoie."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "Supported environment; OpenAI Platform account and separate API authorization when needed.",
+            "ru": "Поддерживаемая среда; аккаунт и отдельная авторизация OpenAI Platform для API, если нужны.",
+            "ro": "Mediu compatibil; cont OpenAI Platform și autorizare separată pentru API, dacă este nevoie."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Build a test agent workflow for handling inquiries.",
+            "ru": "Собрать тестовый сценарий ИИ-агента для обработки обращений.",
+            "ro": "Construiește un flux de test pentru un agent care prelucrează solicitări."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Map request, classification and response; use mock tools before requesting API access.",
+            "ru": "Опишите приём, классификацию и ответ; используйте заглушки до запроса доступа к API.",
+            "ro": "Definește recepția, clasificarea și răspunsul; folosește simulări înainte de a solicita acces la API."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "A test workflow with sample requests, expected responses and explicit access requirements.",
+            "ru": "Тестовый процесс с примерами обращений, ожидаемыми ответами и требованиями к доступу.",
+            "ro": "Un flux de test cu solicitări exemplu, răspunsuri așteptate și cerințe de acces explicite."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/openai-developers.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "A central circuit board connects four small hardware modules.",
+          "ru": "Центральная плата соединена с четырьмя небольшими модулями.",
+          "ro": "O placă centrală este conectată la patru module mici."
+        }
+      }
+    },
+    {
+      "id": "product-design",
+      "name": "Product Design",
+      "art": "product-design",
+      "poster": "product-design",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000069 · Proprietary · 0.1.52",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Turn an idea or screenshot into a reviewable prototype.",
+        "ru": "Превращайте идею или скриншот в проверяемый прототип.",
+        "ro": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat."
+      },
+      "desc": {
+        "en": "Turn an idea or screenshot into a reviewable prototype. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Превращайте идею или скриншот в проверяемый прототип. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/product-design",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/product-design",
+      "route": "agents/openai-plugins/product-design",
+      "categories": [
+        "agents",
+        "design"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Compare two CRM workspace layouts.",
+            "ru": "Сравнить два варианта рабочего экрана CRM.",
+            "ro": "Compară două variante ale ecranului de lucru CRM."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "Supported ChatGPT/Codex environment; browser or design tools as needed.",
+            "ru": "Поддерживаемая среда ChatGPT/Codex; браузер или дизайн-инструменты по задаче.",
+            "ro": "Mediu ChatGPT/Codex compatibil; browser sau instrumente de design, după caz."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "Supported ChatGPT/Codex environment; browser or design tools as needed.",
+            "ru": "Поддерживаемая среда ChatGPT/Codex; браузер или дизайн-инструменты по задаче.",
+            "ro": "Mediu ChatGPT/Codex compatibil; browser sau instrumente de design, după caz."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Compare two CRM workspace layouts.",
+            "ru": "Сравнить два варианта рабочего экрана CRM.",
+            "ro": "Compară două variante ale ecranului de lucru CRM."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Sketch two routes from task list to customer record; compare clarity and number of actions.",
+            "ru": "Набросайте два пути от списка задач к карточке клиента; сравните понятность и число действий.",
+            "ro": "Schițează două trasee de la lista de sarcini la fișa clientului; compară claritatea și numărul de acțiuni."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "Two original prototypes and a documented choice based on usability.",
+            "ru": "Два оригинальных прототипа и обоснованный выбор по удобству использования.",
+            "ro": "Două prototipuri originale și o alegere justificată prin ușurința utilizării."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/product-design.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "Paper screen wireframes and flow diagrams lie on a design desk.",
+          "ru": "На дизайнерском столе лежат эскизы экранов и схемы переходов.",
+          "ro": "Schițe de ecrane și diagrame de flux sunt așezate pe un birou de proiectare."
+        }
+      }
+    },
+    {
+      "id": "data-analytics",
+      "name": "Data Analytics",
+      "art": "data-analytics",
+      "poster": "data-analytics",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000070 · Proprietary · 0.2.8",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Investigate business metrics, verify data and prepare reports.",
+        "ru": "Исследуйте показатели бизнеса, сверяйте данные и готовьте отчёты.",
+        "ro": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte."
+      },
+      "desc": {
+        "en": "Investigate business metrics, verify data and prepare reports. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Исследуйте показатели бизнеса, сверяйте данные и готовьте отчёты. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/data-analytics",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/data-analytics",
+      "route": "agents/openai-plugins/data-analytics",
+      "categories": [
+        "agents",
+        "data"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Find out why inquiry volume changed over a month.",
+            "ru": "Проверить, почему число заявок изменилось за месяц.",
+            "ro": "Verifică de ce s-a schimbat numărul solicitărilor într-o lună."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "Supported environment and selected files or authorized data sources.",
+            "ru": "Поддерживаемая среда и выбранные файлы или разрешённые источники данных.",
+            "ro": "Mediu compatibil și fișiere selectate sau surse de date autorizate."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "Supported environment and selected files or authorized data sources.",
+            "ru": "Поддерживаемая среда и выбранные файлы или разрешённые источники данных.",
+            "ro": "Mediu compatibil și fișiere selectate sau surse de date autorizate."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Find out why inquiry volume changed over a month.",
+            "ru": "Проверить, почему число заявок изменилось за месяц.",
+            "ro": "Verifică de ce s-a schimbat numărul solicitărilor într-o lună."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Check dates, duplicates and missing values in a synthetic inquiry table, then compare weekly totals.",
+            "ru": "Проверьте даты, дубли и пропуски в учебной таблице обращений, затем сравните недельные итоги.",
+            "ro": "Verifică datele, duplicatele și valorile lipsă într-un tabel de test, apoi compară totalurile săptămânale."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "A reproducible table and chart with a qualified explanation of changes.",
+            "ru": "Воспроизводимая таблица и график с объяснением изменений и оговорками.",
+            "ro": "Un tabel și un grafic reproductibile, cu o explicație nuanțată a schimbărilor."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/data-analytics.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "Printed blue bar charts and summary cards on a desk.",
+          "ru": "Распечатанные синие столбчатые диаграммы и карточки итогов на столе.",
+          "ro": "Grafice cu bare albastre și fișe de sinteză tipărite pe birou."
+        }
+      }
+    },
+    {
+      "id": "build-ios-apps",
+      "name": "Build iOS Apps",
+      "art": "build-ios-apps",
+      "poster": "build-ios-apps",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000071 · MIT · 0.1.2",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Build and debug iPhone interfaces using SwiftUI.",
+        "ru": "Создавайте и отлаживайте интерфейсы iPhone на SwiftUI.",
+        "ro": "Creează și depanează interfețe iPhone în SwiftUI."
+      },
+      "desc": {
+        "en": "Build and debug iPhone interfaces using SwiftUI. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Создавайте и отлаживайте интерфейсы iPhone на SwiftUI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Creează și depanează interfețe iPhone în SwiftUI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-ios-apps",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-ios-apps",
+      "route": "agents/openai-plugins/build-ios-apps",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Check an ebook reading screen in an iPhone simulator.",
+            "ru": "Проверить экран чтения книги в симуляторе iPhone.",
+            "ro": "Verifică ecranul de lectură într-un simulator iPhone."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "macOS + Xcode/Simulator for builds; SwiftUI; XcodeBuildMCP for supported workflows.",
+            "ru": "macOS + Xcode/Simulator для сборки; SwiftUI; XcodeBuildMCP для соответствующих сценариев.",
+            "ro": "macOS + Xcode/Simulator pentru compilare; SwiftUI; XcodeBuildMCP pentru sarcinile compatibile."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "macOS + Xcode/Simulator for builds; SwiftUI; XcodeBuildMCP for supported workflows.",
+            "ru": "macOS + Xcode/Simulator для сборки; SwiftUI; XcodeBuildMCP для соответствующих сценариев.",
+            "ro": "macOS + Xcode/Simulator pentru compilare; SwiftUI; XcodeBuildMCP pentru sarcinile compatibile."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Check an ebook reading screen in an iPhone simulator.",
+            "ru": "Проверить экран чтения книги в симуляторе iPhone.",
+            "ro": "Verifică ecranul de lectură într-un simulator iPhone."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Open a test reading view using the approved iOS toolchain; check text sizes and navigation.",
+            "ru": "Откройте учебный экран чтения в разрешённой среде iOS; проверьте размер текста и навигацию.",
+            "ro": "Deschide un ecran de lectură de test în mediul iOS autorizat; verifică dimensiunea textului și navigarea."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "A simulator test log and a list of layout changes; no App Store submission.",
+            "ru": "Протокол симулятора и список изменений интерфейса, без отправки в App Store.",
+            "ro": "Un jurnal de test în simulator și o listă de modificări, fără trimitere la App Store."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/build-ios-apps.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "A phone and a translucent mobile-interface mockup on a desk.",
+          "ru": "Телефон и прозрачный макет мобильного интерфейса на столе.",
+          "ro": "Un telefon și o machetă translucidă a interfeței mobile pe birou."
+        }
+      }
+    },
+    {
+      "id": "build-macos-apps",
+      "name": "Build macOS Apps",
+      "art": "build-macos-apps",
+      "poster": "build-macos-apps",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000072 · MIT · 0.1.4",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Build and test native macOS apps.",
+        "ru": "Разрабатывайте и проверяйте приложения macOS.",
+        "ro": "Dezvoltă și testează aplicații native pentru macOS."
+      },
+      "desc": {
+        "en": "Build and test native macOS apps. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Разрабатывайте и проверяйте приложения macOS. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Dezvoltă și testează aplicații native pentru macOS. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-macos-apps",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-macos-apps",
+      "route": "agents/openai-plugins/build-macos-apps",
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Check an app menu and its system permissions.",
+            "ru": "Проверить меню приложения и системные разрешения.",
+            "ro": "Verifică meniul aplicației și permisiunile de sistem."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "macOS, Xcode; SwiftUI/AppKit depending on the app.",
+            "ru": "macOS, Xcode; SwiftUI/AppKit в зависимости от проекта.",
+            "ro": "macOS, Xcode; SwiftUI/AppKit în funcție de aplicație."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "macOS, Xcode; SwiftUI/AppKit depending on the app.",
+            "ru": "macOS, Xcode; SwiftUI/AppKit в зависимости от проекта.",
+            "ro": "macOS, Xcode; SwiftUI/AppKit în funcție de aplicație."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Check an app menu and its system permissions.",
+            "ru": "Проверить меню приложения и системные разрешения.",
+            "ro": "Verifică meniul aplicației și permisiunile de sistem."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Inspect the local app menu and verify permission prompts on an approved macOS test system.",
+            "ru": "Изучите меню локального приложения и проверьте запросы разрешений на согласованной тестовой macOS.",
+            "ro": "Examinează meniul aplicației locale și verifică solicitările de permisiuni pe sistemul macOS de test autorizat."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "A menu and permissions checklist, including denied access behavior.",
+            "ru": "Чек-лист меню и разрешений, включая поведение при отказе в доступе.",
+            "ro": "O listă de verificare a meniului și permisiunilor, inclusiv comportamentul la refuzul accesului."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/build-macos-apps.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "A desktop computer stands beside four translucent window mockups.",
+          "ru": "Настольный компьютер рядом с четырьмя прозрачными макетами окон.",
+          "ro": "Un computer desktop lângă patru machete translucide de ferestre."
+        }
+      }
+    },
+    {
+      "id": "remotion",
+      "name": "Remotion",
+      "art": "remotion",
+      "poster": "remotion",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000073 · MIT · 1.0.7",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Create videos with code, including captions, motion and audio.",
+        "ru": "Создавайте видео программно: титры, анимацию и звук.",
+        "ro": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet."
+      },
+      "desc": {
+        "en": "Create videos with code, including captions, motion and audio. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Создавайте видео программно: титры, анимацию и звук. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/remotion",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/remotion",
+      "route": "agents/openai-plugins/remotion",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Prepare a captioned video from a script.",
+            "ru": "Подготовить ролик с титрами на основе сценария.",
+            "ro": "Pregătește un videoclip cu subtitrări pe baza unui scenariu."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "Remotion/React project; Node.js and project dependencies; service licensing is separate.",
+            "ru": "Проект Remotion/React; Node.js и зависимости проекта; лицензия самого сервиса отдельно.",
+            "ro": "Proiect Remotion/React; Node.js și dependențe; licența serviciului se verifică separat."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "Remotion/React project; Node.js and project dependencies; service licensing is separate.",
+            "ru": "Проект Remotion/React; Node.js и зависимости проекта; лицензия самого сервиса отдельно.",
+            "ro": "Proiect Remotion/React; Node.js și dependențe; licența serviciului se verifică separat."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Prepare a captioned video from a script.",
+            "ru": "Подготовить ролик с титрами на основе сценария.",
+            "ro": "Pregătește un videoclip cu subtitrări pe baza unui scenariu."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Lay out the script as timed scenes with captions; preview the composition before rendering.",
+            "ru": "Разложите сценарий на сцены с таймингом и субтитрами; проверьте композицию перед рендерингом.",
+            "ro": "Împarte scenariul în scene temporizate cu subtitrări; verifică compoziția înainte de randare."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "An editable composition and locally reviewed video, subject to renderer and license checks.",
+            "ru": "Редактируемая композиция и локально проверенный ролик после сверки рендера и лицензии.",
+            "ro": "O compoziție editabilă și un clip verificat local, după verificarea randării și licenței."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/remotion.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "A film strip, camera lens and a physical editing timeline.",
+          "ru": "Киноплёнка, объектив и макет монтажной шкалы.",
+          "ro": "O peliculă, un obiectiv și o machetă a cronologiei de montaj."
+        }
+      }
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames by HeyGen",
+      "art": "hyperframes",
+      "poster": "hyperframes",
+      "status": {
+        "en": "Manifest reviewed · not tested",
+        "ru": "Манифест проверен · не испытан",
+        "ro": "Manifest verificat · netestat"
+      },
+      "meta": "EH-000074 · Apache-2.0 · 0.1.2",
+      "type": {
+        "en": "Codex plugin",
+        "ru": "Плагин Codex",
+        "ro": "Plugin Codex"
+      },
+      "lead": {
+        "en": "Turn HTML compositions into videos with motion and captions.",
+        "ru": "Превращайте HTML-композиции в видео с движением и титрами.",
+        "ro": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări."
+      },
+      "desc": {
+        "en": "Turn HTML compositions into videos with motion and captions. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Превращайте HTML-композиции в видео с движением и титрами. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "repo": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/hyperframes",
+      "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/hyperframes",
+      "route": "agents/openai-plugins/hyperframes",
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "evidence": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Example workflow",
+            "ru": "Пример применения",
+            "ro": "Exemplu de utilizare"
+          },
+          "desc": {
+            "en": "Create a short video from a demo page.",
+            "ru": "Сделать короткий ролик из демонстрационной страницы.",
+            "ro": "Creează un videoclip scurt pornind de la o pagină demonstrativă."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Check requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "HyperFrames CLI and dependencies from the official guide; HTML/CSS/GSAP.",
+            "ru": "HyperFrames CLI и зависимости по официальному руководству; HTML/CSS/GSAP.",
+            "ro": "HyperFrames CLI și dependențele din ghidul oficial; HTML/CSS/GSAP."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Use a test environment",
+            "ru": "Используйте тестовую среду",
+            "ro": "Folosește un mediu de test"
+          },
+          "desc": {
+            "en": "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval.",
+            "ru": "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения.",
+            "ro": "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Result is uncertain",
+            "ru": "Результат вызывает сомнения",
+            "ro": "Rezultatul este incert"
+          },
+          "desc": {
+            "en": "Check the source documentation and reproduce the result independently before accepting it.",
+            "ru": "Сверьте документацию и независимо воспроизведите результат перед приёмкой.",
+            "ro": "Consultă documentația și reproduce independent rezultatul înainte de acceptare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Access or dependencies missing",
+            "ru": "Нет доступа или зависимостей",
+            "ro": "Lipsesc accesul sau dependențele"
+          },
+          "desc": {
+            "en": "HyperFrames CLI and dependencies from the official guide; HTML/CSS/GSAP.",
+            "ru": "HyperFrames CLI и зависимости по официальному руководству; HTML/CSS/GSAP.",
+            "ro": "HyperFrames CLI și dependențele din ghidul oficial; HTML/CSS/GSAP."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Prepare a test case",
+            "ru": "Подготовьте учебный пример",
+            "ro": "Pregătește un caz de test"
+          },
+          "desc": {
+            "en": "Create a short video from a demo page.",
+            "ru": "Сделать короткий ролик из демонстрационной страницы.",
+            "ro": "Creează un videoclip scurt pornind de la o pagină demonstrativă."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Work on a copy",
+            "ru": "Работайте на копии",
+            "ro": "Lucrează pe o copie"
+          },
+          "desc": {
+            "en": "Define the scene layers and timing from an authorized demonstration page, then preview frames.",
+            "ru": "Определите слои сцен и время на основе разрешённой демонстрационной страницы, затем просмотрите кадры.",
+            "ro": "Definește straturile scenelor și timpii pe baza unei pagini demonstrative autorizate, apoi previzualizează cadrele."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review the result",
+            "ru": "Проверьте результат",
+            "ro": "Verifică rezultatul"
+          },
+          "desc": {
+            "en": "A short editable video project and a checked local export if the required renderer is available.",
+            "ru": "Короткий редактируемый видеопроект и проверенный локальный экспорт при наличии нужного рендера.",
+            "ro": "Un proiect video scurt, editabil, și un export local verificat dacă randorul necesar este disponibil."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/hyperframes.webp",
+        "width": 768,
+        "height": 512,
+        "alt": {
+          "en": "A film frame stands in front of layered glass landscape panels.",
+          "ru": "Кадр киноплёнки перед многослойными стеклянными панелями с пейзажем.",
+          "ro": "Un cadru de film în fața unor panouri de sticlă suprapuse, cu peisaj."
+        }
+      }
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "art": "impeccable",
+      "poster": "impeccable",
+      "status": {
+        "en": "Earlier detector tested · current release untested",
+        "ru": "Прежний детектор испытан · новая версия не проверена",
+        "ro": "Detector anterior testat · versiunea actuală netestată"
+      },
+      "meta": "EH-000075 · Apache-2.0 · 4.13.21",
+      "type": {
+        "en": "Design review skill and detector",
+        "ru": "Навык дизайна и детектор ошибок",
+        "ro": "Skill de design și detector de probleme"
+      },
+      "lead": {
+        "en": "Find interface design problems and fix them before release.",
+        "ru": "Находите и исправляйте недочёты интерфейса до выпуска.",
+        "ro": "Găsește și corectează problemele de design înainte de lansare."
+      },
+      "desc": {
+        "en": "A booking form looks fine on a laptop, but the button gets lost on a phone. Ask Impeccable to review that screen, check the reported issues and compare the corrected page on both devices.",
+        "ru": "На ноутбуке форма записи выглядит нормально, а на телефоне кнопку трудно найти. Попросите Impeccable оценить этот экран, проверьте замечания и сравните исправленную страницу на обоих устройствах.",
+        "ro": "Pe laptop, formularul de programare arată bine, dar pe telefon găsești greu butonul. Cere-i lui Impeccable să analizeze ecranul, verifică observațiile și compară pagina corectată pe ambele dispozitive."
+      },
+      "repo": "https://github.com/pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "route": "design-development/design-to-code/impeccable",
+      "categories": [
+        "design",
+        "agents"
+      ],
+      "evidence": {
+        "en": "Source package 4.13.21 and Apache-2.0 license reviewed on 26 December 2026. EVECTUM used earlier native detectors 0.1.16 and 0.1.42 during R3 design QA; the current upstream version and native T3 integration have not been tested.",
+        "ru": "26 декабря 2026 года проверены манифест версии 4.13.21 и лицензия Apache-2.0. В EVECTUM при приёмке R3 работали прежние детекторы 0.1.16 и 0.1.42; текущую версию и нативную интеграцию T3 не испытывали.",
+        "ro": "La 26 decembrie 2026 am verificat manifestul versiunii 4.13.21 și licența Apache-2.0. La verificarea R3, EVECTUM a folosit detectoarele anterioare 0.1.16 și 0.1.42. Nu am testat versiunea actuală sau integrarea nativă cu T3."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "A booking form",
+            "ru": "Форма записи",
+            "ro": "Formular de programare"
+          },
+          "desc": {
+            "en": "Review a booking form at desktop and phone widths.",
+            "ru": "Проверьте форму записи на компьютере и телефоне.",
+            "ro": "Verifică formularul de programare pe calculator și pe telefon."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Review requirements",
+            "ru": "Проверьте требования",
+            "ro": "Verifică cerințele"
+          },
+          "desc": {
+            "en": "Check Node.js, agent support and browser availability before any installation.",
+            "ru": "До установки проверьте Node.js, поддержку агента и наличие браузера.",
+            "ro": "Înainte de instalare, verifică Node.js, compatibilitatea agentului și browserul."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Install only after approval",
+            "ru": "Установка после согласования",
+            "ro": "Instalează doar după aprobare"
+          },
+          "desc": {
+            "en": "Read the official setup guide. After approval, run the documented installer in a local project and select project scope, not global scope. Reload Codex; use $impeccable init. Approve any hook only if needed.",
+            "ru": "Прочитайте руководство автора. После согласования запустите документированный установщик в локальном проекте и выберите установку только для проекта. Перезапустите Codex и вызовите $impeccable init. Автоматические проверки подключайте лишь при необходимости и после согласования.",
+            "ro": "Citește ghidul oficial. După aprobare, pornește instalatorul în proiectul local și alege instalarea doar pentru acel proiect. Redeschide Codex, apoi folosește $impeccable init. Aprobă verificările automate doar dacă ai nevoie de ele."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "A warning may be intentional",
+            "ru": "Предупреждение может быть ложным",
+            "ro": "O avertizare poate fi justificată"
+          },
+          "desc": {
+            "en": "Check the actual rendered element and document intentional design choices. Do not hide warnings indiscriminately.",
+            "ru": "Проверьте реальный элемент на странице и обоснуйте намеренные дизайнерские решения. Не скрывайте замечания без проверки.",
+            "ro": "Verifică elementul pe pagină și explică alegerile de design intenționate. Nu ascunde avertizările fără verificare."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "The browser scan fails",
+            "ru": "Проверка страницы не запускается",
+            "ro": "Scanarea paginii nu pornește"
+          },
+          "desc": {
+            "en": "Check browser availability and the local URL. A source scan is not a rendered-page check.",
+            "ru": "Проверьте наличие браузера и локальный адрес. Проверка исходников не равна проверке отрисованной страницы.",
+            "ro": "Verifică browserul și adresa locală. Analiza surselor nu este același lucru cu verificarea paginii afișate."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Set the target",
+            "ru": "Выберите экран",
+            "ro": "Alege ecranul"
+          },
+          "desc": {
+            "en": "Work on a local copy of the booking form. Note the intended action and check the current desktop and phone layouts.",
+            "ru": "Возьмите локальную копию формы записи. Определите главное действие и посмотрите исходную версию на компьютере и телефоне.",
+            "ro": "Lucrează pe o copie locală a formularului. Notează ce trebuie să facă vizitatorul și privește pagina pe calculator și pe telefon."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Review and fix",
+            "ru": "Найдите и исправьте",
+            "ro": "Analizează și corectează"
+          },
+          "desc": {
+            "en": "Ask Codex for $impeccable critique and audit on the form. Check the detector report; fix only confirmed priorities on the copy.",
+            "ru": "Попросите Codex применить $impeccable critique и audit к форме. Проверьте отчёт детектора и исправьте только подтверждённые проблемы в копии.",
+            "ro": "Cere-i lui Codex să aplice $impeccable critique și audit formularului. Verifică raportul detectorului și corectează în copie doar problemele confirmate."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Compare the result",
+            "ru": "Сравните результат",
+            "ro": "Compară rezultatul"
+          },
+          "desc": {
+            "en": "Repeat the detector scan and check both layouts with touch and keyboard. Save the findings and the before/after comparison.",
+            "ru": "Повторите проверку детектором. Проверьте оба экрана касанием и клавиатурой. Сохраните замечания и сравнение до и после.",
+            "ro": "Rulează din nou detectorul. Verifică ambele variante prin atingere și cu tastatura. Păstrează observațiile și comparația înainte/după."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/impeccable.webp",
+        "small": "assets/platinum/impeccable-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Glass interface panels and a precision straightedge illustrate alignment and spacing.",
+          "ru": "Стеклянные панели интерфейса и точная линейка показывают выравнивание и отступы.",
+          "ro": "Panouri de interfață din sticlă și o riglă de precizie ilustrează alinierea și spațierea."
+        }
+      }
     }
   ],
   "icons": {
@@ -10460,6 +12300,50 @@
     "awesome-rea": {
       "width": 768,
       "height": 512
+    },
+    "plugin-eval": {
+      "width": 768,
+      "height": 512
+    },
+    "build-web-apps": {
+      "width": 768,
+      "height": 512
+    },
+    "codex-security": {
+      "width": 768,
+      "height": 512
+    },
+    "openai-developers": {
+      "width": 768,
+      "height": 512
+    },
+    "product-design": {
+      "width": 768,
+      "height": 512
+    },
+    "data-analytics": {
+      "width": 768,
+      "height": 512
+    },
+    "build-ios-apps": {
+      "width": 768,
+      "height": 512
+    },
+    "build-macos-apps": {
+      "width": 768,
+      "height": 512
+    },
+    "remotion": {
+      "width": 768,
+      "height": 512
+    },
+    "hyperframes": {
+      "width": 768,
+      "height": 512
+    },
+    "impeccable": {
+      "width": 1536,
+      "height": 1024
     }
   }
 }

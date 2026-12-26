@@ -1364,5 +1364,305 @@
       "ru": "Открытая справочная тетрадь, лупа, микросхема и карточки указателя на рабочем столе; концептуальная иллюстрация.",
       "ro": "Un caiet de referință deschis, o lupă, un cip și fișe de index pe masa de lucru; ilustrație conceptuală."
     }
+  },
+  "plugin-eval": {
+    "terms": {
+      "en": [
+        "Plugin Eval",
+        "skill evaluation",
+        "static analysis",
+        "instruction budget"
+      ],
+      "ru": [
+        "Plugin Eval",
+        "проверка навыков",
+        "статический анализ",
+        "размер инструкций"
+      ],
+      "ro": [
+        "Plugin Eval",
+        "evaluarea abilităților",
+        "analiză statică",
+        "lungimea instrucțiunilor"
+      ]
+    },
+    "art": {
+      "en": "A caliper measures a stack of checklist cards on a desk.",
+      "ru": "Штангенциркуль измеряет стопку карточек с чек-листом.",
+      "ro": "Un șubler măsoară un teanc de fișe cu liste de verificare."
+    }
+  },
+  "build-web-apps": {
+    "terms": {
+      "en": [
+        "Build Web Apps",
+        "web development",
+        "responsive booking form",
+        "browser test"
+      ],
+      "ru": [
+        "Build Web Apps",
+        "веб-разработка",
+        "адаптивная форма записи",
+        "тест браузера"
+      ],
+      "ro": [
+        "Build Web Apps",
+        "dezvoltare web",
+        "formular adaptiv",
+        "test în browser"
+      ]
+    },
+    "art": {
+      "en": "Laptop and tablet display matching web layouts on a desk.",
+      "ru": "Ноутбук и планшет показывают одну веб-страницу в разных размерах.",
+      "ro": "Un laptop și o tabletă afișează aceeași pagină web la dimensiuni diferite."
+    }
+  },
+  "codex-security": {
+    "terms": {
+      "en": [
+        "Codex Security",
+        "security audit",
+        "vulnerability validation",
+        "own code"
+      ],
+      "ru": [
+        "Codex Security",
+        "аудит безопасности",
+        "проверка уязвимостей",
+        "собственный код"
+      ],
+      "ro": [
+        "Codex Security",
+        "audit de securitate",
+        "validarea vulnerabilităților",
+        "cod propriu"
+      ]
+    },
+    "art": {
+      "en": "A magnifier frames a small padlock beside a circuit board.",
+      "ru": "Лупа обрамляет замок рядом с печатной платой.",
+      "ro": "O lupă încadrează un lacăt lângă o placă electronică."
+    }
+  },
+  "openai-developers": {
+    "terms": {
+      "en": [
+        "OpenAI Developers",
+        "OpenAI API",
+        "agent workflow",
+        "tool integration"
+      ],
+      "ru": [
+        "OpenAI Developers",
+        "OpenAI API",
+        "рабочий процесс агента",
+        "интеграция инструментов"
+      ],
+      "ro": [
+        "OpenAI Developers",
+        "OpenAI API",
+        "flux de agent",
+        "integrarea instrumentelor"
+      ]
+    },
+    "art": {
+      "en": "A central circuit board connects four small hardware modules.",
+      "ru": "Центральная плата соединена с четырьмя небольшими модулями.",
+      "ro": "O placă centrală este conectată la patru module mici."
+    }
+  },
+  "product-design": {
+    "terms": {
+      "en": [
+        "Product Design",
+        "CRM interface",
+        "prototype",
+        "compare layouts"
+      ],
+      "ru": [
+        "Product Design",
+        "интерфейс CRM",
+        "прототип",
+        "сравнение компоновок"
+      ],
+      "ro": [
+        "Product Design",
+        "interfață CRM",
+        "prototip",
+        "compararea machetelor"
+      ]
+    },
+    "art": {
+      "en": "Paper screen wireframes and flow diagrams lie on a design desk.",
+      "ru": "На дизайнерском столе лежат эскизы экранов и схемы переходов.",
+      "ro": "Schițe de ecrane și diagrame de flux sunt așezate pe un birou de proiectare."
+    }
+  },
+  "data-analytics": {
+    "terms": {
+      "en": [
+        "Data Analytics",
+        "data analysis",
+        "inquiry trends",
+        "monthly report"
+      ],
+      "ru": [
+        "Data Analytics",
+        "анализ данных",
+        "динамика обращений",
+        "месячный отчёт"
+      ],
+      "ro": [
+        "Data Analytics",
+        "analiza datelor",
+        "tendințe ale solicitărilor",
+        "raport lunar"
+      ]
+    },
+    "art": {
+      "en": "Printed blue bar charts and summary cards on a desk.",
+      "ru": "Распечатанные синие столбчатые диаграммы и карточки итогов на столе.",
+      "ro": "Grafice cu bare albastre și fișe de sinteză tipărite pe birou."
+    }
+  },
+  "build-ios-apps": {
+    "terms": {
+      "en": [
+        "Build iOS Apps",
+        "iOS development",
+        "iPhone simulator",
+        "ebook"
+      ],
+      "ru": [
+        "Build iOS Apps",
+        "разработка iOS",
+        "симулятор iPhone",
+        "электронная книга"
+      ],
+      "ro": [
+        "Build iOS Apps",
+        "dezvoltare iOS",
+        "simulator iPhone",
+        "carte electronică"
+      ]
+    },
+    "art": {
+      "en": "A phone and a translucent mobile-interface mockup on a desk.",
+      "ru": "Телефон и прозрачный макет мобильного интерфейса на столе.",
+      "ro": "Un telefon și o machetă translucidă a interfeței mobile pe birou."
+    }
+  },
+  "build-macos-apps": {
+    "terms": {
+      "en": [
+        "Build macOS Apps",
+        "macOS development",
+        "desktop app",
+        "permissions"
+      ],
+      "ru": [
+        "Build macOS Apps",
+        "разработка macOS",
+        "настольное приложение",
+        "разрешения"
+      ],
+      "ro": [
+        "Build macOS Apps",
+        "dezvoltare macOS",
+        "aplicație desktop",
+        "permisiuni"
+      ]
+    },
+    "art": {
+      "en": "A desktop computer stands beside four translucent window mockups.",
+      "ru": "Настольный компьютер рядом с четырьмя прозрачными макетами окон.",
+      "ro": "Un computer desktop lângă patru machete translucide de ferestre."
+    }
+  },
+  "remotion": {
+    "terms": {
+      "en": [
+        "Remotion",
+        "programmatic video",
+        "subtitles",
+        "React animation"
+      ],
+      "ru": [
+        "Remotion",
+        "программное видео",
+        "субтитры",
+        "анимация React"
+      ],
+      "ro": [
+        "Remotion",
+        "video programatic",
+        "subtitrări",
+        "animație React"
+      ]
+    },
+    "art": {
+      "en": "A film strip, camera lens and a physical editing timeline.",
+      "ru": "Киноплёнка, объектив и макет монтажной шкалы.",
+      "ro": "O peliculă, un obiectiv și o machetă a cronologiei de montaj."
+    }
+  },
+  "hyperframes": {
+    "terms": {
+      "en": [
+        "HyperFrames by HeyGen",
+        "HTML video",
+        "web animation",
+        "demo clip"
+      ],
+      "ru": [
+        "HyperFrames by HeyGen",
+        "видео из HTML",
+        "веб-анимация",
+        "демонстрационный клип"
+      ],
+      "ro": [
+        "HyperFrames by HeyGen",
+        "video din HTML",
+        "animație web",
+        "clip demonstrativ"
+      ]
+    },
+    "art": {
+      "en": "A film frame stands in front of layered glass landscape panels.",
+      "ru": "Кадр киноплёнки перед многослойными стеклянными панелями с пейзажем.",
+      "ro": "Un cadru de film în fața unor panouri de sticlă suprapuse, cu peisaj."
+    }
+  },
+  "impeccable": {
+    "terms": {
+      "en": [
+        "Impeccable",
+        "audit UI",
+        "design critique",
+        "accessibility review",
+        "frontend design quality"
+      ],
+      "ru": [
+        "Impeccable",
+        "проверка интерфейса",
+        "дизайн аудит",
+        "доступность сайта",
+        "качество дизайна"
+      ],
+      "ro": [
+        "Impeccable",
+        "audit interfață",
+        "critică de design",
+        "accesibilitate",
+        "calitatea designului"
+      ]
+    },
+    "art": {
+      "en": "Glass interface panels and a precision straightedge illustrate alignment and spacing.",
+      "ru": "Стеклянные панели интерфейса и точная линейка показывают выравнивание и отступы.",
+      "ro": "Panouri de interfață din sticlă și o riglă de precizie ilustrează alinierea și spațierea."
+    }
   }
 }

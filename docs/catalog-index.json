@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 54,
+  "count": 65,
   "categoryCount": 11,
   "tools": [
     {
@@ -3987,6 +3987,1224 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "plugin-eval",
+      "catalogId": "EH-000065",
+      "name": "Plugin Eval",
+      "aliases": [
+        "Plugin Eval",
+        "plugin-eval",
+        "openai/plugins/plugin-eval",
+        "OpenAI Plugin Eval"
+      ],
+      "version": "0.1.2",
+      "license": "MIT",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "OpenAI Codex",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "b41eb1de581a8aca540f7d7c5e5fec4426fe2af6",
+        "priority": "P1",
+        "reviewStatus": "static-cli-tested",
+        "licenseBasis": "manifest",
+        "staticTests": {
+          "matched": 5,
+          "total": 5,
+          "platforms": [
+            "Windows Node.js 24.16.0",
+            "Linux Node.js 24.24.0"
+          ],
+          "sourceFiles": 44,
+          "nativeRegistration": "not-tested",
+          "liveBenchmark": "not-tested",
+          "scores": [
+            {
+              "skill": "writing-plans",
+              "score": 86,
+              "grade": "B"
+            },
+            {
+              "skill": "ponytail",
+              "score": 82,
+              "grade": "C"
+            },
+            {
+              "skill": "caveman",
+              "score": 72,
+              "grade": "C"
+            },
+            {
+              "skill": "romanian-humanizer",
+              "score": 72,
+              "grade": "C"
+            },
+            {
+              "skill": "copywriting",
+              "score": 49,
+              "grade": "F"
+            }
+          ]
+        }
+      },
+      "requirements": {
+        "en": [
+          "CLI: Node.js ≥20 and a local source checkout. Isolated R3 runner: Node.js 24+, no Codex on PATH. Live benchmarking requires Codex CLI and separate approval.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "CLI: Node.js ≥20 и локальная копия исходников. Изолированный запуск R3: Node.js 24+, без Codex в PATH. Для живого теста нужны Codex CLI и отдельное разрешение.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "CLI: Node.js ≥20 și o copie locală a surselor. Pachetul izolat R3: Node.js 24+, fără Codex în PATH. Testarea live necesită Codex CLI și aprobare separată.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Offline static CLI: 5/5 matched on Windows (Node.js 24.16.0) and Linux (24.24.0), 44 pinned files. Native Codex/T3 integration and live benchmarks were not tested. Static scores: Writing Plans 86 B; Ponytail 82 C; Caveman 72 C; Romanian Humanizer 72 C; Copywriting 49 F. These are heuristic scores, not skill quality ratings; Markdown triggered false positives.",
+        "ru": "Автономная статическая проверка CLI: 5 из 5 совпали на Windows (Node.js 24.16.0) и Linux (24.24.0), 44 закреплённых файла. Нативная интеграция Codex/T3 и живые тесты не проверялись. Статические оценки: Writing Plans 86 B; Ponytail 82 C; Caveman 72 C; Romanian Humanizer 72 C; Copywriting 49 F. Это эвристика, а не рейтинг качества навыков; разметка Markdown вызвала ложные срабатывания.",
+        "ro": "Verificare statică CLI offline: 5 din 5 rezultate identice pe Windows (Node.js 24.16.0) și Linux (24.24.0), 44 de fișiere fixate. Integrarea nativă Codex/T3 și testele live nu au fost verificate. Scoruri statice: Writing Plans 86 B; Ponytail 82 C; Caveman 72 C; Romanian Humanizer 72 C; Copywriting 49 F. Sunt scoruri euristice, nu evaluări ale calității abilităților; marcajele Markdown au declanșat alerte false."
+      },
+      "description": {
+        "en": "Review a skill’s structure, links and estimated instruction size before installing it. Offline static CLI: 5/5 matched on Windows (Node.js 24.16.0) and Linux (24.24.0), 44 pinned files. Native Codex/T3 integration and live benchmarks were not tested.",
+        "ru": "Проверяйте структуру, ссылки и примерную длину инструкций навыка до его установки. Автономная статическая проверка CLI: 5 из 5 совпали на Windows (Node.js 24.16.0) и Linux (24.24.0), 44 закреплённых файла. Нативная интеграция Codex/T3 и живые тесты не проверялись.",
+        "ro": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare."
+      },
+      "how": {
+        "en": "Review a skill’s structure, links and estimated instruction size before installing it. Offline static CLI: 5/5 matched on Windows (Node.js 24.16.0) and Linux (24.24.0), 44 pinned files. Native Codex/T3 integration and live benchmarks were not tested.",
+        "ru": "Проверяйте структуру, ссылки и примерную длину инструкций навыка до его установки. Автономная статическая проверка CLI: 5 из 5 совпали на Windows (Node.js 24.16.0) и Linux (24.24.0), 44 закреплённых файла. Нативная интеграция Codex/T3 и живые тесты не проверялись.",
+        "ro": "Verifică structura, legăturile și lungimea estimată a instrucțiunilor înainte de instalare. Verificare statică CLI offline: 5 din 5 rezultate identice pe Windows (Node.js 24.16.0) și Linux (24.24.0), 44 de fișiere fixate. Integrarea nativă Codex/T3 și testele live nu au fost verificate."
+      },
+      "example": {
+        "en": "Analyze five skills and save JSON reports.",
+        "ru": "Проверить пять навыков и получить JSON с оценками.",
+        "ro": "Analizează cinci abilități și salvează rapoartele JSON."
+      },
+      "advice": {
+        "en": "CLI: Node.js ≥20 and a local source checkout. Isolated R3 runner: Node.js 24+, no Codex on PATH. Live benchmarking requires Codex CLI and separate approval.",
+        "ru": "CLI: Node.js ≥20 и локальная копия исходников. Изолированный запуск R3: Node.js 24+, без Codex в PATH. Для живого теста нужны Codex CLI и отдельное разрешение.",
+        "ro": "CLI: Node.js ≥20 și o copie locală a surselor. Pachetul izolat R3: Node.js 24+, fără Codex în PATH. Testarea live necesită Codex CLI și aprobare separată."
+      },
+      "tasks": {
+        "en": [
+          "Plugin Eval",
+          "skill evaluation",
+          "static analysis",
+          "instruction budget",
+          "Review a skill’s structure, links and estimated instruction size before installing it."
+        ],
+        "ru": [
+          "Plugin Eval",
+          "проверка навыков",
+          "статический анализ",
+          "размер инструкций",
+          "Проверяйте структуру, ссылки и примерную длину инструкций навыка до его установки."
+        ],
+        "ro": [
+          "Plugin Eval",
+          "evaluarea abilităților",
+          "analiză statică",
+          "lungimea instrucțiunilor"
+        ]
+      },
+      "categories": [
+        "agents"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/plugin-eval/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/plugin-eval/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/plugin-eval/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/plugin-eval",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/plugin-eval/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/plugin-eval.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/plugin-eval.webp",
+        "caption": {
+          "en": "A caliper measures a stack of checklist cards on a desk.",
+          "ru": "Штангенциркуль измеряет стопку карточек с чек-листом.",
+          "ro": "Un șubler măsoară un teanc de fișe cu liste de verificare."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "build-web-apps",
+      "catalogId": "EH-000066",
+      "name": "Build Web Apps",
+      "aliases": [
+        "Build Web Apps",
+        "build-web-apps",
+        "openai/plugins/build-web-apps",
+        "OpenAI Build Web Apps"
+      ],
+      "version": "0.1.2",
+      "license": "MIT",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "OpenAI",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "73b8b918db5c6339172aba5994c4db669dcf4133",
+        "priority": "P1",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "Codex, a web project and its dependencies; browser for visual testing.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "Codex, проект веб-приложения, зависимости проекта; браузер для визуальной проверки.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "Codex, un proiect web și dependențele lui; browser pentru verificarea vizuală.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Build web interfaces and test them in a browser. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Собирайте веб-интерфейсы и проверяйте их в браузере. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Construiește interfețe web și verifică-le în browser."
+      },
+      "how": {
+        "en": "Build web interfaces and test them in a browser. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Собирайте веб-интерфейсы и проверяйте их в браузере. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Construiește interfețe web și verifică-le în browser. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Build a booking form and check its fields on mobile.",
+        "ru": "Собрать форму записи и проверить поля на телефоне.",
+        "ro": "Creează un formular de programare și verifică-l pe telefon."
+      },
+      "advice": {
+        "en": "Codex, a web project and its dependencies; browser for visual testing.",
+        "ru": "Codex, проект веб-приложения, зависимости проекта; браузер для визуальной проверки.",
+        "ro": "Codex, un proiect web și dependențele lui; browser pentru verificarea vizuală."
+      },
+      "tasks": {
+        "en": [
+          "Build Web Apps",
+          "web development",
+          "responsive booking form",
+          "browser test",
+          "Build web interfaces and test them in a browser."
+        ],
+        "ru": [
+          "Build Web Apps",
+          "веб-разработка",
+          "адаптивная форма записи",
+          "тест браузера",
+          "Собирайте веб-интерфейсы и проверяйте их в браузере."
+        ],
+        "ro": [
+          "Build Web Apps",
+          "dezvoltare web",
+          "formular adaptiv",
+          "test în browser"
+        ]
+      },
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-web-apps/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/build-web-apps/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/build-web-apps/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-web-apps",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-web-apps/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/build-web-apps.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/build-web-apps.webp",
+        "caption": {
+          "en": "Laptop and tablet display matching web layouts on a desk.",
+          "ru": "Ноутбук и планшет показывают одну веб-страницу в разных размерах.",
+          "ro": "Un laptop și o tabletă afișează aceeași pagină web la dimensiuni diferite."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "codex-security",
+      "catalogId": "EH-000067",
+      "name": "Codex Security",
+      "aliases": [
+        "Codex Security",
+        "codex-security",
+        "openai/plugins/codex-security",
+        "OpenAI Codex Security"
+      ],
+      "version": "0.1.33",
+      "license": "Proprietary",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "OpenAI",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "f5720f90cd51091b0f07927c3a82da6cdedc844a",
+        "priority": "P1",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "Authorized repository; supported environment and authentication where needed.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "Доступ к разрешённому репозиторию; поддерживаемая среда и авторизация, при необходимости.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "Acces autorizat la repository; mediu compatibil și autentificare, dacă este necesară.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Review code and changes for security issues. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Проводите проверку безопасности кода и изменений. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Verifică securitatea codului și a modificărilor."
+      },
+      "how": {
+        "en": "Review code and changes for security issues. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Проводите проверку безопасности кода и изменений. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Verifică securitatea codului și a modificărilor. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Find and validate issues in a training form.",
+        "ru": "Найти и подтвердить проблемы в учебной форме.",
+        "ro": "Identifică și confirmă probleme într-un formular de test."
+      },
+      "advice": {
+        "en": "Authorized repository; supported environment and authentication where needed.",
+        "ru": "Доступ к разрешённому репозиторию; поддерживаемая среда и авторизация, при необходимости.",
+        "ro": "Acces autorizat la repository; mediu compatibil și autentificare, dacă este necesară."
+      },
+      "tasks": {
+        "en": [
+          "Codex Security",
+          "security audit",
+          "vulnerability validation",
+          "own code",
+          "Review code and changes for security issues."
+        ],
+        "ru": [
+          "Codex Security",
+          "аудит безопасности",
+          "проверка уязвимостей",
+          "собственный код",
+          "Проводите проверку безопасности кода и изменений."
+        ],
+        "ro": [
+          "Codex Security",
+          "audit de securitate",
+          "validarea vulnerabilităților",
+          "cod propriu"
+        ]
+      },
+      "categories": [
+        "agents",
+        "security"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/codex-security/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/codex-security/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/codex-security/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/codex-security",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/codex-security/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/codex-security.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/codex-security.webp",
+        "caption": {
+          "en": "A magnifier frames a small padlock beside a circuit board.",
+          "ru": "Лупа обрамляет замок рядом с печатной платой.",
+          "ro": "O lupă încadrează un lacăt lângă o placă electronică."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "openai-developers",
+      "catalogId": "EH-000068",
+      "name": "OpenAI Developers",
+      "aliases": [
+        "OpenAI Developers",
+        "openai-developers",
+        "openai/plugins/openai-developers",
+        "OpenAI OpenAI Developers"
+      ],
+      "version": "1.2.3",
+      "license": "Proprietary",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "OpenAI",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "d5dc81b81a33b2ff8c49fd09e04d46492f3c0154",
+        "priority": "P1",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "Supported environment; OpenAI Platform account and separate API authorization when needed.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "Поддерживаемая среда; аккаунт и отдельная авторизация OpenAI Platform для API, если нужны.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "Mediu compatibil; cont OpenAI Platform și autorizare separată pentru API, dacă este nevoie.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Build AI apps and agents using OpenAI documentation. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Разрабатывайте ИИ-приложения и агентов по документации OpenAI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI."
+      },
+      "how": {
+        "en": "Build AI apps and agents using OpenAI documentation. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Разрабатывайте ИИ-приложения и агентов по документации OpenAI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Dezvoltă aplicații și agenți AI folosind documentația OpenAI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Build a test agent workflow for handling inquiries.",
+        "ru": "Собрать тестовый сценарий ИИ-агента для обработки обращений.",
+        "ro": "Construiește un flux de test pentru un agent care prelucrează solicitări."
+      },
+      "advice": {
+        "en": "Supported environment; OpenAI Platform account and separate API authorization when needed.",
+        "ru": "Поддерживаемая среда; аккаунт и отдельная авторизация OpenAI Platform для API, если нужны.",
+        "ro": "Mediu compatibil; cont OpenAI Platform și autorizare separată pentru API, dacă este nevoie."
+      },
+      "tasks": {
+        "en": [
+          "OpenAI Developers",
+          "OpenAI API",
+          "agent workflow",
+          "tool integration",
+          "Build AI apps and agents using OpenAI documentation."
+        ],
+        "ru": [
+          "OpenAI Developers",
+          "OpenAI API",
+          "рабочий процесс агента",
+          "интеграция инструментов",
+          "Разрабатывайте ИИ-приложения и агентов по документации OpenAI."
+        ],
+        "ro": [
+          "OpenAI Developers",
+          "OpenAI API",
+          "flux de agent",
+          "integrarea instrumentelor"
+        ]
+      },
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/openai-developers/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/openai-developers/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/openai-developers/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/openai-developers",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/openai-developers/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/openai-developers.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/openai-developers.webp",
+        "caption": {
+          "en": "A central circuit board connects four small hardware modules.",
+          "ru": "Центральная плата соединена с четырьмя небольшими модулями.",
+          "ro": "O placă centrală este conectată la patru module mici."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "product-design",
+      "catalogId": "EH-000069",
+      "name": "Product Design",
+      "aliases": [
+        "Product Design",
+        "product-design",
+        "openai/plugins/product-design",
+        "OpenAI Product Design"
+      ],
+      "version": "0.1.52",
+      "license": "Proprietary",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "OpenAI",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "93370dd2ca2f823ae45721c03ba4ffc06322d84c",
+        "priority": "P1",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "Supported ChatGPT/Codex environment; browser or design tools as needed.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "Поддерживаемая среда ChatGPT/Codex; браузер или дизайн-инструменты по задаче.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "Mediu ChatGPT/Codex compatibil; browser sau instrumente de design, după caz.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Turn an idea or screenshot into a reviewable prototype. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Превращайте идею или скриншот в проверяемый прототип. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat."
+      },
+      "how": {
+        "en": "Turn an idea or screenshot into a reviewable prototype. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Превращайте идею или скриншот в проверяемый прототип. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Transformă o idee sau o captură de ecran într-un prototip ce poate fi verificat. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Compare two CRM workspace layouts.",
+        "ru": "Сравнить два варианта рабочего экрана CRM.",
+        "ro": "Compară două variante ale ecranului de lucru CRM."
+      },
+      "advice": {
+        "en": "Supported ChatGPT/Codex environment; browser or design tools as needed.",
+        "ru": "Поддерживаемая среда ChatGPT/Codex; браузер или дизайн-инструменты по задаче.",
+        "ro": "Mediu ChatGPT/Codex compatibil; browser sau instrumente de design, după caz."
+      },
+      "tasks": {
+        "en": [
+          "Product Design",
+          "CRM interface",
+          "prototype",
+          "compare layouts",
+          "Turn an idea or screenshot into a reviewable prototype."
+        ],
+        "ru": [
+          "Product Design",
+          "интерфейс CRM",
+          "прототип",
+          "сравнение компоновок",
+          "Превращайте идею или скриншот в проверяемый прототип."
+        ],
+        "ro": [
+          "Product Design",
+          "interfață CRM",
+          "prototip",
+          "compararea machetelor"
+        ]
+      },
+      "categories": [
+        "agents",
+        "design"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/product-design/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/product-design/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/product-design/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/product-design",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/product-design/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/product-design.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/product-design.webp",
+        "caption": {
+          "en": "Paper screen wireframes and flow diagrams lie on a design desk.",
+          "ru": "На дизайнерском столе лежат эскизы экранов и схемы переходов.",
+          "ro": "Schițe de ecrane și diagrame de flux sunt așezate pe un birou de proiectare."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "data-analytics",
+      "catalogId": "EH-000070",
+      "name": "Data Analytics",
+      "aliases": [
+        "Data Analytics",
+        "data-analytics",
+        "openai/plugins/data-analytics",
+        "OpenAI Data Analytics"
+      ],
+      "version": "0.2.8",
+      "license": "Proprietary",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "Data Analytics Maintainers",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "05275664445dc236e21c8cf4b6428ab6c4fcb06e",
+        "priority": "P2",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "Supported environment and selected files or authorized data sources.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "Поддерживаемая среда и выбранные файлы или разрешённые источники данных.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "Mediu compatibil și fișiere selectate sau surse de date autorizate.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Investigate business metrics, verify data and prepare reports. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Исследуйте показатели бизнеса, сверяйте данные и готовьте отчёты. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte."
+      },
+      "how": {
+        "en": "Investigate business metrics, verify data and prepare reports. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Исследуйте показатели бизнеса, сверяйте данные и готовьте отчёты. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Analizează indicatorii de afaceri, verifică datele și pregătește rapoarte. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Find out why inquiry volume changed over a month.",
+        "ru": "Проверить, почему число заявок изменилось за месяц.",
+        "ro": "Verifică de ce s-a schimbat numărul solicitărilor într-o lună."
+      },
+      "advice": {
+        "en": "Supported environment and selected files or authorized data sources.",
+        "ru": "Поддерживаемая среда и выбранные файлы или разрешённые источники данных.",
+        "ro": "Mediu compatibil și fișiere selectate sau surse de date autorizate."
+      },
+      "tasks": {
+        "en": [
+          "Data Analytics",
+          "data analysis",
+          "inquiry trends",
+          "monthly report",
+          "Investigate business metrics, verify data and prepare reports."
+        ],
+        "ru": [
+          "Data Analytics",
+          "анализ данных",
+          "динамика обращений",
+          "месячный отчёт",
+          "Исследуйте показатели бизнеса, сверяйте данные и готовьте отчёты."
+        ],
+        "ro": [
+          "Data Analytics",
+          "analiza datelor",
+          "tendințe ale solicitărilor",
+          "raport lunar"
+        ]
+      },
+      "categories": [
+        "agents",
+        "data"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/data-analytics/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/data-analytics/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/data-analytics/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/data-analytics",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/data-analytics/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/data-analytics.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/data-analytics.webp",
+        "caption": {
+          "en": "Printed blue bar charts and summary cards on a desk.",
+          "ru": "Распечатанные синие столбчатые диаграммы и карточки итогов на столе.",
+          "ro": "Grafice cu bare albastre și fișe de sinteză tipărite pe birou."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "build-ios-apps",
+      "catalogId": "EH-000071",
+      "name": "Build iOS Apps",
+      "aliases": [
+        "Build iOS Apps",
+        "build-ios-apps",
+        "openai/plugins/build-ios-apps",
+        "OpenAI Build iOS Apps"
+      ],
+      "version": "0.1.2",
+      "license": "MIT",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "OpenAI",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "cea374fe5d45bf09a93826d21cce102208152fa7",
+        "priority": "P2",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "macOS + Xcode/Simulator for builds; SwiftUI; XcodeBuildMCP for supported workflows.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "macOS + Xcode/Simulator для сборки; SwiftUI; XcodeBuildMCP для соответствующих сценариев.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "macOS + Xcode/Simulator pentru compilare; SwiftUI; XcodeBuildMCP pentru sarcinile compatibile.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Build and debug iPhone interfaces using SwiftUI. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Создавайте и отлаживайте интерфейсы iPhone на SwiftUI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Creează și depanează interfețe iPhone în SwiftUI."
+      },
+      "how": {
+        "en": "Build and debug iPhone interfaces using SwiftUI. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Создавайте и отлаживайте интерфейсы iPhone на SwiftUI. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Creează și depanează interfețe iPhone în SwiftUI. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Check an ebook reading screen in an iPhone simulator.",
+        "ru": "Проверить экран чтения книги в симуляторе iPhone.",
+        "ro": "Verifică ecranul de lectură într-un simulator iPhone."
+      },
+      "advice": {
+        "en": "macOS + Xcode/Simulator for builds; SwiftUI; XcodeBuildMCP for supported workflows.",
+        "ru": "macOS + Xcode/Simulator для сборки; SwiftUI; XcodeBuildMCP для соответствующих сценариев.",
+        "ro": "macOS + Xcode/Simulator pentru compilare; SwiftUI; XcodeBuildMCP pentru sarcinile compatibile."
+      },
+      "tasks": {
+        "en": [
+          "Build iOS Apps",
+          "iOS development",
+          "iPhone simulator",
+          "ebook",
+          "Build and debug iPhone interfaces using SwiftUI."
+        ],
+        "ru": [
+          "Build iOS Apps",
+          "разработка iOS",
+          "симулятор iPhone",
+          "электронная книга",
+          "Создавайте и отлаживайте интерфейсы iPhone на SwiftUI."
+        ],
+        "ro": [
+          "Build iOS Apps",
+          "dezvoltare iOS",
+          "simulator iPhone",
+          "carte electronică"
+        ]
+      },
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-ios-apps/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/build-ios-apps/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/build-ios-apps/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-ios-apps",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-ios-apps/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/build-ios-apps.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/build-ios-apps.webp",
+        "caption": {
+          "en": "A phone and a translucent mobile-interface mockup on a desk.",
+          "ru": "Телефон и прозрачный макет мобильного интерфейса на столе.",
+          "ro": "Un telefon și o machetă translucidă a interfeței mobile pe birou."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "build-macos-apps",
+      "catalogId": "EH-000072",
+      "name": "Build macOS Apps",
+      "aliases": [
+        "Build macOS Apps",
+        "build-macos-apps",
+        "openai/plugins/build-macos-apps",
+        "OpenAI Build macOS Apps"
+      ],
+      "version": "0.1.4",
+      "license": "MIT",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "OpenAI",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "78ae3298c49b3903933000114e2019299872de2c",
+        "priority": "P2",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "macOS, Xcode; SwiftUI/AppKit depending on the app.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "macOS, Xcode; SwiftUI/AppKit в зависимости от проекта.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "macOS, Xcode; SwiftUI/AppKit în funcție de aplicație.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Build and test native macOS apps. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Разрабатывайте и проверяйте приложения macOS. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Dezvoltă și testează aplicații native pentru macOS."
+      },
+      "how": {
+        "en": "Build and test native macOS apps. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Разрабатывайте и проверяйте приложения macOS. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Dezvoltă și testează aplicații native pentru macOS. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Check an app menu and its system permissions.",
+        "ru": "Проверить меню приложения и системные разрешения.",
+        "ro": "Verifică meniul aplicației și permisiunile de sistem."
+      },
+      "advice": {
+        "en": "macOS, Xcode; SwiftUI/AppKit depending on the app.",
+        "ru": "macOS, Xcode; SwiftUI/AppKit в зависимости от проекта.",
+        "ro": "macOS, Xcode; SwiftUI/AppKit în funcție de aplicație."
+      },
+      "tasks": {
+        "en": [
+          "Build macOS Apps",
+          "macOS development",
+          "desktop app",
+          "permissions",
+          "Build and test native macOS apps."
+        ],
+        "ru": [
+          "Build macOS Apps",
+          "разработка macOS",
+          "настольное приложение",
+          "разрешения",
+          "Разрабатывайте и проверяйте приложения macOS."
+        ],
+        "ro": [
+          "Build macOS Apps",
+          "dezvoltare macOS",
+          "aplicație desktop",
+          "permisiuni"
+        ]
+      },
+      "categories": [
+        "agents",
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-macos-apps/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/build-macos-apps/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/build-macos-apps/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-macos-apps",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/build-macos-apps/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/build-macos-apps.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/build-macos-apps.webp",
+        "caption": {
+          "en": "A desktop computer stands beside four translucent window mockups.",
+          "ru": "Настольный компьютер рядом с четырьмя прозрачными макетами окон.",
+          "ro": "Un computer desktop lângă patru machete translucide de ferestre."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "remotion",
+      "catalogId": "EH-000073",
+      "name": "Remotion",
+      "aliases": [
+        "Remotion",
+        "remotion",
+        "openai/plugins/remotion",
+        "OpenAI Remotion"
+      ],
+      "version": "1.0.7",
+      "license": "MIT",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "Remotion",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "2f5a0e7d4a3bb365eef985647dabe624f5c6ab35",
+        "priority": "P2",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "Remotion/React project; Node.js and project dependencies; service licensing is separate.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "Проект Remotion/React; Node.js и зависимости проекта; лицензия самого сервиса отдельно.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "Proiect Remotion/React; Node.js și dependențe; licența serviciului se verifică separat.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Create videos with code, including captions, motion and audio. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Создавайте видео программно: титры, анимацию и звук. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet."
+      },
+      "how": {
+        "en": "Create videos with code, including captions, motion and audio. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Создавайте видео программно: титры, анимацию и звук. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Creează videoclipuri prin cod, cu subtitrări, animație și sunet. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Prepare a captioned video from a script.",
+        "ru": "Подготовить ролик с титрами на основе сценария.",
+        "ro": "Pregătește un videoclip cu subtitrări pe baza unui scenariu."
+      },
+      "advice": {
+        "en": "Remotion/React project; Node.js and project dependencies; service licensing is separate.",
+        "ru": "Проект Remotion/React; Node.js и зависимости проекта; лицензия самого сервиса отдельно.",
+        "ro": "Proiect Remotion/React; Node.js și dependențe; licența serviciului se verifică separat."
+      },
+      "tasks": {
+        "en": [
+          "Remotion",
+          "programmatic video",
+          "subtitles",
+          "React animation",
+          "Create videos with code, including captions, motion and audio."
+        ],
+        "ru": [
+          "Remotion",
+          "программное видео",
+          "субтитры",
+          "анимация React",
+          "Создавайте видео программно: титры, анимацию и звук."
+        ],
+        "ro": [
+          "Remotion",
+          "video programatic",
+          "subtitrări",
+          "animație React"
+        ]
+      },
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/remotion/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/remotion/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/remotion/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/remotion",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/remotion/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/remotion.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/remotion.webp",
+        "caption": {
+          "en": "A film strip, camera lens and a physical editing timeline.",
+          "ru": "Киноплёнка, объектив и макет монтажной шкалы.",
+          "ro": "O peliculă, un obiectiv și o machetă a cronologiei de montaj."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "hyperframes",
+      "catalogId": "EH-000074",
+      "name": "HyperFrames by HeyGen",
+      "aliases": [
+        "HyperFrames by HeyGen",
+        "hyperframes",
+        "openai/plugins/hyperframes",
+        "OpenAI HyperFrames by HeyGen"
+      ],
+      "version": "0.1.2",
+      "license": "Apache-2.0",
+      "marketplace": {
+        "kind": "openai-marketplace",
+        "publisher": "HeyGen",
+        "sourceCommit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+        "manifestSha": "86bc19cfa74e7e5c9df265f340d40ca438ae2eb4",
+        "priority": "P2",
+        "reviewStatus": "manifest-reviewed-not-tested",
+        "licenseBasis": "manifest"
+      },
+      "requirements": {
+        "en": [
+          "HyperFrames CLI and dependencies from the official guide; HTML/CSS/GSAP.",
+          "Work on an isolated copy or synthetic data. Do not install, connect paid services or publish without approval."
+        ],
+        "ru": [
+          "HyperFrames CLI и зависимости по официальному руководству; HTML/CSS/GSAP.",
+          "Работайте на отдельной копии или учебных данных. Не устанавливайте плагины, не подключайте платные сервисы и не публикуйте без разрешения."
+        ],
+        "ro": [
+          "HyperFrames CLI și dependențele din ghidul oficial; HTML/CSS/GSAP.",
+          "Lucrează pe o copie izolată sau cu date de test. Nu instala pluginuri, nu conecta servicii plătite și nu publica fără aprobare."
+        ]
+      },
+      "verification": {
+        "en": "Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "description": {
+        "en": "Turn HTML compositions into videos with motion and captions. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Превращайте HTML-композиции в видео с движением и титрами. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări."
+      },
+      "how": {
+        "en": "Turn HTML compositions into videos with motion and captions. Manifest reviewed at the pinned commit; installation, execution and Codex/T3 integration not tested.",
+        "ru": "Превращайте HTML-композиции в видео с движением и титрами. Манифест проверен на закреплённом коммите; установка, запуск и интеграция Codex/T3 не проверялись.",
+        "ro": "Transformă compozițiile HTML în videoclipuri cu animații și subtitrări. Manifest verificat la commitul fixat; instalarea, rularea și integrarea Codex/T3 nu au fost testate."
+      },
+      "example": {
+        "en": "Create a short video from a demo page.",
+        "ru": "Сделать короткий ролик из демонстрационной страницы.",
+        "ro": "Creează un videoclip scurt pornind de la o pagină demonstrativă."
+      },
+      "advice": {
+        "en": "HyperFrames CLI and dependencies from the official guide; HTML/CSS/GSAP.",
+        "ru": "HyperFrames CLI и зависимости по официальному руководству; HTML/CSS/GSAP.",
+        "ro": "HyperFrames CLI și dependențele din ghidul oficial; HTML/CSS/GSAP."
+      },
+      "tasks": {
+        "en": [
+          "HyperFrames by HeyGen",
+          "HTML video",
+          "web animation",
+          "demo clip",
+          "Turn HTML compositions into videos with motion and captions."
+        ],
+        "ru": [
+          "HyperFrames by HeyGen",
+          "видео из HTML",
+          "веб-анимация",
+          "демонстрационный клип",
+          "Превращайте HTML-композиции в видео с движением и титрами."
+        ],
+        "ro": [
+          "HyperFrames by HeyGen",
+          "video din HTML",
+          "animație web",
+          "clip demonstrativ"
+        ]
+      },
+      "categories": [
+        "agents",
+        "media"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/hyperframes/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/hyperframes/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/hyperframes/"
+      },
+      "source": {
+        "url": "https://github.com/openai/plugins/tree/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/hyperframes",
+        "kind": "github",
+        "documentation": "https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/hyperframes/.codex-plugin/plugin.json"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/hyperframes.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/hyperframes.webp",
+        "caption": {
+          "en": "A film frame stands in front of layered glass landscape panels.",
+          "ru": "Кадр киноплёнки перед многослойными стеклянными панелями с пейзажем.",
+          "ro": "Un cadru de film în fața unor panouri de sticlă suprapuse, cu peisaj."
+        },
+        "width": 768,
+        "height": 512
+      }
+    },
+    {
+      "id": "impeccable",
+      "catalogId": "EH-000075",
+      "name": "Impeccable",
+      "aliases": [
+        "Impeccable",
+        "impeccable",
+        "pbakaus/impeccable"
+      ],
+      "version": "4.13.21",
+      "license": "Apache-2.0",
+      "requirements": {
+        "en": [
+          "Node.js 18.19+ for the npm CLI; source development recommends Node.js 22.18+.",
+          "A supported coding agent, such as Codex, and a local project copy. Rendered URL checks require a supported browser."
+        ],
+        "ru": [
+          "Node.js 18.19+ для npm CLI; для разработки исходников рекомендован Node.js 22.18+.",
+          "Совместимый агент, например Codex, и локальная копия проекта. Для проверки отрисованной страницы нужен поддерживаемый браузер."
+        ],
+        "ro": [
+          "Node.js 18.19+ pentru CLI prin npm; pentru dezvoltarea surselor se recomandă Node.js 22.18+.",
+          "Un agent compatibil, de exemplu Codex, și o copie locală a proiectului. Pentru analiza paginii afișate ai nevoie de un browser compatibil."
+        ]
+      },
+      "verification": {
+        "en": "Source package 4.13.21 and Apache-2.0 license reviewed on 26 December 2026. EVECTUM used earlier native detectors 0.1.16 and 0.1.42 during R3 design QA; the current upstream version and native T3 integration have not been tested.",
+        "ru": "26 декабря 2026 года проверены манифест версии 4.13.21 и лицензия Apache-2.0. В EVECTUM при приёмке R3 работали прежние детекторы 0.1.16 и 0.1.42; текущую версию и нативную интеграцию T3 не испытывали.",
+        "ro": "La 26 decembrie 2026 am verificat manifestul versiunii 4.13.21 și licența Apache-2.0. La verificarea R3, EVECTUM a folosit detectoarele anterioare 0.1.16 și 0.1.42. Nu am testat versiunea actuală sau integrarea nativă cu T3."
+      },
+      "description": {
+        "en": "A booking form looks fine on a laptop, but the button gets lost on a phone. Ask Impeccable to review that screen, check the reported issues and compare the corrected page on both devices.",
+        "ru": "На ноутбуке форма записи выглядит нормально, а на телефоне кнопку трудно найти. Попросите Impeccable оценить этот экран, проверьте замечания и сравните исправленную страницу на обоих устройствах.",
+        "ro": "Găsește și corectează problemele de design înainte de lansare."
+      },
+      "how": {
+        "en": "A booking form looks fine on a laptop, but the button gets lost on a phone. Ask Impeccable to review that screen, check the reported issues and compare the corrected page on both devices.",
+        "ru": "На ноутбуке форма записи выглядит нормально, а на телефоне кнопку трудно найти. Попросите Impeccable оценить этот экран, проверьте замечания и сравните исправленную страницу на обоих устройствах.",
+        "ro": "Pe laptop, formularul de programare arată bine, dar pe telefon găsești greu butonul. Cere-i lui Impeccable să analizeze ecranul, verifică observațiile și compară pagina corectată pe ambele dispozitive."
+      },
+      "example": {
+        "en": "Review a booking form at desktop and phone widths.",
+        "ru": "Проверьте форму записи на компьютере и телефоне.",
+        "ro": "Verifică formularul de programare pe calculator și pe telefon."
+      },
+      "advice": {
+        "en": "Read the official setup guide. After approval, run the documented installer in a local project and select project scope, not global scope. Reload Codex; use $impeccable init. Approve any hook only if needed.",
+        "ru": "Прочитайте руководство автора. После согласования запустите документированный установщик в локальном проекте и выберите установку только для проекта. Перезапустите Codex и вызовите $impeccable init. Автоматические проверки подключайте лишь при необходимости и после согласования.",
+        "ro": "Citește ghidul oficial. După aprobare, pornește instalatorul în proiectul local și alege instalarea doar pentru acel proiect. Redeschide Codex, apoi folosește $impeccable init. Aprobă verificările automate doar dacă ai nevoie de ele."
+      },
+      "tasks": {
+        "en": [
+          "Impeccable",
+          "audit UI",
+          "design critique",
+          "accessibility review",
+          "frontend design quality",
+          "Find interface design problems and fix them before release."
+        ],
+        "ru": [
+          "Impeccable",
+          "проверка интерфейса",
+          "дизайн аудит",
+          "доступность сайта",
+          "качество дизайна",
+          "Находите и исправляйте недочёты интерфейса до выпуска."
+        ],
+        "ro": [
+          "Impeccable",
+          "audit interfață",
+          "critică de design",
+          "accesibilitate",
+          "calitatea designului"
+        ]
+      },
+      "categories": [
+        "design",
+        "agents"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/impeccable/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/design-development/design-to-code/impeccable/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/design-development/design-to-code/impeccable/"
+      },
+      "source": {
+        "url": "https://github.com/pbakaus/impeccable",
+        "kind": "github",
+        "documentation": "https://impeccable.style/docs"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/impeccable.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/impeccable-768.webp",
+        "caption": {
+          "en": "Glass interface panels and a precision straightedge illustrate alignment and spacing.",
+          "ru": "Стеклянные панели интерфейса и точная линейка показывают выравнивание и отступы.",
+          "ro": "Panouri de interfață din sticlă și o riglă de precizie ilustrează alinierea și spațierea."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -4031,7 +5249,11 @@
         "orca",
         "superpowers",
         "openui",
-        "context-mode"
+        "context-mode",
+        "build-web-apps",
+        "openai-developers",
+        "build-ios-apps",
+        "build-macos-apps"
       ],
       "sections": [
         {
@@ -4059,7 +5281,11 @@
             "caveman",
             "ponytail",
             "orca",
-            "superpowers"
+            "superpowers",
+            "build-web-apps",
+            "openai-developers",
+            "build-ios-apps",
+            "build-macos-apps"
           ],
           "imageFrom": "development"
         },
@@ -4173,7 +5399,18 @@
         "stitch-skills",
         "openaeo",
         "decepticon",
-        "cinetic"
+        "cinetic",
+        "plugin-eval",
+        "build-web-apps",
+        "codex-security",
+        "openai-developers",
+        "product-design",
+        "data-analytics",
+        "build-ios-apps",
+        "build-macos-apps",
+        "remotion",
+        "hyperframes",
+        "impeccable"
       ],
       "sections": [
         {
@@ -4271,6 +5508,38 @@
             "decepticon"
           ],
           "imageFrom": "agents"
+        },
+        {
+          "id": "openai-plugins",
+          "name": {
+            "en": "OpenAI Plugins",
+            "ru": "OpenAI Plugins",
+            "ro": "OpenAI Plugins"
+          },
+          "description": {
+            "en": "Choose a Codex extension by task and see exactly what was tested.",
+            "ru": "Выберите расширение Codex по задаче и узнайте, что именно проверено.",
+            "ro": "Alege o extensie Codex după sarcină și află exact ce a fost testat."
+          },
+          "pages": {
+            "en": "https://moldset-mmc.github.io/EVECTUM-Hub/topics/agents/openai-plugins/",
+            "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/agents/openai-plugins/",
+            "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/agents/openai-plugins/"
+          },
+          "tools": [
+            "plugin-eval",
+            "build-web-apps",
+            "codex-security",
+            "openai-developers",
+            "product-design",
+            "data-analytics",
+            "build-ios-apps",
+            "build-macos-apps",
+            "remotion",
+            "hyperframes",
+            "superpowers"
+          ],
+          "imageFrom": "agents"
         }
       ]
     },
@@ -4313,7 +5582,9 @@
         "fwc-swiftui-skills",
         "awesome-design-md",
         "openui",
-        "stitch-skills"
+        "stitch-skills",
+        "product-design",
+        "impeccable"
       ],
       "sections": [
         {
@@ -4338,7 +5609,8 @@
             "diagram-design",
             "taste-skill",
             "fwc-swiftui-skills",
-            "stitch-skills"
+            "stitch-skills",
+            "impeccable"
           ],
           "imageFrom": "design"
         },
@@ -4388,7 +5660,8 @@
             "rossark-motion",
             "reanimate",
             "img2threejs",
-            "openui"
+            "openui",
+            "product-design"
           ],
           "imageFrom": "design"
         }
@@ -4627,7 +5900,8 @@
         "sherlock",
         "claude-bughunter",
         "decepticon",
-        "awesome-rea"
+        "awesome-rea",
+        "codex-security"
       ],
       "sections": [
         {
@@ -4672,7 +5946,8 @@
           "tools": [
             "claude-bughunter",
             "decepticon",
-            "awesome-rea"
+            "awesome-rea",
+            "codex-security"
           ],
           "imageFrom": "security"
         }
@@ -4837,7 +6112,9 @@
         "img2threejs",
         "autoclip",
         "voicebox",
-        "cinetic"
+        "cinetic",
+        "remotion",
+        "hyperframes"
       ],
       "sections": [
         {
@@ -4865,7 +6142,9 @@
             "explainroo",
             "video-director",
             "autoclip",
-            "cinetic"
+            "cinetic",
+            "remotion",
+            "hyperframes"
           ],
           "imageFrom": "media"
         },
@@ -4948,7 +6227,8 @@
         "zotero",
         "fde",
         "caliper",
-        "last30days"
+        "last30days",
+        "data-analytics"
       ],
       "sections": [
         {
@@ -5044,7 +6324,9 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/data/analytics/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/data/analytics/"
           },
-          "tools": [],
+          "tools": [
+            "data-analytics"
+          ],
           "imageFrom": "data"
         }
       ]
@@ -5442,7 +6724,8 @@
             "ui-skills",
             "fwc-swiftui-skills",
             "awesome-design-md",
-            "stitch-skills"
+            "stitch-skills",
+            "impeccable"
           ]
         },
         {
@@ -5743,6 +7026,36 @@
           "tools": [
             "ouroboros",
             "orca"
+          ]
+        },
+        {
+          "id": "openai-plugins",
+          "name": {
+            "en": "OpenAI Plugins",
+            "ru": "OpenAI Plugins",
+            "ro": "OpenAI Plugins"
+          },
+          "description": {
+            "en": "Choose a Codex extension by task and see exactly what was tested.",
+            "ru": "Выберите расширение Codex по задаче и узнайте, что именно проверено.",
+            "ro": "Alege o extensie Codex după sarcină și află exact ce a fost testat."
+          },
+          "pages": {
+            "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/",
+            "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/openai-plugins/",
+            "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/openai-plugins/"
+          },
+          "tools": [
+            "plugin-eval",
+            "build-web-apps",
+            "codex-security",
+            "openai-developers",
+            "product-design",
+            "data-analytics",
+            "build-ios-apps",
+            "build-macos-apps",
+            "remotion",
+            "hyperframes"
           ]
         }
       ]

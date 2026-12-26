@@ -28,7 +28,7 @@ export function findTools(index, query, {image=false,lang='en'}={}) {
     const names=[tool.name,tool.catalogId,...tool.aliases];
     const match=names.some(x=>x && normalize(x)===q);
     const score=image?rank([...flat(tool.image.caption),...flat(tool.image.keywords)]):
-      (match?10000:Math.max(rank(names)*4,rank(flat(tool.tasks))*3,
+      (match?(tool.kind==='collection'?9000:10000):Math.max(rank(names)*4,rank(flat(tool.tasks))*3,
         rank([...flat(tool.description),...flat(tool.example)])*1.5,rank([...flat(tool.image.caption),...flat(tool.image.keywords)])));
     return {score,kind:tool.kind || 'tool',id:tool.id,name:tool.name,description:tool.description[lang],url:tool.pages[lang],image:tool.image.url,caption:tool.image.caption[lang]};
   }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score || a.id.localeCompare(b.id));

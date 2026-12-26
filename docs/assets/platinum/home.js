@@ -56,7 +56,7 @@ crossdesk:['Помочь с компьютером удалённо','Help someo
 };
 for(const x of tools){
  if(fixes[x.id])x.task.splice(0,2,...fixes[x.id]);
- x.primary=normalize([x.name,...x.alias,...x.task].join(' '));
+ x.primary=normalize([x.name,x.catalogId||'',...x.alias,...x.task].join(' '));
  x.words=normalize([x.primary,...x.terms,...cats.filter(c=>x.cats.includes(c.id)).flatMap(c=>c.name)].join(' '));
 }
 function label(el,txt){el.setAttribute('aria-label',txt);el.title=txt}
@@ -105,7 +105,7 @@ function makeItem(x){
 }
 function render(){
  const text=normalize(q.value).split(' ').map(token=>token==='пдф'?'pdf':token).join(' '),keys=text.split(' ').filter(Boolean);
- const exact=text&&tools.find(x=>[x.id,x.name,...x.alias].some(v=>normalize(v)===text));
+ const exact=text&&tools.find(x=>[x.id,x.name,x.catalogId||'',...x.alias].some(v=>normalize(v)===text));
  const list=tools.filter(x=>(!exact||x===exact)&&(!onlySaved||favorites.has(x.id))&&(!cat.value||x.cats.includes(cat.value))&&keys.every(k=>x.words.includes(k)));
  if(text)list.sort((a,b)=>rank(b)-rank(a));
  function rank(x){return (normalize(x.name)===text?20:0)+(x.primary.includes(text)?5:0)+keys.filter(k=>x.primary.includes(k)).length}
