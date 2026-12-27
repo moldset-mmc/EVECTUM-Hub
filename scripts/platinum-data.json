@@ -87,7 +87,8 @@
     "remotion": "assets/platinum/remotion.webp",
     "hyperframes": "assets/platinum/hyperframes.webp",
     "impeccable": "assets/platinum/impeccable.webp",
-    "sculta": "assets/platinum/sculta.webp"
+    "sculta": "assets/platinum/sculta.webp",
+    "deskdive": "assets/platinum/deskdive.webp"
   },
   "categories": [
     {
@@ -356,7 +357,8 @@
         "build-macos-apps",
         "remotion",
         "hyperframes",
-        "impeccable"
+        "impeccable",
+        "deskdive"
       ]
     },
     {
@@ -730,7 +732,8 @@
         "tunnel-client",
         "context-mode",
         "autorag",
-        "sculta"
+        "sculta",
+        "deskdive"
       ]
     },
     {
@@ -1039,7 +1042,8 @@
             "voice",
             "crossdesk",
             "voicebox",
-            "optimizerduck"
+            "optimizerduck",
+            "deskdive"
           ]
         }
       ],
@@ -1047,7 +1051,8 @@
         "voice",
         "crossdesk",
         "optimizerduck",
-        "voicebox"
+        "voicebox",
+        "deskdive"
       ]
     }
   ],
@@ -12101,6 +12106,156 @@
           "ro": "Ilustrație conceptuală: obiecte de modelare 3D de precizie, nu un export Sculta."
         }
       }
+    },
+    {
+      "id": "deskdive",
+      "name": "DeskDive",
+      "art": "deskdive",
+      "poster": "deskdive",
+      "status": {
+        "en": "Experimental",
+        "ru": "Экспериментальный",
+        "ro": "Experimental"
+      },
+      "meta": "EH-000077 · MIT OR Apache-2.0 · 0.5.2",
+      "type": {
+        "en": "AI desktop control",
+        "ru": "Управление компьютером через ИИ",
+        "ro": "Controlul calculatorului prin AI"
+      },
+      "lead": {
+        "en": "Explore how an AI agent can observe a screen and interact with desktop apps.",
+        "ru": "Узнайте, как ИИ-агент может наблюдать за экраном и управлять приложениями.",
+        "ro": "Descoperă cum poate un agent AI observa ecranul și interacționa cu aplicațiile."
+      },
+      "desc": {
+        "en": "A possible future test: inspect a fictional form in an isolated desktop, request confirmation before a single action, and check the resulting state. This is a planned example, not a test result.",
+        "ru": "Возможный будущий тест: осмотреть вымышленную форму в изолированной среде, запросить подтверждение одного действия и проверить результат. Это план, а не результат испытания.",
+        "ro": "Un posibil test ulterior: inspectează un formular fictiv într-un mediu izolat, cere confirmarea unei singure acțiuni și verifică starea rezultată. Este un exemplu propus, nu un rezultat al testării."
+      },
+      "repo": "https://github.com/lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "route": "applications/desktop/deskdive",
+      "categories": [
+        "applications",
+        "mcp",
+        "agents"
+      ],
+      "evidence": {
+        "en": "Experimental · v0.5.2: selected source files and Cargo.lock were reviewed. Codex discovered six MCP methods on a synthetic fixture, not on DeskDive. Native DeskDive was not installed or run.",
+        "ru": "Экспериментальный · v0.5.2: выборочно проверены исходники и Cargo.lock. Codex обнаружил шесть методов MCP на учебном имитаторе, а не в DeskDive. Нативный DeskDive не устанавливался и не запускался.",
+        "ro": "Experimental · v0.5.2: am verificat o parte din cod și Cargo.lock. Codex a detectat șase metode MCP într-un simulator de test, nu în DeskDive. DeskDive nativ nu a fost instalat sau rulat."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "AI desktop control",
+            "ru": "Управление компьютером через ИИ",
+            "ro": "Controlul calculatorului prin AI"
+          },
+          "desc": {
+            "en": "DeskDive is written in Rust. The project documents screen capture, mouse and keyboard actions and MCP connectivity for Windows, macOS and Linux.",
+            "ru": "DeskDive написан на Rust. В документации описаны захват экрана, действия мышью и клавиатурой и подключение через MCP для Windows, macOS и Linux.",
+            "ro": "DeskDive este scris în Rust. Documentația descrie captura ecranului, acțiunile cu mouse-ul și tastatura și conectarea prin MCP pentru Windows, macOS și Linux."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Prepare before any installation",
+            "ru": "Подготовка до установки",
+            "ro": "Pregătire înainte de instalare"
+          },
+          "desc": {
+            "en": "Do not install yet. Review the pinned source, await a fix for zbus, repeat the dependency audit and prepare an isolated desktop with no real accounts or data.",
+            "ru": "Пока не устанавливайте. Изучите закреплённую версию, дождитесь исправления zbus, повторите аудит зависимостей и подготовьте отдельную среду без реальных аккаунтов и данных.",
+            "ro": "Nu instala încă. Consultă versiunea fixată, așteaptă remedierea zbus, repetă auditul dependențelor și pregătește un mediu izolat, fără conturi sau date reale."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Security limits",
+            "ru": "Ограничения безопасности",
+            "ro": "Limite de securitate"
+          },
+          "desc": {
+            "en": "A provisional advisory affects zbus 6.7.0 (D-Bus denial of service); ttf-parser 0.25.1 is unmaintained. Screen-capture exclusions and action-denial settings are separate. Do not use Unattended or production systems. OS behavior remains untested. Cloud inference can cost money.",
+            "ru": "Предварительное уведомление о безопасности затрагивает zbus 6.7.0 (отказ в обслуживании D-Bus); ttf-parser 0.25.1 больше не сопровождается. Исключения захвата экрана и запрет действий настраиваются отдельно. Не используйте Unattended и рабочие системы. Работа на ОС не испытана; облачные модели могут быть платными.",
+            "ro": "O notificare preliminară de securitate vizează zbus 6.7.0 (refuz de serviciu D-Bus); ttf-parser 0.25.1 nu mai este întreținut. Excluderile capturii și interdicțiile de acțiune sunt configurate separat. Nu folosi Unattended sau sisteme de producție. Funcționarea pe sisteme de operare nu a fost testată; modelele cloud pot costa."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Unexpected behavior",
+            "ru": "Неожиданное поведение",
+            "ro": "Comportament neașteptat"
+          },
+          "desc": {
+            "en": "Stop if captured content is unexpected or the action does not match the approved scope. Do not grant extra permissions to work around it.",
+            "ru": "Остановитесь, если захвачено неожиданное содержимое или действие выходит за разрешённые границы. Не расширяйте права для обхода проблемы.",
+            "ro": "Oprește-te dacă apar date neașteptate în captură sau acțiunea depășește limitele aprobate. Nu extinde permisiunile pentru a ocoli problema."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Observe",
+            "ru": "Наблюдение",
+            "ro": "Observare"
+          },
+          "desc": {
+            "en": "Look only at a fictional form within the isolated test desktop. No input action.",
+            "ru": "Осмотрите только вымышленную форму в тестовой среде. Не выполняйте действий.",
+            "ro": "Privește doar formularul fictiv din mediul izolat. Nu executa acțiuni."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Confirm",
+            "ru": "Подтверждение",
+            "ro": "Confirmare"
+          },
+          "desc": {
+            "en": "Ask the operator to confirm one harmless action. If confirmation is denied, stop.",
+            "ru": "Попросите оператора подтвердить одно безопасное действие. При отказе остановитесь.",
+            "ro": "Cere operatorului să confirme o singură acțiune inofensivă. Dacă refuză, oprește-te."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Verify and stop",
+            "ru": "Проверка и остановка",
+            "ro": "Verificare și oprire"
+          },
+          "desc": {
+            "en": "After an approved action, compare the screen with the expected state; stop on any unexpected change.",
+            "ru": "После разрешённого действия сравните экран с ожидаемым состоянием; при неожиданном изменении остановитесь.",
+            "ro": "După acțiunea aprobată, compară ecranul cu starea așteptată și oprește-te la orice schimbare neașteptată."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/deskdive.webp",
+        "small": "assets/platinum/deskdive-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Concept artwork: a monitor, optical lens and physical confirmation button, not a screenshot of DeskDive.",
+          "ru": "Концептуальная иллюстрация: монитор, оптическая линза и кнопка подтверждения; не скриншот DeskDive.",
+          "ro": "Ilustrație conceptuală: monitor, lentilă optică și buton de confirmare, nu o captură DeskDive."
+        }
+      }
     }
   ],
   "icons": {
@@ -12503,6 +12658,10 @@
       "height": 1024
     },
     "sculta": {
+      "width": 1536,
+      "height": 1024
+    },
+    "deskdive": {
       "width": 1536,
       "height": 1024
     }

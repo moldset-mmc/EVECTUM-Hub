@@ -1703,5 +1703,36 @@
       "ru": "Концепт-иллюстрация: объекты точного 3D-моделирования, не экспорт Sculta.",
       "ro": "Ilustrație conceptuală: obiecte de modelare 3D de precizie, nu un export Sculta."
     }
+  },
+  "deskdive": {
+    "terms": {
+      "en": [
+        "DeskDive",
+        "computer use",
+        "desktop automation",
+        "MCP",
+        "screen capture",
+        "EH-000077"
+      ],
+      "ru": [
+        "DeskDive",
+        "управление компьютером",
+        "захват экрана",
+        "MCP",
+        "EH-000077"
+      ],
+      "ro": [
+        "DeskDive",
+        "control calculator",
+        "captură ecran",
+        "MCP",
+        "EH-000077"
+      ]
+    },
+    "art": {
+      "en": "Concept artwork: a monitor, optical lens and physical confirmation button, not a screenshot of DeskDive.",
+      "ru": "Концептуальная иллюстрация: монитор, оптическая линза и кнопка подтверждения; не скриншот DeskDive.",
+      "ro": "Ilustrație conceptuală: monitor, lentilă optică și buton de confirmare, nu o captură DeskDive."
+    }
   }
 }

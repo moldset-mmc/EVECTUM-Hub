@@ -1524,5 +1524,36 @@
         "ro": "Sursa oficială"
       }
     }
+  },
+  "deskdive": {
+    "task": {
+      "en": "Explore how an AI agent can observe a screen and interact with desktop apps.",
+      "ru": "Узнайте, как ИИ-агент может наблюдать за экраном и управлять приложениями.",
+      "ro": "Descoperă cum poate un agent AI observa ecranul și interacționa cu aplicațiile."
+    },
+    "description": {
+      "en": "Experimental · v0.5.2: selected source files and Cargo.lock were reviewed. Codex discovered six MCP methods on a synthetic fixture, not on DeskDive. Native DeskDive was not installed or run. A provisional advisory affects zbus 6.7.0 (D-Bus denial of service); ttf-parser 0.25.1 is unmaintained. Screen-capture exclusions and action-denial settings are separate. Do not use Unattended or production systems. OS behavior remains untested. Cloud inference can cost money.",
+      "ru": "Экспериментальный · v0.5.2: выборочно проверены исходники и Cargo.lock. Codex обнаружил шесть методов MCP на учебном имитаторе, а не в DeskDive. Нативный DeskDive не устанавливался и не запускался. Предварительное уведомление о безопасности затрагивает zbus 6.7.0 (отказ в обслуживании D-Bus); ttf-parser 0.25.1 больше не сопровождается. Исключения захвата экрана и запрет действий настраиваются отдельно. Не используйте Unattended и рабочие системы. Работа на ОС не испытана; облачные модели могут быть платными.",
+      "ro": "Experimental · v0.5.2: am verificat o parte din cod și Cargo.lock. Codex a detectat șase metode MCP într-un simulator de test, nu în DeskDive. DeskDive nativ nu a fost instalat sau rulat. O notificare preliminară de securitate vizează zbus 6.7.0 (refuz de serviciu D-Bus); ttf-parser 0.25.1 nu mai este întreținut. Excluderile capturii și interdicțiile de acțiune sunt configurate separat. Nu folosi Unattended sau sisteme de producție. Funcționarea pe sisteme de operare nu a fost testată; modelele cloud pot costa."
+    },
+    "prompt": {
+      "en": "Plan a future isolated DeskDive evaluation after zbus remediation. Do not install or execute DeskDive; document prerequisites, permissions, approval and stop conditions.",
+      "ru": "Составь план будущей изолированной проверки DeskDive после исправления zbus. Не устанавливай и не запускай DeskDive; опиши требования, разрешения, подтверждение и условия остановки.",
+      "ro": "Planifică o evaluare izolată viitoare a DeskDive după remedierea zbus. Nu instala și nu rula DeskDive; documentează cerințele, permisiunile, aprobarea și condițiile de oprire."
+    },
+    "reviewLabel": {
+      "en": "Experimental",
+      "ru": "Экспериментальный",
+      "ro": "Experimental"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/lymvista/DeskDive",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
   }
 }

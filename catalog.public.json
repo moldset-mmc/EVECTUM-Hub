@@ -353,7 +353,8 @@
           },
           "tools": [
             "crossdesk",
-            "optimizerduck"
+            "optimizerduck",
+            "deskdive"
           ]
         }
       ]
@@ -17975,6 +17976,333 @@
               "ro": "Versiunea verificată"
             },
             "url": "https://github.com/wrong-nebula/sculta/tree/6b63c235f32a2a57ebeb0b914f04cd6b4e669208"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "deskdive",
+      "id": "EH-000077",
+      "art": "deskdive",
+      "name": "DeskDive",
+      "type": {
+        "en": "AI desktop control",
+        "ru": "Управление компьютером через ИИ",
+        "ro": "Controlul calculatorului prin AI"
+      },
+      "license": "MIT OR Apache-2.0",
+      "version": "0.5.2",
+      "status": "experimental",
+      "url": "https://github.com/lymvista/DeskDive",
+      "docs": "https://github.com/lymvista/DeskDive/tree/629a2292328dca6d7052e32d193662d581e40d87",
+      "lead": {
+        "en": "Explore how an AI agent can observe a screen and interact with desktop apps.",
+        "ru": "Узнайте, как ИИ-агент может наблюдать за экраном и управлять приложениями.",
+        "ro": "Descoperă cum poate un agent AI observa ecranul și interacționa cu aplicațiile."
+      },
+      "summary": {
+        "en": "DeskDive is written in Rust. The project documents screen capture, mouse and keyboard actions and MCP connectivity for Windows, macOS and Linux.",
+        "ru": "DeskDive написан на Rust. В документации описаны захват экрана, действия мышью и клавиатурой и подключение через MCP для Windows, macOS и Linux.",
+        "ro": "DeskDive este scris în Rust. Documentația descrie captura ecranului, acțiunile cu mouse-ul și tastatura și conectarea prin MCP pentru Windows, macOS și Linux."
+      },
+      "verification": {
+        "en": "Experimental · v0.5.2: selected source files and Cargo.lock were reviewed. Codex discovered six MCP methods on a synthetic fixture, not on DeskDive. Native DeskDive was not installed or run.",
+        "ru": "Экспериментальный · v0.5.2: выборочно проверены исходники и Cargo.lock. Codex обнаружил шесть методов MCP на учебном имитаторе, а не в DeskDive. Нативный DeskDive не устанавливался и не запускался.",
+        "ro": "Experimental · v0.5.2: am verificat o parte din cod și Cargo.lock. Codex a detectat șase metode MCP într-un simulator de test, nu în DeskDive. DeskDive nativ nu a fost instalat sau rulat."
+      },
+      "why": {
+        "en": "A possible future test: inspect a fictional form in an isolated desktop, request confirmation before a single action, and check the resulting state. This is a planned example, not a test result.",
+        "ru": "Возможный будущий тест: осмотреть вымышленную форму в изолированной среде, запросить подтверждение одного действия и проверить результат. Это план, а не результат испытания.",
+        "ro": "Un posibil test ulterior: inspectează un formular fictiv într-un mediu izolat, cere confirmarea unei singure acțiuni și verifică starea rezultată. Este un exemplu propus, nu un rezultat al testării."
+      },
+      "features": {
+        "en": [
+          "DeskDive is written in Rust. The project documents screen capture, mouse and keyboard actions and MCP connectivity for Windows, macOS and Linux."
+        ],
+        "ru": [
+          "DeskDive написан на Rust. В документации описаны захват экрана, действия мышью и клавиатурой и подключение через MCP для Windows, macOS и Linux."
+        ],
+        "ro": [
+          "DeskDive este scris în Rust. Documentația descrie captura ecranului, acțiunile cu mouse-ul și tastatura și conectarea prin MCP pentru Windows, macOS și Linux."
+        ]
+      },
+      "start": {
+        "en": "Do not install yet. Review the pinned source, await a fix for zbus, repeat the dependency audit and prepare an isolated desktop with no real accounts or data.",
+        "ru": "Пока не устанавливайте. Изучите закреплённую версию, дождитесь исправления zbus, повторите аудит зависимостей и подготовьте отдельную среду без реальных аккаунтов и данных.",
+        "ro": "Nu instala încă. Consultă versiunea fixată, așteaptă remedierea zbus, repetă auditul dependențelor și pregătește un mediu izolat, fără conturi sau date reale."
+      },
+      "limits": {
+        "en": "A provisional advisory affects zbus 6.7.0 (D-Bus denial of service); ttf-parser 0.25.1 is unmaintained. Screen-capture exclusions and action-denial settings are separate. Do not use Unattended or production systems. OS behavior remains untested. Cloud inference can cost money.",
+        "ru": "Предварительное уведомление о безопасности затрагивает zbus 6.7.0 (отказ в обслуживании D-Bus); ttf-parser 0.25.1 больше не сопровождается. Исключения захвата экрана и запрет действий настраиваются отдельно. Не используйте Unattended и рабочие системы. Работа на ОС не испытана; облачные модели могут быть платными.",
+        "ro": "O notificare preliminară de securitate vizează zbus 6.7.0 (refuz de serviciu D-Bus); ttf-parser 0.25.1 nu mai este întreținut. Excluderile capturii și interdicțiile de acțiune sunt configurate separat. Nu folosi Unattended sau sisteme de producție. Funcționarea pe sisteme de operare nu a fost testată; modelele cloud pot costa."
+      },
+      "guide": {
+        "description": {
+          "en": "DeskDive is written in Rust. The project documents screen capture, mouse and keyboard actions and MCP connectivity for Windows, macOS and Linux.",
+          "ru": "DeskDive написан на Rust. В документации описаны захват экрана, действия мышью и клавиатурой и подключение через MCP для Windows, macOS и Linux.",
+          "ro": "DeskDive este scris în Rust. Documentația descrie captura ecranului, acțiunile cu mouse-ul și tastatura și conectarea prin MCP pentru Windows, macOS și Linux."
+        },
+        "requirements": {
+          "en": [
+            "After dependency remediation: an isolated desktop or VM with no real credentials, files or accounts.",
+            "Review the documented OS and capture permissions."
+          ],
+          "ru": [
+            "После исправления зависимости: отдельный виртуальный компьютер или тестовая среда без реальных паролей, файлов и аккаунтов.",
+            "Изучите требования к ОС и разрешениям захвата."
+          ],
+          "ro": [
+            "După remedierea dependenței: un desktop izolat sau o mașină virtuală fără parole, fișiere ori conturi reale.",
+            "Consultă cerințele sistemului de operare și permisiunile de captură."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Prepare before any installation",
+              "ru": "Подготовка до установки",
+              "ro": "Pregătire înainte de instalare"
+            },
+            "body": {
+              "en": "Do not install yet. Review the pinned source, await a fix for zbus, repeat the dependency audit and prepare an isolated desktop with no real accounts or data.",
+              "ru": "Пока не устанавливайте. Изучите закреплённую версию, дождитесь исправления zbus, повторите аудит зависимостей и подготовьте отдельную среду без реальных аккаунтов и данных.",
+              "ro": "Nu instala încă. Consultă versiunea fixată, așteaptă remedierea zbus, repetă auditul dependențelor și pregătește un mediu izolat, fără conturi sau date reale."
+            },
+            "code": ""
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Observe",
+              "ru": "Наблюдение",
+              "ro": "Observare"
+            },
+            "body": {
+              "en": "Look only at a fictional form within the isolated test desktop. No input action.",
+              "ru": "Осмотрите только вымышленную форму в тестовой среде. Не выполняйте действий.",
+              "ro": "Privește doar formularul fictiv din mediul izolat. Nu executa acțiuni."
+            },
+            "value": {
+              "en": "Proposed state: form visible",
+              "ru": "Ожидаемое состояние: форма видна",
+              "ro": "Stare propusă: formular vizibil"
+            }
+          },
+          {
+            "title": {
+              "en": "Confirm",
+              "ru": "Подтверждение",
+              "ro": "Confirmare"
+            },
+            "body": {
+              "en": "Ask the operator to confirm one harmless action. If confirmation is denied, stop.",
+              "ru": "Попросите оператора подтвердить одно безопасное действие. При отказе остановитесь.",
+              "ro": "Cere operatorului să confirme o singură acțiune inofensivă. Dacă refuză, oprește-te."
+            },
+            "value": {
+              "en": "Proposed state: awaiting approval",
+              "ru": "Ожидаемое состояние: ожидание разрешения",
+              "ro": "Stare propusă: așteaptă aprobarea"
+            }
+          },
+          {
+            "title": {
+              "en": "Verify and stop",
+              "ru": "Проверка и остановка",
+              "ro": "Verificare și oprire"
+            },
+            "body": {
+              "en": "After an approved action, compare the screen with the expected state; stop on any unexpected change.",
+              "ru": "После разрешённого действия сравните экран с ожидаемым состоянием; при неожиданном изменении остановитесь.",
+              "ro": "După acțiunea aprobată, compară ecranul cu starea așteptată și oprește-te la orice schimbare neașteptată."
+            },
+            "value": {
+              "en": "Expected outcome: checked state",
+              "ru": "Ожидаемый результат: состояние проверено",
+              "ro": "Rezultat așteptat: stare verificată"
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Fictional form: future test plan",
+            "ru": "Вымышленная форма: план будущего теста",
+            "ro": "Formular fictiv: plan de test ulterior"
+          },
+          "task": {
+            "en": "A possible future test: inspect a fictional form in an isolated desktop, request confirmation before a single action, and check the resulting state. This is a planned example, not a test result.",
+            "ru": "Возможный будущий тест: осмотреть вымышленную форму в изолированной среде, запросить подтверждение одного действия и проверить результат. Это план, а не результат испытания.",
+            "ro": "Un posibil test ulterior: inspectează un formular fictiv într-un mediu izolat, cere confirmarea unei singure acțiuni și verifică starea rezultată. Este un exemplu propus, nu un rezultat al testării."
+          },
+          "result": {
+            "en": "Expected only: one confirmed action and a checked resulting state. No native runtime results yet.",
+            "ru": "Только ожидаемый результат: одно подтверждённое действие и проверка состояния. Результатов нативного запуска пока нет.",
+            "ro": "Doar rezultat așteptat: o acțiune confirmată și verificarea stării. Nu există încă rezultate ale rulării native."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "Security limits",
+              "ru": "Ограничения безопасности",
+              "ro": "Limite de securitate"
+            },
+            "body": {
+              "en": "A provisional advisory affects zbus 6.7.0 (D-Bus denial of service); ttf-parser 0.25.1 is unmaintained. Screen-capture exclusions and action-denial settings are separate. Do not use Unattended or production systems. OS behavior remains untested. Cloud inference can cost money.",
+              "ru": "Предварительное уведомление о безопасности затрагивает zbus 6.7.0 (отказ в обслуживании D-Bus); ttf-parser 0.25.1 больше не сопровождается. Исключения захвата экрана и запрет действий настраиваются отдельно. Не используйте Unattended и рабочие системы. Работа на ОС не испытана; облачные модели могут быть платными.",
+              "ro": "O notificare preliminară de securitate vizează zbus 6.7.0 (refuz de serviciu D-Bus); ttf-parser 0.25.1 nu mai este întreținut. Excluderile capturii și interdicțiile de acțiune sunt configurate separat. Nu folosi Unattended sau sisteme de producție. Funcționarea pe sisteme de operare nu a fost testată; modelele cloud pot costa."
+            }
+          },
+          {
+            "title": {
+              "en": "Unexpected behavior",
+              "ru": "Неожиданное поведение",
+              "ro": "Comportament neașteptat"
+            },
+            "body": {
+              "en": "Stop if captured content is unexpected or the action does not match the approved scope. Do not grant extra permissions to work around it.",
+              "ru": "Остановитесь, если захвачено неожиданное содержимое или действие выходит за разрешённые границы. Не расширяйте права для обхода проблемы.",
+              "ro": "Oprește-te dacă apar date neașteptate în captură sau acțiunea depășește limitele aprobate. Nu extinde permisiunile pentru a ocoli problema."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Observe",
+              "ru": "Наблюдение",
+              "ro": "Observare"
+            },
+            "body": {
+              "en": "Look only at a fictional form within the isolated test desktop. No input action.",
+              "ru": "Осмотрите только вымышленную форму в тестовой среде. Не выполняйте действий.",
+              "ro": "Privește doar formularul fictiv din mediul izolat. Nu executa acțiuni."
+            },
+            "value": {
+              "en": "Proposed state: form visible",
+              "ru": "Ожидаемое состояние: форма видна",
+              "ro": "Stare propusă: formular vizibil"
+            },
+            "sample": {
+              "title": {
+                "en": "Illustrative safety checkpoint",
+                "ru": "Учебная контрольная точка",
+                "ro": "Punct de control ilustrativ"
+              },
+              "label": {
+                "en": "Observe",
+                "ru": "Наблюдение",
+                "ro": "Observare"
+              },
+              "value": {
+                "en": "Proposed state: form visible",
+                "ru": "Ожидаемое состояние: форма видна",
+                "ro": "Stare propusă: formular vizibil"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Confirm",
+              "ru": "Подтверждение",
+              "ro": "Confirmare"
+            },
+            "body": {
+              "en": "Ask the operator to confirm one harmless action. If confirmation is denied, stop.",
+              "ru": "Попросите оператора подтвердить одно безопасное действие. При отказе остановитесь.",
+              "ro": "Cere operatorului să confirme o singură acțiune inofensivă. Dacă refuză, oprește-te."
+            },
+            "value": {
+              "en": "Proposed state: awaiting approval",
+              "ru": "Ожидаемое состояние: ожидание разрешения",
+              "ro": "Stare propusă: așteaptă aprobarea"
+            },
+            "sample": {
+              "title": {
+                "en": "Illustrative safety checkpoint",
+                "ru": "Учебная контрольная точка",
+                "ro": "Punct de control ilustrativ"
+              },
+              "label": {
+                "en": "Confirm",
+                "ru": "Подтверждение",
+                "ro": "Confirmare"
+              },
+              "value": {
+                "en": "Proposed state: awaiting approval",
+                "ru": "Ожидаемое состояние: ожидание разрешения",
+                "ro": "Stare propusă: așteaptă aprobarea"
+              }
+            }
+          },
+          {
+            "title": {
+              "en": "Verify and stop",
+              "ru": "Проверка и остановка",
+              "ro": "Verificare și oprire"
+            },
+            "body": {
+              "en": "After an approved action, compare the screen with the expected state; stop on any unexpected change.",
+              "ru": "После разрешённого действия сравните экран с ожидаемым состоянием; при неожиданном изменении остановитесь.",
+              "ro": "După acțiunea aprobată, compară ecranul cu starea așteptată și oprește-te la orice schimbare neașteptată."
+            },
+            "value": {
+              "en": "Expected outcome: checked state",
+              "ru": "Ожидаемый результат: состояние проверено",
+              "ro": "Rezultat așteptat: stare verificată"
+            },
+            "sample": {
+              "title": {
+                "en": "Illustrative safety checkpoint",
+                "ru": "Учебная контрольная точка",
+                "ro": "Punct de control ilustrativ"
+              },
+              "label": {
+                "en": "Verify and stop",
+                "ru": "Проверка и остановка",
+                "ro": "Verificare și oprire"
+              },
+              "value": {
+                "en": "Expected outcome: checked state",
+                "ru": "Ожидаемый результат: состояние проверено",
+                "ro": "Rezultat așteptat: stare verificată"
+              }
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Official source",
+              "ru": "Первоисточник",
+              "ro": "Sursa oficială"
+            },
+            "url": "https://github.com/lymvista/DeskDive"
+          },
+          {
+            "label": {
+              "en": "Pinned source",
+              "ru": "Закреплённая версия",
+              "ro": "Versiunea fixată"
+            },
+            "url": "https://github.com/lymvista/DeskDive/tree/629a2292328dca6d7052e32d193662d581e40d87"
+          },
+          {
+            "label": {
+              "en": "zbus remediation discussion",
+              "ru": "Обсуждение исправления zbus",
+              "ro": "Discuție despre remedierea zbus"
+            },
+            "url": "https://github.com/z-galaxy/zbus/pull/2251"
+          },
+          {
+            "label": {
+              "en": "ttf-parser maintenance advisory",
+              "ru": "Уведомление о сопровождении ttf-parser",
+              "ro": "Notificare privind întreținerea ttf-parser"
+            },
+            "url": "https://rustsec.org/advisories/RUSTSEC-2026-0192"
           }
         ]
       }

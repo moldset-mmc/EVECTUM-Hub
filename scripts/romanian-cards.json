@@ -394,5 +394,11 @@
     "how": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD.",
     "example": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD.",
     "tip": "Fixează versiunea și folosește un mediu izolat, root explicit și limite de resurse. Fără instalare globală."
+  },
+  "deskdive": {
+    "lead": "Descoperă cum poate un agent AI observa ecranul și interacționa cu aplicațiile.",
+    "how": "DeskDive este scris în Rust. Documentația descrie captura ecranului, acțiunile cu mouse-ul și tastatura și conectarea prin MCP pentru Windows, macOS și Linux.",
+    "example": "Un posibil test ulterior: inspectează un formular fictiv într-un mediu izolat, cere confirmarea unei singure acțiuni și verifică starea rezultată. Este un exemplu propus, nu un rezultat al testării.",
+    "tip": "Nu instala încă. Consultă versiunea fixată, așteaptă remedierea zbus, repetă auditul dependențelor și pregătește un mediu izolat, fără conturi sau date reale."
   }
 }

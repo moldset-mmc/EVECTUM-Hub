@@ -52,7 +52,7 @@ const routes=[];const tr=(lang,route)=>lang==="ru"?"ru/"+route:route;
 for(const lang of d.languages){
 const u=strings[lang],tx=x=>x[lang],L=r=>tr(lang,r);
 const cRoute=c=>`collections/${c.slug}/`;const sRoute=(c,s)=>`collections/${c.slug}/${s.slug}/`;
-const label=(t)=>t.status==="documented"?u.sourceReviewed:u.candidate;
+const label=(t)=>t.status==="experimental"?(lang==="ru"?"Экспериментальный":"Experimental"):t.status==="documented"?u.sourceReviewed:u.candidate;
 const count=(n,sub=false)=>lang==="en"?`${n} ${sub?(n===1?"subcollection":"subcollections"):(n===1?"tool":"tools")}`:`${n} ${sub?(n===1?"подкаталог":n<5?"подкаталога":"подкаталогов"):(n===1?"инструмент":n<5?"инструмента":"инструментов")}`;
 function context(route){const path=L(route),prefix="../".repeat(path.split("/").filter(Boolean).length)||"./";return{path,prefix,href:r=>prefix+L(r),alt:r=>prefix+tr(lang==="en"?"ru":"en",r),asset:p=>prefix+"assets/"+p};}
 function artImg(ctx,k,loading="lazy"){

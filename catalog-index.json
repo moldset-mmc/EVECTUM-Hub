@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 66,
+  "count": 67,
   "categoryCount": 11,
   "tools": [
     {
@@ -5295,6 +5295,115 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "deskdive",
+      "catalogId": "EH-000077",
+      "name": "DeskDive",
+      "aliases": [
+        "DeskDive",
+        "deskdive",
+        "lymvista/DeskDive"
+      ],
+      "status": "experimental",
+      "reviewLabel": {
+        "en": "Experimental",
+        "ru": "Экспериментальный",
+        "ro": "Experimental"
+      },
+      "version": "0.5.2",
+      "license": "MIT OR Apache-2.0",
+      "requirements": {
+        "en": [
+          "After dependency remediation: an isolated desktop or VM with no real credentials, files or accounts.",
+          "Review the documented OS and capture permissions."
+        ],
+        "ru": [
+          "После исправления зависимости: отдельный виртуальный компьютер или тестовая среда без реальных паролей, файлов и аккаунтов.",
+          "Изучите требования к ОС и разрешениям захвата."
+        ],
+        "ro": [
+          "După remedierea dependenței: un desktop izolat sau o mașină virtuală fără parole, fișiere ori conturi reale.",
+          "Consultă cerințele sistemului de operare și permisiunile de captură."
+        ]
+      },
+      "verification": {
+        "en": "Experimental · v0.5.2: selected source files and Cargo.lock were reviewed. Codex discovered six MCP methods on a synthetic fixture, not on DeskDive. Native DeskDive was not installed or run.",
+        "ru": "Экспериментальный · v0.5.2: выборочно проверены исходники и Cargo.lock. Codex обнаружил шесть методов MCP на учебном имитаторе, а не в DeskDive. Нативный DeskDive не устанавливался и не запускался.",
+        "ro": "Experimental · v0.5.2: am verificat o parte din cod și Cargo.lock. Codex a detectat șase metode MCP într-un simulator de test, nu în DeskDive. DeskDive nativ nu a fost instalat sau rulat."
+      },
+      "description": {
+        "en": "A possible future test: inspect a fictional form in an isolated desktop, request confirmation before a single action, and check the resulting state. This is a planned example, not a test result.",
+        "ru": "Возможный будущий тест: осмотреть вымышленную форму в изолированной среде, запросить подтверждение одного действия и проверить результат. Это план, а не результат испытания.",
+        "ro": "Descoperă cum poate un agent AI observa ecranul și interacționa cu aplicațiile."
+      },
+      "how": {
+        "en": "DeskDive is written in Rust. The project documents screen capture, mouse and keyboard actions and MCP connectivity for Windows, macOS and Linux.",
+        "ru": "DeskDive написан на Rust. В документации описаны захват экрана, действия мышью и клавиатурой и подключение через MCP для Windows, macOS и Linux.",
+        "ro": "DeskDive este scris în Rust. Documentația descrie captura ecranului, acțiunile cu mouse-ul și tastatura și conectarea prin MCP pentru Windows, macOS și Linux."
+      },
+      "example": {
+        "en": "A possible future test: inspect a fictional form in an isolated desktop, request confirmation before a single action, and check the resulting state. This is a planned example, not a test result.",
+        "ru": "Возможный будущий тест: осмотреть вымышленную форму в изолированной среде, запросить подтверждение одного действия и проверить результат. Это план, а не результат испытания.",
+        "ro": "Un posibil test ulterior: inspectează un formular fictiv într-un mediu izolat, cere confirmarea unei singure acțiuni și verifică starea rezultată. Este un exemplu propus, nu un rezultat al testării."
+      },
+      "advice": {
+        "en": "Do not install yet. Review the pinned source, await a fix for zbus, repeat the dependency audit and prepare an isolated desktop with no real accounts or data.",
+        "ru": "Пока не устанавливайте. Изучите закреплённую версию, дождитесь исправления zbus, повторите аудит зависимостей и подготовьте отдельную среду без реальных аккаунтов и данных.",
+        "ro": "Nu instala încă. Consultă versiunea fixată, așteaptă remedierea zbus, repetă auditul dependențelor și pregătește un mediu izolat, fără conturi sau date reale."
+      },
+      "tasks": {
+        "en": [
+          "DeskDive",
+          "computer use",
+          "desktop automation",
+          "MCP",
+          "screen capture",
+          "EH-000077",
+          "Explore how an AI agent can observe a screen and interact with desktop apps."
+        ],
+        "ru": [
+          "DeskDive",
+          "управление компьютером",
+          "захват экрана",
+          "MCP",
+          "EH-000077",
+          "Узнайте, как ИИ-агент может наблюдать за экраном и управлять приложениями."
+        ],
+        "ro": [
+          "DeskDive",
+          "control calculator",
+          "captură ecran",
+          "MCP",
+          "EH-000077"
+        ]
+      },
+      "categories": [
+        "applications",
+        "mcp",
+        "agents"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/deskdive/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/applications/desktop/deskdive/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/applications/desktop/deskdive/"
+      },
+      "source": {
+        "url": "https://github.com/lymvista/DeskDive",
+        "kind": "github",
+        "documentation": "https://github.com/lymvista/DeskDive/tree/629a2292328dca6d7052e32d193662d581e40d87"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/deskdive.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/deskdive-768.webp",
+        "caption": {
+          "en": "Concept artwork: a monitor, optical lens and physical confirmation button, not a screenshot of DeskDive.",
+          "ru": "Концептуальная иллюстрация: монитор, оптическая линза и кнопка подтверждения; не скриншот DeskDive.",
+          "ro": "Ilustrație conceptuală: monitor, lentilă optică și buton de confirmare, nu o captură DeskDive."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -5502,7 +5611,8 @@
         "build-macos-apps",
         "remotion",
         "hyperframes",
-        "impeccable"
+        "impeccable",
+        "deskdive"
       ],
       "sections": [
         {
@@ -6095,7 +6205,8 @@
         "tunnel-client",
         "context-mode",
         "autorag",
-        "sculta"
+        "sculta",
+        "deskdive"
       ],
       "sections": [
         {
@@ -6554,7 +6665,8 @@
         "voice",
         "crossdesk",
         "optimizerduck",
-        "voicebox"
+        "voicebox",
+        "deskdive"
       ],
       "sections": [
         {
@@ -6620,7 +6732,8 @@
             "voice",
             "crossdesk",
             "voicebox",
-            "optimizerduck"
+            "optimizerduck",
+            "deskdive"
           ],
           "imageFrom": "applications"
         }
@@ -7194,7 +7307,8 @@
           },
           "tools": [
             "crossdesk",
-            "optimizerduck"
+            "optimizerduck",
+            "deskdive"
           ]
         }
       ]

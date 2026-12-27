@@ -52,6 +52,7 @@ export function catalogIndex() {
     return {id:p.id,...(record?.id ? {catalogId:record.id}:{}), name:p.name,
       aliases:unique([p.name,p.id,slug,p.art,...(record?.marketplace ? ['openai/plugins/'+slug,'OpenAI '+p.name] : [repo,owner&&owner+'/'+repo]),...(extraAliases[p.id]||[])]),
       ...(record?.marketplace ? {version:record.version,license:record.license,marketplace:record.marketplace,requirements:record.guide.requirements,verification:record.verification} : {}),
+      ...(record?.status==='experimental' ? {status:record.status,reviewLabel:p.status,version:record.version,license:record.license,requirements:record.guide.requirements,verification:record.verification} : {}),
       ...(record?.slug==='impeccable' ? {version:record.version,license:record.license,requirements:record.guide.requirements,verification:record.verification} : {}),
       description:{en:p.desc.en,ru:p.desc.ru,ro:ro.lead}, how:localized(lang=>lang==='ro'?ro.how:record?.summary?.[lang]||p.desc[lang]),
       example:examples, advice:localized(lang=>lang==='ro'?ro.tip:record?.start?.[lang] || p.setup[0].desc[lang]),
