@@ -98,7 +98,8 @@
             "radiant",
             "animation-handbook",
             "img2threejs",
-            "openui"
+            "openui",
+            "sculta"
           ]
         }
       ]
@@ -17717,6 +17718,263 @@
               "ro": "Licența Apache-2.0"
             },
             "url": "https://github.com/pbakaus/impeccable/blob/main/LICENSE"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sculta",
+      "id": "EH-000076",
+      "art": "sculta",
+      "name": "Sculta",
+      "type": {
+        "en": "3D geometry engine for agents",
+        "ru": "3D-движок для ИИ-агентов",
+        "ro": "Motor de geometrie 3D pentru agenți AI"
+      },
+      "license": "GPL-3.0",
+      "version": "0.5.1",
+      "status": "documented",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "docs": "https://github.com/wrong-nebula/sculta/tree/6b63c235f32a2a57ebeb0b914f04cd6b4e669208",
+      "lead": {
+        "en": "Create compact 3D models with text commands and export geometry for prototypes.",
+        "ru": "Создавайте 3D-модели текстовыми командами и экспортируйте геометрию для прототипов.",
+        "ro": "Creează modele 3D prin comenzi text și exportă geometria pentru prototipuri."
+      },
+      "summary": {
+        "en": "Text-based modeling, geometry checks, GLB and STEP export through MCP.",
+        "ru": "Текстовое моделирование, проверка геометрии, экспорт GLB и STEP через MCP.",
+        "ro": "Modelare prin text, verificarea geometriei, export GLB și STEP prin MCP."
+      },
+      "verification": {
+        "en": "v0.5.1: WASM and stdio MCP tested in isolated Linux. Two synthetic models exported; access outside the workspace denied. Limited source review.",
+        "ru": "v0.5.1: WASM и stdio MCP испытаны в изолированной Linux-среде. Экспортированы две учебные модели; доступ вне рабочей папки отклонён. Аудит исходников ограниченный.",
+        "ro": "Am testat WASM și MCP prin stdio în Linux izolat, cu v0.5.1. Am exportat două modele de test. Accesul din afara directorului de lucru a fost blocat. Am verificat doar o parte din cod."
+      },
+      "why": {
+        "en": "A designer gives an agent card dimensions; a window estimator specifies frame dimensions. Export GLB for a visual check and have a CAD specialist validate STEP independently.",
+        "ru": "Дизайнер задаёт агенту размеры визитки, а специалист по окнам — размеры рамы. Экспортируйте GLB для просмотра, а STEP передайте специалисту для независимой проверки в CAD.",
+        "ro": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD."
+      },
+      "features": {
+        "en": [
+          "Text-based modeling, geometry checks, GLB and STEP export through MCP."
+        ],
+        "ru": [
+          "Текстовое моделирование, проверка геометрии, экспорт GLB и STEP через MCP."
+        ],
+        "ro": [
+          "Modelare prin text, verificarea geometriei, export GLB și STEP prin MCP."
+        ]
+      },
+      "start": {
+        "en": "Pin the version and use an isolated workspace with an explicit root and resource limits. No global installation.",
+        "ru": "Зафиксируйте версию, работайте в изоляции с явным root и лимитами ресурсов. Без глобальной установки.",
+        "ro": "Fixează versiunea și folosește un mediu izolat, root explicit și limite de resurse. Fără instalare globală."
+      },
+      "limits": {
+        "en": "Not a full Blender replacement. Native binary, Windows, authenticated Codex session and production CAD tolerances not tested. GPL-3.0; review redistribution obligations.",
+        "ru": "Не полная замена Blender. Нативный бинарник, Windows, авторизованный сеанс Codex и производственные допуски CAD не проверены. GPL-3.0; учитывайте условия распространения.",
+        "ro": "Nu înlocuiește complet Blender. Binarul nativ, Windows, sesiunea Codex autentificată și toleranțele CAD de producție nu au fost testate. GPL-3.0; respectă condițiile de redistribuire."
+      },
+      "guide": {
+        "description": {
+          "en": "Text-based modeling, geometry checks, GLB and STEP export through MCP.",
+          "ru": "Текстовое моделирование, проверка геометрии, экспорт GLB и STEP через MCP.",
+          "ro": "Modelare prin text, verificarea geometriei, export GLB și STEP prin MCP."
+        },
+        "requirements": {
+          "en": [
+            "Isolated Linux workspace, Node.js, explicit root."
+          ],
+          "ru": [
+            "Изолированная Linux-среда, Node.js, явный root."
+          ],
+          "ro": [
+            "Mediu Linux izolat, Node.js și un director de lucru explicit."
+          ]
+        },
+        "setup": [
+          {
+            "title": {
+              "en": "Prepare a separate workspace",
+              "ru": "Подготовьте отдельную папку",
+              "ro": "Pregătește un director separat"
+            },
+            "body": {
+              "en": "Pin the version and use an isolated workspace with an explicit root and resource limits. No global installation.",
+              "ru": "Зафиксируйте версию, работайте в изоляции с явным root и лимитами ресурсов. Без глобальной установки.",
+              "ro": "Fixează versiunea și folosește un mediu izolat, root explicit și limite de resurse. Fără instalare globală."
+            },
+            "code": ""
+          }
+        ],
+        "workflow": [
+          {
+            "title": {
+              "en": "Specify dimensions",
+              "ru": "Задайте размеры",
+              "ro": "Specifică dimensiunile"
+            },
+            "body": {
+              "en": "Use synthetic geometry and dimensional parameters.",
+              "ru": "Задайте размеры на учебных данных.",
+              "ro": "Folosește geometrie de test și parametri dimensionali."
+            },
+            "value": {
+              "en": "Parametric geometry",
+              "ru": "Параметрическая геометрия",
+              "ro": "Geometrie parametrică"
+            }
+          },
+          {
+            "title": {
+              "en": "Inspect geometry",
+              "ru": "Проверьте",
+              "ro": "Verifică geometria"
+            },
+            "body": {
+              "en": "Inspect the parts and warnings before export.",
+              "ru": "Проверьте детали и замечания перед экспортом.",
+              "ro": "Verifică piesele și avertismentele înainte de export."
+            },
+            "value": {
+              "en": "SCENA: 5 parts; 0 warnings",
+              "ru": "SCENA: 5 деталей; 0 замечаний",
+              "ro": "SCENA: 5 piese; 0 avertismente"
+            }
+          },
+          {
+            "title": {
+              "en": "Export",
+              "ru": "Экспортируйте",
+              "ro": "Exportă"
+            },
+            "body": {
+              "en": "Review GLB and independently validate STEP before production.",
+              "ru": "Просмотрите GLB и отдельно проверьте STEP до производства.",
+              "ro": "Verifică GLB și validează independent STEP înainte de producție."
+            },
+            "value": {
+              "en": "MoldHouse: GLB + STEP",
+              "ru": "MoldHouse: GLB + STEP",
+              "ro": "MoldHouse: GLB + STEP"
+            }
+          }
+        ],
+        "example": {
+          "title": {
+            "en": "Two synthetic models",
+            "ru": "Две учебные модели",
+            "ro": "Două modele de test"
+          },
+          "task": {
+            "en": "A designer gives an agent card dimensions; a window estimator specifies frame dimensions. Export GLB for a visual check and have a CAD specialist validate STEP independently.",
+            "ru": "Дизайнер задаёт агенту размеры визитки, а специалист по окнам — размеры рамы. Экспортируйте GLB для просмотра, а STEP передайте специалисту для независимой проверки в CAD.",
+            "ro": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD."
+          },
+          "result": {
+            "en": "SCENA: 5 watertight parts, GLB. MoldHouse: 4 watertight parts, GLB and STEP.",
+            "ru": "SCENA: 5 замкнутых деталей, GLB. MoldHouse: 4 замкнутые детали, GLB и STEP.",
+            "ro": "SCENA: 5 corpuri închise, GLB. MoldHouse: 4 corpuri închise, GLB și STEP."
+          }
+        },
+        "checks": [
+          {
+            "title": {
+              "en": "Before production",
+              "ru": "До производства",
+              "ro": "Înainte de producție"
+            },
+            "body": {
+              "en": "Not a full Blender replacement. Native binary, Windows, authenticated Codex session and production CAD tolerances not tested. GPL-3.0; review redistribution obligations.",
+              "ru": "Не полная замена Blender. Нативный бинарник, Windows, авторизованный сеанс Codex и производственные допуски CAD не проверены. GPL-3.0; учитывайте условия распространения.",
+              "ro": "Nu înlocuiește complet Blender. Binarul nativ, Windows, sesiunea Codex autentificată și toleranțele CAD de producție nu au fost testate. GPL-3.0; respectă condițiile de redistribuire."
+            }
+          },
+          {
+            "title": {
+              "en": "Check paths and files",
+              "ru": "Проверьте пути и файлы",
+              "ro": "Verifică directoarele și fișierele"
+            },
+            "body": {
+              "en": "Keep an explicit workspace boundary and resource limits. Check GLB in a viewer and STEP in a CAD application.",
+              "ru": "Явно ограничьте доступ рабочей папкой и задайте лимиты ресурсов. Проверьте GLB в программе просмотра, STEP — в CAD.",
+              "ro": "Limitează accesul la directorul de lucru și stabilește limite de resurse. Verifică GLB într-un vizualizator și STEP într-o aplicație CAD."
+            }
+          }
+        ],
+        "demo": [
+          {
+            "title": {
+              "en": "Specify dimensions",
+              "ru": "Задайте размеры",
+              "ro": "Specifică dimensiunile"
+            },
+            "body": {
+              "en": "Use synthetic geometry and dimensional parameters.",
+              "ru": "Задайте размеры на учебных данных.",
+              "ro": "Folosește geometrie de test și parametri dimensionali."
+            },
+            "value": {
+              "en": "Parametric geometry",
+              "ru": "Параметрическая геометрия",
+              "ro": "Geometrie parametrică"
+            }
+          },
+          {
+            "title": {
+              "en": "Inspect geometry",
+              "ru": "Проверьте",
+              "ro": "Verifică geometria"
+            },
+            "body": {
+              "en": "Inspect the parts and warnings before export.",
+              "ru": "Проверьте детали и замечания перед экспортом.",
+              "ro": "Verifică piesele și avertismentele înainte de export."
+            },
+            "value": {
+              "en": "SCENA: 5 parts; 0 warnings",
+              "ru": "SCENA: 5 деталей; 0 замечаний",
+              "ro": "SCENA: 5 piese; 0 avertismente"
+            }
+          },
+          {
+            "title": {
+              "en": "Export",
+              "ru": "Экспортируйте",
+              "ro": "Exportă"
+            },
+            "body": {
+              "en": "Review GLB and independently validate STEP before production.",
+              "ru": "Просмотрите GLB и отдельно проверьте STEP до производства.",
+              "ro": "Verifică GLB și validează independent STEP înainte de producție."
+            },
+            "value": {
+              "en": "MoldHouse: GLB + STEP",
+              "ru": "MoldHouse: GLB + STEP",
+              "ro": "MoldHouse: GLB + STEP"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "label": {
+              "en": "Official project",
+              "ru": "Официальный проект",
+              "ro": "Proiectul oficial"
+            },
+            "url": "https://github.com/wrong-nebula/sculta"
+          },
+          {
+            "label": {
+              "en": "Pinned source",
+              "ru": "Проверенная версия",
+              "ro": "Versiunea verificată"
+            },
+            "url": "https://github.com/wrong-nebula/sculta/tree/6b63c235f32a2a57ebeb0b914f04cd6b4e669208"
           }
         ]
       }

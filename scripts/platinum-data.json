@@ -86,7 +86,8 @@
     "build-macos-apps": "assets/platinum/build-macos-apps.webp",
     "remotion": "assets/platinum/remotion.webp",
     "hyperframes": "assets/platinum/hyperframes.webp",
-    "impeccable": "assets/platinum/impeccable.webp"
+    "impeccable": "assets/platinum/impeccable.webp",
+    "sculta": "assets/platinum/sculta.webp"
   },
   "categories": [
     {
@@ -164,7 +165,8 @@
             "anti-slop",
             "mcp-use",
             "openui",
-            "context-mode"
+            "context-mode",
+            "sculta"
           ]
         }
       ],
@@ -187,7 +189,8 @@
         "build-web-apps",
         "openai-developers",
         "build-ios-apps",
-        "build-macos-apps"
+        "build-macos-apps",
+        "sculta"
       ]
     },
     {
@@ -427,7 +430,8 @@
             "reanimate",
             "img2threejs",
             "openui",
-            "product-design"
+            "product-design",
+            "sculta"
           ]
         }
       ],
@@ -446,7 +450,8 @@
         "openui",
         "stitch-skills",
         "product-design",
-        "impeccable"
+        "impeccable",
+        "sculta"
       ]
     },
     {
@@ -682,7 +687,8 @@
           },
           "tools": [
             "pencil",
-            "ui-skills"
+            "ui-skills",
+            "sculta"
           ]
         },
         {
@@ -723,7 +729,8 @@
         "mcp-use",
         "tunnel-client",
         "context-mode",
-        "autorag"
+        "autorag",
+        "sculta"
       ]
     },
     {
@@ -11944,6 +11951,156 @@
           "ro": "Panouri de interfață din sticlă și o riglă de precizie ilustrează alinierea și spațierea."
         }
       }
+    },
+    {
+      "id": "sculta",
+      "name": "Sculta",
+      "art": "sculta",
+      "poster": "sculta",
+      "status": {
+        "en": "Isolated WASM pilot passed · partial audit",
+        "ru": "Изолированный WASM-пилот пройден · аудит частичный",
+        "ro": "Pilot WASM izolat reușit · audit parțial"
+      },
+      "meta": "EH-000076 · GPL-3.0 · 0.5.1",
+      "type": {
+        "en": "3D geometry engine for agents",
+        "ru": "3D-движок для ИИ-агентов",
+        "ro": "Motor de geometrie 3D pentru agenți AI"
+      },
+      "lead": {
+        "en": "Create compact 3D models with text commands and export geometry for prototypes.",
+        "ru": "Создавайте 3D-модели текстовыми командами и экспортируйте геометрию для прототипов.",
+        "ro": "Creează modele 3D prin comenzi text și exportă geometria pentru prototipuri."
+      },
+      "desc": {
+        "en": "A designer gives an agent card dimensions; a window estimator specifies frame dimensions. Export GLB for a visual check and have a CAD specialist validate STEP independently.",
+        "ru": "Дизайнер задаёт агенту размеры визитки, а специалист по окнам — размеры рамы. Экспортируйте GLB для просмотра, а STEP передайте специалисту для независимой проверки в CAD.",
+        "ro": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD."
+      },
+      "repo": "https://github.com/wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "route": "design-development/prototyping/sculta",
+      "categories": [
+        "design",
+        "mcp",
+        "development"
+      ],
+      "evidence": {
+        "en": "v0.5.1: WASM and stdio MCP tested in isolated Linux. Two synthetic models exported; access outside the workspace denied. Limited source review.",
+        "ru": "v0.5.1: WASM и stdio MCP испытаны в изолированной Linux-среде. Экспортированы две учебные модели; доступ вне рабочей папки отклонён. Аудит исходников ограниченный.",
+        "ro": "Am testat WASM și MCP prin stdio în Linux izolat, cu v0.5.1. Am exportat două modele de test. Accesul din afara directorului de lucru a fost blocat. Am verificat doar o parte din cod."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "3D geometry engine for agents",
+            "ru": "3D-движок для ИИ-агентов",
+            "ro": "Motor de geometrie 3D pentru agenți AI"
+          },
+          "desc": {
+            "en": "Text-based modeling, geometry checks, GLB and STEP export through MCP.",
+            "ru": "Текстовое моделирование, проверка геометрии, экспорт GLB и STEP через MCP.",
+            "ro": "Modelare prin text, verificarea geometriei, export GLB și STEP prin MCP."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Prepare a separate workspace",
+            "ru": "Подготовьте отдельную папку",
+            "ro": "Pregătește un director separat"
+          },
+          "desc": {
+            "en": "Pin the version and use an isolated workspace with an explicit root and resource limits. No global installation.",
+            "ru": "Зафиксируйте версию, работайте в изоляции с явным root и лимитами ресурсов. Без глобальной установки.",
+            "ro": "Fixează versiunea și folosește un mediu izolat, root explicit și limite de resurse. Fără instalare globală."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "Before production",
+            "ru": "До производства",
+            "ro": "Înainte de producție"
+          },
+          "desc": {
+            "en": "Not a full Blender replacement. Native binary, Windows, authenticated Codex session and production CAD tolerances not tested. GPL-3.0; review redistribution obligations.",
+            "ru": "Не полная замена Blender. Нативный бинарник, Windows, авторизованный сеанс Codex и производственные допуски CAD не проверены. GPL-3.0; учитывайте условия распространения.",
+            "ro": "Nu înlocuiește complet Blender. Binarul nativ, Windows, sesiunea Codex autentificată și toleranțele CAD de producție nu au fost testate. GPL-3.0; respectă condițiile de redistribuire."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Check paths and files",
+            "ru": "Проверьте пути и файлы",
+            "ro": "Verifică directoarele și fișierele"
+          },
+          "desc": {
+            "en": "Keep an explicit workspace boundary and resource limits. Check GLB in a viewer and STEP in a CAD application.",
+            "ru": "Явно ограничьте доступ рабочей папкой и задайте лимиты ресурсов. Проверьте GLB в программе просмотра, STEP — в CAD.",
+            "ro": "Limitează accesul la directorul de lucru și stabilește limite de resurse. Verifică GLB într-un vizualizator și STEP într-o aplicație CAD."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Specify dimensions",
+            "ru": "Задайте размеры",
+            "ro": "Specifică dimensiunile"
+          },
+          "desc": {
+            "en": "Use synthetic geometry and dimensional parameters.",
+            "ru": "Задайте размеры на учебных данных.",
+            "ro": "Folosește geometrie de test și parametri dimensionali."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Inspect geometry",
+            "ru": "Проверьте",
+            "ro": "Verifică geometria"
+          },
+          "desc": {
+            "en": "Inspect the parts and warnings before export.",
+            "ru": "Проверьте детали и замечания перед экспортом.",
+            "ro": "Verifică piesele și avertismentele înainte de export."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Export",
+            "ru": "Экспортируйте",
+            "ro": "Exportă"
+          },
+          "desc": {
+            "en": "Review GLB and independently validate STEP before production.",
+            "ru": "Просмотрите GLB и отдельно проверьте STEP до производства.",
+            "ro": "Verifică GLB și validează independent STEP înainte de producție."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/sculta.webp",
+        "small": "assets/platinum/sculta-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Concept artwork: precision 3D modeling objects, not a Sculta export.",
+          "ru": "Концепт-иллюстрация: объекты точного 3D-моделирования, не экспорт Sculta.",
+          "ro": "Ilustrație conceptuală: obiecte de modelare 3D de precizie, nu un export Sculta."
+        }
+      }
     }
   ],
   "icons": {
@@ -12342,6 +12499,10 @@
       "height": 512
     },
     "impeccable": {
+      "width": 1536,
+      "height": 1024
+    },
+    "sculta": {
       "width": 1536,
       "height": 1024
     }

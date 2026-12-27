@@ -1493,5 +1493,36 @@
         "ro": "Sursa oficială"
       }
     }
+  },
+  "sculta": {
+    "task": {
+      "en": "Create compact 3D models with text commands and export geometry for prototypes.",
+      "ru": "Создавайте 3D-модели текстовыми командами и экспортируйте геометрию для прототипов.",
+      "ro": "Creează modele 3D prin comenzi text și exportă geometria pentru prototipuri."
+    },
+    "description": {
+      "en": "A designer gives an agent card dimensions; a window estimator specifies frame dimensions. Export GLB for a visual check and have a CAD specialist validate STEP independently. v0.5.1: WASM and stdio MCP tested in isolated Linux. Two synthetic models exported; access outside the workspace denied. Limited source review.",
+      "ru": "Дизайнер задаёт агенту размеры визитки, а специалист по окнам — размеры рамы. Экспортируйте GLB для просмотра, а STEP передайте специалисту для независимой проверки в CAD. v0.5.1: WASM и stdio MCP испытаны в изолированной Linux-среде. Экспортированы две учебные модели; доступ вне рабочей папки отклонён. Аудит исходников ограниченный.",
+      "ro": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD. Am testat WASM și MCP prin stdio în Linux izolat, cu v0.5.1. Am exportat două modele de test. Accesul din afara directorului de lucru a fost blocat. Am verificat doar o parte din cod."
+    },
+    "prompt": {
+      "en": "Use Sculta v0.5.1 only in an isolated workspace with an explicit root. Create a synthetic window-frame prototype from dimensions, inspect geometry and export GLB/STEP. Do not install globally or use production data.",
+      "ru": "Используй Sculta v0.5.1 только в изолированной среде с явной рабочей папкой. Создай учебную модель оконной рамы по размерам, проверь геометрию и экспортируй GLB/STEP. Без глобальной установки и рабочих данных.",
+      "ro": "Folosește Sculta v0.5.1 doar într-un mediu izolat, cu director de lucru explicit. Creează un model de test al ramei după dimensiuni, verifică geometria și exportă GLB/STEP. Fără instalare globală sau date de producție."
+    },
+    "reviewLabel": {
+      "en": "Isolated WASM pilot passed · partial audit",
+      "ru": "Изолированный WASM-пилот пройден · аудит частичный",
+      "ro": "Pilot WASM izolat reușit · audit parțial"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://github.com/wrong-nebula/sculta",
+      "label": {
+        "en": "Official source",
+        "ru": "Первоисточник",
+        "ro": "Sursa oficială"
+      }
+    }
   }
 }

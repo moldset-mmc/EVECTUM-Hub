@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 65,
+  "count": 66,
   "categoryCount": 11,
   "tools": [
     {
@@ -5205,6 +5205,96 @@
         "width": 1536,
         "height": 1024
       }
+    },
+    {
+      "id": "sculta",
+      "catalogId": "EH-000076",
+      "name": "Sculta",
+      "aliases": [
+        "Sculta",
+        "sculta",
+        "wrong-nebula/sculta"
+      ],
+      "description": {
+        "en": "A designer gives an agent card dimensions; a window estimator specifies frame dimensions. Export GLB for a visual check and have a CAD specialist validate STEP independently.",
+        "ru": "Дизайнер задаёт агенту размеры визитки, а специалист по окнам — размеры рамы. Экспортируйте GLB для просмотра, а STEP передайте специалисту для независимой проверки в CAD.",
+        "ro": "Creează modele 3D prin comenzi text și exportă geometria pentru prototipuri."
+      },
+      "how": {
+        "en": "Text-based modeling, geometry checks, GLB and STEP export through MCP.",
+        "ru": "Текстовое моделирование, проверка геометрии, экспорт GLB и STEP через MCP.",
+        "ro": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD."
+      },
+      "example": {
+        "en": "A designer gives an agent card dimensions; a window estimator specifies frame dimensions. Export GLB for a visual check and have a CAD specialist validate STEP independently.",
+        "ru": "Дизайнер задаёт агенту размеры визитки, а специалист по окнам — размеры рамы. Экспортируйте GLB для просмотра, а STEP передайте специалисту для независимой проверки в CAD.",
+        "ro": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD."
+      },
+      "advice": {
+        "en": "Pin the version and use an isolated workspace with an explicit root and resource limits. No global installation.",
+        "ru": "Зафиксируйте версию, работайте в изоляции с явным root и лимитами ресурсов. Без глобальной установки.",
+        "ro": "Fixează versiunea și folosește un mediu izolat, root explicit și limite de resurse. Fără instalare globală."
+      },
+      "tasks": {
+        "en": [
+          "Sculta",
+          "3D models",
+          "CAD",
+          "window frame",
+          "MCP",
+          "STEP",
+          "GLB",
+          "EH-000076",
+          "Create compact 3D models with text commands and export geometry for prototypes."
+        ],
+        "ru": [
+          "Sculta",
+          "3D-модель",
+          "оконная рама",
+          "CAD",
+          "MCP",
+          "STEP",
+          "GLB",
+          "EH-000076",
+          "Создавайте 3D-модели текстовыми командами и экспортируйте геометрию для прототипов."
+        ],
+        "ro": [
+          "Sculta",
+          "model 3D",
+          "ramă de fereastră",
+          "CAD",
+          "MCP",
+          "STEP",
+          "GLB",
+          "EH-000076"
+        ]
+      },
+      "categories": [
+        "design",
+        "mcp",
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/sculta/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/design-development/prototyping/sculta/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/design-development/prototyping/sculta/"
+      },
+      "source": {
+        "url": "https://github.com/wrong-nebula/sculta",
+        "kind": "github",
+        "documentation": "https://github.com/wrong-nebula/sculta/tree/6b63c235f32a2a57ebeb0b914f04cd6b4e669208"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/sculta.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/sculta-768.webp",
+        "caption": {
+          "en": "Concept artwork: precision 3D modeling objects, not a Sculta export.",
+          "ru": "Концепт-иллюстрация: объекты точного 3D-моделирования, не экспорт Sculta.",
+          "ro": "Ilustrație conceptuală: obiecte de modelare 3D de precizie, nu un export Sculta."
+        },
+        "width": 1536,
+        "height": 1024
+      }
     }
   ],
   "categories": [
@@ -5253,7 +5343,8 @@
         "build-web-apps",
         "openai-developers",
         "build-ios-apps",
-        "build-macos-apps"
+        "build-macos-apps",
+        "sculta"
       ],
       "sections": [
         {
@@ -5334,7 +5425,8 @@
             "anti-slop",
             "mcp-use",
             "openui",
-            "context-mode"
+            "context-mode",
+            "sculta"
           ],
           "imageFrom": "development"
         }
@@ -5584,7 +5676,8 @@
         "openui",
         "stitch-skills",
         "product-design",
-        "impeccable"
+        "impeccable",
+        "sculta"
       ],
       "sections": [
         {
@@ -5661,7 +5754,8 @@
             "reanimate",
             "img2threejs",
             "openui",
-            "product-design"
+            "product-design",
+            "sculta"
           ],
           "imageFrom": "design"
         }
@@ -6000,7 +6094,8 @@
         "mcp-use",
         "tunnel-client",
         "context-mode",
-        "autorag"
+        "autorag",
+        "sculta"
       ],
       "sections": [
         {
@@ -6022,7 +6117,8 @@
           },
           "tools": [
             "pencil",
-            "ui-skills"
+            "ui-skills",
+            "sculta"
           ],
           "imageFrom": "mcp"
         },
@@ -6749,7 +6845,8 @@
             "radiant",
             "animation-handbook",
             "img2threejs",
-            "openui"
+            "openui",
+            "sculta"
           ]
         }
       ]

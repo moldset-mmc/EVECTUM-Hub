@@ -1664,5 +1664,44 @@
       "ru": "Стеклянные панели интерфейса и точная линейка показывают выравнивание и отступы.",
       "ro": "Panouri de interfață din sticlă și o riglă de precizie ilustrează alinierea și spațierea."
     }
+  },
+  "sculta": {
+    "terms": {
+      "en": [
+        "Sculta",
+        "3D models",
+        "CAD",
+        "window frame",
+        "MCP",
+        "STEP",
+        "GLB",
+        "EH-000076"
+      ],
+      "ru": [
+        "Sculta",
+        "3D-модель",
+        "оконная рама",
+        "CAD",
+        "MCP",
+        "STEP",
+        "GLB",
+        "EH-000076"
+      ],
+      "ro": [
+        "Sculta",
+        "model 3D",
+        "ramă de fereastră",
+        "CAD",
+        "MCP",
+        "STEP",
+        "GLB",
+        "EH-000076"
+      ]
+    },
+    "art": {
+      "en": "Concept artwork: precision 3D modeling objects, not a Sculta export.",
+      "ru": "Концепт-иллюстрация: объекты точного 3D-моделирования, не экспорт Sculta.",
+      "ro": "Ilustrație conceptuală: obiecte de modelare 3D de precizie, nu un export Sculta."
+    }
   }
 }

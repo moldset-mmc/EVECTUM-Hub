@@ -168,6 +168,7 @@ await import('./autorag-guide.mjs');
 const {applyOpenAIPluginsR3}=await import('./openai-plugins-r3.mjs');
 applyOpenAIPluginsR3();
 await import("./impeccable-card.mjs");
+await import("./sculta-card.mjs");
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
 
 

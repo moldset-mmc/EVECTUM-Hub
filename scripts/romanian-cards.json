@@ -388,5 +388,11 @@
     "how": "Pe laptop, formularul de programare arată bine, dar pe telefon găsești greu butonul. Cere-i lui Impeccable să analizeze ecranul, verifică observațiile și compară pagina corectată pe ambele dispozitive.",
     "example": "Verifică formularul de programare pe calculator și pe telefon.",
     "tip": "Citește ghidul oficial. După aprobare, pornește instalatorul în proiectul local și alege instalarea doar pentru acel proiect. Redeschide Codex, apoi folosește $impeccable init. Aprobă verificările automate doar dacă ai nevoie de ele."
+  },
+  "sculta": {
+    "lead": "Creează modele 3D prin comenzi text și exportă geometria pentru prototipuri.",
+    "how": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD.",
+    "example": "Un designer îi dă agentului dimensiunile unei cărți de vizită, iar specialistul în ferestre le specifică pe cele ale ramei. Exportă GLB pentru vizualizare și cere unui specialist să verifice separat STEP în CAD.",
+    "tip": "Fixează versiunea și folosește un mediu izolat, root explicit și limite de resurse. Fără instalare globală."
   }
 }

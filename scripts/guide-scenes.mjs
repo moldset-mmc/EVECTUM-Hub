@@ -4,6 +4,12 @@ const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&
 export function guideScene(slug, lang, phase) {
   const T = (en,ru) => lang === 'ru' ? ru : en;
   let title = '', content = '';
+  if (slug === 'sculta') {
+    const titles = [T('Input: synthetic dimensions','Вход: учебные размеры'),T('Actual SCENA pilot render','Реальный рендер пилота SCENA'),T('Actual MoldHouse pilot render','Реальный рендер пилота MoldHouse')];
+    const captions = ['',T('5 watertight parts, zero geometry warnings.','5 замкнутых деталей, ноль замечаний геометрии.'),T('4 watertight parts, zero geometry warnings; GLB + STEP.','4 замкнутые детали, ноль замечаний геометрии; GLB + STEP.')];
+    const art = phase === 0 ? `<div class="guide-evidence-table"><div><strong>${T('Business card: 86 × 54 × 2 mm','Визитка: 86 × 54 × 2 мм')}</strong></div><div><strong>${T('Window frame: 1200 × 1000 × 70 mm','Оконная рама: 1200 × 1000 × 70 мм')}</strong></div></div>` : `<img src="https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/sculta-${phase===1?'scena':'moldhouse'}.webp" width="800" height="800" style="display:block;max-width:100%;width:320px;height:auto;margin:0 auto" loading="lazy" alt="${phase===1?T('Actual synthetic SCENA business card model','Реальная учебная модель визитки SCENA'):T('Actual synthetic MoldHouse window-frame model','Реальная учебная модель оконной рамы MoldHouse')}"><p class="hub-guide-scene-caption">${captions[phase]}</p>`;
+    return `<figure class="hub-guide-scene"><figcaption class="hub-guide-scene-title">${titles[phase]}</figcaption>${art}<p class="hub-guide-scene-caption">${T('Synthetic pilot; not a production CAD drawing.','Учебный пилот, не производственный CAD-чертёж.')}</p></figure>`;
+  }
   if (slug === 'cinetic') {
     title = [T('20-second brief','Задача на 20 секунд'),T('Storyboard and edit','Раскадровка и монтаж'),T('Review before release','Проверка перед публикацией')][phase];
     const rows = [
