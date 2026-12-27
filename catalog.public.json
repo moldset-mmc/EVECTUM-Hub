@@ -854,7 +854,8 @@
             "url": "https://docs.pen.dev/getting-started/create-your-first-design"
           }
         ]
-      }
+      },
+      "id": "EH-000080"
     },
     {
       "slug": "drama-skills",
@@ -1321,7 +1322,8 @@
             "url": "https://github.com/yilewang/llm-for-zotero"
           }
         ]
-      }
+      },
+      "id": "EH-000081"
     },
     {
       "slug": "fde",
@@ -1791,7 +1793,8 @@
             "url": "https://github.com/tonhowtf/omniget/releases"
           }
         ]
-      }
+      },
+      "id": "EH-000082"
     },
     {
       "slug": "scrapling",
@@ -9669,7 +9672,7 @@
     },
     {
       "slug": "last30days",
-      "id": null,
+      "id": "EH-000083",
       "art": "last30days",
       "name": "Last30Days",
       "type": {

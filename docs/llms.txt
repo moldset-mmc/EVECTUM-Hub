@@ -37,7 +37,7 @@ Example for 3 in Russian — EVECTUM Hub — каталог программ и 
 For free text, solve the specific task directly. If the user asks for an explanation, comparison or draft, provide it now. For an ambiguous request, give the most useful conditional answer. If no tool fits, say what is missing and give a practical fallback. Never send private details or files to a search service.
 
 Public catalog of 67 tools and 11 collections. Languages: EN, RU, RO.
-Catalog fingerprint 57067d32591e6cde (first 16 characters of the published JSON SHA-256).
+Catalog fingerprint 0e15d90d98404ea0 (first 16 characters of the published JSON SHA-256).
 
 ### Find the best match
 
@@ -59,73 +59,73 @@ Use the current directory. If the end marker is missing, the list may be incompl
 
 ## Tools
 
-- [E-Voice](https://moldset-mmc.github.io/EVECTUM-Hub/products/e-voice/) — dictate a message offline / speech to text · EVECTUM desktop app · publisher product
-- [Sherlock](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/digital-footprint/sherlock/) — find my own public profiles / check my username · Command-line tool · documented
-- [Pencil MCP](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/pencil/) — edit a design with a coding assistant / read a mockup · Design editor with MCP · candidate
-- [Drama Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/drama-skills/) — plan a short film / storyboard before filming · AI agent skills · documented
-- [LLM-for-Zotero](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/llm-for-zotero/) — ask about my PDF papers / search a reference library · Zotero add-on · candidate
-- [FDE — The Guidance Book](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/implementation-methods/fde/) — introduce software at a client's business / check a pilot · Handbook · documented
-- [OmniGet](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/omniget/) — save a lesson for offline viewing / download course material · Desktop app with MCP · documented
-- [Scrapling](https://moldset-mmc.github.io/EVECTUM-Hub/collections/data/web-extraction/scrapling/) — extract a table from a web page / collect product prices · Python library · documented
-- [Radiant](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/radiant/) — animated background for my website / moving light · Web effects library · documented
-- [Animation Handbook](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/animation-handbook/) — preview a button animation / choose a page transition · Web animation handbook · documented
-- [Diagram Design](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/diagram-design/) — draw a workflow / turn steps into a diagram · Diagram design skill · documented
-- [Marketing Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/marketing-skills/) — write marketing copy / improve a landing page · Marketing skills for AI assistants · documented
-- [100x Engineer Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/100x-engineer/) — ask for a website fix / specify acceptance checks · Coding skills and verification CLI · documented
-- [Huashu Motion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/huashu-motion/) — film a product walkthrough / comment on a video frame · Product videos and motion graphics · documented
-- [Rossark Motion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/rossark-motion/) — animate parts of a drawing / make an illustration move · Animation skills for drawings · documented
-- [Take One](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/take-one/) — review a first cut of a film / revise my short film · Film-making skill for Claude Code · documented
-- [Reanimate](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reanimate/) — study motion frame by frame / reproduce an animation's timing · Animation study and recreation · documented
-- [Argo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/argo/) — record a narrated app demo / explain what to click · Narrated demos of web apps · documented
-- [Explainroo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/explainroo/) — explain code with drawings and narration / illustrated lesson · Narrated explainers from code · documented
-- [Video Director](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/video-director/) — direct a video built with code / check the final cut · Direction and checks for coded videos · documented
-- [Earshot](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/earshot/) — make a sound effect / create a button click sound · Sound effects and optional audio analysis · documented
-- [Taste Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/taste-skill/) — choose a visual style for a website / review a site's look · Website design guidance and browser checks · documented
-- [Ouroboros](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/ouroboros/) — clarify a vague project idea / agree requirements before coding · Requirements and verification for AI coding · documented
-- [img2threejs](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/img2threejs/) — turn a photo into a 3D object / rotate a product on my website · 3D models for websites · documented
-- [Reticle](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reticle/) — check a form as a visitor / test if a button works · Application testing · documented
-- [Chisle](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/chisle/) — find an error in a long log / shorten diagnostic output · Shorter replies and logs · documented
-- [UI Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/ui-skills/) — find design instructions for a website component / build a menu · Design instruction catalogue · documented
-- [FWC SwiftUI Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/fwc-swiftui-skills/) — adapt an Apple app to iPhone and iPad / native screen sizes · Guides for Apple app development · documented
-- [Caliper](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caliper/) — compare two prompts on the same tasks / rate assistant replies · AI assistant evaluations · documented
-- [Anti-Slop](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/anti-slop/) — review JavaScript or TypeScript before release / spot loose code · JavaScript and TypeScript code checks · documented
-- [Caveman](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caveman/) — get short answers from AI / reduce verbose explanations · Concise assistant replies · documented
-- [Ponytail](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/ponytail/) — reuse an existing feature / simplify a coding solution · Simpler coding choices · documented
-- [mcp-use](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/mcp-use/) — connect a chat assistant to another app / read data through MCP · Connecting assistants to services · documented
-- [Romanian Humanizer](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/romanian-humanizer/) — make Romanian sound natural / edit stiff Romanian text · Romanian editing skill · documented
-- [humanizer-ru](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/humanizer-ru/) — make Russian sound natural / edit stiff Russian writing · Russian editing skill · documented
-- [Orca](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/orca/) — work with several coding assistants / separate changes in one project · Workspace for coding assistants · documented
-- [Claude BugHunter](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/claude-bughunter/) — read an existing security report / verify a documented fix · Security report review · documented
-- [Awesome DESIGN.md](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/awesome-design-md/) — save a website style guide / choose colours spacing and type · Design reference collection · documented
-- [Superpowers](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/superpowers/) — plan a change with a coding assistant / check each small step · A workflow for coding assistants · documented
-- [Last30Days](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/last30days/) — what people said this month / research recent discussions · Recent discussion research · documented
-- [AutoClip](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/autoclip/) — make a short clip from a lesson / vertical reels with captions · Long-video clipping · documented
-- [OpenUI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/) — show a chart in chat / turn an AI answer into an interactive table · Interfaces for AI answers · documented
-- [Stitch Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/stitch-skills/) — turn a Google Stitch design into components / reuse a screen layout · Skills for Google Stitch designs · documented
-- [CrossDesk](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/crossdesk/) — help a relative with their computer / remote desktop with permission · Remote desktop support · documented
-- [Voicebox](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/voicebox/) — narrate a video locally / Russian voiceover / text to speech · Local text to speech · documented
-- [OpenAEO](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/openaeo/) — check AI search visibility / AEO SEO audit · AI search visibility audit · documented
-- [optimizerDuck](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/optimizerduck/) — Windows 10 Windows 11 optimization / disable startup apps / clean temporary files · Windows settings utility · documented
-- [Secure MCP Tunnel client](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/tunnel-client/) — OpenAI tunnel client / Secure MCP Tunnel / connect private MCP server to ChatGPT · MCP tunnel client by OpenAI · documented
-- [TrustTunnel](https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/trusttunnel/) — set up your own VPN server / connect a phone to your VPN · Self-hosted VPN · documented
-- [Decepticon](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/) — A review before releasing a training application · Agent for authorized security testing · documented
-- [Context Mode](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/) — Find the first build error · Local context management plugin · documented
-- [AutoRAG Agent](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/autorag/) — find local documents by meaning · Local search · CLI · MCP · documented
-- [Cinetic Studio](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/cinetic/) — animated product video / motion design · Motion design for coding agents · documented
-- [Awesome-REA](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/awesome-rea/) — reverse engineering / software review · Reference collection · documented
-- [Plugin Eval](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/plugin-eval/) — skill evaluation · Codex plugin · 0.1.2 · MIT · P1 · static-cli-tested
-- [Build Web Apps](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-web-apps/) — web development · Codex plugin · 0.1.2 · MIT · P1 · manifest-reviewed-not-tested
-- [Codex Security](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/codex-security/) — security audit · Codex plugin · 0.1.33 · Proprietary · P1 · manifest-reviewed-not-tested
-- [OpenAI Developers](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/openai-developers/) — OpenAI API · Codex plugin · 1.2.3 · Proprietary · P1 · manifest-reviewed-not-tested
-- [Product Design](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/product-design/) — CRM interface · Codex plugin · 0.1.52 · Proprietary · P1 · manifest-reviewed-not-tested
-- [Data Analytics](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/data-analytics/) — data analysis · Codex plugin · 0.2.8 · Proprietary · P2 · manifest-reviewed-not-tested
-- [Build iOS Apps](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-ios-apps/) — iOS development · Codex plugin · 0.1.2 · MIT · P2 · manifest-reviewed-not-tested
-- [Build macOS Apps](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-macos-apps/) — macOS development · Codex plugin · 0.1.4 · MIT · P2 · manifest-reviewed-not-tested
-- [Remotion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/remotion/) — programmatic video · Codex plugin · 1.0.7 · MIT · P2 · manifest-reviewed-not-tested
-- [HyperFrames by HeyGen](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/hyperframes/) — HTML video · Codex plugin · 0.1.2 · Apache-2.0 · P2 · manifest-reviewed-not-tested
-- [Impeccable](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/impeccable/) — audit UI · Design review skill and detector · documented
-- [Sculta](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/sculta/) — 3D models · 3D geometry engine for agents · documented
-- [DeskDive](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/deskdive/) — computer use · AI desktop control · experimental
+- [E-Voice](https://moldset-mmc.github.io/EVECTUM-Hub/products/e-voice/) · EH-000079 — dictate a message offline / speech to text · EVECTUM desktop app · publisher product
+- [Sherlock](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/digital-footprint/sherlock/) · EH-000002 — find my own public profiles / check my username · Command-line tool · documented
+- [Pencil MCP](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/pencil/) · EH-000080 — edit a design with a coding assistant / read a mockup · Design editor with MCP · candidate
+- [Drama Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/drama-skills/) · EH-000001 — plan a short film / storyboard before filming · AI agent skills · documented
+- [LLM-for-Zotero](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/llm-for-zotero/) · EH-000081 — ask about my PDF papers / search a reference library · Zotero add-on · candidate
+- [FDE — The Guidance Book](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/implementation-methods/fde/) · EH-000004 — introduce software at a client's business / check a pilot · Handbook · documented
+- [OmniGet](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/omniget/) · EH-000082 — save a lesson for offline viewing / download course material · Desktop app with MCP · documented
+- [Scrapling](https://moldset-mmc.github.io/EVECTUM-Hub/collections/data/web-extraction/scrapling/) · EH-000009 — extract a table from a web page / collect product prices · Python library · documented
+- [Radiant](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/radiant/) · EH-000010 — animated background for my website / moving light · Web effects library · documented
+- [Animation Handbook](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/animation-handbook/) · EH-000013 — preview a button animation / choose a page transition · Web animation handbook · documented
+- [Diagram Design](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/diagram-design/) · EH-000015 — draw a workflow / turn steps into a diagram · Diagram design skill · documented
+- [Marketing Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/marketing-skills/) · EH-000016 — write marketing copy / improve a landing page · Marketing skills for AI assistants · documented
+- [100x Engineer Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/100x-engineer/) · EH-000022 — ask for a website fix / specify acceptance checks · Coding skills and verification CLI · documented
+- [Huashu Motion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/huashu-motion/) · EH-000023 — film a product walkthrough / comment on a video frame · Product videos and motion graphics · documented
+- [Rossark Motion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/rossark-motion/) · EH-000024 — animate parts of a drawing / make an illustration move · Animation skills for drawings · documented
+- [Take One](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/take-one/) · EH-000025 — review a first cut of a film / revise my short film · Film-making skill for Claude Code · documented
+- [Reanimate](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reanimate/) · EH-000026 — study motion frame by frame / reproduce an animation's timing · Animation study and recreation · documented
+- [Argo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/argo/) · EH-000027 — record a narrated app demo / explain what to click · Narrated demos of web apps · documented
+- [Explainroo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/explainroo/) · EH-000028 — explain code with drawings and narration / illustrated lesson · Narrated explainers from code · documented
+- [Video Director](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/video-director/) · EH-000029 — direct a video built with code / check the final cut · Direction and checks for coded videos · documented
+- [Earshot](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/earshot/) · EH-000030 — make a sound effect / create a button click sound · Sound effects and optional audio analysis · documented
+- [Taste Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/taste-skill/) · EH-000031 — choose a visual style for a website / review a site's look · Website design guidance and browser checks · documented
+- [Ouroboros](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/ouroboros/) · EH-000034 — clarify a vague project idea / agree requirements before coding · Requirements and verification for AI coding · documented
+- [img2threejs](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/img2threejs/) · EH-000035 — turn a photo into a 3D object / rotate a product on my website · 3D models for websites · documented
+- [Reticle](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reticle/) · EH-000036 — check a form as a visitor / test if a button works · Application testing · documented
+- [Chisle](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/chisle/) · EH-000037 — find an error in a long log / shorten diagnostic output · Shorter replies and logs · documented
+- [UI Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/ui-skills/) · EH-000038 — find design instructions for a website component / build a menu · Design instruction catalogue · documented
+- [FWC SwiftUI Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/fwc-swiftui-skills/) · EH-000039 — adapt an Apple app to iPhone and iPad / native screen sizes · Guides for Apple app development · documented
+- [Caliper](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caliper/) · EH-000040 — compare two prompts on the same tasks / rate assistant replies · AI assistant evaluations · documented
+- [Anti-Slop](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/anti-slop/) · EH-000041 — review JavaScript or TypeScript before release / spot loose code · JavaScript and TypeScript code checks · documented
+- [Caveman](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caveman/) · EH-000042 — get short answers from AI / reduce verbose explanations · Concise assistant replies · documented
+- [Ponytail](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/ponytail/) · EH-000043 — reuse an existing feature / simplify a coding solution · Simpler coding choices · documented
+- [mcp-use](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/mcp-use/) · EH-000044 — connect a chat assistant to another app / read data through MCP · Connecting assistants to services · documented
+- [Romanian Humanizer](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/romanian-humanizer/) · EH-000045 — make Romanian sound natural / edit stiff Romanian text · Romanian editing skill · documented
+- [humanizer-ru](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/humanizer-ru/) · EH-000046 — make Russian sound natural / edit stiff Russian writing · Russian editing skill · documented
+- [Orca](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/orca/) · EH-000047 — work with several coding assistants / separate changes in one project · Workspace for coding assistants · documented
+- [Claude BugHunter](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/claude-bughunter/) · EH-000048 — read an existing security report / verify a documented fix · Security report review · documented
+- [Awesome DESIGN.md](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/awesome-design-md/) · EH-000049 — save a website style guide / choose colours spacing and type · Design reference collection · documented
+- [Superpowers](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/superpowers/) · EH-000050 — plan a change with a coding assistant / check each small step · A workflow for coding assistants · documented
+- [Last30Days](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/last30days/) · EH-000083 — what people said this month / research recent discussions · Recent discussion research · documented
+- [AutoClip](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/autoclip/) · EH-000051 — make a short clip from a lesson / vertical reels with captions · Long-video clipping · documented
+- [OpenUI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/) · EH-000052 — show a chart in chat / turn an AI answer into an interactive table · Interfaces for AI answers · documented
+- [Stitch Skills](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/stitch-skills/) · EH-000005 — turn a Google Stitch design into components / reuse a screen layout · Skills for Google Stitch designs · documented
+- [CrossDesk](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/crossdesk/) · EH-000053 — help a relative with their computer / remote desktop with permission · Remote desktop support · documented
+- [Voicebox](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/voicebox/) · EH-000054 — narrate a video locally / Russian voiceover / text to speech · Local text to speech · documented
+- [OpenAEO](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/openaeo/) · EH-000055 — check AI search visibility / AEO SEO audit · AI search visibility audit · documented
+- [optimizerDuck](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/optimizerduck/) · EH-000056 — Windows 10 Windows 11 optimization / disable startup apps / clean temporary files · Windows settings utility · documented
+- [Secure MCP Tunnel client](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/tunnel-client/) · EH-000057 — OpenAI tunnel client / Secure MCP Tunnel / connect private MCP server to ChatGPT · MCP tunnel client by OpenAI · documented
+- [TrustTunnel](https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/trusttunnel/) · EH-000059 — set up your own VPN server / connect a phone to your VPN · Self-hosted VPN · documented
+- [Decepticon](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/) · EH-000060 — A review before releasing a training application · Agent for authorized security testing · documented
+- [Context Mode](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/) · EH-000061 — Find the first build error · Local context management plugin · documented
+- [AutoRAG Agent](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/autorag/) · EH-000062 — find local documents by meaning · Local search · CLI · MCP · documented
+- [Cinetic Studio](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/cinetic/) · EH-000063 — animated product video / motion design · Motion design for coding agents · documented
+- [Awesome-REA](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/awesome-rea/) · EH-000064 — reverse engineering / software review · Reference collection · documented
+- [Plugin Eval](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/plugin-eval/) · EH-000065 — skill evaluation · Codex plugin · 0.1.2 · MIT · P1 · static-cli-tested
+- [Build Web Apps](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-web-apps/) · EH-000066 — web development · Codex plugin · 0.1.2 · MIT · P1 · manifest-reviewed-not-tested
+- [Codex Security](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/codex-security/) · EH-000067 — security audit · Codex plugin · 0.1.33 · Proprietary · P1 · manifest-reviewed-not-tested
+- [OpenAI Developers](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/openai-developers/) · EH-000068 — OpenAI API · Codex plugin · 1.2.3 · Proprietary · P1 · manifest-reviewed-not-tested
+- [Product Design](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/product-design/) · EH-000069 — CRM interface · Codex plugin · 0.1.52 · Proprietary · P1 · manifest-reviewed-not-tested
+- [Data Analytics](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/data-analytics/) · EH-000070 — data analysis · Codex plugin · 0.2.8 · Proprietary · P2 · manifest-reviewed-not-tested
+- [Build iOS Apps](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-ios-apps/) · EH-000071 — iOS development · Codex plugin · 0.1.2 · MIT · P2 · manifest-reviewed-not-tested
+- [Build macOS Apps](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-macos-apps/) · EH-000072 — macOS development · Codex plugin · 0.1.4 · MIT · P2 · manifest-reviewed-not-tested
+- [Remotion](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/remotion/) · EH-000073 — programmatic video · Codex plugin · 1.0.7 · MIT · P2 · manifest-reviewed-not-tested
+- [HyperFrames by HeyGen](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/hyperframes/) · EH-000074 — HTML video · Codex plugin · 0.1.2 · Apache-2.0 · P2 · manifest-reviewed-not-tested
+- [Impeccable](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/impeccable/) · EH-000075 — audit UI · Design review skill and detector · documented
+- [Sculta](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/sculta/) · EH-000076 — 3D models · 3D geometry engine for agents · documented
+- [DeskDive](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/deskdive/) · EH-000077 — computer use · AI desktop control · experimental
 
 ## Collections
 
@@ -141,4 +141,4 @@ Use the current directory. If the end marker is missing, the list may be incompl
 - [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 2 tools.
 - [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 5 tools.
 
-End of EVECTUM Hub catalog · 67 tools · 57067d32591e6cde
+End of EVECTUM Hub catalog · 67 tools · 0e15d90d98404ea0

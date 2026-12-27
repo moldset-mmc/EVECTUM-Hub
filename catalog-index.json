@@ -12,6 +12,7 @@
   "tools": [
     {
       "id": "voice",
+      "catalogId": "EH-000079",
       "name": "E-Voice",
       "aliases": [
         "E-Voice",
@@ -187,6 +188,7 @@
     },
     {
       "id": "pencil",
+      "catalogId": "EH-000080",
       "name": "Pencil MCP",
       "aliases": [
         "Pencil MCP",
@@ -330,6 +332,7 @@
     },
     {
       "id": "zotero",
+      "catalogId": "EH-000081",
       "name": "LLM-for-Zotero",
       "aliases": [
         "LLM-for-Zotero",
@@ -477,6 +480,7 @@
     },
     {
       "id": "omniget",
+      "catalogId": "EH-000082",
       "name": "OmniGet",
       "aliases": [
         "OmniGet",
@@ -2852,6 +2856,7 @@
     },
     {
       "id": "last30days",
+      "catalogId": "EH-000083",
       "name": "Last30Days",
       "aliases": [
         "Last30Days",

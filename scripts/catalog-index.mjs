@@ -49,7 +49,7 @@ export function catalogIndex() {
     if (!ro || !entry?.terms || !actions[p.id]) throw Error('Incomplete discovery record: '+p.id);
     const action = actions[p.id];
     const examples = localized(lang => lang === 'ro' ? ro.example : record?.guide?.example?.task?.[lang] || record?.why?.[lang] || p.example.map(step => step.desc[lang]).join(' '));
-    return {id:p.id,...(record?.id ? {catalogId:record.id}:{}), name:p.name,
+    return {id:p.id,...((record?.id ?? p.catalogId) ? {catalogId:record?.id ?? p.catalogId}:{}), name:p.name,
       aliases:unique([p.name,p.id,slug,p.art,...(record?.marketplace ? ['openai/plugins/'+slug,'OpenAI '+p.name] : [repo,owner&&owner+'/'+repo]),...(extraAliases[p.id]||[])]),
       ...(record?.marketplace ? {version:record.version,license:record.license,marketplace:record.marketplace,requirements:record.guide.requirements,verification:record.verification} : {}),
       ...(record?.status==='experimental' ? {status:record.status,reviewLabel:p.status,version:record.version,license:record.license,requirements:record.guide.requirements,verification:record.verification} : {}),
@@ -61,6 +61,8 @@ export function catalogIndex() {
         ...(record?.docs && record.docs!==p.repo ? {documentation:record.docs}:{}), ...(p.id==='claude-bughunter'?{reference:'https://asvs.owasp.org/'}:{})},
       image:{...picture(p.visual.src,p.visual.small,entry.art,entry.imageTerms),width:p.visual.width,height:p.visual.height}};
   });
+  const ehIds = items.map(item=>item.catalogId);
+  if (ehIds.some(id=>!/^EH-\d{6}$/.test(id || '')) || new Set(ehIds).size!==items.length) throw Error('Missing or duplicate canonical EH ID');
   const ids = new Set(items.map(item=>item.id));
   if (ids.size!==items.length || items.length!==Object.keys(descriptions).length || new Set(items.map(x=>x.pages.en)).size!==ids.size) throw Error('Catalog identities or routes disagree');
   for (const group of categories) for (const id of [...group.tools,...group.sections.flatMap(s=>s.tools)]) if (!ids.has(id)) throw Error('Unknown tool in '+group.id+': '+id);
@@ -128,7 +130,7 @@ export function assistantDirectory(index, json) {
       seen.add(key);
       return true;
     }).join(' / ') || t.tasks.en[0];
-    return '- ['+t.name+']('+t.pages.en+') — '+description+' · '+kind+' · '+(t.marketplace ? t.version+' · '+t.license+' · '+t.marketplace.priority+' · '+t.marketplace.reviewStatus : status);
+    return '- ['+t.name+']('+t.pages.en+') · '+t.catalogId+' — '+description+' · '+kind+' · '+(t.marketplace ? t.version+' · '+t.license+' · '+t.marketplace.priority+' · '+t.marketplace.reviewStatus : status);
   });
   if (tools.length !== index.count || new Set(index.tools.map(t=>t.id)).size !== index.count) throw Error('Incomplete assistant directory');
   return [
