@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVECTUM Hub · Registry</title>
+<meta name="description" content="EVECTUM Hub — independent multilingual tool registry.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none';">
+<style>/*__STYLE__*/</style>
+</head><body>
+<div class="shell">
+<aside class="sidebar" aria-label="EVECTUM Hub">
+  <div class="brand"><div class="logo" aria-hidden="true">E.</div><div><div class="brand-title">EVECTUM <em>Hub</em></div><small data-t="registry"></small></div></div>
+  <nav class="nav-group"><h2 class="nav-head" data-t="catalog"></h2><div class="nav-items" id="viewNav"></div></nav>
+  <nav class="nav-group"><h2 class="nav-head" data-t="categories"></h2><div class="nav-items" id="categoryNav"></div></nav>
+  <footer><span data-t="independent"></span><br><a href="https://moldset-mmc.github.io/EVECTUM-Hub/" rel="noopener noreferrer" target="_blank" data-t="originalHub"></a></footer>
+</aside>
+<main class="main">
+  <div class="topbar"><div class="breadcrumb"><span>EVECTUM Hub</span><span> / </span><b data-t="registry"></b></div>
+    <div class="top-actions"><div class="lang" role="group" aria-label="Language"><button data-lang="ru" lang="ru">RU</button><button data-lang="ro" lang="ro">RO</button><button data-lang="en" lang="en">EN</button></div><button class="btn" id="auditBtn" data-t="audit"></button><button class="btn" id="importBtn" data-t="update"></button><button class="btn primary" id="exportBtn" data-t="export"></button></div>
+  </div>
+  <section class="intro"><div><h1 data-t="title"></h1><p data-t="subtitle"></p></div><div class="source-date"><span data-t="snapshot"></span><strong id="sourceDate"></strong></div></section>
+  <section class="metrics" aria-label="Index statistics">
+    <button class="metric" data-view="all"><span class="metric-label" data-t="allTools"></span><strong class="metric-value" id="totalCount"></strong><span class="metric-note" data-t="loaded"></span></button>
+    <button class="metric" data-view="public"><span class="metric-label" data-t="published"></span><strong class="metric-value" id="publicCount"></strong><span class="metric-note" data-t="publicIndex"></span></button>
+    <button class="metric" data-view="experimental"><span class="metric-label" data-t="experimental"></span><strong class="metric-value" id="experimentalCount"></strong><span class="metric-note" data-t="evaluation"></span></button>
+  </section>
+  <section class="workspace">
+    <div class="filters"><div class="search"><span class="magnify" aria-hidden="true"></span><input id="query" type="search" autocomplete="off" data-placeholder="searchPlaceholder" aria-label="Search"><button id="clearSearch" aria-label="Clear search" hidden>×</button></div>
+     <div class="control-row"><div class="field"><label for="view" data-t="catalog"></label><select id="view"></select></div><div class="field"><label for="category" data-t="category"></label><select id="category"></select></div><div class="field"><label for="status" data-t="status"></label><select id="status"></select></div><div class="field"><label for="project" data-t="project"></label><select id="project"></select></div><div class="field"><label for="sort" data-t="sort"></label><select id="sort"></select></div><button class="btn" id="reset" data-t="reset"></button></div>
+    </div>
+    <div class="list-head"><h2 id="resultsTitle" aria-live="polite"></h2><span class="privacy-indicator" id="scopeLabel"></span></div>
+    <div class="grid" id="cards"></div>
+  </section>
+  <p class="small-note" data-t="projectDisclaimer"></p>
+</main></div>
+<dialog id="modal"><div class="dialog-head"><h2 id="modalTitle"></h2><button class="close" id="closeModal" aria-label="Close">×</button></div><div class="dialog-body" id="modalBody"></div></dialog>
+<div class="toast" id="toast" hidden role="status"></div>
+<noscript>JavaScript is required to browse the local catalog.</noscript>
+<script id="registryData" type="application/json">/*__DATA__*/</script>
+<script>/*__LOGIC__*/</script>
+<script>/*__APP__*/</script>
+</body></html>

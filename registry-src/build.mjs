@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import './src/logic.js';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const input=process.argv[2]?path.resolve(process.argv[2]):path.join(here,'src/registry-index.json');
+const d=JSON.parse(fs.readFileSync(input,'utf8'));
+const l=globalThis.RegistryLogic;
+if(d.scope!=='public'||d.tools.some(t=>t.visibility!=='public')||d.verification||d.privateSource)throw Error('Only a public, sanitized index can be built for GitHub Pages.');
+l.validate(d,d.categories.map(c=>c.id));
+if(d.tools.some(t=>l.langs.some(k=>!t.description[k]||!t.features[k].length||!t.connection[k]||!t.limitations[k])))throw Error('All 3 languages must be complete.');
+const read=name=>fs.readFileSync(path.join(here,'src',name),'utf8');
+const json=JSON.stringify(d).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029');
+const html=read('template.html').replace('/*__STYLE__*/',()=>read('style.css')).replace('/*__DATA__*/',()=>json).replace('/*__LOGIC__*/',()=>read('logic.js')).replace('/*__APP__*/',()=>read('app.js'));
+const output=path.join(here,'../docs/registry');fs.mkdirSync(output,{recursive:true});
+fs.writeFileSync(path.join(output,'index.html'),html);
+fs.writeFileSync(path.join(output,'registry-index.json'),JSON.stringify(d,null,2)+'\n');
+console.log('Public build:',d.tools.length,'tools;',Buffer.byteLength(html),'bytes');
