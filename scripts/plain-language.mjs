@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const load=p=>readFileSync(join(root,p),'utf8');
 const book=JSON.parse(load('scripts/plain-language.json'));
+const voiceEditions=JSON.parse(load('scripts/evoice/editions.json'));
 const langs=['ru','en','ro'];
 const local=fn=>Object.fromEntries(langs.map(l=>[l,fn(l)]));
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -35,6 +36,17 @@ export function editIndex(index){
   t.tasks[l]=[...new Set([a[0],...t.tasks[l]])];
   t.firstUse??={}; t.firstUse[l]={needs:a[2],start:a[9],ready:a[10],steps:a.slice(3,6),input:a[6],expected:a[7],help:a[11]};
  }
+ const voice=index.tools.find(t=>t.id==='voice');
+ if(voice?.catalogId!==voiceEditions.catalogId)throw Error('E-Voice identity mismatch');
+ const {copy,stable,candidate,languages}=voiceEditions;
+ voice.editions=[{version:stable,status:'stable',languages:['ru','en'],url:'https://github.com/moldset-mmc/e-voice/releases/tag/v'+stable},
+                 {version:candidate,status:'testing',languages:Object.keys(languages)}];
+ for(const [i,entry] of voice.editions.entries()){
+  entry.title=local(l=>copy[l].name[i]);
+  entry.description=local(l=>copy[l].tag[i]);
+ }
+ voice.aliases.push('E-Voice 1.1.5','E-Voice 2.0','E-Voice 2.0 RC3');
+ voice.description=local(l=>copy[l].title+'. E-Voice 1.1.5 · '+copy[l].name[0]+' ('+copy[l].stable+'). E-Voice 2.0 RC3 · '+copy[l].name[1]+' ('+copy[l].candidate+').');
  return index;
 }
 const style=`<style id="ev-clear-style">
@@ -172,7 +184,7 @@ function updateRows(s,l,byURL,byID){
   const t=byURL.get(row.match(/href="([^"]+)"/)?.[1])||byID.get(row.match(/data-orbit-id="([^"]+)"/)?.[1]);
   if(!t)return row;
   const title=esc(book[t.id][l][0]);
-  return row.replace(/(<strong>)[^<]*<\/strong>/,(_,o)=>o+title+'</strong>').replace(/(<div class="hub-tile-copy"><h2>[^<]*<\/h2><p>)[^<]*<\/p>/,(_,o)=>o+title+'</p>').replace(/(data-(?:terms|search)=")([^"]*)"/,(_,o,old)=>o+title+' '+esc(t.description[l])+' '+old+'"');
+  return row.replace(/(<strong>)[^<]*<\/strong>/,(_,o)=>o+title+'</strong>').replace(/(<div class="hub-tile-copy"><h2>[^<]*<\/h2><p>)[^<]*<\/p>/,(_,o)=>o+title+'</p>').replace(/(data-(?:terms|search)=")([^"]*)"/,(_,o,old)=>o+title+' '+esc(book[t.id][l][1])+' '+old+'"');
  });
 }
 const pack=x=>JSON.stringify(x).replaceAll('<','\\u003c');
@@ -197,6 +209,12 @@ export function publishCopy(index){
  pending.set(homefile,'window.EVECTUM_HOME='+pack(home)+';\n');
  pending.set(datafile,'window.EVECTUM_PLATINUM_DATA='+pack(model)+';\n');
  const ver=createHash('sha256').update(load('docs/assets/platinum/home.css')).update(load('docs/assets/platinum/home.js')).update(pending.get(homefile)).digest('hex').slice(0,12);
+ // Keep the shared guide data revision separate from homepage search terms.
+ const voice=home.tools.find(t=>t.id==='voice');
+ voice.alias=ids.get('voice').aliases;
+ voice.terms=voice.terms.map((line,i)=>line+' '+ids.get('voice').description[langs[i]]);
+ pending.set(homefile,'window.EVECTUM_HOME='+pack(home)+';\n');
+ const homeVer=createHash('sha256').update(load('docs/assets/platinum/home.css')).update(load('docs/assets/platinum/home.js')).update(pending.get(homefile)).digest('hex').slice(0,12);
  let seen=0;
  function walk(path){
   for(const e of readdirSync(join(root,path),{withFileTypes:true})){
@@ -205,7 +223,7 @@ export function publishCopy(index){
    const fp=join(path,e.name),rel=fp.replaceAll('\\','/').slice(5,-10),l=rel.startsWith('ru/')?'ru':rel.startsWith('ro/')?'ro':'en',t=urls.get(index.site+rel);
    let s=load(fp),original=s;
    if(t){try{s=card(s,t,l)}catch(err){throw Error(fp+' '+err.message)}seen++}
-   else if(['','ru/','ro/'].includes(rel))s=s.replace(/hub-home-[a-f0-9]{12}/g,'hub-home-'+ver).replace(/(home(?:-data)?\.(?:js|css)\?v=)[a-f0-9]{12}/g,(_,x)=>x+ver);
+   else if(['','ru/','ro/'].includes(rel))s=s.replace(/hub-home-[a-f0-9]{12}/g,'hub-home-'+homeVer).replace(/(home(?:-data)?\.(?:js|css)\?v=)[a-f0-9]{12}/g,(_,x)=>x+homeVer);
    else s=updateRows(s,l,urls,ids);
    s=s.replace(/(\/platinum\/data\.js)(?:\?[^"]*)?"/g,(_,p)=>p+'?v='+ver+'"');
    if(s!==original)pending.set(fp,s);

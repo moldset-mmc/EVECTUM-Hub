@@ -21,12 +21,15 @@
         "moldset-mmc/e-voice",
         "E Voice",
         "EVoice",
-        "Е-Войс"
+        "Е-Войс",
+        "E-Voice 1.1.5",
+        "E-Voice 2.0",
+        "E-Voice 2.0 RC3"
       ],
       "description": {
-        "en": "Writing an email? Click three times where you want the text. A microphone flies to your cursor. Click it, speak, then click it again. Your words appear in the email.",
-        "ru": "Пишете письмо? Трижды щёлкните там, где нужен текст. Нажмите на появившийся микрофон, скажите фразу и нажмите ещё раз. Слова появятся прямо в письме.",
-        "ro": "Scrii un e-mail? Dă trei clicuri acolo unde vrei textul. Microfonul vine lângă cursor. Apasă pe el, dictează și apasă din nou. Cuvintele apar direct în mesaj."
+        "ru": "Три щелчка — и микрофон подлетает к курсору. E-Voice 1.1.5 · Для русского и английского (Стабильная версия). E-Voice 2.0 RC3 · Для диктовки на 21 языке (Идёт проверка).",
+        "en": "Three clicks bring the microphone to your cursor. E-Voice 1.1.5 · Dictate in Russian and English (Stable release). E-Voice 2.0 RC3 · Dictate in 21 languages (In testing).",
+        "ro": "Trei clicuri și microfonul vine lângă cursor. E-Voice 1.1.5 · Dictare în rusă și în engleză (Versiune stabilă). E-Voice 2.0 RC3 · Dictare în 21 de limbi (În curs de testare)."
       },
       "how": {
         "en": "Open an email draft. Left-click three times quickly in the same spot. The microphone moves to your cursor. Recording has not started yet. Click the large microphone and speak. Click it again to stop. The smaller “…” button opens the menu. Keep the draft active until the text appears. Check your words before sending the email.",
@@ -143,7 +146,65 @@
           "expected": "În e-mail, acolo unde era cursorul, apare textul „Meet me at the entrance at noon.”",
           "help": "Dacă butonul lipsește, caută pictograma lângă ceasul Windows. Repetă gestul în afara ferestrei E-Voice fără să miști mouse-ul."
         }
-      }
+      },
+      "editions": [
+        {
+          "version": "1.1.5",
+          "status": "stable",
+          "languages": [
+            "ru",
+            "en"
+          ],
+          "url": "https://github.com/moldset-mmc/e-voice/releases/tag/v1.1.5",
+          "title": {
+            "ru": "Для русского и английского",
+            "en": "Dictate in Russian and English",
+            "ro": "Dictare în rusă și în engleză"
+          },
+          "description": {
+            "ru": "Пишите письма и сообщения голосом. E-Voice распознаёт русскую и английскую речь без интернета. Переключать язык не нужно.",
+            "en": "Write an email or a message by voice. E-Voice recognizes Russian and English offline. You can switch between them without changing a setting.",
+            "ro": "Poți scrie un e-mail sau un mesaj fără să tastezi. E-Voice recunoaște rusa și engleza fără internet. Nu trebuie să schimbi limba când treci de la una la alta."
+          }
+        },
+        {
+          "version": "2.0.0-rc3",
+          "status": "testing",
+          "languages": [
+            "ro",
+            "ru",
+            "en",
+            "az",
+            "ba",
+            "be",
+            "de",
+            "es",
+            "fr",
+            "hy",
+            "it",
+            "ka",
+            "kk",
+            "ky",
+            "nl",
+            "pl",
+            "pt",
+            "tg",
+            "tk",
+            "tt",
+            "uz"
+          ],
+          "title": {
+            "ru": "Для диктовки на 21 языке",
+            "en": "Dictate in 21 languages",
+            "ro": "Dictare în 21 de limbi"
+          },
+          "description": {
+            "ru": "Можно оставить меню на русском и диктовать по-румынски. Выберите язык речи или включите автоопределение. Распознавание работает без интернета.",
+            "en": "Keep your menus in English and dictate in Romanian. Pick the language you speak or let E-Voice detect it. Dictation works offline.",
+            "ro": "Poți dicta în română chiar dacă meniul e în rusă. Alege limba în care vorbești sau lasă aplicația să o detecteze. Dictarea funcționează și fără internet."
+          }
+        }
+      ]
     },
     {
       "id": "sherlock",

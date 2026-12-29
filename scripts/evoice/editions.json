@@ -1,0 +1,361 @@
+{
+  "catalogId": "EH-000079",
+  "stable": "1.1.5",
+  "candidate": "2.0.0-rc3",
+  "report": "https://github.com/moldset-mmc/e-voice/actions/runs/51231691150",
+  "languages": {
+    "ro": {
+      "name": "Română",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "ru": {
+      "name": "Русский",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "en": {
+      "name": "English",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "az": {
+      "name": "Azərbaycanca",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "ba": {
+      "name": "Башҡортса",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "be": {
+      "name": "Беларуская",
+      "windows": 5,
+      "macOrLinux": 6
+    },
+    "de": {
+      "name": "Deutsch",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "es": {
+      "name": "Español",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "fr": {
+      "name": "Français",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "hy": {
+      "name": "Հայերեն",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "it": {
+      "name": "Italiano",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "ka": {
+      "name": "ქართული",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "kk": {
+      "name": "Қазақша",
+      "windows": 5,
+      "macOrLinux": 6
+    },
+    "ky": {
+      "name": "Кыргызча",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "nl": {
+      "name": "Nederlands",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "pl": {
+      "name": "Polski",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "pt": {
+      "name": "Português",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "tg": {
+      "name": "Тоҷикӣ",
+      "windows": 6,
+      "macOrLinux": 6
+    },
+    "tk": {
+      "name": "Türkmençe",
+      "windows": 3,
+      "macOrLinux": 4
+    },
+    "tt": {
+      "name": "Татарча",
+      "windows": 6,
+      "macOrLinux": 4
+    },
+    "uz": {
+      "name": "O‘zbekcha",
+      "windows": 0,
+      "macOrLinux": 6
+    }
+  },
+  "copy": {
+    "ru": {
+      "category": "Голосовой ввод",
+      "title": "Три щелчка — и микрофон подлетает к курсору",
+      "intro": "Трижды щёлкните там, где хотите написать текст. Нажмите на микрофон, скажите фразу и нажмите на квадрат, чтобы закончить.",
+      "stable": "Стабильная версия",
+      "candidate": "Идёт проверка",
+      "name": [
+        "Для русского и английского",
+        "Для диктовки на 21 языке"
+      ],
+      "tag": [
+        "Пишите письма и сообщения голосом. E-Voice распознаёт русскую и английскую речь без интернета. Переключать язык не нужно.",
+        "Можно оставить меню на русском и диктовать по-румынски. Выберите язык речи или включите автоопределение. Распознавание работает без интернета."
+      ],
+      "act": "Показать три щелчка",
+      "rep": "Повторить",
+      "test": "Попробуйте",
+      "noaudio": "Без записи звука",
+      "message": "Черновик письма",
+      "target": "Щёлкните здесь три раза",
+      "where": "Три быстрых щелчка в одной точке вызовут микрофон.",
+      "hint": "Нажмите на микрофон у курсора, чтобы начать.",
+      "missed": "Щёлкните быстрее в одной точке или запустите показ.",
+      "stop": "Нажмите на квадрат, чтобы увидеть фразу в письме.",
+      "done": "Готово. Фраза появилась в черновике.",
+      "trykeyboard": "Начать учебную диктовку",
+      "stopdemo": "Остановить учебную диктовку",
+      "menu": "Открыть подсказку",
+      "close": "Закрыть учебный микрофон",
+      "help": [
+        "Если слова не вставились, откройте «…» → «Настройки» → «Последний текст» и скопируйте фразу.",
+        "В программе «…» открывает меню. Здесь крестик закрывает пример. На Mac и в Linux он завершает работу E-Voice."
+      ],
+      "first": "Как начать",
+      "show": [
+        "В Windows включите «Вызывать тройным щелчком».",
+        "Для примера выберите RO, RU или EN."
+      ],
+      "steps": [
+        [
+          "Нажмите значок E-Voice рядом с часами. Разрешите доступ к микрофону. Включите «Вызывать тройным щелчком» и «Вставлять текст у курсора».",
+          "Откройте черновик письма. Трижды быстро щёлкните левой кнопкой в одной точке. Появится микрофон. Нажмите на него, чтобы начать запись.",
+          "Скажите фразу по-русски или по-английски. Нажмите квадрат. Оставьте курсор в письме и дождитесь текста. Если фраза не появилась, откройте «…» → «Настройки» → «Последний текст»."
+        ],
+        [
+          "В настройках выберите микрофон. «Язык интерфейса» меняет меню. Для примера выберите Română в поле «Язык диктовки» и нажмите «Сохранить».",
+          "Откройте черновик письма. Трижды щёлкните в одном месте. Нажмите микрофон и скажите «Ne întâlnim la intrare la prânz». Это значит «Встречаемся у входа в полдень». Нажмите квадрат.",
+          "На Mac и в Linux фраза по умолчанию попадает в буфер обмена. Вставьте её в письмо с помощью ⌘V на Mac или Ctrl + V в Linux. Автоматическую вставку можно включить отдельно."
+        ]
+      ],
+      "keyboard": "Горячие клавиши",
+      "press": "Нажмите и отпустите клавиши, чтобы начать запись. Повторите сочетание для остановки. Удерживать клавиши не нужно.",
+      "kbd": "Пробел",
+      "winset": [
+        "Чтобы назначить другие клавиши в Windows, нажмите значок E-Voice рядом с часами. В строке «Горячая клавиша» выберите текущее сочетание и нажмите новое. Esc отменяет выбор.",
+        "В Windows попробуйте Ctrl + Alt + Пробел. Если запись не началась, проверьте сочетание в настройках. На Mac после обновления могло сохраниться Control + Shift + Пробел."
+      ],
+      "permissions": "На Mac разрешите доступ к микрофону. Для горячих клавиш включите «Мониторинг ввода», для автоматической вставки — «Универсальный доступ».",
+      "wayland": "В Wayland используйте кнопки программы. Для вставки нажмите Ctrl + V. Тройной щелчок и глобальная горячая клавиша недоступны.",
+      "status1": "Для Windows доступен установщик x64, для Mac — пакеты для Apple Silicon и Intel. Для Linux выберите сборку под свой процессор.",
+      "platforms": [
+        "Windows · macOS · Linux",
+        "Windows x64 · macOS · Linux"
+      ],
+      "download": "Открыть загрузки 1.1.5",
+      "details": "Инструкция в Hub",
+      "release": "RC3 ещё не опубликована",
+      "check": "Посмотреть проверку 21 языка",
+      "reason": "В Windows остаются ошибки в диктовке на узбекском, казахском и белорусском. Ранее выпущенный архив 2.0 для Windows — другая сборка.",
+      "accuracy": "Три записи на язык, каждую проверили дважды — с выбранным языком и с автоопределением. Для одной пробы допускается до 20% ошибок по словам.",
+      "scan": "Результаты проверки RC3",
+      "mt": "Язык",
+      "mt2": "Один пакет Mac или Linux",
+      "explain": "Каждая из шести сборок Mac и Linux показала одинаковый результат. В таблице указано число успешных проб из шести для одной сборки. В Windows использованы результаты проверки RC3 от 23 декабря.",
+      "waiver": "Для татарского и туркменского языков согласованы исключения. В таблице сохранены фактические результаты.",
+      "lesson": "Пример показывает работу с готовой фразой. Страница не включает микрофон. В программе для вставки текста могут понадобиться дополнительные настройки.",
+      "example": "Язык примера",
+      "home": "К каталогу",
+      "only": "В 1.1.5 можно диктовать только по-русски и по-английски.",
+      "languages": "Языки диктовки",
+      "changing": "При автоопределении делайте паузу примерно на секунду, когда переходите на другой язык."
+    },
+    "ro": {
+      "category": "Dictare",
+      "title": "Trei clicuri și microfonul vine lângă cursor",
+      "intro": "Dă trei clicuri în același loc. Apasă pe microfon, spune o frază, apoi apasă pe pătrat ca să oprești înregistrarea.",
+      "stable": "Versiune stabilă",
+      "candidate": "În curs de testare",
+      "name": [
+        "Dictare în rusă și în engleză",
+        "Dictare în 21 de limbi"
+      ],
+      "tag": [
+        "Poți scrie un e-mail sau un mesaj fără să tastezi. E-Voice recunoaște rusa și engleza fără internet. Nu trebuie să schimbi limba când treci de la una la alta.",
+        "Poți dicta în română chiar dacă meniul e în rusă. Alege limba în care vorbești sau lasă aplicația să o detecteze. Dictarea funcționează și fără internet."
+      ],
+      "act": "Arată cele trei clicuri",
+      "rep": "Încearcă din nou",
+      "test": "Încearcă aici",
+      "noaudio": "Fără înregistrare audio",
+      "message": "Ciornă de e-mail",
+      "target": "Dă trei clicuri aici",
+      "where": "Dă trei clicuri rapide în același loc ca să apară microfonul.",
+      "hint": "Apasă pe microfonul de lângă cursor ca să începi.",
+      "missed": "Încearcă din nou, mai repede, în același loc. Poți folosi și demonstrația.",
+      "stop": "Apasă pe pătrat ca să vezi fraza în mesaj.",
+      "done": "Gata. Fraza a apărut în mesaj.",
+      "trykeyboard": "Începe exercițiul de dictare",
+      "stopdemo": "Oprește exercițiul",
+      "menu": "Deschide explicația",
+      "close": "Închide microfonul din exemplu",
+      "help": [
+        "Dacă nu apare textul, deschide „…” → „Настройки” (Setări) → „Последний текст” (Ultimul text) și copiază fraza.",
+        "În aplicație, „…” deschide meniul. Aici, „×” închide doar exemplul. Pe Mac și în Linux, „×” închide E-Voice."
+      ],
+      "first": "Cum începi",
+      "show": [
+        "În Windows, activează mai întâi gestul.",
+        "Pentru exemplu, alege RO, RU sau EN."
+      ],
+      "steps": [
+        [
+          "În Windows, apasă pe pictograma E-Voice de lângă ceas. Permite accesul la microfon. Activează „Вызывать тройным щелчком” (afișare la trei clicuri) și „Вставлять текст у курсора” (inserare la cursor).",
+          "Deschide un e-mail și dă trei clicuri rapide cu butonul stâng în același loc. Apare microfonul. Înregistrarea începe când apeși pe el.",
+          "Spune în engleză „Meet me at the entrance at noon.” Înseamnă „Ne întâlnim la intrare la prânz”. Apasă pe pătrat și așteaptă să apară textul. Dacă lipsește, deschide „…” → „Настройки” (Setări) → „Последний текст” (Ultimul text)."
+        ],
+        [
+          "În „Configurări”, alege microfonul. „Limba interfeței” schimbă limba meniurilor. Pentru acest exemplu, alege „Română” la „Limba dictării” și apasă pe „Salvează”.",
+          "Deschide o ciornă de e-mail și dă trei clicuri rapide în același loc. Apasă pe microfon, spune „Ne întâlnim la intrare la prânz”, apoi apasă pe pătrat.",
+          "Pe Mac și în Linux, aplicația copiază automat fraza în clipboard. Lipește-o în mesaj cu ⌘V pe Mac sau Ctrl + V în Linux. Poți activa separat inserarea automată."
+        ]
+      ],
+      "keyboard": "Combinații de taste",
+      "press": "Apasă tastele simultan și dă-le drumul. Repetă combinația ca să oprești înregistrarea. Nu ține tastele apăsate.",
+      "kbd": "Spațiu",
+      "winset": [
+        "Ca să schimbi combinația în Windows, apasă pe pictograma E-Voice de lângă ceas. La „Горячая клавиша” (combinație de taste), apasă pe combinația actuală, apoi pe tastele dorite. Esc anulează alegerea.",
+        "În Windows, încearcă Ctrl + Alt + Spațiu. Dacă înregistrarea nu pornește, verifică în setări ce combinație este activă. Pe Mac e posibil să fi rămas Control + Shift + Spațiu după actualizare."
+      ],
+      "permissions": "Pe Mac, permite accesul la microfon. Activează Input Monitoring pentru taste și Accessibility pentru inserarea automată.",
+      "wayland": "În Wayland, folosește butoanele aplicației și lipește textul cu Ctrl + V. Cele trei clicuri și combinația globală de taste nu funcționează în această sesiune.",
+      "status1": "Pentru Windows ai un program de instalare x64. Pentru Mac, alege pachetul pentru Apple Silicon sau Intel. Pentru Linux, alege versiunea potrivită procesorului tău.",
+      "platforms": [
+        "Windows · macOS · Linux",
+        "Windows x64 · macOS · Linux"
+      ],
+      "download": "Fișiere pentru versiunea 1.1.5",
+      "details": "Ghidul din Hub",
+      "release": "RC3 nu a fost încă publicată",
+      "check": "Vezi testele pentru cele 21 de limbi",
+      "reason": "În Windows, recunoașterea în uzbecă, kazahă și belarusă mai dă erori. Arhiva 2.0 publicată anterior pentru Windows conține o altă versiune.",
+      "accuracy": "Am folosit trei înregistrări pentru fiecare limbă. Pe fiecare am testat-o de două ori, cu limba selectată manual și cu detectare automată. Pragul admis este de 20% erori la nivel de cuvânt pentru fiecare probă.",
+      "scan": "Rezultatele testelor RC3",
+      "mt": "Limbă",
+      "mt2": "Un pachet Mac sau Linux",
+      "explain": "Cele șase pachete pentru macOS și Linux au dat aceleași rezultate. Tabelul arată câte probe din șase au trecut pentru fiecare pachet. Rezultatele Windows provin din testul RC3 din 23 decembrie.",
+      "waiver": "Abaterile cunoscute pentru tătară și turkmenă au fost acceptate separat. Tabelul păstrează rezultatele măsurate.",
+      "lesson": "Exemplele folosesc fraze pregătite dinainte. Pagina nu pornește microfonul. În aplicație, e posibil să fie nevoie să activezi inserarea automată.",
+      "example": "Limba exemplului",
+      "home": "Înapoi la catalog",
+      "only": "Versiunea 1.1.5 recunoaște doar rusa și engleza.",
+      "languages": "Limbile în care poți dicta",
+      "changing": "Dacă ai ales detectarea automată, fă o pauză de aproximativ o secundă când treci la altă limbă."
+    },
+    "en": {
+      "category": "Voice typing",
+      "title": "Three clicks bring the microphone to your cursor",
+      "intro": "Click three times in the same spot. Click the microphone, say a sentence, then click the square to stop recording.",
+      "stable": "Stable release",
+      "candidate": "In testing",
+      "name": [
+        "Dictate in Russian and English",
+        "Dictate in 21 languages"
+      ],
+      "tag": [
+        "Write an email or a message by voice. E-Voice recognizes Russian and English offline. You can switch between them without changing a setting.",
+        "Keep your menus in English and dictate in Romanian. Pick the language you speak or let E-Voice detect it. Dictation works offline."
+      ],
+      "act": "Show three clicks",
+      "rep": "Try again",
+      "test": "Try it here",
+      "noaudio": "No audio recording",
+      "message": "Email draft",
+      "target": "Click here three times",
+      "where": "Click three times quickly in one spot to bring up the microphone.",
+      "hint": "Click the microphone by the cursor to start.",
+      "missed": "Try three quick clicks in the same spot or play the demo.",
+      "stop": "Click the square to see the sentence in your draft.",
+      "done": "Your sentence appears in the draft.",
+      "trykeyboard": "Start practice dictation",
+      "stopdemo": "Stop practice dictation",
+      "menu": "Show a tip",
+      "close": "Close the practice microphone",
+      "help": [
+        "If the text is missing, go to “…” → Настройки (Settings) → Последний текст (Last text) to copy it.",
+        "In the app, “…” opens the menu. Here, “×” closes the practice microphone. On Mac and Linux, “×” quits E-Voice."
+      ],
+      "first": "Getting started",
+      "show": [
+        "On Windows, turn on the gesture once in settings.",
+        "Try a sample in Romanian, Russian or English."
+      ],
+      "steps": [
+        [
+          "On Windows, click the E-Voice icon next to the clock. Allow microphone access. Turn on Вызывать тройным щелчком (show on triple-click) and Вставлять текст у курсора (insert text at the cursor).",
+          "Open an email draft. Left-click three times quickly in the same spot. The microphone appears. Click it to start recording.",
+          "Say “Meet me at the entrance at noon.” Click the square. Keep the draft active until your words appear. If the text is missing, go to “…” → Настройки (Settings) → Последний текст (Last text)."
+        ],
+        [
+          "Open Settings and select a microphone. Interface language controls the menus. For this example, set Dictation language to Română and click Save.",
+          "Open an email draft and click three times in the same spot. Click the microphone and say “Ne întâlnim la intrare la prânz.” It means “Meet me at the entrance at noon.” Click the square.",
+          "By default, E-Voice copies your words to the clipboard on Mac and Linux. Press ⌘V on Mac or Ctrl + V on Linux to paste the text into your email. You can turn on automatic insertion in settings."
+        ]
+      ],
+      "keyboard": "Keyboard shortcuts",
+      "press": "Press the keys together and release them to start recording. Press the same keys again to stop. You don’t need to hold them down.",
+      "kbd": "Space",
+      "winset": [
+        "To change the shortcut on Windows, click the E-Voice icon next to the clock. In the Горячая клавиша (Keyboard shortcut) row, click the current shortcut and press the new keys. Esc cancels the change.",
+        "On Windows, try Ctrl + Alt + Space. If recording doesn’t start, check the shortcut in settings. If you upgraded on a Mac, your previous Control + Shift + Space shortcut may still be active."
+      ],
+      "permissions": "On a Mac, allow microphone access, Input Monitoring for shortcuts and Accessibility for automatic insertion.",
+      "wayland": "On Wayland, use the app buttons and press Ctrl + V to paste. Neither the triple-click gesture nor the global shortcut is available.",
+      "status1": "Windows has an x64 installer. On Mac, choose the Apple Silicon or Intel package. On Linux, choose the build for your processor.",
+      "platforms": [
+        "Windows · macOS · Linux",
+        "Windows x64 · macOS · Linux"
+      ],
+      "download": "View 1.1.5 downloads",
+      "details": "Read the Hub guide",
+      "release": "RC3 is not available yet",
+      "check": "See all 21 language results",
+      "reason": "The Windows build still has recognition errors in Uzbek, Kazakh and Belarusian. The earlier Windows 2.0 download is a different build.",
+      "accuracy": "Each language has three recordings. Each recording was tested twice, once with the language selected and once with automatic detection. The maximum word error rate per clip is 20%.",
+      "scan": "RC3 test results",
+      "mt": "Language",
+      "mt2": "One Mac or Linux package",
+      "explain": "All six macOS and Linux packages gave the same results. The table shows passes out of six trials per package. Windows figures come from the December 23 RC3 test.",
+      "waiver": "Known errors in Tatar and Turkmen were accepted separately. The table shows measured results.",
+      "lesson": "The demo uses prepared sentences and never turns on your microphone. You may need to enable automatic insertion in the app.",
+      "example": "Example language",
+      "home": "Back to catalog",
+      "only": "Version 1.1.5 recognizes Russian and English only.",
+      "languages": "Dictation languages",
+      "changing": "If you use automatic detection, pause for about a second when you switch languages."
+    }
+  }
+}

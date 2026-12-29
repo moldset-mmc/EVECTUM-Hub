@@ -171,6 +171,7 @@ applyOpenAIPluginsR3();
 await import("./impeccable-card.mjs");
 await import("./sculta-card.mjs");
 publishCopy(writeCatalogIndex());
+execFileSync('python3',['scripts/evoice/render.py'],{stdio:'inherit'});
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
 
 
