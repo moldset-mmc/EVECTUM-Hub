@@ -13,11 +13,11 @@ const words={
 skip:['К инструментам','Skip to tools','Mergi la instrumente'],
 catalog:['Каталог','Catalog','Catalog'],about:['О проекте','About','Despre proiect'],saved:['Избранное','Saved','Favorite'],
 title:['Что хотите','What would you','Ce vrei'],tail:['сделать?','like to do?','să faci?'],
-intro:['44 инструмента для текста, видео, данных и кода. К каждому — пример и инструкция.','Explore 44 tools for writing, video, data and code. Each comes with an example and a guide.','Descoperă 44 de instrumente pentru texte, video, date și programare. Fiecare are un exemplu și un ghid.'],
+intro:['Выберите один из 44 инструментов. У каждого есть пример и пошаговая инструкция.','Explore 44 tools for writing, video, data and code. Each comes with an example and a guide.','Descoperă 44 de instrumente pentru texte, video, date și programare. Fiecare are un exemplu și un ghid.'],
 placeholder:['Задача или название инструмента','Task or tool name','O sarcină sau un instrument'],
 short:['Задача или название','Task or tool name','Sarcină sau nume'],
 try:['Например','Try','De exemplu'],video:['Видео','Video','Video'],design:['Дизайн','Design','Design'],
-voice:['Диктовка без интернета','Offline dictation','Dictare fără internet'],
+voice:['Три щелчка — и микрофон у курсора','Three clicks bring the mic to your cursor','Trei clicuri și microfonul vine lângă cursor'],
 all:['Все инструменты','All tools','Toate instrumentele'],topics:['Все разделы','All categories','Toate categoriile'],
 found:['Результаты поиска','Search results','Rezultatele căutării'],section:['Открыть раздел','Open category','Deschide categoria'],filter:['Раздел каталога','Category','Categorie'],
 go:['Показать результаты','Show results','Arată rezultatele'],clear:['Очистить поиск','Clear search','Șterge căutarea'],
@@ -42,20 +42,7 @@ if(Number.isSafeInteger(requestedLimit)&&requestedLimit>10){
 const t=k=>k==='intro'?words[k][lang].replace('44',String(tools.length)):words[k][lang], key='evectum.hub.saved.v1';
 try{favorites=new Set(JSON.parse(localStorage.getItem(key)||'[]').filter(id=>tools.some(x=>x.id===id)))}catch{}
 const normalize=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-// Verb-first summaries for the homepage only. Guides and source attribution stay unchanged.
-const fixes={
-orca:['Разделить работу между ИИ-помощниками','Split work between AI assistants'],
-'claude-bughunter':['Разобрать готовый отчёт о безопасности','Review an existing security report'],
-'awesome-design-md':['Сохранить правила дизайна сайта','Document a website’s design rules'],
-superpowers:['Согласовать план разработки','Agree on a development plan'],
-last30days:['Узнать, что обсуждали за месяц','Explore the past month of discussions'],
-autoclip:['Вырезать короткий ролик из урока','Cut a short clip from a lesson'],
-openui:['Показать ответ ИИ в виде таблицы','Display an AI answer as a table'],
-'stitch-skills':['Перенести макет из Google Stitch на сайт','Build a page from a Google Stitch design'],
-crossdesk:['Помочь с компьютером удалённо','Help someone with their computer remotely']
-};
 for(const x of tools){
- if(fixes[x.id])x.task.splice(0,2,...fixes[x.id]);
  x.primary=normalize([x.name,x.catalogId||'',...x.alias,...x.task].join(' '));
  x.words=normalize([x.primary,...x.terms,...cats.filter(c=>x.cats.includes(c.id)).flatMap(c=>c.name)].join(' '));
 }

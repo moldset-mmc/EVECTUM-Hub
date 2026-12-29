@@ -23,7 +23,7 @@ const paths = {
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]}"/></svg>`;
 const folderNames = {
   development:['Сайты и приложения','Websites and apps'], agents:['Работа с ИИ','Working with AI'], design:['Дизайн и интерфейсы','Design and interfaces'],
-  automation:['Повседневные задачи','Everyday tasks'], knowledge:['Книги и статьи','Books and papers'], security:['Мои публичные профили','My public profiles'],
+  automation:['Повседневные задачи','Everyday tasks'], knowledge:['Книги и статьи','Books and papers'], security:['Безопасность','Security'],
   mcp:['Связать программы','Connect your apps'], media:['Видео и звук','Video and sound'], data:['Таблицы и данные','Tables and data'],
   infrastructure:['Серверы и размещение','Servers and hosting'], applications:['Готовые программы','Ready-to-use apps']
 };

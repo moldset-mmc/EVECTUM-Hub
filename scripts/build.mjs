@@ -1,3 +1,4 @@
+import { publishCopy } from './plain-language.mjs';
 import {execFileSync} from 'node:child_process';
 import {writeCatalogIndex} from './catalog-index.mjs';
 import {enhanceMobile} from './mobile-catalog.mjs';
@@ -160,7 +161,7 @@ for(const [path,source] of Object.entries(result.files)){
    content=enhanceMobile(content,path,data);
  }
  mkdirSync(dirname(path),{recursive:true});writeFileSync(path,content);}
-const index=writeCatalogIndex();
+const index=writeCatalogIndex(true); // keep legacy input for exact RO message matching
 const inputs=Object.keys(result.files).filter(path=>path.endsWith('/index.html') && !path.startsWith('docs/ru/'));
 execFileSync('python3',['scripts/localize-catalog.py'],{input:JSON.stringify(inputs),stdio:['pipe','inherit','inherit']});
 await import('./trusttunnel-guide.mjs');
@@ -169,6 +170,7 @@ const {applyOpenAIPluginsR3}=await import('./openai-plugins-r3.mjs');
 applyOpenAIPluginsR3();
 await import("./impeccable-card.mjs");
 await import("./sculta-card.mjs");
+publishCopy(writeCatalogIndex());
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
 
 

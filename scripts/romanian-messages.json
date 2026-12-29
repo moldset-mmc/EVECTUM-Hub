@@ -2673,7 +2673,7 @@
   "The proposed workflow builds the scene plan, creates the film and asks a separate reviewer agent to assess it. This is an explanation of the workflow.": "Fluxul de lucru propus construiește planul de scenă, creează filmul și cere unui agent de recenzor separat să-l evalueze. Aceasta este o explicație a fluxului de lucru.",
   "The recordings cannot be compared": "Înregistrările nu pot fi comparate",
   "The release 1.1.5 README describes installed-package checks and offline recognition from a test WAV. These are the project’s release checks. On 7 December 2026, we checked the README and release notes; we did not rerun the app.": "Lansarea 1.1.5 README descrie verificări instalate-pachet și recunoaștere offline dintr-un test WAV. Acestea sunt verificările de lansare a proiectului. Pe 7 decembrie 2026, am verificat notele README și de lansare; nu am rerulat aplicația.",
-  "The release notes describe installation checks and offline WAV recognition. The walkthrough uses a sample transcript.": "Notele de lansare descriu verificările de instalare și recunoașterea WAV offline. Trecutul folosește o transcriere a mostrelor.",
+  "The release notes describe installation checks and offline WAV recognition. The walkthrough uses a sample transcript.": "Notele de lansare descriu verificările de instalare și recunoașterea WAV offline. Demonstrația folosește un text pregătit dinainte.",
   "The reply is hard to follow": "Răspunsul este greu de urmat",
   "The report is clean but the film feels wrong": "Raportul este curat, dar filmul se simte greșit",
   "The request asks for a voice or song": "Cererea cere o voce sau un cântec",

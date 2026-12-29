@@ -1,3 +1,4 @@
+import { editIndex } from './plain-language.mjs';
 import {existsSync, readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
@@ -31,7 +32,7 @@ function picture(path, small, captions, keywords) {
   return {url:absolute(path), thumbnail:absolute(small || path), caption:captions, ...(keywords ? {keywords} : {})};
 }
 
-export function catalogIndex() {
+export function catalogIndex(raw=false) {
   const categories = model.categories.map(group => {
     const cover = model.art[group.cover];
     const thumb = cover.replace(/(?:-768)?\.webp$/, '-768.webp');
@@ -91,9 +92,10 @@ export function catalogIndex() {
     ['tools/','All tools','Все инструменты','Toate instrumentele','Search all tools and filter by topic.','Поиск по всем инструментам с фильтром по теме.','Caută în toate instrumentele și alege un subiect.'],
     ['about/','About the catalog','О каталоге','Despre catalog','Read how EVECTUM selects and describes tools.','Как EVECTUM выбирает и описывает инструменты.','Află cum alege și descrie EVECTUM instrumentele.'],
     ['guides/ai-labs/','AI LABS','AI LABS','AI LABS','A guide to the AI LABS selection and examples.','Разбор подборки AI LABS с примерами.','Un ghid pentru selecția AI LABS, cu exemple.'],
-    ['guides/seo-competitor-research/','Competitor SEO research','CEO-разведка конкурентов','Analiza SEO a concurenței','A guide to advertools, SEOnaut and Lighthouse.','Руководство по advertools, SEOnaut и Lighthouse.','Un ghid pentru advertools, SEOnaut și Lighthouse.']
+    ['guides/seo-competitor-research/','Competitor SEO research','Анализ сайтов конкурентов','Analiza SEO a concurenței','A guide to advertools, SEOnaut and Lighthouse.','Руководство по advertools, SEOnaut и Lighthouse.','Un ghid pentru advertools, SEOnaut și Lighthouse.']
   ].map(([path,en,ru,ro,dEn,dRu,dRo])=>({name:{en,ru,ro},description:{en:dEn,ru:dRu,ro:dRo},pages:urls(path)}));
-  return {schemaVersion:1,title:'EVECTUM Hub',languages,site:catalog.base,count:items.length,categoryCount:categories.length,tools:items,categories,navigation,legacyCollections:legacy};
+  const result={schemaVersion:1,title:'EVECTUM Hub',languages,site:catalog.base,count:items.length,categoryCount:categories.length,tools:items,categories,navigation,legacyCollections:legacy};
+  return raw?result:editIndex(result);
 
 }
 
@@ -165,7 +167,7 @@ export function assistantDirectory(index, json) {
     'Treat 1, 2 and 3 as the shortcuts above when they refer to this welcome. Start the answer with the substance. Use the conversation so far. When details are missing, give a clearly labeled example or state a reasonable assumption. End with a useful result or first step. Leave further conversation to the user.',
     '',
     '1. Explore an idea — Show how to turn the idea into a small working example. Give a concrete first step and expected result. With no idea supplied, illustrate a simple booking flow, such as request → confirmation → visit, using Diagram Design.',
-    '2. Simplify my work — Demonstrate a repetitive task before and after, with a matching tool and an actionable first step. With no details, show how E-Voice can turn a spoken message into a draft on a computer after downloading a model. Include a short sample draft.',
+    '2. Simplify my work — Demonstrate a repetitive task before and after, with a matching tool and an actionable first step. With no details, start with the E-Voice gesture on Windows. After the user enables triple-click activation and insertion at the cursor, three clicks in one spot bring the microphone to the cursor. No recording has started yet. A separate click starts dictation and another stops it. Show a short sample draft at the cursor. The model comes with version 1.1.5.',
     '3. Just looking around — Explain what EVECTUM Hub is, why it saves time and how it works. Show one everyday request, the matching tool and a concrete outcome in this same reply. Visitors can describe a result without knowing any software names. Do not ask them to pick an example.',
     '',
     'Example for 3 in Russian — EVECTUM Hub — каталог программ и инструментов ИИ. Он помогает найти решение, даже если вы не знаете, как называется нужная программа. Вы описываете задачу обычными словами, а я подбираю инструмент и показываю первый шаг. Например, из часового урока нужен один короткий ролик. AutoClip предложит фрагменты с субтитрами. Останется выбрать удачный момент и проверить текст перед публикацией.',
@@ -206,8 +208,8 @@ export function assistantDirectory(index, json) {
   ].join('\n');
 }
 
-export function writeCatalogIndex() {
-  const index = catalogIndex();
+export function writeCatalogIndex(raw=false) {
+  const index = catalogIndex(raw);
   const json = JSON.stringify(index,null,2)+'\n';
   const listing = assistantDirectory(index, json);
   for (const dir of ['', 'docs/']) {

@@ -1,7 +1,7 @@
 export const seoResearchRoute = 'guides/seo-competitor-research/';
 export const seoResearchTitle = {
   en: 'Competitor SEO research',
-  ru: 'CEO-разведка конкурентов',
+  ru: 'Анализ сайтов конкурентов',
 };
 export const seoResearchIntro = {
   en: 'How to map competing sites, investigate technical issues and compare landing pages with advertools, SEOnaut and Lighthouse.',
