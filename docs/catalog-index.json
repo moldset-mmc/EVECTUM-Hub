@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 67,
+  "count": 68,
   "categoryCount": 11,
   "tools": [
     {
@@ -8418,6 +8418,131 @@
           "help": "Dacă planul nu explică blocarea acțiunilor, rămâi la desen. Nu activa controlul nesupravegheat și nu conecta calculatorul de serviciu."
         }
       }
+    },
+    {
+      "id": "talktofit",
+      "catalogId": "EH-000088",
+      "name": "TalktoFit 3D Exercises",
+      "aliases": [
+        "TalktoFit 3D Exercises",
+        "talktofit",
+        "talktofit-3d-exercises",
+        "cihataykas/talktofit-3d-exercises"
+      ],
+      "description": {
+        "en": "An open library of 682 exercises with male and female 3D models. Turn the model, slow down the movement, highlight muscles and compare technique — without streaming video.",
+        "ru": "Открытая библиотека из 682 упражнений с мужской и женской 3D-моделями. Можно вращать модель, замедлять движение, выделять мышцы и сравнивать технику. Видеозаписи не нужны.",
+        "ro": "O bibliotecă deschisă cu 682 de exerciții și modele 3D masculine și feminine. Rotește modelul, încetinește mișcarea, evidențiază mușchii și compară tehnica, fără înregistrări video."
+      },
+      "how": {
+        "en": "A fitness-app developer selects a dumbbell curl from the exercise catalog and picks the desired body model. The player draws motion in real time from a compact motion file. The user can adjust the view, speed and muscle focus. The player can display a documented form mistake and the intended movement for comparison. A human reviews the result; the illustration does not establish correct form.",
+        "ru": "Разработчик фитнес-приложения находит сгибание руки с гантелью в каталоге и выбирает нужную модель тела. Плеер строит движение в реальном времени из небольшого файла. Пользователь меняет ракурс, скорость и подсветку мышц. Плеер позволяет показать одну из описанных ошибок и сравнить её с задуманным движением. Результат оценивает человек; иллюстрация не подтверждает правильность техники.",
+        "ro": "Dezvoltatorul unei aplicații de fitness alege flexia brațului cu gantera din catalog și selectează modelul corpului. Playerul redă mișcarea în timp real dintr-un fișier compact. Utilizatorul schimbă unghiul de vedere, viteza și mușchii evidențiați. Playerul poate afișa o greșeală documentată și mișcarea propusă pentru comparație. O persoană evaluează rezultatul; ilustrația nu confirmă corectitudinea tehnicii."
+      },
+      "example": {
+        "en": "Choose one exercise and one model. Embed the player and the required data. Check playback, speed, muscle display and one available mistake comparison. The expected result is an interactive 3D screen, not a video file. → Interactive 3D exercise screen, not a video file.",
+        "ru": "Выберите одно упражнение и одну модель. Подключите плеер и нужные файлы данных. Проверьте воспроизведение, скорость, выделение мышц и сравнение с доступной ошибкой. Ожидаемый результат — интерактивный 3D-экран вместо видеофайла. → Интерактивный 3D-экран упражнения, а не видеофайл.",
+        "ro": "Alege un exercițiu și un model. Integrează playerul cu fișierele necesare. Verifică redarea, viteza, evidențierea mușchilor și comparația cu o greșeală disponibilă. Rezultatul așteptat este un ecran 3D interactiv, nu un fișier video. → Ecran interactiv cu exerciții 3D, nu fișier video."
+      },
+      "advice": {
+        "en": "The animations are calculated from poses; the author notes occasional intersections with surfaces and mechanical transitions. Muscle colors are illustrative, not measurements. MIT covers the players, exercises and models; retain required notices, including Gym3D’s MIT notice when distributing its equipment. TalktoFit name and logo are excluded.",
+        "ru": "Движения рассчитываются по позам. Автор предупреждает о небольших пересечениях с поверхностями и механических переходах. Цвет мышц условный, это не измерение нагрузки. MIT распространяется на плееры, упражнения и модели; сохраняйте обязательные уведомления, включая MIT для оборудования Gym3D при его распространении. Название и логотип TalktoFit в лицензию не входят.",
+        "ro": "Mișcările sunt calculate din poziții. Autorul semnalează mici intersecții cu suprafețele și tranziții mecanice. Culorile mușchilor sunt orientative, nu măsurători. MIT acoperă playerele, exercițiile și modelele; păstrează notificările obligatorii, inclusiv licența MIT Gym3D dacă distribui echipamentele sale. Numele și sigla TalktoFit nu sunt incluse."
+      },
+      "tasks": {
+        "en": [
+          "Bring 3D exercise animations into your app",
+          "TalktoFit",
+          "3D exercise",
+          "fitness app",
+          "muscle anatomy",
+          "exercise animation",
+          "EH-000088"
+        ],
+        "ru": [
+          "3D-упражнения для ваших приложений",
+          "TalktoFit",
+          "3D-упражнения",
+          "фитнес-приложение",
+          "мышцы",
+          "анимация упражнений",
+          "EH-000088"
+        ],
+        "ro": [
+          "Exerciții 3D pentru aplicațiile tale",
+          "TalktoFit",
+          "exerciții 3D",
+          "aplicație fitness",
+          "mușchi",
+          "animații exerciții",
+          "EH-000088"
+        ]
+      },
+      "categories": [
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/talktofit/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/design-development/prototyping/talktofit/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/design-development/prototyping/talktofit/"
+      },
+      "source": {
+        "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+        "kind": "github",
+        "documentation": "https://github.com/cihataykas/talktofit-3d-exercises/tree/61230a8e997d0199d31db7978fc77ba22f13c1dd"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/talktofit.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/talktofit-768.webp",
+        "caption": {
+          "en": "Concept artwork: a 3D exercise mannequin with highlighted muscle areas and weights, not a screenshot.",
+          "ru": "Концепт-иллюстрация: 3D-модель человека с выделенными мышцами и гантелями, не скриншот.",
+          "ro": "Ilustrație conceptuală: model 3D al corpului cu mușchi evidențiați și gantere, nu captură de ecran."
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Web: Node.js 22+. iOS 18+. Android 12+, OpenGL ES 3.",
+          "start": "Прежде чем пробовать библиотеку, откройте оригинальную веб-демоверсию.",
+          "ready": "Упражнение открывается, движение воспроизводится, доступные сравнения выбираются.",
+          "steps": [
+            "Разработчик фитнес-приложения находит сгибание руки с гантелью в каталоге и выбирает нужную модель тела.",
+            "Плеер строит движение в реальном времени из небольшого файла. Пользователь меняет ракурс, скорость и подсветку мышц.",
+            "Плеер позволяет показать одну из описанных ошибок и сравнить её с задуманным движением. Результат оценивает человек; иллюстрация не подтверждает правильность техники."
+          ],
+          "input": "Выберите одно упражнение и одну модель. Подключите плеер и нужные файлы данных. Проверьте воспроизведение, скорость, выделение мышц и сравнение с доступной ошибкой. Ожидаемый результат — интерактивный 3D-экран вместо видеофайла.",
+          "expected": "Интерактивный 3D-экран упражнения, а не видеофайл.",
+          "help": "Если модель или движение не загрузились, проверьте структуру папки data и пути к файлам. На iOS и Android уточните требования платформы и наличие нужных ресурсов."
+        },
+        "en": {
+          "needs": "Web: Node.js 22+. iOS 18+. Android 12+, OpenGL ES 3.",
+          "start": "Open the original browser demo before deciding whether to trial the library.",
+          "ready": "The exercise opens, the movement plays and available comparisons can be selected.",
+          "steps": [
+            "A fitness-app developer selects a dumbbell curl from the exercise catalog and picks the desired body model.",
+            "The player draws motion in real time from a compact motion file. The user can adjust the view, speed and muscle focus.",
+            "The player can display a documented form mistake and the intended movement for comparison. A human reviews the result; the illustration does not establish correct form."
+          ],
+          "input": "Choose one exercise and one model. Embed the player and the required data. Check playback, speed, muscle display and one available mistake comparison. The expected result is an interactive 3D screen, not a video file.",
+          "expected": "Interactive 3D exercise screen, not a video file.",
+          "help": "If a model or movement is missing, first check the data directory structure and file paths. For iOS or Android, check the platform requirements and included assets."
+        },
+        "ro": {
+          "needs": "Web: Node.js 22+. iOS 18+. Android 12+, OpenGL ES 3.",
+          "start": "Deschide demonstrația web originală înainte de a decide dacă testezi biblioteca.",
+          "ready": "Exercițiul se deschide, mișcarea este redată și comparațiile disponibile pot fi selectate.",
+          "steps": [
+            "Dezvoltatorul unei aplicații de fitness alege flexia brațului cu gantera din catalog și selectează modelul corpului.",
+            "Playerul redă mișcarea în timp real dintr-un fișier compact. Utilizatorul schimbă unghiul de vedere, viteza și mușchii evidențiați.",
+            "Playerul poate afișa o greșeală documentată și mișcarea propusă pentru comparație. O persoană evaluează rezultatul; ilustrația nu confirmă corectitudinea tehnicii."
+          ],
+          "input": "Alege un exercițiu și un model. Integrează playerul cu fișierele necesare. Verifică redarea, viteza, evidențierea mușchilor și comparația cu o greșeală disponibilă. Rezultatul așteptat este un ecran 3D interactiv, nu un fișier video.",
+          "expected": "Ecran interactiv cu exerciții 3D, nu fișier video.",
+          "help": "Dacă un model sau o mișcare nu se încarcă, verifică mai întâi structura directorului data și căile fișierelor. Pe iOS și Android verifică cerințele platformei și resursele incluse."
+        }
+      }
     }
   ],
   "categories": [
@@ -8467,7 +8592,8 @@
         "openai-developers",
         "build-ios-apps",
         "build-macos-apps",
-        "sculta"
+        "sculta",
+        "talktofit"
       ],
       "sections": [
         {
@@ -8549,7 +8675,8 @@
             "mcp-use",
             "openui",
             "context-mode",
-            "sculta"
+            "sculta",
+            "talktofit"
           ],
           "imageFrom": "development"
         }
@@ -9973,7 +10100,8 @@
             "animation-handbook",
             "img2threejs",
             "openui",
-            "sculta"
+            "sculta",
+            "talktofit"
           ]
         }
       ]

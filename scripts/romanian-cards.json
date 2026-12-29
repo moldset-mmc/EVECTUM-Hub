@@ -400,5 +400,11 @@
     "how": "DeskDive este scris în Rust. Documentația descrie captura ecranului, acțiunile cu mouse-ul și tastatura și conectarea prin MCP pentru Windows, macOS și Linux.",
     "example": "Un posibil test ulterior: inspectează un formular fictiv într-un mediu izolat, cere confirmarea unei singure acțiuni și verifică starea rezultată. Este un exemplu propus, nu un rezultat al testării.",
     "tip": "Nu instala încă. Consultă versiunea fixată, așteaptă remedierea zbus, repetă auditul dependențelor și pregătește un mediu izolat, fără conturi sau date reale."
+  },
+  "talktofit": {
+    "lead": "O bibliotecă deschisă cu 682 de exerciții și modele 3D masculine și feminine. Rotește modelul, încetinește mișcarea, evidențiază mușchii și compară tehnica, fără înregistrări video.",
+    "how": "O bibliotecă deschisă cu 682 de exerciții și modele 3D masculine și feminine. Rotește modelul, încetinește mișcarea, evidențiază mușchii și compară tehnica, fără înregistrări video.",
+    "example": "Alege un exercițiu și un model. Integrează playerul cu fișierele necesare. Verifică redarea, viteza, evidențierea mușchilor și comparația cu o greșeală disponibilă. Rezultatul așteptat este un ecran 3D interactiv, nu un fișier video.",
+    "tip": "Deschide demonstrația web originală înainte de a decide dacă testezi biblioteca."
   }
 }

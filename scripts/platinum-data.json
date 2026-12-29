@@ -88,7 +88,8 @@
     "hyperframes": "assets/platinum/hyperframes.webp",
     "impeccable": "assets/platinum/impeccable.webp",
     "sculta": "assets/platinum/sculta.webp",
-    "deskdive": "assets/platinum/deskdive.webp"
+    "deskdive": "assets/platinum/deskdive.webp",
+    "talktofit": "assets/platinum/talktofit.webp"
   },
   "categories": [
     {
@@ -167,7 +168,8 @@
             "mcp-use",
             "openui",
             "context-mode",
-            "sculta"
+            "sculta",
+            "talktofit"
           ]
         }
       ],
@@ -191,7 +193,8 @@
         "openai-developers",
         "build-ios-apps",
         "build-macos-apps",
-        "sculta"
+        "sculta",
+        "talktofit"
       ]
     },
     {
@@ -12257,6 +12260,219 @@
           "ro": "Ilustrație conceptuală: monitor, lentilă optică și buton de confirmare, nu o captură DeskDive."
         }
       }
+    },
+    {
+      "id": "talktofit",
+      "name": "TalktoFit 3D Exercises",
+      "art": "talktofit",
+      "poster": "talktofit",
+      "status": {
+        "en": "Documentation reviewed · Not tested",
+        "ru": "Документация проверена · Не испытано",
+        "ro": "Documentație verificată · Netestat"
+      },
+      "meta": "EH-000088 · MIT",
+      "type": {
+        "en": "3D exercise animation library",
+        "ru": "Библиотека 3D-анимаций упражнений",
+        "ro": "Bibliotecă de animații 3D pentru exerciții"
+      },
+      "lead": {
+        "en": "Bring 3D exercise animations into your app",
+        "ru": "3D-упражнения для ваших приложений",
+        "ro": "Exerciții 3D pentru aplicațiile tale"
+      },
+      "desc": {
+        "en": "An open library of 682 exercises with male and female 3D models. Turn the model, slow down the movement, highlight muscles and compare technique — without streaming video.",
+        "ru": "Открытая библиотека из 682 упражнений с мужской и женской 3D-моделями. Можно вращать модель, замедлять движение, выделять мышцы и сравнивать технику. Видеозаписи не нужны.",
+        "ro": "O bibliotecă deschisă cu 682 de exerciții și modele 3D masculine și feminine. Rotește modelul, încetinește mișcarea, evidențiază mușchii și compară tehnica, fără înregistrări video."
+      },
+      "repo": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "route": "design-development/prototyping/talktofit",
+      "categories": [
+        "development"
+      ],
+      "evidence": {
+        "en": "EVECTUM reviewed the upstream README, LICENSE, package metadata and provenance. No local installation, platform test or independent movement validation has been performed.",
+        "ru": "Изучены README, LICENSE, метаданные пакета и описание происхождения материалов. Локальная установка, испытания на устройствах и независимая проверка движений не проводились.",
+        "ro": "EVECTUM a consultat README, LICENSE, metadatele pachetului și proveniența materialelor. Nu am instalat proiectul, nu am testat dispozitivele și nu am validat independent mișcările."
+      },
+      "overview": [
+        {
+          "title": {
+            "en": "Choose an exercise",
+            "ru": "Выбрать упражнение",
+            "ro": "Alege exercițiul"
+          },
+          "desc": {
+            "en": "A fitness-app developer selects a dumbbell curl from the exercise catalog and picks the desired body model.",
+            "ru": "Разработчик фитнес-приложения находит сгибание руки с гантелью в каталоге и выбирает нужную модель тела.",
+            "ro": "Dezvoltatorul unei aplicații de fitness alege flexia brațului cu gantera din catalog și selectează modelul corpului."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "View the motion",
+            "ru": "Посмотреть движение",
+            "ro": "Urmărește mișcarea"
+          },
+          "desc": {
+            "en": "The player draws motion in real time from a compact motion file. The user can adjust the view, speed and muscle focus.",
+            "ru": "Плеер строит движение в реальном времени из небольшого файла. Пользователь меняет ракурс, скорость и подсветку мышц.",
+            "ro": "Playerul redă mișcarea în timp real dintr-un fișier compact. Utilizatorul schimbă unghiul de vedere, viteza și mușchii evidențiați."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Compare technique",
+            "ru": "Сравнить технику",
+            "ro": "Compară tehnica"
+          },
+          "desc": {
+            "en": "The player can display a documented form mistake and the intended movement for comparison. A human reviews the result; the illustration does not establish correct form.",
+            "ru": "Плеер позволяет показать одну из описанных ошибок и сравнить её с задуманным движением. Результат оценивает человек; иллюстрация не подтверждает правильность техники.",
+            "ro": "Playerul poate afișa o greșeală documentată și mișcarea propusă pentru comparație. O persoană evaluează rezultatul; ilustrația nu confirmă corectitudinea tehnicii."
+          },
+          "kind": "document"
+        }
+      ],
+      "setup": [
+        {
+          "title": {
+            "en": "Web",
+            "ru": "Web",
+            "ro": "Web"
+          },
+          "desc": {
+            "en": "Open the original hosted demo first. For a local trial, the README requires Node.js 22 or later. Use an isolated project; review dependencies before installing. The author documents these commands:",
+            "ru": "Сначала откройте оригинальную веб-демоверсию. Для локальной пробы по README нужен Node.js 22 или новее. Используйте отдельный проект и проверьте зависимости до установки. Автор приводит такие команды:",
+            "ro": "Începe cu demonstrația web originală. Pentru testarea locală, README cere Node.js 22 sau o versiune mai nouă. Folosește un proiect separat și verifică dependențele înainte de instalare. Autorul indică aceste comenzi:"
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "iPhone",
+            "ru": "iPhone",
+            "ro": "iPhone"
+          },
+          "desc": {
+            "en": "iOS 18 or later. Add the GitHub repository as a Swift package from version 2.0.0 and include the data folder. The player uses RealityKit.",
+            "ru": "iOS 18 или новее. Подключите репозиторий как Swift-пакет начиная с версии 2.0.0 и добавьте папку data. Плеер использует RealityKit.",
+            "ro": "iOS 18 sau o versiune mai nouă. Adaugă depozitul ca pachet Swift începând cu versiunea 2.0.0 și include directorul data. Playerul folosește RealityKit."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Android",
+            "ru": "Android",
+            "ro": "Android"
+          },
+          "desc": {
+            "en": "Android 12 or later and OpenGL ES 3. Download the exercise-player.aar release artifact and include the data folder in the app assets. The author provides a Jetpack Compose example.",
+            "ru": "Android 12 или новее, OpenGL ES 3. Скачайте exercise-player.aar из релизов и добавьте папку data в ресурсы приложения. Автор приводит пример для Jetpack Compose.",
+            "ro": "Android 12 sau o versiune mai nouă, OpenGL ES 3. Descarcă exercise-player.aar din secțiunea Releases și include directorul data în resursele aplicației. Autorul oferă un exemplu Jetpack Compose."
+          },
+          "kind": "settings"
+        }
+      ],
+      "settings": [
+        {
+          "title": {
+            "en": "What to verify",
+            "ru": "Что проверить",
+            "ro": "Ce trebuie verificat"
+          },
+          "desc": {
+            "en": "Check movement on the intended screen, loading time and device support. Review any exercise explanation with a qualified professional before offering it to users.",
+            "ru": "Посмотрите движение на нужном экране, проверьте время загрузки и совместимость устройства. Прежде чем показывать объяснение упражнения пользователям, согласуйте его с квалифицированным специалистом.",
+            "ro": "Urmărește mișcarea pe ecranul vizat și verifică timpul de încărcare și compatibilitatea dispozitivului. Consultă un specialist calificat înainte de a prezenta explicația exercițiului utilizatorilor."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "If something fails",
+            "ru": "Если возникли проблемы",
+            "ro": "Dacă apar probleme"
+          },
+          "desc": {
+            "en": "If a model or movement is missing, first check the data directory structure and file paths. For iOS or Android, check the platform requirements and included assets.",
+            "ru": "Если модель или движение не загрузились, проверьте структуру папки data и пути к файлам. На iOS и Android уточните требования платформы и наличие нужных ресурсов.",
+            "ro": "Dacă un model sau o mișcare nu se încarcă, verifică mai întâi structura directorului data și căile fișierelor. Pe iOS și Android verifică cerințele platformei și resursele incluse."
+          },
+          "kind": "settings"
+        },
+        {
+          "title": {
+            "en": "Limits and licensing",
+            "ru": "Ограничения и лицензия",
+            "ro": "Limite și licență"
+          },
+          "desc": {
+            "en": "The animations are calculated from poses; the author notes occasional intersections with surfaces and mechanical transitions. Muscle colors are illustrative, not measurements. MIT covers the players, exercises and models; retain required notices, including Gym3D’s MIT notice when distributing its equipment. TalktoFit name and logo are excluded.",
+            "ru": "Движения рассчитываются по позам. Автор предупреждает о небольших пересечениях с поверхностями и механических переходах. Цвет мышц условный, это не измерение нагрузки. MIT распространяется на плееры, упражнения и модели; сохраняйте обязательные уведомления, включая MIT для оборудования Gym3D при его распространении. Название и логотип TalktoFit в лицензию не входят.",
+            "ro": "Mișcările sunt calculate din poziții. Autorul semnalează mici intersecții cu suprafețele și tranziții mecanice. Culorile mușchilor sunt orientative, nu măsurători. MIT acoperă playerele, exercițiile și modelele; păstrează notificările obligatorii, inclusiv licența MIT Gym3D dacă distribui echipamentele sale. Numele și sigla TalktoFit nu sunt incluse."
+          },
+          "kind": "settings"
+        }
+      ],
+      "example": [
+        {
+          "title": {
+            "en": "Choose an exercise",
+            "ru": "Выбрать упражнение",
+            "ro": "Alege exercițiul"
+          },
+          "desc": {
+            "en": "A fitness-app developer selects a dumbbell curl from the exercise catalog and picks the desired body model.",
+            "ru": "Разработчик фитнес-приложения находит сгибание руки с гантелью в каталоге и выбирает нужную модель тела.",
+            "ro": "Dezvoltatorul unei aplicații de fitness alege flexia brațului cu gantera din catalog și selectează modelul corpului."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "View the motion",
+            "ru": "Посмотреть движение",
+            "ro": "Urmărește mișcarea"
+          },
+          "desc": {
+            "en": "The player draws motion in real time from a compact motion file. The user can adjust the view, speed and muscle focus.",
+            "ru": "Плеер строит движение в реальном времени из небольшого файла. Пользователь меняет ракурс, скорость и подсветку мышц.",
+            "ro": "Playerul redă mișcarea în timp real dintr-un fișier compact. Utilizatorul schimbă unghiul de vedere, viteza și mușchii evidențiați."
+          },
+          "kind": "document"
+        },
+        {
+          "title": {
+            "en": "Compare technique",
+            "ru": "Сравнить технику",
+            "ro": "Compară tehnica"
+          },
+          "desc": {
+            "en": "The player can display a documented form mistake and the intended movement for comparison. A human reviews the result; the illustration does not establish correct form.",
+            "ru": "Плеер позволяет показать одну из описанных ошибок и сравнить её с задуманным движением. Результат оценивает человек; иллюстрация не подтверждает правильность техники.",
+            "ro": "Playerul poate afișa o greșeală documentată și mișcarea propusă pentru comparație. O persoană evaluează rezultatul; ilustrația nu confirmă corectitudinea tehnicii."
+          },
+          "kind": "document"
+        }
+      ],
+      "visual": {
+        "src": "assets/platinum/talktofit.webp",
+        "small": "assets/platinum/talktofit-768.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "en": "Concept artwork: a 3D exercise mannequin with highlighted muscle areas and weights, not a screenshot.",
+          "ru": "Концепт-иллюстрация: 3D-модель человека с выделенными мышцами и гантелями, не скриншот.",
+          "ro": "Ilustrație conceptuală: model 3D al corpului cu mușchi evidențiați și gantere, nu captură de ecran."
+        }
+      }
     }
   ],
   "icons": {
@@ -12663,6 +12879,10 @@
       "height": 1024
     },
     "deskdive": {
+      "width": 1536,
+      "height": 1024
+    },
+    "talktofit": {
       "width": 1536,
       "height": 1024
     }

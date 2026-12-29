@@ -1734,5 +1734,38 @@
       "ru": "Концептуальная иллюстрация: монитор, оптическая линза и кнопка подтверждения; не скриншот DeskDive.",
       "ro": "Ilustrație conceptuală: monitor, lentilă optică și buton de confirmare, nu o captură DeskDive."
     }
+  },
+  "talktofit": {
+    "terms": {
+      "en": [
+        "TalktoFit",
+        "3D exercise",
+        "fitness app",
+        "muscle anatomy",
+        "exercise animation",
+        "EH-000088"
+      ],
+      "ru": [
+        "TalktoFit",
+        "3D-упражнения",
+        "фитнес-приложение",
+        "мышцы",
+        "анимация упражнений",
+        "EH-000088"
+      ],
+      "ro": [
+        "TalktoFit",
+        "exerciții 3D",
+        "aplicație fitness",
+        "mușchi",
+        "animații exerciții",
+        "EH-000088"
+      ]
+    },
+    "art": {
+      "en": "Concept artwork: a 3D exercise mannequin with highlighted muscle areas and weights, not a screenshot.",
+      "ru": "Концепт-иллюстрация: 3D-модель человека с выделенными мышцами и гантелями, не скриншот.",
+      "ro": "Ilustrație conceptuală: model 3D al corpului cu mușchi evidențiați și gantere, nu captură de ecran."
+    }
   }
 }

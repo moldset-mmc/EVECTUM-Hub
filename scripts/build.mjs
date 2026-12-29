@@ -172,6 +172,7 @@ await import("./impeccable-card.mjs");
 await import("./sculta-card.mjs");
 publishCopy(writeCatalogIndex());
 execFileSync('python3',['scripts/evoice/render.py'],{stdio:'inherit'});
+for(const lang of catalog.languages){const pre=lang==='en'?'':lang+'/'; const path='docs/'+pre+'collections/design-development/prototyping/talktofit/index.html'; writeFileSync(path,readFileSync(new URL('./talktofit/'+lang+'.html',import.meta.url),'utf8'));}
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
 
 

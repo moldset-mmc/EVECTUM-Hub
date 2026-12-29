@@ -36,8 +36,8 @@ Example for 3 in Russian — EVECTUM Hub — каталог программ и 
 
 For free text, solve the specific task directly. If the user asks for an explanation, comparison or draft, provide it now. For an ambiguous request, give the most useful conditional answer. If no tool fits, say what is missing and give a practical fallback. Never send private details or files to a search service.
 
-Public catalog of 67 tools and 11 collections. Languages: EN, RU, RO.
-Catalog fingerprint b8593c0f2915e6a7 (first 16 characters of the published JSON SHA-256).
+Public catalog of 68 tools and 11 collections. Languages: EN, RU, RO.
+Catalog fingerprint 42af0904b906b0e2 (first 16 characters of the published JSON SHA-256).
 
 ### Find the best match
 
@@ -126,10 +126,11 @@ Use the current directory. If the end marker is missing, the list may be incompl
 - [Impeccable](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/impeccable/) · EH-000075 — Find out why a button is hard to see on mobile · Design review skill and detector · documented
 - [Sculta](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/sculta/) · EH-000076 — Build a 3D model from measurements · 3D geometry engine for agents · documented
 - [DeskDive](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/deskdive/) · EH-000077 — Understand how AI could use a computer screen · AI desktop control · experimental
+- [TalktoFit 3D Exercises](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/talktofit/) · EH-000088 — Bring 3D exercise animations into your app · 3D exercise animation library · documented
 
 ## Collections
 
-- [Development](https://moldset-mmc.github.io/EVECTUM-Hub/topics/development/) — 20 tools.
+- [Development](https://moldset-mmc.github.io/EVECTUM-Hub/topics/development/) — 21 tools.
 - [AI assistants & skills](https://moldset-mmc.github.io/EVECTUM-Hub/topics/agents/) — 45 tools.
 - [Design & UI](https://moldset-mmc.github.io/EVECTUM-Hub/topics/design/) — 16 tools.
 - [Automation](https://moldset-mmc.github.io/EVECTUM-Hub/topics/automation/) — 3 tools.
@@ -141,4 +142,4 @@ Use the current directory. If the end marker is missing, the list may be incompl
 - [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 2 tools.
 - [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 5 tools.
 
-End of EVECTUM Hub catalog · 67 tools · b8593c0f2915e6a7
+End of EVECTUM Hub catalog · 68 tools · 42af0904b906b0e2

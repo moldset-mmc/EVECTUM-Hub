@@ -1555,5 +1555,36 @@
         "ro": "Sursa oficială"
       }
     }
+  },
+  "talktofit": {
+    "task": {
+      "en": "Bring 3D exercise animations into your app",
+      "ru": "3D-упражнения для ваших приложений",
+      "ro": "Exerciții 3D pentru aplicațiile tale"
+    },
+    "description": {
+      "en": "An open library of 682 exercises with male and female 3D models. Turn the model, slow down the movement, highlight muscles and compare technique — without streaming video.",
+      "ru": "Открытая библиотека из 682 упражнений с мужской и женской 3D-моделями. Можно вращать модель, замедлять движение, выделять мышцы и сравнивать технику. Видеозаписи не нужны.",
+      "ro": "O bibliotecă deschisă cu 682 de exerciții și modele 3D masculine și feminine. Rotește modelul, încetinește mișcarea, evidențiază mușchii și compară tehnica, fără înregistrări video."
+    },
+    "prompt": {
+      "en": "Choose one exercise and one model. Embed the player and the required data. Check playback, speed, muscle display and one available mistake comparison. The expected result is an interactive 3D screen, not a video file.",
+      "ru": "Выберите одно упражнение и одну модель. Подключите плеер и нужные файлы данных. Проверьте воспроизведение, скорость, выделение мышц и сравнение с доступной ошибкой. Ожидаемый результат — интерактивный 3D-экран вместо видеофайла.",
+      "ro": "Alege un exercițiu și un model. Integrează playerul cu fișierele necesare. Verifică redarea, viteza, evidențierea mușchilor și comparația cu o greșeală disponibilă. Rezultatul așteptat este un ecran 3D interactiv, nu un fișier video."
+    },
+    "reviewLabel": {
+      "en": "Documentation reviewed · Not tested",
+      "ru": "Документация проверена · Не испытано",
+      "ro": "Documentație verificată · Netestat"
+    },
+    "preserveDescription": true,
+    "open": {
+      "url": "https://cihataykas.github.io/talktofit-3d-exercises/",
+      "label": {
+        "en": "Open original demo",
+        "ru": "Открыть оригинальную демоверсию",
+        "ro": "Deschide demonstrația originală"
+      }
+    }
   }
 }
