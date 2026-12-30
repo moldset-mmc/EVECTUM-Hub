@@ -236,6 +236,134 @@ function matchStack(query, items, lang) {
   });
 }
 
+// Suggestions are local. Catalog IDs must resolve in the current validated snapshot.
+function smartMatch(query,items,lang,choice){
+ const rows=matchStack(query,items,lang);
+ const tr=(ru,ro,en)=>({ru,ro,en})[lang];
+ const clean=s=>String(s).toLowerCase().normalize('NFD').replace(/и\u0306/g,'й').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const q=clean(query), words=q.split(' '), key=q.replaceAll(' ','');
+ if(!q||/^(?:(?:eh|ен|ех) *)?\d+$/.test(q))return rows;
+ const dictionary=new Map(items.map(x=>[x.id,x]));
+ const exact=x=>[x.name,x.id,...(x.aliases||[])].some(s=>clean(s).replaceAll(' ','')===key);
+ if(rows.length && (items.some(exact)||rows.some(r=>dictionary.get(r.id)?.stackProfile)||/(?:^| )(?:eh|ен|ех) *\d+/.test(q)))return rows;
+ const hit=pattern=>words.some(w=>pattern.test(w));
+ const memory=hit(/^(памят|запомн|помни|забыва|контекст|воспомин|memory|memori|remember|context|retin|amint)/);
+ const zip=hit(/^(zip$|rar$|7z$|unzip|разархив|заархив|архивир|распак|упакова|сжат|сжать|сжима|архиватор|dezarhiv|comprim|compress|unpack)/);
+ const archive=hit(/^(архив|архивы|arhiv|archiv)/);
+ const pc=hit(/^(озу$|ram$|оперативн|компьют|ноутбук|windows|виндов|диск|пк$|laptop|computer|calculator|disk|storage)/);
+ const study=hit(/^(учеб|учить|запомнить|урок|экзамен|школ|студент|study|learn|exam|invat)/);
+ const fallbackTitle=tr('С чего начать','Primii pași','Where to start');
+ const sets={
+  docs:[tr('Документы','Documente','Documents'),tr('Архив документов','Arhivă de documente','Document archive'),[
+   ['autorag',tr('Поиск в архиве','Căutare în arhivă','Archive search'),tr('Найти нужный фрагмент и указать источник.','Găsește pasajul relevant și indică sursa.','Find a relevant passage and cite its source.')],
+   ['zotero',tr('Библиотека PDF','Bibliotecă PDF','PDF library'),tr('Проверить цитату по оригиналу PDF.','Verifică citatul în PDF-ul original.','Check a quote against the original PDF.')],
+   ['diagram-design',tr('Структура','Structură','Structure'),tr('Показать на схеме, как разложить материалы.','Propune o schemă de organizare a materialelor.','Map out how to organize the files.')]
+  ]],
+  zip:['ZIP / RAR',tr('ZIP и RAR','ZIP și RAR','ZIP and RAR'),[
+   ['ponytail',tr('Выбор способа','Metodă','Method'),tr('Уточнить формат и проверить, хватит ли средств системы.','Verifică formatul și opțiunile sistemului.','Check the format and built-in options.')],
+   ['superpowers',tr('Проверка','Test','Test'),tr('Проверить распаковку на копии, сохранив оригиналы.','Testează pe o copie și păstrează originalele.','Test on a copy and keep all originals.')]
+  ],tr('Это план работы. Нужен отдельный архиватор или функция системы.','Este un plan. Folosește un arhivator sau o funcție a sistemului.','This is a plan. Use a separate archive utility or a built-in feature.')],
+  project:[tr('Проект','Proiect','Project'),tr('Память проекта','Memoria proiectului','Project memory'),[
+   ['autorag',tr('Поиск по проекту','Căutare în proiect','Project search'),tr('Найти прошлые решения в сохранённых документах.','Caută deciziile anterioare în documentele salvate.','Find past decisions in saved documents.')],
+   ['context-mode',tr('Контекст ИИ','Context AI','AI context'),tr('Выбрать нужные строки из длинных журналов для ИИ.','Selectează pentru AI fragmente relevante din jurnale.','Extract relevant log entries for the AI.')]
+  ],tr('Уточни, где хранится история. Эти инструменты сами по себе не обеспечивают постоянную память.','Întreabă unde se păstrează istoricul. Aceste instrumente nu asigură singure memorie persistentă.','Check where history is stored. These tools alone do not provide persistent memory.')],
+  pc:[tr('Компьютер','PC','Computer'),tr('Память компьютера','Memoria PC-ului','Computer memory'),[
+   ['ponytail',tr('Диагностика','Diagnostic','Diagnosis'),tr('Уточнить, не хватает ОЗУ или места на диске.','Verifică dacă lipsește RAM sau spațiu pe disc.','Check whether RAM or disk space is low.')],
+   ['optimizerduck',tr('Windows','Windows','Windows'),tr('Проверить список автозагрузки Windows.','Verifică aplicațiile care pornesc cu Windows.','Review Windows startup apps.')]
+  ]],
+  study:[tr('Учёба','Studiu','Study'),tr('Как запомнить','Cum să reții','Study aids'),[
+   ['explainroo',tr('Объяснение','Explicație','Explanation'),tr('Объяснить тему на наглядном примере.','Explică subiectul printr-un exemplu vizual.','Explain with a visual example.')],
+   ['diagram-design',tr('Схема','Diagramă','Diagram'),tr('Связать ключевые понятия на одной схеме.','Leagă ideile principale într-o diagramă.','Connect key concepts in one diagram.')]
+  ]],
+  start:['',fallbackTitle,[
+   ['ouroboros',tr('Цель','Obiectiv','Goal'),tr('Уточнить одним вопросом, какой результат нужен.','Clarifică rezultatul dorit cu o întrebare.','Ask one question about the desired outcome.')],
+   ['ponytail',tr('Первый шаг','Primul pas','First step'),tr('Предложить простой первый шаг с тем, что уже есть.','Propune un prim pas cu resursele disponibile.','Suggest a first step using existing resources.')]
+  ],tr('Подбор предварительный. Сначала уточни цель.','Recomandare preliminară. Clarifică scopul.','These are starting points. Clarify the goal first.')]
+ };
+ function group(k,choices=[]){
+  const [label,topic,steps,note]=sets[k];
+  const out=steps.filter(([id])=>dictionary.has(id)).map(([id,role,why])=>({id,role,why}));
+  return Object.assign(out,{kind:k==='start'?'starter':'related',topic,note,selected:k,choices:choices.filter(x=>sets[x][2].some(([id])=>dictionary.has(id))).map(x=>[x,sets[x][0]])});
+ }
+ const archiveKeys=['docs','zip'],memoryKeys=['project','pc','study'];
+ if(zip||archive && !memory){
+  const k=archiveKeys.includes(choice)?choice:zip?'zip':'docs';
+  if(!rows.length||choice||zip||rows[0].id==='autorag')return group(k,archiveKeys);
+ }
+ if(memory||hit(/^(озу|ram)$/)){
+  const k=memoryKeys.includes(choice)?choice:pc?'pc':study&&!hit(/^(проект|project|proiect)/)?'study':'project';
+  if(!rows.length||choice||pc||study||['openai-developers','autorag','optimizerduck','diagram-design'].includes(rows[0].id))return group(k,memoryKeys);
+ }
+ if(rows[0]?.id==='animation-handbook'&&/продвиж.*(?:соц|сет|канал|бренд|инстаграм)/.test(q))return related(matchStack('реклама',items,lang));
+ if(rows.length)return rows;
+ if(/^(?:eh|ех|ен)\s*\d/.test(q)||!/[\p{L}]{2}/u.test(q)||/(.)\1{8}/u.test(q)||(!q.includes(' ') && !/[аеёиоуыэюяaeiou]/.test(q)&&q.length>5))return [];
+ // Recognize everyday tasks even without a tool name. Reuse existing, localized stacks.
+ const topics=[
+  [/^(кино|мульт|съемк|снимать|сня[лть]|виде|видос|сценар|риелс|шортс|тикток|ютуб|movie|cinema|shoot|filma|youtube|tiktok|reel)/,'фильм'],
+  [/^(записать|разговор|расшифр|диктофон|продикт|транскри|transcri|dicta|dictio)/,'диктовка'],
+  [/^(речь|читать|прочита|начита|озвуч|дубляж|narrat|dublaj)/,'озвучка'],
+  [/^(песн|мелоди|музык|шум|music|muzic|podcast|подкаст)/,'звук'],
+  [/^(визитк|магазин|витрин|портфолио|страничк|визиточ|лендос|businesscard|portofoliu|portfolio|magazin)/,'сайт для телефона'],
+  [/^(фото|картин|рисун|изображ|логотип|баннер|афиш|красив|красот|оформ|photo|imagin|image|picture|foto|logo|poster)/,'дизайн'],
+  [/^(заявк|заказ|звонк|звонок|лид|заказчик|контакт|дилер|база|учет|orders?|leads?|comenz|cerer|evident)/,'CRM'],
+  [/^(продвиж|рекла|покупател|клиент|привле|пост|контент|соцсет|инстаг|прода|продав|продам|бренд|раскрут|промо|smm|insta|facebook|brand|promov|social|customers?|client|sell|attract|promot)/,'реклама'],
+  [/^(бот|чат|мессендж|ватсап|вотсап|телег|отвеч|ответы|сообщени|переписк|поддержк|консультант|whats|chat|mesaj|raspund|reply)/,'чат бот'],
+  [/^(робот|автоматиз|автоматич|рутин|соедин|связать|синхрон|автоответ|automat|connect|sync|conect)/,'интеграция'],
+  [/^(цен[аыу]|деньг|бюджет|бухгал|табли|цифр|прибыл|смет|трат|затрат|стоимост|доход|расход|оплат|отчет|отч[её]т|график|счет|анализ|посчита|расчет|зарплат|выгод|cost|pret|financ|budget|buget|price|report|raport|sales|bani|money)/,'анализ данных'],
+  [/^(презентац|слайд|доклад|показать|демонстр|presentation|prezentar|slide|demo)/,'демонстрация видео'],
+  [/^(текст|письм|написа|сочин|редакт|перевод|перевес|объявлен|почт|рассыл|формулир|резюме|описан|стать|книг|поздрав|напиш|mail|text|write|writin|scrie|traduc|translat|letter)/,'письмо'],
+  [/^(файл|папк|каталог|хран|сохран|поиск|найти|договор|библиотек|бэкап|бекап|копи|истори|знани|заметк|пдф|отскан|file|folder|backup|library|bibliotec|fisier|dosar|notes?|search|caut)/,'документы'],
+  [/^(план|бизнес|идеи|идея|запуск|придум|организ|проект|нача|стратег|поряд|разобр|сложн|процесс|управл|расписан|работ|улучш|productiv|plan|project|proiect|ordine|business|afacer|organiz|idea|idee)/,'техническое задание'],
+  [/^(компьютер|виндо|пк$|ноутбук|тормоз|ускорить|завис|чистка|очистить|computer|pc$|laptop)/,'windows'],
+  [/^(исправ|почин|полом|баг|ошиб|сбой|провер|broken|bug|error|eroar|repar)/,'тест'],
+  [/^(програм|прилож|код$|сервис|софт|разработ|app$|aplicati|code|software)/,'написать код'],
+  [/^(ии$|нейросет|искусствен|интеллект|модель|ассист|ai$|gpt|llm)/,'помощник']
+ ];
+ function related(result){
+  if(!result.length)return group('start');
+  return Object.assign(result,{kind:'related',topic:tr('По вашей теме','Pe această temă','Related tools'),note:tr('Подбор по близкой теме. Перед началом проверь, подходят ли инструменты для этой задачи.','Verifică dacă instrumentele sugerate se potrivesc sarcinii.','Check that the related tools suit the actual task first.')});
+ }
+ if(/карт[ау] де визит|carte de vizita|business card|визитн.*карточ/.test(q))return related(matchStack('сайт для телефона',items,lang));
+ if(/больше клиент|больше заказ|новых клиент|привле.*лид|more clients|mai multi clienti/.test(q))return related(matchStack('реклама',items,lang));
+ if(study||hit(/^(учиться|объясн|обуч|изуч|науч|понять|курс|school|explain|explic)/))return group('study');
+ for(const [pattern,seed] of topics)if(hit(pattern))return related(matchStack(seed,items,lang));
+ // One insertion, deletion, substitution or adjacent swap, restricted to comparable terms.
+ function near(a,b){
+  if(a===b)return true;
+  if(Math.min(a.length,b.length)<4||Math.max(a.length,b.length)<5||Math.abs(a.length-b.length)>1||Math.max(a.length,b.length)>32)return false;
+  if(a.length>b.length)return near(b,a);
+  let i=0;while(i<a.length&&a[i]===b[i])i++;
+  if(a.length!==b.length)return a.slice(i)===b.slice(i+1);
+  return a.slice(i+1)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
+ }
+ const tokens=[...new Set(words.filter(w=>w.length>=3&&!/^(хочу|нужно|надо|сдела|созда|помог|пожалуй|чтобы|мне|как$|для$|или$|из$|это$|нужн|можно|какой|нибудь|совет|какая|свою|будет|есть|мой$|моя$|мои$|какой|через|make|want|help|create|with|the$|for$|how$|vreau|pentru|fac$)/.test(w)))].slice(0,28);
+ for(const w of tokens)for(const term of ['архив','память','фильм','видео','диктовка','реклама','таблица','дизайн','документы','интеграция','маркетинг','текст','презентация','archive','memory','movie','film','memorie','arhiva','website']){
+  if(w!==term&&near(w,term))return smartMatch(term,items,lang);
+ }
+ const stem=w=>w.replace(/(?:иями|ами|ями|ого|ому|ой|ей|ах|ях|ов|ев|ом|ем|ая|ые|ый|ие|ую|ть|а|у|ом|ы|и|е|я|ing|ed|s)$/,'');
+ const scores=[];
+ if(tokens.length)for(const x of items){
+  const titles=[x.name,x.id,...(x.aliases||[])].map(clean), hints=[...Object.values(x.tasks||{}).flat(),...Object.values(x.stackProfile?.queries||{}).flat()].map(clean);
+  const names=titles.flatMap(s=>s.split(' ')),terms=hints.flatMap(s=>s.split(' '));
+  let score=0;
+  for(const w of tokens){
+   const base=stem(w);
+   if(titles.some(s=>near(w,s))&&w.length>=5)score+=12;
+   else if(names.includes(w))score+=7;
+   else if(terms.includes(w))score+=w.length>=5?4:2;
+   else if(base.length>=4&&terms.some(t=>stem(t)===base))score+=4;
+   else if(w.length>=6&&terms.some(t=>near(w,t)))score+=3;
+  }
+  if(score>=4)scores.push({x,score});
+ }
+ scores.sort((a,b)=>b.score-a.score);
+ if(scores.length){
+  const chosen=scores.filter(v=>v.score>=.7*scores[0].score).slice(0,3);
+  return related(chosen.map(({x})=>({id:x.id,role:x.stackProfile?.role?.[lang]||tr('По теме','Sugestie','Related tool'),why:x.stackProfile?.why?.[lang]||x.tasks?.[lang]?.[0]||x.name})));
+ }
+ return group('start');
+}
+
 const {items,topics,nav,promptTemplate,artwork,logo}=window.EH_PUBLIC;
 const params=new URLSearchParams(location.search);
 const live=location.protocol.startsWith('http')&&location.pathname.startsWith('/EVECTUM-Hub/');
@@ -317,7 +445,7 @@ function searchBox(q,home=false){
  <button class="go" type="submit" data-control="search">${findStack()} ${icon('right')}</button><div id="suggest" class="suggest" hidden></div></form>`;
 
  const ph=matchMedia('(max-width:385px)').matches?t('Задача или EH','Task or EH','Sarcină sau EH'):t('Задача, название или EH','Task, tool or EH number','Sarcină, nume sau EH');
- return `<form class="search" role="search" id="search">${icon('search')}<input autocomplete="off" spellcheck="false" enterkeyhint="search" type="search" id="q" data-control="query" maxlength="160" value="${esc(q)}" placeholder="${ph}" aria-label="${ph}"><button type="button" class="clear" data-act="clear" ${q?'':'hidden'} ${label(t('Очистить','Clear','Șterge'))}>${icon('close')}</button><button class="go" data-control="search" type="submit" ${label(t('Найти','Find','Caută'))}>${icon('right')}</button>${home?'<div class="suggest" id="suggest" hidden></div>':''}</form>`;
+ return `<form class="search" role="search" id="search">${icon('search')}<input autocomplete="off" spellcheck="false" enterkeyhint="search" type="search" id="q" data-control="query" maxlength="1200" value="${esc(q)}" placeholder="${ph}" aria-label="${ph}"><button type="button" class="clear" data-act="clear" ${q?'':'hidden'} ${label(t('Очистить','Clear','Șterge'))}>${icon('close')}</button><button class="go" data-control="search" type="submit" ${label(t('Найти','Find','Caută'))}>${icon('right')}</button>${home?'<div class="suggest" id="suggest" hidden></div>':''}</form>`;
 }
 const featured=['voice','impeccable','pencil','cinetic','animation-handbook','zotero','product-design','remotion','diagram-design','fwc-swiftui-skills','voicebox','ui-skills'].filter(id=>map.has(id));
 const caption=a=>val(a.tasks)[0];
@@ -405,8 +533,25 @@ function fill(){
  if(!$('#matches'))return;
  syncFilters();
  const isSaved=state.page==='saved',emptySaved=isSaved&&!saved.size,arr=results(state.q,state.cat,isSaved);
- $('#total').textContent=foundLabel()+' · '+arr.length;
- $('#matches').innerHTML=arr.length?`<div class="grid ${view}">${arr.map(card).join('')}</div>`:`<div class="empty">${icon(emptySaved?'bookmark':'search')}<h2>${emptySaved?t('Пока ничего не сохранено','Nothing saved yet','Nu ai salvat nimic încă'):t('Ничего не найдено','No results','Niciun rezultat')}</h2><p>${emptySaved?t('Нажмите на закладку на обложке, чтобы вернуться к инструменту позже.','Use the bookmark on a cover to keep a tool here.','Apasă pe marcajul de pe copertă ca să salvezi un instrument.'):t('Попробуйте другое название или сбросьте фильтры.','Try a different name or clear the filters.','Încearcă alt nume sau elimină filtrele.')}</p>${emptySaved?routeBtn('catalog',openLabel(),'primary'):`<button class="primary" data-act="reset">${t('Сбросить фильтры','Reset filters','Șterge filtrele')}</button>`}</div>`
+ // Preserve filters and bookmarks, never substitute a missing literal EH number.
+ let heading=foundLabel(),action='';
+ const request=state.q.trim();
+ if(request && !isSaved && !state.cat){
+  const picks=smartMatch(request,items,L);
+  if(picks.length){
+   const allPicks=picks.map(row=>map.get(row.id)).filter(Boolean);
+   if(!arr.length || picks.choices?.length){
+    const combined=[...new Set([...allPicks,...arr])];
+    if(sort==='az')combined.sort((a,b)=>a.name.localeCompare(b.name,L));
+    if(sort==='id')combined.sort((a,b)=>a.catalogId.localeCompare(b.catalogId));
+    arr.splice(0,arr.length,...combined);
+    heading=picks.topic||t('По вашей теме','Related tools','Pe această temă');
+   }
+   action=`<div class="tagrow"><button type="button" class="chip" data-query="${esc(request)}">${findStack()} ${icon('right')}</button></div>`;
+  }
+ }
+ $('#total').textContent=heading+' · '+arr.length;
+ $('#matches').innerHTML=arr.length?`${action}<div class="grid ${view}">${arr.map(card).join('')}</div>`:`<div class="empty">${icon(emptySaved?'bookmark':'search')}<h2>${emptySaved?t('Пока ничего не сохранено','Nothing saved yet','Nu ai salvat nimic încă'):t('Ничего не найдено','No results','Niciun rezultat')}</h2><p>${emptySaved?t('Нажмите на закладку на обложке, чтобы вернуться к инструменту позже.','Use the bookmark on a cover to keep a tool here.','Apasă pe marcajul de pe copertă ca să salvezi un instrument.'):t('Попробуйте другое название или сбросьте фильтры.','Try a different name or clear the filters.','Încearcă alt nume sau elimină filtrele.')}</p>${emptySaved?routeBtn('catalog',openLabel(),'primary'):`<button class="primary" data-act="reset">${t('Сбросить фильтры','Reset filters','Șterge filtrele')}</button>`}</div>`
 }
 function back(){return `<button class="back" data-act="back">${icon('left')}${backLabel()}</button>`}
 function collections(){return `<section class="wrap page"><h1>${names().topics}</h1><p class="info">${t('Выберите направление, чтобы увидеть подходящие инструменты.','Choose a topic to see the tools in it.','Alege un domeniu ca să vezi instrumentele potrivite.')}</p>${topicList()}</section>`}
@@ -473,7 +618,7 @@ function agentCommand(q,rows){
  ].join('\n\n')
 }
 function stackView(){
- const q=state.q,rows=matchStack(q,items,L);
+ const q=state.q,rows=smartMatch(q,items,L,state.meaning);
  const goBack=`<button class="back" data-act="back">${icon('left')}${t('К задаче','Back to task','La sarcină')}</button>`;
  if(!rows.length)return `<section class="wrap page stackpage">${goBack}<h1>${t('Стек не найден','No stack found','Nu am găsit un set')}</h1><p class="info">${esc(q)}</p><p>${t('Опишите, что должно получиться. Например, «Сайт для автосервиса» или «Видео с субтитрами».','Name the result you need. Try “Car repair website” or “Video with subtitles”.','Descrie rezultatul dorit. Încearcă „Site pentru service auto” sau „Video cu subtitrări”.')}</p><div class="actions"><button class="primary" data-act="back">${t('Изменить задачу','Edit task','Modifică sarcina')}</button>${routeBtn('catalog',openLabel())}</div></section>`;
  const n=rows.length;
@@ -482,9 +627,11 @@ function stackView(){
  return `<li class="stackitem"><a href="#guide/${id}" data-guide="${id}" data-instruction="1"><img src="${a.cover}" alt=""><span class="stackmeta"><span class="stackrole">${String(i+1).padStart(2,'0')} · ${esc(role)}</span><strong>${esc(a.name)}</strong></span><span class="reason">${esc(why)}</span><span class="readguide">${t('Инструкция','Open guide','Deschide ghidul')} ${icon('next')}</span></a>${saveButton(a)}</li>`
  }).join('');
  return `<section class="wrap page stackpage">${goBack}
- <div class="stackgrid"><div class="brief"><h1>${stackTitle()}</h1><p class="briefq">${esc(q)}</p>
+ <div class="stackgrid"><div class="brief"><h1>${esc(rows.topic||stackTitle())}</h1><p class="briefq">${esc(q)}</p>
+ ${rows.choices?.length>1?`<div class="tagrow">${rows.choices.map(([key,label])=>`<button class="chip" data-meaning="${key}" aria-pressed="${key===rows.selected}">${key===rows.selected?'✓ ':''}${esc(label)}</button>`).join('')}</div>`:''}
+ ${rows.selected==='zip'?`<p class="info">${esc(rows.note)}</p>`:''}
  <div class="composer"><button class="primary promptcopy" data-act="copy">${icon('copy')}${t('Скопировать промпт','Copy prompt','Copiază promptul')}</button>
- <details id="generated" ${state.expanded?'open':''}><summary>${t('Команда для агента','Agent instructions','Comanda pentru agent')} ${icon('down')}</summary><textarea readonly id="output" lang="${L}" aria-label="${t('Промпт','Prompt','Prompt')}">${esc(agentCommand(q,rows))}</textarea><button class="ghost" data-act="select">${t('Выделить весь текст','Select all','Selectează tot')}</button></details></div>
+ <details id="generated" ${state.expanded?'open':''}><summary>${t('Команда для агента','Agent instructions','Comanda pentru agent')} ${icon('down')}</summary><textarea readonly id="output" lang="${L}" aria-label="${t('Промпт','Prompt','Prompt')}">${esc(agentCommand([q,rows.topic,rows.note].filter(Boolean).join('\n'),rows))}</textarea><button class="ghost" data-act="select">${t('Выделить весь текст','Select all','Selectează tot')}</button></details></div>
  <p class="privacy">${t('Вставьте промпт в чат с агентом. Он проверит, какие программы доступны.','Paste the prompt into your agent chat to check which tools are available.','Lipește promptul în chatul cu agentul ca să verifice ce instrumente sunt disponibile.')}</p>
  </div>
  <div class="stackresults"><h2>${t('Программы','Tools','Instrumente')} <span>${n}</span></h2><ol class="stacklist">${li}</ol>
@@ -619,7 +766,7 @@ document.addEventListener('click',e=>{
  e.preventDefault();
  if(d.route==='prompt'&&(state.page==='stack'||state.page==='guide'&&trail[position-1]?.page==='stack'||state.page==='home'&&heroValue.trim())){
  const v=state.page==='stack'?state.q:state.page==='guide'?trail[position-1].q:heroValue.trim();
- if(matchStack(v,items,L).length){
+ if(smartMatch(v,items,L).length){
  if(state.page!=='stack')go('stack',{q:v,origin:state.page==='home'?'query':''});
  const box=$('#generated');box.open=true;box.querySelector('summary').focus({preventScroll:true});box.scrollIntoView({block:'start',behavior:'instant'});return
  }}
@@ -638,6 +785,10 @@ document.addEventListener('click',e=>{
 }
  if(d.save){save(d.save);return}
  if(d.cat){go('catalog',{cat:d.cat});return}
+ if(d.meaning && state.page==='stack'){
+  state.meaning=d.meaning; main.innerHTML=stackView();
+  all('[data-meaning]').find(el=>el.dataset.meaning===d.meaning)?.focus({preventScroll:true});return
+ }
  if(d.query){heroValue=d.query;go('stack',{q:d.query,origin:'query'});return}
  if('filter' in d){setCategory(d.filter);return}
  if(d.view){view=d.view;all('[data-view]').forEach(v=>{v.classList.toggle('active',v===b);v.setAttribute('aria-pressed',String(v===b))});fill();return}
@@ -756,7 +907,7 @@ function demoAction(act){
 
 if(!hash||hash==='catalog'||hash==='saved'){
  if(params.get('saved')==='1')state.page='saved';
- state.q=(params.get('q')||incoming?.name||'').slice(0,160);
+ state.q=(params.get('q')||incoming?.name||'').slice(0,1200);
  state.cat=initialCategory&&(!incoming||incoming.categories.includes(initialCategory.id))?initialCategory.id:'';
  if((state.q||state.cat)&&state.page==='home')state.page='catalog'
 }
