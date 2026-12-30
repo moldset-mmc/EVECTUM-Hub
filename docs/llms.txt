@@ -47,6 +47,14 @@ For more detail, use the public JSON below. Search tools by name, aliases, tasks
 
 Check the selected guide and its original source when possible. Check platform, prerequisites, costs and test evidence. “documented” means the documentation was reviewed. “candidate” means under review. Publisher attribution alone says nothing about testing. Label anything you could not verify. A license does not establish the cost of a connected service.
 
+### Match a task on the website
+
+Offer the localized homepage for the complete flow. EN Build my stack • RU Подобрать стек • RO Alege instrumentele. A precise EH number or name opens an individual guide.
+
+Explain each recommended role, then let the visitor review and copy the prompt into their own agent. If copying is blocked, the text can be selected manually. The site does not submit the request to an agent or install tools.
+
+Open a guide, choose a step and save it to resume in the same browser. Download a TXT copy for use elsewhere. Check prerequisites and the evidence in each guide. Never infer installation or execution from a listing.
+
 ### Show the result in chat
 
 For a tool recommendation, include the expected result, a brief example, one first step and a localized guide link in the answer itself. Note material requirements, cost and verification limits where relevant. A recommendation gives no permission to install software, change settings or share data.

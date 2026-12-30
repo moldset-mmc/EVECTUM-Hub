@@ -1,5 +1,24 @@
 # EVECTUM Hub
 
+[English](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Русский](https://moldset-mmc.github.io/EVECTUM-Hub/ru/) · [Română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/)
+
+**English** · Describe a task and choose **Build my stack**. See which tools you can use together, what each one does and where to start. Review the prompt, copy it into your agent’s chat, then save a guide at the step you reached or download a text copy.
+
+**Русский** · Опишите задачу и нажмите **«Подобрать стек»**. Вы увидите, какие программы можно использовать вместе и для чего нужна каждая. Скопируйте промпт в чат с агентом. Откройте инструкцию и сохраните её в закладках на нужном шаге или скачайте файл TXT.
+
+**Română** · Descrie ce vrei să faci și apasă **„Alege instrumentele”**. Vei vedea ce programe poți folosi împreună și la ce te ajută fiecare. Copiază promptul în conversația cu agentul tău. Salvează ghidul la pasul la care ai ajuns sau descarcă-l în format TXT.
+
+## Try the task flow
+
+1. Choose **iPhone site** or enter “Redesign a website for iPhone”. A matched task returns two to five distinct tools. An unknown task offers a way to refine the request or browse the [full catalog](https://moldset-mmc.github.io/EVECTUM-Hub/tools/).
+2. Open **Agent instructions**. Check the task, roles, EH numbers, guide links and original sources. Use **Copy prompt**. If clipboard access fails, the site selects the text for manual copying.
+3. Open a guide, select step two and choose **Save guide**. Go back to the same stack. Open **Saved** to resume the guide, or use **Download TXT** for a separate copy.
+4. For a known tool, enter its exact EH number. For example, `EH-000075` opens [Impeccable](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/impeccable/) directly.
+
+Matching runs in the browser using the public catalog and curated rules. EVECTUM Hub does not submit the task to an agent, install programs or check your device for them. The visitor chooses where to paste the prompt. Guides distinguish documented capabilities from verified tests. Demonstrations use sample data.
+
+Your current task may reset on reload. Bookmarks and reading steps use local browser storage when available. If storage is blocked, bookmarks last for the current tab. Catalog filters can appear in the URL. Keep sensitive information out of searches and shared links.
+
 ## Find tools and their artwork
 
 Start with [catalog-index.json](./catalog-index.json). One file covers every public tool and collection, with aliases, plain-language tasks, examples, source links and image captions in English, Russian and Romanian. Use the page URL for the reader’s language. Resolve requests for an illustration against its caption.
@@ -13,31 +32,29 @@ node scripts/find-tool.mjs --image --lang=ro "stilou de alamă"
 
 The same [published JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-index.json) and [short directory](https://moldset-mmc.github.io/EVECTUM-Hub/llms.txt) are available without a checkout.
 
-[Open the Platinum library (EN)](https://moldset-mmc.github.io/EVECTUM-Hub/) · [Открыть русскую версию](https://moldset-mmc.github.io/EVECTUM-Hub/ru/) · [Catalog în română](https://moldset-mmc.github.io/EVECTUM-Hub/ro/)
+## Maintain the website
 
-Find software, AI skills and practical guides by topic. Each guide explains what you can do with the tool, links to the original project and says what we checked. Demonstrations use sample data.
+The approved R3 homepages for English, Russian and Romanian share `docs/assets/hub-r2/`. The directory retains its historical name. The Platinum templates still serve the directory, collections and full guides. Keep their stable links and all eleven collection IDs.
 
-Каталог программ, навыков для ИИ и практических руководств. В карточке написано, для чего нужен инструмент, что мы проверили и где найти оригинал. В демонстрациях используются учебные данные.
+Start with the [product brief](./PRODUCT.md), [design rules](./DESIGN.md), [contributor instructions](./AGENTS.md) and [maintenance guide in Russian](./MAINTENANCE-RU.md). A new repository needs an original illustration, three localized guides, matching public records and a [task profile](./scripts/hub-redesign/stack-profiles.json). Check the whole path from a real task to the saved guide in every language.
 
-## Build
-
-Run the build with Node.js and Python 3. It generates the three editions and both copies of the discovery index from the public catalog.
+Run the build and validation from a clean checkout using Node.js and Python 3. The build runs release checks. See the maintenance guide for browser prerequisites, the reusable repository request and approval steps.
 
 ```sh
 node scripts/build.mjs
+python3 -B scripts/hub-redesign/check-release.py --full
 ```
 
-The original public product catalog and legacy guides are preserved. The eleven-category taxonomy is defined in `scripts/platinum-data.json`; `scripts/platinum.mjs` generates locale pages, collection routes and the E-Voice guide from the common body. CSS and runtime are maintained in `docs/assets/platinum/`.
-
+The build uses the public catalog and the collection model in `scripts/platinum-data.json`. It produces the localized pages and both copies of the discovery index. The final renderer writes the three R3 homepages and their shared catalog data. Keep the generated files aligned with their sources. Review the candidate before publishing.
 
 ## Guides added on 18 December 2026
 
-- [Decepticon](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/): an agent for authorized security testing. Apache-2.0.
-- [Context Mode](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/): keeps full tool output locally and returns selected evidence to a coding assistant. Elastic License 2.0; source-available with service restrictions.
+- [Decepticon](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/) is an agent for authorized security testing. Apache-2.0.
+- [Context Mode](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/) keeps full tool output locally and returns selected evidence to a coding assistant. Elastic License 2.0 makes the source available with service restrictions.
 - [OpenUI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/) remains available through its existing entry.
 
-The new guides include English, Russian and Romanian editions, original conceptual artwork, setup instructions and illustrative walkthroughs. Documentation was reviewed; the two programs were not installed or run.
+The new guides include English, Russian and Romanian editions, original conceptual artwork, setup instructions and illustrative walkthroughs. The review covered documentation only. Neither program was installed or run.
 
 ## Guide prepared on 23 December 2026
 
-- Cinetic Studio v3 — a motion-design skill for coding agents. MIT; documentation reviewed, tool not installed or run.
+- [Cinetic Studio v3](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/cinetic/) — a motion-design skill for coding agents. MIT. The review covered documentation only. The tool was not installed or run.

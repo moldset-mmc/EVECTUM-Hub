@@ -1,0 +1,586 @@
+{
+  "source": "40aeb25fedf97cb67a03cb9d267699598c8fbd21",
+  "topics": [
+    "development",
+    "agents",
+    "design",
+    "automation",
+    "knowledge",
+    "security",
+    "mcp",
+    "media",
+    "data",
+    "infrastructure",
+    "applications"
+  ],
+  "legacy": [
+    "voice",
+    "sherlock",
+    "pencil",
+    "drama",
+    "zotero",
+    "fde",
+    "omniget",
+    "scrapling",
+    "radiant",
+    "animation-handbook",
+    "diagram-design",
+    "marketing-skills",
+    "100x-engineer",
+    "huashu-motion",
+    "rossark-motion",
+    "take-one",
+    "reanimate",
+    "argo",
+    "explainroo",
+    "video-director",
+    "earshot",
+    "taste-skill",
+    "ouroboros",
+    "img2threejs",
+    "reticle",
+    "chisle",
+    "ui-skills",
+    "fwc-swiftui-skills",
+    "caliper",
+    "anti-slop",
+    "caveman",
+    "ponytail",
+    "mcp-use",
+    "romanian-humanizer",
+    "humanizer-ru",
+    "orca",
+    "claude-bughunter",
+    "awesome-design-md",
+    "superpowers",
+    "last30days",
+    "autoclip",
+    "openui",
+    "stitch-skills",
+    "crossdesk",
+    "voicebox",
+    "openaeo",
+    "optimizerduck",
+    "tunnel-client",
+    "trusttunnel",
+    "decepticon",
+    "context-mode",
+    "autorag",
+    "cinetic",
+    "awesome-rea",
+    "plugin-eval",
+    "build-web-apps",
+    "codex-security",
+    "openai-developers",
+    "product-design",
+    "data-analytics",
+    "build-ios-apps",
+    "build-macos-apps",
+    "remotion",
+    "hyperframes",
+    "impeccable",
+    "sculta",
+    "deskdive",
+    "talktofit"
+  ],
+  "guides": {
+    "voice": [
+      "EH-000079",
+      "E-Voice",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/products/e-voice/",
+      "dc36d7276b39ae12355dd6a036dedaedb5c41f1bcde87120b818666ad0bd5aea"
+    ],
+    "sherlock": [
+      "EH-000002",
+      "Sherlock",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/digital-footprint/sherlock/",
+      "105233fda1d0b67fbe6ab3044b04a939d722598dab086ee547171378f1163f52"
+    ],
+    "pencil": [
+      "EH-000080",
+      "Pencil MCP",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/pencil/",
+      "0ab8030435ed11427f8469f1afca31e1578b3ed106b4b32ef236f33f2647207f"
+    ],
+    "drama": [
+      "EH-000001",
+      "Drama Skills",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/drama-skills/",
+      "d75b4bce6280313f28ceab82a102a6cbfbc6d2fed9846c30ebf21c6c4f0a8d75"
+    ],
+    "zotero": [
+      "EH-000081",
+      "LLM-for-Zotero",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/llm-for-zotero/",
+      "8e0a922de59aec5675f42918f3665ea8ec3f4799274379aa72b240335fe818f5"
+    ],
+    "fde": [
+      "EH-000004",
+      "FDE — The Guidance Book",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/implementation-methods/fde/",
+      "b80bd8dcffb224d8963e87f82bd7f9a74212eca5b9f52372f916546b4a72079a"
+    ],
+    "omniget": [
+      "EH-000082",
+      "OmniGet",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/omniget/",
+      "99955d61b6d480f36e41b88ba4c66eb4aa4ddcf4d46515766d746aa1291eb64b"
+    ],
+    "scrapling": [
+      "EH-000009",
+      "Scrapling",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/data/web-extraction/scrapling/",
+      "b961e4e496bd7776099085a74fd408bdbec8351881b9acbed0f58a5eef7c7e70"
+    ],
+    "radiant": [
+      "EH-000010",
+      "Radiant",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/radiant/",
+      "b18ad02642972a9c40eb284322fe487135da34230076d2bf60ddf9b3f7c41828"
+    ],
+    "animation-handbook": [
+      "EH-000013",
+      "Animation Handbook",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/animation-handbook/",
+      "35de7c5a6096a4cc8261ba04c6c4cd50b52ccc2a88482cdaf954a4c90f41a810"
+    ],
+    "diagram-design": [
+      "EH-000015",
+      "Diagram Design",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/diagram-design/",
+      "15d48bcd361e7aaa2862bb538efcb92e128c00cb246c0534e7881ccd17023a0d"
+    ],
+    "marketing-skills": [
+      "EH-000016",
+      "Marketing Skills",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/marketing-skills/",
+      "67898d64785868af0d2b553e8ecc0406506cbc5ade463ffb4d333d2592f8d51b"
+    ],
+    "100x-engineer": [
+      "EH-000022",
+      "100x Engineer Skill",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/100x-engineer/",
+      "4dfb1ad1ef9b015ba2bf1a8e2cf31f9fe985bbe9d71094c3484e5255e30ba2e0"
+    ],
+    "huashu-motion": [
+      "EH-000023",
+      "Huashu Motion",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/huashu-motion/",
+      "2dc06e10bc0d2dc3505ff2b5dcc225ac17a82be4b45a32b21e58ee9eb2a4edec"
+    ],
+    "rossark-motion": [
+      "EH-000024",
+      "Rossark Motion",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/rossark-motion/",
+      "8194f4976f308599fe390b6d4743051220582fbd7d5df099d179ae45241022ab"
+    ],
+    "take-one": [
+      "EH-000025",
+      "Take One",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/take-one/",
+      "160bb0268de69e9654625aa082a51b968880cb8ec9ac923982993a7edf3616a9"
+    ],
+    "reanimate": [
+      "EH-000026",
+      "Reanimate",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reanimate/",
+      "589d6cf527592d7858348cb0a5423712ee25c02497c6322bd0d7a0c60a8e11b4"
+    ],
+    "argo": [
+      "EH-000027",
+      "Argo",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/argo/",
+      "1b8bb838c454fb62e411cf763d37e539b15b96d81e3d879d782a3591a50e9146"
+    ],
+    "explainroo": [
+      "EH-000028",
+      "Explainroo",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/explainroo/",
+      "24cedf570d609b8202f386390bc4ead34f49eef5560e542a2f58b9b8b57e48ef"
+    ],
+    "video-director": [
+      "EH-000029",
+      "Video Director",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/video-director/",
+      "dfd5d67e3386565a11940622c214f8f330e34856c9136673dd8ac10fe3ea3dd6"
+    ],
+    "earshot": [
+      "EH-000030",
+      "Earshot",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/earshot/",
+      "d1a4d32eb7e618f45cf2c68be4f09db42dd1c6954509653227a76cff77df6ce5"
+    ],
+    "taste-skill": [
+      "EH-000031",
+      "Taste Skill",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/taste-skill/",
+      "a2d6ba4ea9d43e58b5a031d7c277374dfe2d3cbad8f01ad413a22b30d521b93b"
+    ],
+    "ouroboros": [
+      "EH-000034",
+      "Ouroboros",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/ouroboros/",
+      "b16e6ef3a53d792ede9b045f887ad7ed6a927f449fa4df3414efba934a2cfb36"
+    ],
+    "img2threejs": [
+      "EH-000035",
+      "img2threejs",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/img2threejs/",
+      "d6b9395683280edfcbe9cdc4e1513166725c66c2401b3523473c660b67400a48"
+    ],
+    "reticle": [
+      "EH-000036",
+      "Reticle",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/reticle/",
+      "da6cf4fba338228317479a82809efebf07c20d6c1da4274ceca38efd0bf33320"
+    ],
+    "chisle": [
+      "EH-000037",
+      "Chisle",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/chisle/",
+      "3291e3fd70ea0ffa0ba7be1892f5dfc78a00e17c6c239beaa19ee8e389f0bb34"
+    ],
+    "ui-skills": [
+      "EH-000038",
+      "UI Skills",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/ui-skills/",
+      "aff160573db48738e05d331c8cc2725a0dbc40903cc3fd50e718e9e4acf78818"
+    ],
+    "fwc-swiftui-skills": [
+      "EH-000039",
+      "FWC SwiftUI Skills",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/fwc-swiftui-skills/",
+      "60b429811e96ef43c114ce55a7ac00408db32df93fe60d22dee50d1ec7a7bc55"
+    ],
+    "caliper": [
+      "EH-000040",
+      "Caliper",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caliper/",
+      "eb42dc7cf6fb5583e1692f1f99bac7297724252078a2c2e98c9443c45a4b7858"
+    ],
+    "anti-slop": [
+      "EH-000041",
+      "Anti-Slop",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/anti-slop/",
+      "2eae239dd3581b3f147a77088e0acef9d7615e35ba527bf359f3e0d9bd4a6255"
+    ],
+    "caveman": [
+      "EH-000042",
+      "Caveman",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/caveman/",
+      "197fd1a3e2660498ff9d1ea7ef67f838c7c55d98de759525f83a56ffed62f3b4"
+    ],
+    "ponytail": [
+      "EH-000043",
+      "Ponytail",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/ponytail/",
+      "743dafb32380f539c818eb206b538d7b3330c40bb5507bccf734b6789c0bf9ca"
+    ],
+    "mcp-use": [
+      "EH-000044",
+      "mcp-use",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/mcp-use/",
+      "e259f50bfbbe954a99016886a855c7a7cf249111bfe979c5c534ac725df17903"
+    ],
+    "romanian-humanizer": [
+      "EH-000045",
+      "Romanian Humanizer",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/romanian-humanizer/",
+      "e4d9f5adfa4d543d0e3f0de1458fb44745a08f45b683b933f498e68aa03f3ddc"
+    ],
+    "humanizer-ru": [
+      "EH-000046",
+      "humanizer-ru",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/humanizer-ru/",
+      "42bb8e7e6c2bbe631af37366918a9b55e3504a3cdb44d716f9def4ba167158df"
+    ],
+    "orca": [
+      "EH-000047",
+      "Orca",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/orca/",
+      "cfd9abacf749fb262cef416225ba2bf5d65336d3a29c481cee562bf7c4c85385"
+    ],
+    "claude-bughunter": [
+      "EH-000048",
+      "Claude BugHunter",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/claude-bughunter/",
+      "76bf5a8f7a939c1a4ba714e1ee741e2146860e12deb4d40e0da5c3a9da772a0d"
+    ],
+    "awesome-design-md": [
+      "EH-000049",
+      "Awesome DESIGN.md",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/awesome-design-md/",
+      "bcb42bc411524ebe2b68334682809272248e3662d058f7b7ac0eecb73bcab2bd"
+    ],
+    "superpowers": [
+      "EH-000050",
+      "Superpowers",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/superpowers/",
+      "7dd4c329b17b27eddde353c1f1f9a6c504b59f6f0bf5712b45eb657da2c1dcf8"
+    ],
+    "last30days": [
+      "EH-000083",
+      "Last30Days",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/last30days/",
+      "5feea303cb9aff402f818bacd3695b9f9c9efdd3df9b21531f8c19367c30138e"
+    ],
+    "autoclip": [
+      "EH-000051",
+      "AutoClip",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/autoclip/",
+      "f5f7f452be0ef5e890e19e4359c48453dfb269044c844f1a25b644e063555261"
+    ],
+    "openui": [
+      "EH-000052",
+      "OpenUI",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/openui/",
+      "80a17e3e152eef159f92bccf9d29c641ef23a66ea34c2bb66933f204873afff3"
+    ],
+    "stitch-skills": [
+      "EH-000005",
+      "Stitch Skills",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/stitch-skills/",
+      "4e477bed809fe67fb06bf8913576d424f56b7e1195b0dca60074d06057f8eef3"
+    ],
+    "crossdesk": [
+      "EH-000053",
+      "CrossDesk",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/crossdesk/",
+      "67f5f4a9b50b9c88432616d1408e4b0d063e2f6001117247e11db2fffc7f5fb6"
+    ],
+    "voicebox": [
+      "EH-000054",
+      "Voicebox",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/voicebox/",
+      "233fa079195a80ca4b208022d8e96f95c8a58cbea20560e8dafe55a132b5452b"
+    ],
+    "openaeo": [
+      "EH-000055",
+      "OpenAEO",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/openaeo/",
+      "d72cdb04b682a06d8124bcfad2efaabe4b6cfc0fe4408ae728452bb30dbcd935"
+    ],
+    "optimizerduck": [
+      "EH-000056",
+      "optimizerDuck",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/optimizerduck/",
+      "46cff5ea64e308eb768cdddcfa5aa34d16a428513cb45248df12a7771c686234"
+    ],
+    "tunnel-client": [
+      "EH-000057",
+      "Secure MCP Tunnel client",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/tunnel-client/",
+      "ef331aef0179df92c63fdf4abbca3cf3293af360f839c7f26c0be1ba0b77f21b"
+    ],
+    "trusttunnel": [
+      "EH-000059",
+      "TrustTunnel",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/trusttunnel/",
+      "1f8cf1666b52f025b66ef93b67de350eec9ee6f7fd7dc55ce504b80313382a72"
+    ],
+    "decepticon": [
+      "EH-000060",
+      "Decepticon",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/decepticon/",
+      "8c1266ec8bd1bcca373d48395d959c5208ae9e5bdfa473acd23e89b37b982df3"
+    ],
+    "context-mode": [
+      "EH-000061",
+      "Context Mode",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/context-mode/",
+      "ec682925e5e3a43f5dea3693ea1140739f7023a9382c3904d0e662f1e2c8799c"
+    ],
+    "autorag": [
+      "EH-000062",
+      "AutoRAG Agent",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/autorag/",
+      "3467791eed8dcbfc2a3e50aab8dbc75453c501ee941500e23b89e7474d2560df"
+    ],
+    "cinetic": [
+      "EH-000063",
+      "Cinetic Studio",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/cinetic/",
+      "10cd8cb7daf6612f9a2a3a1e2e4327fd4981f511dc7105c63e9e315136ea6c31"
+    ],
+    "awesome-rea": [
+      "EH-000064",
+      "Awesome-REA",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/awesome-rea/",
+      "a1c7eda80b082bf7a4ababf08ac15e3f0d82fb26dbfbe0a682e59afccc8b4762"
+    ],
+    "plugin-eval": [
+      "EH-000065",
+      "Plugin Eval",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/plugin-eval/",
+      "19678d2225907053b0de78053811d4d0b5f10c5a9debb6868cbd140013c9626b"
+    ],
+    "build-web-apps": [
+      "EH-000066",
+      "Build Web Apps",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-web-apps/",
+      "8fa7cad31975331aa08d98544fdd2d4dfc441ba8e365b55da40031ac5ec3cc07"
+    ],
+    "codex-security": [
+      "EH-000067",
+      "Codex Security",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/codex-security/",
+      "77cb0cd7cc713e0acc4d2f50644351d805f8669969466fba3a1e33a1b908d6ea"
+    ],
+    "openai-developers": [
+      "EH-000068",
+      "OpenAI Developers",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/openai-developers/",
+      "9399ea586ab8a798148fd74cf6ab2b079791c94b299f2b7f8fcd8e4eae120459"
+    ],
+    "product-design": [
+      "EH-000069",
+      "Product Design",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/product-design/",
+      "e284960e23d0efe50f71ca0dded4e1419b0ae02b554702c410dd667bada218b0"
+    ],
+    "data-analytics": [
+      "EH-000070",
+      "Data Analytics",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/data-analytics/",
+      "596db7053b83fd8f351974a1d1920a3d8708162bba1be201b66b50cb53520b17"
+    ],
+    "build-ios-apps": [
+      "EH-000071",
+      "Build iOS Apps",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-ios-apps/",
+      "f69b3079e33dabc974a504fe7d70227595fc87d528c060a0963eef9cd45c4b13"
+    ],
+    "build-macos-apps": [
+      "EH-000072",
+      "Build macOS Apps",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/build-macos-apps/",
+      "677dd4b3c0684ae219cf76a558ed0ba769c5d7d29a1e260acddc46edbe536fb4"
+    ],
+    "remotion": [
+      "EH-000073",
+      "Remotion",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/remotion/",
+      "20a7645e5ad0f84f17fbca961d0ae7516e622664b8d6974b62d03d3635f668b4"
+    ],
+    "hyperframes": [
+      "EH-000074",
+      "HyperFrames by HeyGen",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/openai-plugins/hyperframes/",
+      "4d44be3d0d3a4d65e6b8a34db555a02ffc614bde255eecef01d601819a87e57b"
+    ],
+    "impeccable": [
+      "EH-000075",
+      "Impeccable",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/impeccable/",
+      "edd10d23719fe967951140a33b73becaf384f180f3bff0c9f6466b46d8ab5da0"
+    ],
+    "sculta": [
+      "EH-000076",
+      "Sculta",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/sculta/",
+      "20324ebe3fe70a3a5601c18e34e74361cfdcc2c6d3652275c1b00a26ebf21631"
+    ],
+    "deskdive": [
+      "EH-000077",
+      "DeskDive",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/deskdive/",
+      "bde4b28e245118b87a3ac25e3fd7e8ec13a7934f464b82d478ca4d5026ec1b10"
+    ],
+    "talktofit": [
+      "EH-000088",
+      "TalktoFit 3D Exercises",
+      "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/talktofit/",
+      "31720bf13b832d59640013d067b8461dad36e94627132ec8c1852f3c2b169d53"
+    ]
+  },
+  "assets": {
+    "docs/assets/hub-r2/brand.svg": "da3481354ff3d1dba91e41cdbdf516c3cb248e643bac100390d88dd31ec178c3",
+    "docs/assets/hub-r2/style.css": "fbe03cc8db9246dc57a251e975869634a02064fc82f022d1adf5166154cd3c4d",
+    "docs/assets/hub-r2/hero.webp": "4ef3b89b802e82d6dddde57dcf4c093c0f9d4f75830183ad4a5ff73d2bb10e05",
+    "docs/assets/hub-r2/400Regular.woff": "f0fb6869d7928d1d8ae5b758e15c1bad89110854a5b72e9b28e2eca028c9a629",
+    "docs/assets/hub-r2/700Bold.woff": "460f2bc8328860f5308d893f357438531a8ded8ad9f9b54ba1d6b46e76cfc7c3",
+    "docs/assets/hub-r2/OFL.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+    "scripts/hub-redesign/prompt.txt": "c3cea6516db3c74f18ad686c6d6dc57b0f6f5e83c75e26393c71b2d69a6f8c36",
+    "docs/assets/hub-r2/app.js": "315a599464e8a305fbd05f1b9ebe920c52ebb6d2dcfa5bd016fe62d7925780a3",
+    "docs/ru/products/e-voice/index.html": "6d26effc05781abe0173dd7d55f05b3ad7b4c453defa2ed28ab64ca424febc22",
+    "docs/ru/products/e-voice/guide.html": "d5f00780606918ec28a67e1ae3908d6774b9e5a185c2c245c57adcfb3c559642",
+    "docs/ru/collections/design-development/prototyping/talktofit/index.html": "e71a69f352ef3260f439ba149901f28a7051cffd1da8aca74bdcac90768c4dff",
+    "docs/products/e-voice/index.html": "187bb2bd5c213e62d266e0709378b33380489c1119c3f31f815e48151c4eef39",
+    "docs/products/e-voice/guide.html": "85de8352652248ddb7b640d123bc18c1ce9cca7b5c026d35574693e5faf75086",
+    "docs/collections/design-development/prototyping/talktofit/index.html": "444e5ac222983ea3eadf7bfc3b04a645d63c9bc6f9979b66140b8b127fae016c",
+    "docs/ro/products/e-voice/index.html": "6cae4a9297dc5dad924e0258389424cf60f123a1c629465eab35d4aeca5fba30",
+    "docs/ro/products/e-voice/guide.html": "e1fa813539d6f0a2d206f47623da23b139a94a5f6809159faa9d62bfa3de2087",
+    "docs/ro/collections/design-development/prototyping/talktofit/index.html": "03ea826e5402acb640d0d42273207eda2861942528c315f6e32e93019878f5c4"
+  },
+  "matchSets": {
+    "voice": "63b0b65ce1180725f7b16e5be2322d89d157ed994fa5b545f3cdc61b343e23eb",
+    "sherlock": "08bbdea2c8e671a3f6f18375a72db75919e5bd50242ea241e5f28053488cddc5",
+    "pencil": "329b0e663cf3ea94b97b9980b2eaf3d4cb09bdd9774fafe493f28626da8f5487",
+    "drama": "7c2ec0bc4a8303cc74018b234ceccc24e7f5b8f7443afade8d845b5ce90dbb37",
+    "zotero": "eab5ce04252b8b92395f42dffa78441a59f445339315001dc135187cbc4ae7fd",
+    "fde": "3023a9ce049dc88cd3c2955dbaa95f0d9c8a8515bb593e13b177c17a1f90dbc3",
+    "omniget": "aa4919d1fe009d76c9846edb7112af570436885c55f58f5fb8e2d80394581089",
+    "scrapling": "d38785f7418bc6129d0cb8a4219941092f249a021ec50000538610b73b2c1860",
+    "radiant": "b2c3b40b022c865a6e0b37e13f556e60a4608af735865073933c12ffd00c60b3",
+    "animation-handbook": "1ee6b42ab8326d797b9de0629d5144d730756499bec9ecf65177bfeacd5ff4b4",
+    "diagram-design": "cecb1a13e97a8d8ad7d8f42c425059c2e0595cd1306ba4f030505101451a1b41",
+    "marketing-skills": "753d332055435bd39d2f7027b82e3612f368d961a53c74f92e81d14ad0d0d338",
+    "100x-engineer": "877964aba3e2cba13d47c4b3527a432b5ad244699985814434b052b4bf1da0c6",
+    "huashu-motion": "b52156beaec22add6e556f52fab5fbb6bdd3fb99969d69f3146db9267227a7fa",
+    "rossark-motion": "7b7758d8a7ed7199518b5c28f503c2aec4f2b7ed16f867cbe0cb4e0008ee52e4",
+    "take-one": "77967c2e940abad51768cece39584aebcd37befb5762bdf314b96b2af6b9bd50",
+    "reanimate": "3139b177d346c05a96fcb90c118ccebd5d78e9303f3a014e1666a3e76dd7e316",
+    "argo": "15122286da3854883d642abfa7cfef4a9149ae6a215c415943916b27c173b797",
+    "explainroo": "48fb093693f987554efbb29697d9bd58db0882c2967b0dd500f4dad6efc7cf39",
+    "video-director": "54beca65ebe520d85a7f810471bd12574d3a98216b92ae5295392f5d5c85234a",
+    "earshot": "89abf08b8bdad111a5ca85b184ba1ec2c10d9468f4fd74f66f3a93075c7d0303",
+    "taste-skill": "59bd41e569247aa624e99d60b2043f22ccd3bbaa3f7434f375ee609ebd943b32",
+    "ouroboros": "05c1ece37c132e931d7f27b77d8c6026727bda31b593192c9adc0e82a7c5fae6",
+    "img2threejs": "5090f225e865c792149897aab32e2fec3bd0c7805b0a272b82cb8e6187bef9c6",
+    "reticle": "c04a532a7a47f442d4d572684c475579bdb1a8aaf28471d66585377a736e415e",
+    "chisle": "6b7ae02cc336e9808f95aa47a826edb99dfb865adfa7a348a56b9aa978cd4adf",
+    "ui-skills": "2e78aac71d8ae093d79eeff7c6c705ef0415403addf5ce0a888647ed5e6c2946",
+    "fwc-swiftui-skills": "7ba4b3a9ad67ce17b9daaba3c807a915a225e0e1212610e8c798b0c8ec31d1b7",
+    "caliper": "d2946c01f156d5262a3e6d26f8d1064290a6bedfe5ce6dec4f7103c5bf816d0b",
+    "anti-slop": "427f76d398b6ad084b3538788202f31e9f3c5621076523c8652c718029af4971",
+    "caveman": "b15f3bd47486731eaede0e3ae16a27e80d319d2908a1cdabc1b5b545a207edca",
+    "ponytail": "97603c0b1be27c8d71a2ea8eedbc56d2257f62f15a84b1a059224fa2821dcd62",
+    "mcp-use": "7bfaa1d2e951406324a6551800d7a28f424e5f69b262a2e5408f04d06116f8eb",
+    "romanian-humanizer": "a2833f1f08ed56a8af24a00922f6d544f31f636fedaf591e8f1b4d565921e350",
+    "humanizer-ru": "d8f578167f916b22833468bc234b137944b2367ddadd0ce17268d792856b6773",
+    "orca": "a8dea2d8988c1a7cf68ddfd460cef30a0e84667f310e62ac89da029259d22cfc",
+    "claude-bughunter": "0913beb6fa42dd8931641d283cc8f347bb26869e868dd8252cfe65d58aad1387",
+    "awesome-design-md": "1d966ec1f9919b12507b4001109f31081a23d02fcaed460ee38152cc3ddfc563",
+    "superpowers": "9a5d536d2484f671dd8585959aeb29336508987c315b5642c160cd10cf09c4fd",
+    "last30days": "cb9239703d8208c6f626e879f10c39dbea6d307f23fac9717eed5962d7b2d3fe",
+    "autoclip": "7a12951d283ebfac86c97021f9909c7f971605e75a68134fddce4f8d69c95e2f",
+    "openui": "067a1fd8d9507f0ad994cbaf8de84cc8a494476139ae2c34b8b1eb66d811e39b",
+    "stitch-skills": "6c51e993215cd0ac47953cdd1c595523d9060fbdf94cda1265554e0e10f9ac70",
+    "crossdesk": "4e4a2f1dac4219c383315c2c59c6fee3553863d7c0988c9d75c8d4da383b820b",
+    "voicebox": "e82982b385676515e295b224884d4485092a2cf980ad1cf435424436a5f48d2b",
+    "openaeo": "62ee343ce2aad4357e1150e513afc191fed66bdf2d646d6b20865efc46399216",
+    "optimizerduck": "3fae21a25bd5b78ba095b887bafaf21f642ca7e4b70bab38925ce4b0a86c7007",
+    "tunnel-client": "2a12eb177b7f67d6548ccc82a744d44448ac715d6487414eea60d72240185f2b",
+    "trusttunnel": "f79274162f287af38d05e846869e930493776d63f5ab7781f8a2658b5aba7fa8",
+    "decepticon": "89f26174f3f3a0c09bfea6f80810f437ef365d6b02c14c441f563e76473f4044",
+    "context-mode": "9f9517774f76ca245ae40cd9bcb4096f65f3782a69de6901ddc6429140066729",
+    "autorag": "aa379c867f92776de83f62e1c0bad1cceef7cd7acf475eb13a26473059953230",
+    "cinetic": "f6993ffcc299b9f03aff5d8b12204f04b8dc29b0c8fdb6c86070b8f158b8ad6a",
+    "awesome-rea": "ea78986665ee1550208d63cab72bc6eb9cf20adc794d76a6959803fa735037de",
+    "plugin-eval": "bbbb8eeed0a8f64cffcfaafbb5fed7305df12e54429ef210d45d026f7b1f4e24",
+    "build-web-apps": "a5546a1880042a3be4cc5b834f75adc55a666fb60b79ebcdc595ff5ce98a98eb",
+    "codex-security": "f74406fe5f9bd623568deae981b15e5af0faea0ae7eb4588247efa9fd008f6fc",
+    "openai-developers": "be7cec7ddd96d22eb3ee46e2b008321a041a8929feb14f27282cdcf9c1cff57c",
+    "product-design": "565ccbfad3c116ed90b2391976d84e72b58f4275467fad5355b68781aefb66bd",
+    "data-analytics": "9fc0aba6cac812822683336cf9c848cba46ff6a4ccdfc828e048ffe0226e0ce2",
+    "build-ios-apps": "7298379cf70196fc828d3fde711c8877d05953706c9c361b848cf75d2d780059",
+    "build-macos-apps": "33fa1997326514da2a463b7db4a309314963633407acca7a39181669f7714eb4",
+    "remotion": "b5530267f9553165d07f29d142c9fbafe3b40265a3cf352a97a71c4cf3cf0d7b",
+    "hyperframes": "7ac67c4fa80b80db8bb57fddd43698728b6a5ccef70f9c3c55a42fbf767d100b",
+    "impeccable": "1c0a067824983a7c80ba2dd4cb44de11b971443f30cd1a085b60d5e11d0c44f4",
+    "sculta": "5764d092f2a76f3821213aa88db98d44b4ffcfd21272844b669b7ec0fd4b72cd",
+    "deskdive": "a5a8ee5a482dd16a6b319de9f2b9b8bb8a1767aa92624d47c02687bea416ad49",
+    "talktofit": "294f4fc6cc7d76e482c0c1e27c8b7eac9b30fe5a5a592eeee6ddf138ae253d18",
+    "@examples": "89803328250283252a1f167ca748e7145c91729dce08fa401f0a7adce46a8639"
+  }
+}

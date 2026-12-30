@@ -178,4 +178,5 @@ console.log(`Generated ${inputs.length} pages in each of three languages and ind
 
 
 // Finalize the three public homepages from the checked public index.
-execFileSync('python3',['scripts/hub-redesign/publish_site.py'],{stdio:'inherit'});
+execFileSync('python3',['-B','scripts/hub-redesign/publish_site.py'],{stdio:'inherit'});
+execFileSync('python3',['-B','scripts/hub-redesign/check-release.py','--full'],{stdio:'inherit'});

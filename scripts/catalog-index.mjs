@@ -95,7 +95,18 @@ export function catalogIndex(raw=false) {
     ['guides/seo-competitor-research/','Competitor SEO research','Анализ сайтов конкурентов','Analiza SEO a concurenței','A guide to advertools, SEOnaut and Lighthouse.','Руководство по advertools, SEOnaut и Lighthouse.','Un ghid pentru advertools, SEOnaut și Lighthouse.']
   ].map(([path,en,ru,ro,dEn,dRu,dRo])=>({name:{en,ru,ro},description:{en:dEn,ru:dRu,ro:dRo},pages:urls(path)}));
   const result={schemaVersion:1,title:'EVECTUM Hub',languages,site:catalog.base,count:items.length,categoryCount:categories.length,tools:items,categories,navigation,legacyCollections:legacy};
-  return raw?result:editIndex(result);
+  if(raw) return result;
+  const index=editIndex(result);
+  const profiles=read('scripts/hub-redesign/stack-profiles.json');
+  for (const t of index.tools) {
+    if (!Object.hasOwn(profiles,t.id)) continue;
+    for (const lang of languages) {
+      const terms=profiles[t.id].queries[lang];
+      if (!Array.isArray(terms) || !terms.length) throw Error('Missing query for '+t.id+'/'+lang);
+      t.tasks[lang]=unique([...t.tasks[lang],...terms]);
+    }
+  }
+  return index;
 
 }
 
@@ -184,6 +195,14 @@ export function assistantDirectory(index, json) {
     'For more detail, use the public JSON below. Search tools by name, aliases, tasks, description, example and advice. Deduplicate by id. Use tools[].categories for membership and pages.en, pages.ru or pages.ro for the guide. A guide URL in this list is English. To localize it, insert ru/ or ro/ just after /EVECTUM-Hub/ in the path.',
     '',
     'Check the selected guide and its original source when possible. Check platform, prerequisites, costs and test evidence. “documented” means the documentation was reviewed. “candidate” means under review. Publisher attribution alone says nothing about testing. Label anything you could not verify. A license does not establish the cost of a connected service.',
+    '',
+    '### Match a task on the website',
+    '',
+    'Offer the localized homepage for the complete flow. EN Build my stack • RU Подобрать стек • RO Alege instrumentele. A precise EH number or name opens an individual guide.',
+    '',
+    'Explain each recommended role, then let the visitor review and copy the prompt into their own agent. If copying is blocked, the text can be selected manually. The site does not submit the request to an agent or install tools.',
+    '',
+    'Open a guide, choose a step and save it to resume in the same browser. Download a TXT copy for use elsewhere. Check prerequisites and the evidence in each guide. Never infer installation or execution from a listing.',
     '',
     '### Show the result in chat',
     '',

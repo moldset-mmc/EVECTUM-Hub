@@ -1,13 +1,15 @@
 """Render the public catalogue homepages from validated public sources only."""
 from pathlib import Path
 import hashlib, html, json, os, tempfile
+from about import about_page, COPY
+from profiles import load, validate
 from public_schema import SITE, LANGS, load_catalog, _unique_keys
 
 STAGES={'candidate','documented','experimental','product'}
 TEXT={
- 'ru':('Каталог программ и ИИ-инструментов','Найдите программу по задаче. Сравните примеры, инструкции и источники в EVECTUM Hub.','К содержанию'),
- 'ro':('Catalog de programe și instrumente IA','Alege un instrument în funcție de sarcină. Consultă exemple, instrucțiuni și surse în EVECTUM Hub.','La conținut'),
- 'en':('Software and AI tool catalog','Find tools by task and explore examples, practical instructions and sources on EVECTUM Hub.','Skip to content')}
+ 'ru':('Каталог программ и ИИ-инструментов',COPY['ru'][1],'К содержанию'),
+ 'ro':('Catalog de programe și instrumente IA',COPY['ro'][1],'La conținut'),
+ 'en':('Software and AI tool catalog',COPY['en'][1],'Skip to content')}
 def json_text(o):
  return json.dumps(o,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
 def select(r,names):
@@ -17,6 +19,8 @@ def digest(b):
 def read_input(catalog,registry,prompt):
  reg=json.loads(registry.read_text(encoding='utf-8'),object_pairs_hook=_unique_keys)
  cat=load_catalog(catalog,registry=reg)
+ directory=catalog.parent/'scripts/hub-redesign'
+ profiles=validate(cat,load(directory/'stack-profiles.json'),load(directory/'r3-lock.json'))
  ref={row['eh']:row for row in reg['tools']}
  rows=[]
  for tool in cat['tools']:
@@ -27,6 +31,7 @@ def read_input(catalog,registry,prompt):
   if stage not in STAGES:raise ValueError('Unrecognized maturity for '+row['catalogId'])
   if tool.get('status',stage)!=stage:raise ValueError('Contradictory maturity for '+row['catalogId'])
   row.update(stage=stage,cover=tool['image']['thumbnail'])
+  if row['id'] in profiles:row['stackProfile']=profiles[row['id']]
   rows.append(row)
  topics=[]
  for c in cat['categories']:
@@ -61,7 +66,7 @@ def localized(data,lang,files):
 <noscript><section class="wrap"><h1>EVECTUM Hub</h1><ul>{fallback}</ul></section></noscript>
 </body></html>
 '''
-def build(root):
+def build(root,check=False):
  docs=root/'docs'; target=docs/'assets/hub-r2'
  prompt=(root/'scripts/hub-redesign/prompt.txt').read_text(encoding='utf8')
  data=read_input(root/'catalog-index.json',docs/'registry/registry-index.json',prompt)
@@ -85,8 +90,13 @@ window.EH_PUBLIC=data;})();
  for lang in LANGS:
   key=docs/('' if lang=='en' else lang)/'index.html'
   outputs[key]=localized(data,lang,files)
+  page=key.parent/'about/index.html'
+  outputs[page]=about_page(page.read_text(encoding='utf-8'),lang)
  for file,txt in outputs.items():
+  if check:
+   if file.read_bytes()!=txt.encode('utf8'):raise ValueError('Stale output: '+str(file))
+   continue
   file.parent.mkdir(parents=True,exist_ok=True)
   file.write_bytes(txt.encode('utf8'))
- print('Rendered',len(data['items']),'cards,',len(data['topics']),'topics',files['catalog.js'])
+ print('Checked' if check else 'Rendered',len(data['items']),'cards,',len(data['topics']),'topics',files['catalog.js'])
 if __name__=='__main__':build(Path(__file__).resolve().parents[2])

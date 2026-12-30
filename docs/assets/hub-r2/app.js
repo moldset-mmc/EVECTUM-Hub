@@ -21,11 +21,29 @@ function matchStack(query, items, lang) {
     const name=norm(x.name);
     if (!direct && (compact(x.name)===key || compact(x.id)===key ||
         (x.aliases || []).some(a => compact(a)===key && norm(a)!=='skills'))) direct=x;
-    if (name.length>=5 && name.length>longest && full.includes(' '+name+' ')) {
+    if ((name.length>=5 || x.stackProfile && name.length>=2) && name.length>longest && full.includes(' '+name+' ')) {
       named=x; longest=name.length;
     }
     if (!caption && Object.values(x.tasks || {}).flat().some(s => norm(s)===q)) caption=x;
   }
+  // New tools bring their own multilingual queries. Never treat catalog text as a regexp.
+  // Prefer an exact task to an incidental name. Longer text needs a complete distinctive phrase.
+  let phrase, score=0, tied=false;
+  if (!direct && !caption) for (const x of byId.values()) {
+    if (!x.stackProfile) continue;
+    for (const source of [x.stackProfile.queries,x.tasks]) {
+      for (const raw of Object.values(source || {}).flat()) {
+        const term=norm(raw);
+        if (!term || !full.includes(' '+term+' ')) continue;
+        if (q!==term && (!term.includes(' ') || term.length<6)) continue;
+        if (term.length>score) {
+          phrase=x; score=term.length; tied=false;
+        } else if (term.length===score && phrase!==x) tied=true;
+      }
+    }
+  }
+  const exactTask=caption || (!tied && score===q.length ? phrase : undefined);
+  const selected=direct || exactTask || named || (!tied && phrase);
   const web=/сайт|лендинг|веб|интернет магазин|вебстраниц|страниц[ауые]|\b(?:website|web|webpage|site|siteul|landing|pagina|magazin online|ecommerce|homepage)\b/.test(q);
   const mobile=/мобильн|телефон|смартфон|айфон|iphone|mobile|mobil|telefon|smartphone/.test(q);
   const redesign=/редизайн|дизайн|обновить|передел|переработ|redesign|design|revamp|refac|moderniz|reproiect/.test(q);
@@ -122,7 +140,8 @@ function matchStack(query, items, lang) {
     ['coding',/программи|разработ.*прилож|написать код|рефактор|coding|refactor|build.*app|dezvolt.*aplicat/.test(q)]
   ];
   let scenario = cases.find(([,hit]) => hit)?.[0];
-  const lead=direct || named || (!scenario && caption);
+  const extension=selected?.stackProfile;
+  const lead=extension ? selected : direct || named || (!scenario && caption);
   const preferred = {
     'humanizer-ru':'text','romanian-humanizer':'text',caveman:'text', radiant:'motion',
     'awesome-rea':'review',decepticon:'review', openui:'design','stitch-skills':'design',
@@ -135,14 +154,21 @@ function matchStack(query, items, lang) {
   if (lead && (!scenario || key===compact(lead.name) || key===compact(lead.id) || code && requested && /^\D*\d+$/.test(q))) {
     scenario=preferred[lead.id] || Object.keys(kits).find(k=>kits[k].split(' ').includes(lead.id)) || scenario;
   }
-  if (!scenario) return [];
-  const pool=kits[scenario].split(' ');
-  if (scenario==='motion' && /(?:^| )фон(?:а|ы|ом)?(?: |$)|background|fundal/.test(q)) pool.unshift('radiant');
-  if (scenario==='three' && /размер|dimens|measure/.test(q)) pool.unshift('sculta');
-  if (scenario==='text' && /румын|romanian|romana/.test(q)) pool[0]='romanian-humanizer';
-  if (scenario==='text' && /русск|russian|rusa/.test(q)) pool[0]='humanizer-ru';
-  if (lead) pool.unshift(lead.id);
-  const ids=[...new Set(pool)].filter(id=>byId.has(id)).slice(0,5);
+  let ids;
+  if (extension) {
+    if (!Array.isArray(extension.partners)) return [];
+    ids=[lead.id,...extension.partners];
+    if (ids.length>5 || new Set(ids).size!==ids.length || ids.some(id=>!byId.has(id))) return [];
+  } else {
+    if (!scenario) return [];
+    const pool=kits[scenario].split(' ');
+    if (scenario==='motion' && /(?:^| )фон(?:а|ы|ом)?(?: |$)|background|fundal/.test(q)) pool.unshift('radiant');
+    if (scenario==='three' && /размер|dimens|measure/.test(q)) pool.unshift('sculta');
+    if (scenario==='text' && /румын|romanian|romana/.test(q)) pool[0]='romanian-humanizer';
+    if (scenario==='text' && /русск|russian|rusa/.test(q)) pool[0]='humanizer-ru';
+    if (lead) pool.unshift(lead.id);
+    ids=[...new Set(pool)].filter(id=>byId.has(id)).slice(0,5);
+  }
   if(ids.length<2) return [];
   const roles={};
   function role(ids,ru,ro,en){for(const id of ids.split(' ')) roles[id]=tr(ru,ro,en)}
@@ -185,7 +211,7 @@ function matchStack(query, items, lang) {
   const crm=scenario==='crm'||scenario==='bot';
   const copy={
     'build-web-apps':booking?tr('Собрать страницу услуг и форму записи на удобное время.','Creează pagina de servicii și formularul de programare.','Build the service page and appointment form.'):tr('Собрать рабочую страницу и проверить форму в браузере.','Creează pagina și testează formularul în browser.','Build the page and test its form in the browser.'),
-    'product-design':booking?tr('Сравнить два пути от выбора услуги до записи.','Compară două variante de programare (?:la|auto) un serviciu.','Compare two paths from choosing a service to booking it.'):tr('Проверить на прототипе путь до главного действия.','Încearcă pe prototip pașii care duc la acțiunea principală.','Try the main user flow in a clickable prototype.'),
+    'product-design':booking?tr('Сравнить два пути от выбора услуги до записи.','Compară două moduri de a alege un serviciu și de a face o programare.','Compare two paths from choosing a service to booking it.'):tr('Проверить на прототипе путь до главного действия.','Încearcă pe prototip pașii care duc la acțiunea principală.','Try the main user flow in a clickable prototype.'),
     impeccable:mobile?tr('Проверить читаемость и доступность кнопок на узком экране.','Verifică lizibilitatea și accesul la butoane pe un ecran îngust.','Check readability and button reach on a narrow screen.'):tr('Найти места, где легко пропустить главное действие.','Identifică locurile unde acțiunea principală trece neobservată.','Identify where visitors might miss the main action.'),
     'taste-skill':tr('Сверить отступы, переносы строк и расположение кнопок на телефоне.','Verifică spațierea, rândurile și butoanele pe telefon.','Review spacing, line breaks and button placement on a phone.'),
     'marketing-skills':booking?tr('Понятно назвать услуги и кнопку записи.','Formulează clar serviciile și textul butonului de programare.','Write clear service names and booking button text.'):tr('Уточнить предложение и объяснить посетителю следующий шаг.','Clarifică oferta și pasul următor pentru vizitator.','Clarify the offer and the next step for visitors.'),
@@ -205,8 +231,8 @@ function matchStack(query, items, lang) {
   };
   return ids.map(id=>{
     const item=byId.get(id);
-    return {id,role:roles[id] || tr('Инструмент','Instrument','Tool'),
-      why:copy[id] || item.tasks?.[language]?.[0] || item.tasks?.en?.[0] || item.name};
+    return {id,role:item.stackProfile?.role?.[language] || roles[id] || tr('Инструмент','Instrument','Tool'),
+      why:item.stackProfile?.why?.[language] || (!extension && copy[id]) || item.tasks?.[language]?.[0] || item.tasks?.en?.[0] || item.name};
   });
 }
 
@@ -331,7 +357,7 @@ function home(){
 }
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/и\u0306/g,'й').replace(/\p{M}/gu,'').replace(/ё/g,'е').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const packed=s=>norm(s).replaceAll(' ','');
-const terms=items.map(x=>({x,key:packed(x.name),code:packed(x.catalogId),aliases:x.aliases.map(packed),txt:norm([x.name,...x.aliases,...Object.values(x.tasks).flat(),...Object.values(x.description)].join(' '))}));
+const terms=items.map(x=>({x,key:packed(x.name),code:packed(x.catalogId),aliases:x.aliases.map(packed),profile:x.stackProfile?[...Object.values(x.stackProfile.queries),...Object.values(x.tasks)].flat().map(norm):[],txt:norm([x.name,...x.aliases,...Object.values(x.tasks).flat(),...Object.values(x.description)].join(' '))}));
 const intents=[
  [/диктов|надикт|голос в текст|расшифров|voice to text|dictat|dictar|диктовать|микрофон|распозна.*реч|speech to text/,['voice','voicebox']],
  [/сайт|лендинг|веб дизайн|web design|design web|website|landing|редизайн|интерфейс|design site/,['impeccable','product-design','awesome-design-md','pencil','ui-skills','build-web-apps','animation-handbook','taste-skill','stitch-skills']],
@@ -347,7 +373,7 @@ function results(q,cat,onlySaved=false){
  let goal=intents.find(([r])=>r.test(query))?.[1]||[];
  const filtered=terms.filter(a=>(!onlySaved||saved.has(a.x.id))&&(!cat||a.x.categories.includes(cat)));
  return filtered.map((a,i)=>{
- let rank=goal.indexOf(a.x.id),score=!query?1:lookup?(a.code===lookup?100:0):a.key===tight?150:a.aliases.includes(tight)?135:a.key.startsWith(tight)?120:rank>=0?110-rank:a.key.includes(tight)?90:a.txt.includes(query)?75:words.length&&words.every(w=>a.txt.includes(w))?45:0;
+ let rank=goal.indexOf(a.x.id),score=!query?1:lookup?(a.code===lookup?100:0):a.key===tight?150:a.aliases.includes(tight)?135:a.profile.includes(query)?130:a.key.startsWith(tight)?120:rank>=0?110-rank:a.key.includes(tight)?90:a.txt.includes(query)?75:words.length&&words.every(w=>a.txt.includes(w))?45:0;
  return {a:a.x,score,i}}).filter(e=>e.score).sort((a,b)=>sort==='az'?a.a.name.localeCompare(b.a.name,L):sort==='id'?a.a.catalogId.localeCompare(b.a.catalogId):b.score-a.score||a.i-b.i).map(e=>e.a)
 }
 function suggest(){
@@ -652,7 +678,7 @@ document.addEventListener('change',e=>{
 document.addEventListener('submit',e=>{
  e.preventDefault();if(e.target.id!=='search')return;
  const q=$('#q').value.trim(),exact=results(q,state.cat,state.page==='saved');
- if(q&&exact.length===1&&(packed(q)===packed(exact[0].catalogId)||packed(q)===packed(exact[0].name)||/^[0-9]{1,6}$/.test(q))){
+ if(q&&exact[0]&&(packed(q)===packed(exact[0].name)||/^(?:eh|ен|ех)?\d{1,6}$/.test(packed(q)))){
   go('guide',{id:exact[0].id,cat:state.cat,origin:'query'});return
  }
  if(state.page==='home'){
