@@ -176,3 +176,6 @@ for(const lang of catalog.languages){const pre=lang==='en'?'':lang+'/'; const pa
 console.log(`Generated ${inputs.length} pages in each of three languages and indexed ${index.count} tools.`);
 
 
+
+// Finalize the three public homepages from the checked public index.
+execFileSync('python3',['scripts/hub-redesign/publish_site.py'],{stdio:'inherit'});
