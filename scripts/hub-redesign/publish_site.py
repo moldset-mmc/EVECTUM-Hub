@@ -47,6 +47,8 @@ def localized(data,lang,files):
  rel='../' if prefix else './'
  url=SITE+prefix
  head=''.join(f'<link rel="alternate" hreflang="{lang2}" href="{html.escape(data["nav"][0]["pages"][lang2])}">' for lang2 in LANGS)
+ if lang == 'en':
+  head += '<meta name="google-site-verification" content="kRC-lGc_C8caxbjzxdOZvGSXH-mF3Q8cpoFkVZAhfO0" />'
  fallback=''.join(f'<li><a href="{html.escape(a["pages"][lang])}">{html.escape(a["name"])}</a></li>' for a in data['items'])
  loc=rel+'assets/hub-r2/'
  return f'''<!doctype html>
