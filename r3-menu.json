@@ -1,0 +1,23 @@
+{
+  "standard": "R3",
+  "locales": [
+    "ru",
+    "ro",
+    "en"
+  ],
+  "sha256": {
+    "menu.css": "50e2ddc66102d4cd75a093a204d738ce01b69a37b8b768a610f53dfa03ed529b",
+    "menu.js": "c09a36c56d9bbd0a1fc9561ed6ef20cb412c94e05bfe62f9f1dbcdb950475f84"
+  },
+  "status": "approved",
+  "approval": {
+    "record": "EH-R3-PUBLISH-82-20261231-9577d106",
+    "sha256": {
+      "menu.css": "50e2ddc66102d4cd75a093a204d738ce01b69a37b8b768a610f53dfa03ed529b",
+      "menu.js": "c09a36c56d9bbd0a1fc9561ed6ef20cb412c94e05bfe62f9f1dbcdb950475f84"
+    }
+  },
+  "defaultOpen": false,
+  "layout": "horizontal dropdown",
+  "largeTextFallback": "vertical"
+}

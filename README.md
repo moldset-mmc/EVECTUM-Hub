@@ -34,14 +34,17 @@ The same [published JSON](https://moldset-mmc.github.io/EVECTUM-Hub/catalog-inde
 
 ## Maintain the website
 
+**R3 applies to every new card, illustration and menu state by default.** Use the [visual acceptance criteria](./DESIGN.md#r3-visual-acceptance) and [project settings](./r3-art-policy.json). In the interactive iPhone preview, compare each new card with an approved card side by side and inspect the open language menu in RU, RO and EN. Publication requires separate owner approval.
+
 The approved R3 homepages for English, Russian and Romanian share `docs/assets/hub-r2/`. The directory retains its historical name. The Platinum templates still serve the directory, collections and full guides. Keep their stable links and all eleven collection IDs.
 
 Start with the [product brief](./PRODUCT.md), [design rules](./DESIGN.md), [contributor instructions](./AGENTS.md) and [maintenance guide in Russian](./MAINTENANCE-RU.md). A new repository needs an original illustration, three localized guides, matching public records and a [task profile](./scripts/hub-redesign/stack-profiles.json). Check the whole path from a real task to the saved guide in every language.
 
-Run the build and validation from a clean checkout using Node.js and Python 3. The build runs release checks. See the maintenance guide for browser prerequisites, the reusable repository request and approval steps.
+Run the build and validation from a clean checkout using Node.js and Python 3. For preview, run `python3 scripts/check-r3-art.py --preview`. The [artwork check](./scripts/check-r3-art.py) also requires approved status for release. See the maintenance guide for browser prerequisites, the reusable repository request and approval steps.
 
 ```sh
 node scripts/build.mjs
+python3 scripts/check-r3-art.py
 python3 -B scripts/hub-redesign/check-release.py --full
 ```
 

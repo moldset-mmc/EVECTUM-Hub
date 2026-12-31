@@ -1,1 +1,541 @@
-{}
+{
+  "ga4-mcp": {
+    "role": {
+      "ru": "Воронка в GA4",
+      "ro": "Analiza formularului în GA4",
+      "en": "GA4 funnel"
+    },
+    "why": {
+      "ru": "Посмотреть в GA4, сколько людей дошло до каждого шага формы и где ушло больше всего посетителей.",
+      "ro": "Vezi câți vizitatori ajung la fiecare pas al formularului și unde renunță cei mai mulți.",
+      "en": "Compare visitor counts at each step of the form to see where the most people leave."
+    },
+    "queries": {
+      "ru": [
+        "Найти, где теряются заявки в GA4",
+        "где бросают форму в GA4",
+        "отчёт по заявкам в GA4",
+        "построить воронку в Google Analytics",
+        "сколько посетителей отправили форму"
+      ],
+      "ro": [
+        "Află unde se pierd cererile în GA4",
+        "unde abandonează vizitatorii formularul în GA4",
+        "raport de cereri în GA4",
+        "analiza etapelor în Google Analytics",
+        "câți vizitatori trimit formularul"
+      ],
+      "en": [
+        "Find where booking requests drop off in GA4",
+        "form abandonment in GA4",
+        "booking report in GA4",
+        "build a funnel in Google Analytics",
+        "how many visitors submit the form"
+      ]
+    },
+    "partners": [
+      "fde",
+      "reticle"
+    ]
+  },
+  "telegram-drive": {
+    "role": {
+      "ru": "Версии файлов",
+      "ro": "Versiuni de fișiere",
+      "en": "File versions"
+    },
+    "why": {
+      "ru": "Сохранить обе копии документа и сравнить правки перед синхронизацией.",
+      "ro": "Păstrează ambele copii ale documentului ca să compari modificările înainte de sincronizare.",
+      "en": "Keep both copies of the document so you can compare edits before syncing."
+    },
+    "queries": {
+      "ru": [
+        "Сохранить обе версии файла",
+        "конфликт версий файла в Telegram",
+        "синхронизировать папку с Telegram",
+        "хранить файлы в Телеграме",
+        "что делать, если файл изменили на двух устройствах"
+      ],
+      "ro": [
+        "Păstrează ambele versiuni ale unui fișier",
+        "conflict de versiuni în Telegram",
+        "sincronizează un folder cu Telegram",
+        "stocare de fișiere în Telegram",
+        "am modificat același fișier pe două dispozitive"
+      ],
+      "en": [
+        "Keep both versions of a file",
+        "file version conflict in Telegram",
+        "sync a folder with Telegram",
+        "store files in Telegram",
+        "I edited the same file on two devices"
+      ]
+    },
+    "partners": [
+      "diagram-design"
+    ]
+  },
+  "inkworks": {
+    "role": {
+      "ru": "Схема в 3D",
+      "ro": "Schemă 3D",
+      "en": "3D diagram"
+    },
+    "why": {
+      "ru": "Замедлить движение поршня и показать, когда открываются и закрываются клапаны.",
+      "ro": "Încetinește mișcarea pistonului ca să arăți când se deschid și se închid supapele.",
+      "en": "Slow down the piston to show when the valves open and close."
+    },
+    "queries": {
+      "ru": [
+        "Показать четыре такта двигателя в 3D",
+        "как работает четырёхтактный двигатель",
+        "интерактивная 3D-схема двигателя",
+        "показать движение поршня",
+        "анимация рабочего цикла двигателя"
+      ],
+      "ro": [
+        "Explică în 3D cei patru timpi ai motorului",
+        "cum funcționează un motor în patru timpi",
+        "schemă 3D interactivă a motorului",
+        "arată mișcarea pistonului",
+        "animație cu ciclul motorului"
+      ],
+      "en": [
+        "Explain a four-stroke engine in 3D",
+        "how a four-stroke engine works",
+        "interactive 3D engine diagram",
+        "show the piston moving",
+        "animate the engine cycle"
+      ]
+    },
+    "partners": [
+      "explainroo",
+      "voicebox"
+    ]
+  },
+  "cloudflare-audit": {
+    "role": {
+      "ru": "Разбор отчёта",
+      "ro": "Analiza raportului",
+      "en": "Report review"
+    },
+    "why": {
+      "ru": "Отметить в отчёте подтверждённые замечания и выписать вопросы для владельца проекта.",
+      "ro": "Identifică în raport observațiile confirmate și notează întrebările pentru responsabilul de proiect.",
+      "en": "Identify confirmed findings in the report and list questions for the project owner."
+    },
+    "queries": {
+      "ru": [
+        "Разобрать отчёт о безопасности кода",
+        "прочитать отчёт о безопасности кода",
+        "какие замечания по коду подтвердились",
+        "разобраться в отчёте об аудите кода",
+        "что осталось уточнить после проверки кода"
+      ],
+      "ro": [
+        "Cum citești un raport de securitate a codului",
+        "cum interpretez raportul de securitate a codului",
+        "ce observații despre cod s-au confirmat",
+        "explică raportul de audit al codului",
+        "ce mai trebuie clarificat după verificarea codului"
+      ],
+      "en": [
+        "Read a code security report",
+        "understand a code security report",
+        "which code findings were confirmed",
+        "explain a code audit report",
+        "what questions remain after the code audit"
+      ]
+    },
+    "partners": [
+      "claude-bughunter",
+      "codex-security"
+    ]
+  },
+  "fiora": {
+    "role": {
+      "ru": "Чат смены",
+      "ro": "Chatul echipei",
+      "en": "Shift handover"
+    },
+    "why": {
+      "ru": "Сообщить следующей смене номер заказа, что уже готово и что осталось сделать.",
+      "ro": "Trimite schimbului următor numărul comenzii și spune ce e gata și ce a mai rămas de făcut.",
+      "en": "Send the next shift the order number, what’s done and what still needs attention."
+    },
+    "queries": {
+      "ru": [
+        "Передать заказ следующей смене в чате",
+        "передать смену в групповом чате",
+        "чат для обсуждения заказов",
+        "чат команды на своём сервере",
+        "как передать заказ другой смене"
+      ],
+      "ro": [
+        "Predă o comandă schimbului următor prin chat",
+        "predarea turei prin chat",
+        "chat pentru discuții despre comenzi",
+        "chat de echipă pe serverul propriu",
+        "cum predau o comandă turei următoare"
+      ],
+      "en": [
+        "Hand an order over to the next shift in chat",
+        "shift handover in a group chat",
+        "team chat for orders",
+        "self-hosted team chat",
+        "pass an order to the next shift"
+      ]
+    },
+    "partners": [
+      "caveman",
+      "diagram-design"
+    ]
+  },
+  "moneyprinterturbo": {
+    "role": {
+      "ru": "Черновик ролика",
+      "ro": "Primul montaj",
+      "en": "Video draft"
+    },
+    "why": {
+      "ru": "Собрать по сценарию черновик с озвучкой и субтитрами, чтобы проверить темп ролика на телефоне.",
+      "ro": "Montează clipul după scenariu, cu voce și subtitrări. Verifică apoi ritmul pe telefon.",
+      "en": "Turn the script into a rough cut with narration and subtitles to check the pacing on a phone."
+    },
+    "queries": {
+      "ru": [
+        "Спланировать короткий ролик для кофейни",
+        "сделать ролик для кофейни",
+        "видео по тексту с озвучкой",
+        "создать короткое видео по теме",
+        "подобрать кадры и добавить субтитры"
+      ],
+      "ro": [
+        "Planifică un clip scurt pentru o cafenea",
+        "fă un clip pentru o cafenea",
+        "clip cu narațiune pornind de la un text",
+        "creează un clip scurt pe o temă",
+        "alege cadrele și adaugă subtitrări"
+      ],
+      "en": [
+        "Plan a short video for a café",
+        "make a video for a coffee shop",
+        "turn text into a video with voiceover",
+        "create a short video from a topic",
+        "pick footage and add subtitles"
+      ]
+    },
+    "partners": [
+      "drama",
+      "video-director"
+    ]
+  },
+  "weaponized-curiosity": {
+    "role": {
+      "ru": "Сравнение тарифов",
+      "ro": "Compararea ofertelor",
+      "en": "Plan comparison"
+    },
+    "why": {
+      "ru": "Сверить условия каждого тарифа с источниками и отметить, каких данных не хватает для выбора.",
+      "ro": "Verifică în surse condițiile fiecărei oferte și notează ce informații îți lipsesc ca să alegi.",
+      "en": "Check the terms of each plan against the sources and flag any details you still need to decide."
+    },
+    "queries": {
+      "ru": [
+        "Сравнить тарифы по условиям",
+        "сравнить условия тарифов",
+        "какой тариф подходит под мои требования",
+        "проверить условия по источникам",
+        "сравнить предложения поставщиков"
+      ],
+      "ro": [
+        "Compară ofertele după condițiile incluse",
+        "compară condițiile abonamentelor",
+        "ce abonament mi se potrivește",
+        "verifică în surse condițiile ofertei",
+        "compară ofertele furnizorilor"
+      ],
+      "en": [
+        "Compare plans against a requirement",
+        "compare pricing plans",
+        "which plan meets my requirements",
+        "verify plan terms against sources",
+        "compare supplier offers"
+      ]
+    },
+    "partners": [
+      "autorag"
+    ]
+  },
+  "talkto": {
+    "role": {
+      "ru": "Передача макета",
+      "ro": "Trimiterea machetei",
+      "en": "Design handoff"
+    },
+    "why": {
+      "ru": "Отправить макет в общий чат и указать, какой экран нужно проверить и кто ответит.",
+      "ro": "Trimite macheta în chatul de grup și spune cine trebuie să verifice ecranul ales.",
+      "en": "Share the design in the group chat and specify which screen to review and who should respond."
+    },
+    "queries": {
+      "ru": [
+        "Передать макет на проверку",
+        "обсудить макет с ИИ-агентами",
+        "чат для людей и ИИ-агентов",
+        "передать файл другому агенту",
+        "отправить макет на проверку в чат"
+      ],
+      "ro": [
+        "Trimite o machetă la verificare",
+        "discută macheta cu agenți AI",
+        "chat pentru oameni și agenți AI",
+        "trimite un fișier altui agent",
+        "trimite macheta în chat pentru verificare"
+      ],
+      "en": [
+        "Hand off a design for review",
+        "discuss a design with AI agents",
+        "chat for people and AI agents",
+        "send a file to another agent",
+        "share a mockup for review in chat"
+      ]
+    },
+    "partners": [
+      "product-design",
+      "taste-skill"
+    ]
+  },
+  "elmo": {
+    "role": {
+      "ru": "Упоминания бренда",
+      "ro": "Mențiuni ale mărcii",
+      "en": "Brand mentions"
+    },
+    "why": {
+      "ru": "Посчитать долю ответов ИИ с названием бренда и выписать сайты, на которые ссылается модель.",
+      "ro": "Calculează ce procent din răspunsuri menționează marca și notează ce site-uri citează modelul.",
+      "en": "Calculate the percentage of AI answers that mention the brand and list the sites the model cites."
+    },
+    "queries": {
+      "ru": [
+        "Посчитать упоминания бренда в ответах ИИ",
+        "как часто ИИ упоминает мой бренд",
+        "видимость бренда в ответах ИИ",
+        "доля ответов с упоминанием компании",
+        "на какие сайты ссылается ИИ"
+      ],
+      "ro": [
+        "Calculează vizibilitatea mărcii în răspunsuri",
+        "cât de des apare marca mea în răspunsurile AI",
+        "vizibilitatea mărcii în răspunsurile AI",
+        "procentul de răspunsuri care menționează firma",
+        "ce site-uri citează modelul"
+      ],
+      "en": [
+        "Measure brand mentions in AI answers",
+        "how often does AI mention my brand",
+        "brand visibility in AI answers",
+        "share of answers mentioning my company",
+        "which sites does the AI cite"
+      ]
+    },
+    "partners": [
+      "openaeo"
+    ]
+  },
+  "opencodereview": {
+    "role": {
+      "ru": "Проверка изменений",
+      "ro": "Verificarea codului",
+      "en": "Change review"
+    },
+    "why": {
+      "ru": "Найти в изменениях Git строки с расчётом скидки и отметить, что разработчику стоит проверить.",
+      "ro": "Găsește în modificările din Git liniile care calculează reducerea și notează ce ar trebui să verifice programatorul.",
+      "en": "Find the lines in the Git diff that calculate the discount and flag what the developer should check."
+    },
+    "queries": {
+      "ru": [
+        "Проверить изменение правила скидки",
+        "проверить изменения в Git",
+        "ревью кода по строкам",
+        "проверить расчёт скидки в коде",
+        "замечания к строкам в коммите"
+      ],
+      "ro": [
+        "Verifică o modificare a regulii de reducere",
+        "verifică modificările din Git",
+        "analiza codului linie cu linie",
+        "verifică în cod cum se calculează reducerea",
+        "comentarii la liniile modificate într-un commit"
+      ],
+      "en": [
+        "Review a change to a discount rule",
+        "review a Git diff",
+        "line by line code review",
+        "check the discount calculation in code",
+        "comment on changed lines in a commit"
+      ]
+    },
+    "partners": [
+      "superpowers"
+    ]
+  },
+  "shadcn-ui": {
+    "role": {
+      "ru": "Поля формы",
+      "ro": "Câmpurile formularului",
+      "en": "Form fields"
+    },
+    "why": {
+      "ru": "Собрать поля для записи из готовых компонентов и добавить подсказки по выбору услуги и времени.",
+      "ro": "Creează formularul din componente gata făcute. Explică în câmpuri cum alegi serviciul și ora.",
+      "en": "Build the form from reusable components and add hints for choosing a service and a time."
+    },
+    "queries": {
+      "ru": [
+        "Собрать форму записи на услугу",
+        "форма записи из готовых компонентов",
+        "сделать форму онлайн-записи",
+        "добавить подсказки к полям формы",
+        "форма бронирования на React"
+      ],
+      "ro": [
+        "Creează un formular de programare",
+        "formular de programare din componente gata făcute",
+        "creează un formular de programare online",
+        "adaugă indicații la câmpurile formularului",
+        "formular de rezervare în React"
+      ],
+      "en": [
+        "Build a service booking form",
+        "booking form from ready-made components",
+        "create an online appointment form",
+        "add hints to form fields",
+        "booking form in React"
+      ]
+    },
+    "partners": [
+      "build-web-apps",
+      "impeccable"
+    ]
+  },
+  "crawl4ai": {
+    "role": {
+      "ru": "Цены из каталога",
+      "ro": "Prețuri din catalog",
+      "en": "Catalog prices"
+    },
+    "why": {
+      "ru": "Для сравнения предложений собрать названия и цены товаров там, где владелец сайта разрешил сбор данных.",
+      "ro": "Alege o pagină de unde ai voie să culegi date. Extrage numele și prețul fiecărui produs ca să compari ofertele.",
+      "en": "Compare offers by extracting product names and prices from a catalog page you have permission to use."
+    },
+    "queries": {
+      "ru": [
+        "Собрать цены со страницы каталога",
+        "выгрузить цены из каталога",
+        "извлечь текст страницы в Markdown",
+        "достать названия товаров и цены",
+        "извлечение данных со страниц каталога"
+      ],
+      "ro": [
+        "Colectează prețurile dintr-un catalog",
+        "extrage prețurile din catalog",
+        "convertește textul paginii în Markdown",
+        "extrage denumirile și prețurile produselor",
+        "colectarea datelor din paginile catalogului"
+      ],
+      "en": [
+        "Collect prices from a catalog page",
+        "extract prices from a catalog",
+        "convert page text to Markdown",
+        "get product names and prices",
+        "extract data from catalog pages"
+      ]
+    },
+    "partners": [
+      "weaponized-curiosity"
+    ]
+  },
+  "gemini-api-cli": {
+    "role": {
+      "ru": "Сводка по PDF",
+      "ro": "Rezumat PDF",
+      "en": "PDF summary"
+    },
+    "why": {
+      "ru": "Запросить в терминале основные цифры из отчёта и сверить ответ с PDF.",
+      "ro": "Cere în terminal cifrele principale din raport și verifică răspunsul în PDF.",
+      "en": "Ask for key figures from the report in the terminal and check the answer against the PDF."
+    },
+    "queries": {
+      "ru": [
+        "Составить сводку по отчёту в PDF",
+        "краткое содержание отчёта в PDF",
+        "задать вопрос по PDF из терминала",
+        "найти цифры в отчёте через Gemini",
+        "анализ PDF в командной строке"
+      ],
+      "ro": [
+        "Rezumă un raport PDF",
+        "rezumatul unui raport în PDF",
+        "pune o întrebare despre un PDF din terminal",
+        "găsește cifrele din raport cu Gemini",
+        "analiza unui PDF din linia de comandă"
+      ],
+      "en": [
+        "Summarize a PDF report",
+        "summary of a PDF report",
+        "ask about a PDF from the terminal",
+        "find report figures with Gemini",
+        "analyze a PDF from the command line"
+      ]
+    },
+    "partners": [
+      "zotero"
+    ]
+  },
+  "longbanana": {
+    "role": {
+      "ru": "Сверка с образцами",
+      "ro": "Verificarea imaginii",
+      "en": "Reference check"
+    },
+    "why": {
+      "ru": "Сравнить изображение с образцами и посчитать, сколько деталей товара сохранила модель.",
+      "ro": "Compară imaginea cu fotografiile de referință și numără câte detalii ale produsului a păstrat modelul.",
+      "en": "Compare the image with the references and count how many product details the model preserved."
+    },
+    "queries": {
+      "ru": [
+        "Оценить точность изображения товара",
+        "сравнить изображение товара с образцами",
+        "проверить детали на сгенерированной картинке",
+        "насколько точно ИИ передал товар",
+        "сравнить модели по точности изображений"
+      ],
+      "ro": [
+        "Evaluează fidelitatea imaginii unui produs",
+        "compară imaginea produsului cu fotografiile de referință",
+        "verifică detaliile din imaginea generată",
+        "cât de bine seamănă imaginea cu produsul",
+        "compară modelele după fidelitatea imaginilor"
+      ],
+      "en": [
+        "Check the accuracy of a product image",
+        "compare a product image with reference photos",
+        "check details in a generated image",
+        "how accurately did AI reproduce the product",
+        "compare models for image accuracy"
+      ]
+    },
+    "partners": [
+      "caliper"
+    ]
+  }
+}

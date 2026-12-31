@@ -1767,5 +1767,723 @@
       "ru": "Концепт-иллюстрация: 3D-модель человека с выделенными мышцами и гантелями, не скриншот.",
       "ro": "Ilustrație conceptuală: model 3D al corpului cu mușchi evidențiați și gantere, nu captură de ecran."
     }
+  },
+  "ga4-mcp": {
+    "terms": {
+      "en": [
+        "Google Analytics MCP Server",
+        "GA4",
+        "conversion funnel",
+        "form submissions",
+        "booking requests",
+        "run_funnel_report",
+        "EH-000003",
+        "Find where booking requests drop off in GA4"
+      ],
+      "ru": [
+        "Google Analytics MCP Server",
+        "GA4",
+        "воронка конверсии",
+        "заявки",
+        "отправка формы",
+        "run_funnel_report",
+        "EH-000003",
+        "Найти, где теряются заявки в GA4"
+      ],
+      "ro": [
+        "Google Analytics MCP Server",
+        "GA4",
+        "pâlnie de conversie",
+        "cereri",
+        "formulare trimise",
+        "run_funnel_report",
+        "EH-000003",
+        "Află unde se pierd cererile în GA4"
+      ]
+    },
+    "art": {
+      "ru": "Синие шарики проходят через две стеклянные воронки. До нижней ёмкости дошёл один.",
+      "ro": "Bilele albastre trec prin două pâlnii de sticlă. O singură bilă ajunge în vasul de jos.",
+      "en": "Blue marbles pass through two glass funnels. A single marble reaches the cup below."
+    },
+    "imageTerms": {
+      "ru": [
+        "воронка",
+        "синие шарики"
+      ],
+      "ro": [
+        "pâlnie",
+        "bile albastre"
+      ],
+      "en": [
+        "funnel",
+        "blue marbles"
+      ]
+    }
+  },
+  "telegram-drive": {
+    "terms": {
+      "en": [
+        "Telegram Drive",
+        "Telegram",
+        "folder sync",
+        "backup",
+        "file conflict",
+        "Keep Both",
+        "EH-000006",
+        "Keep both versions of a file"
+      ],
+      "ru": [
+        "Telegram Drive",
+        "Telegram",
+        "синхронизация папок",
+        "резервная копия",
+        "конфликт версий",
+        "Keep Both",
+        "EH-000006",
+        "Сохранить обе версии файла"
+      ],
+      "ro": [
+        "Telegram Drive",
+        "Telegram",
+        "sincronizare dosare",
+        "copie de rezervă",
+        "conflict între versiuni",
+        "Keep Both",
+        "EH-000006",
+        "Păstrează ambele versiuni ale unui fișier"
+      ]
+    },
+    "art": {
+      "ru": "Серебристый самолётик лежит на двух документах с бирюзовыми закладками поверх внешнего диска.",
+      "ro": "Un avion argintiu din hârtie stă pe două documente cu marcaje turcoaz, așezate pe un disc extern.",
+      "en": "A silver paper plane rests on two tabbed documents on an external drive."
+    },
+    "imageTerms": {
+      "ru": [
+        "самолётик",
+        "внешний диск"
+      ],
+      "ro": [
+        "avion de hârtie",
+        "disc extern"
+      ],
+      "en": [
+        "paper plane",
+        "external drive"
+      ]
+    }
+  },
+  "inkworks": {
+    "terms": {
+      "en": [
+        "Inkworks Skill",
+        "mechanism",
+        "3D animation",
+        "four-stroke engine",
+        "piston",
+        "Three.js",
+        "EH-000008",
+        "Explain a four-stroke engine in 3D"
+      ],
+      "ru": [
+        "Inkworks Skill",
+        "механизм",
+        "3D-анимация",
+        "четырёхтактный двигатель",
+        "поршень",
+        "Three.js",
+        "EH-000008",
+        "Показать четыре такта двигателя в 3D"
+      ],
+      "ro": [
+        "Inkworks Skill",
+        "mecanism",
+        "animație 3D",
+        "motor în patru timpi",
+        "piston",
+        "Three.js",
+        "EH-000008",
+        "Explică în 3D cei patru timpi ai motorului"
+      ]
+    },
+    "art": {
+      "ru": "В разрезе двигателя видны поршень с оранжевым кольцом, шатун и маховик.",
+      "ro": "În secțiunea motorului se văd pistonul cu un inel portocaliu, biela și volantul.",
+      "en": "A cutaway engine reveals a piston with an orange ring, a connecting rod and a flywheel."
+    },
+    "imageTerms": {
+      "ru": [
+        "двигатель",
+        "поршень"
+      ],
+      "ro": [
+        "motor",
+        "piston"
+      ],
+      "en": [
+        "engine",
+        "piston"
+      ]
+    }
+  },
+  "cloudflare-audit": {
+    "terms": {
+      "en": [
+        "Cloudflare Security Audit Skill",
+        "Cloudflare",
+        "security report",
+        "code security report",
+        "audit findings",
+        "EH-000011",
+        "Read a code security report"
+      ],
+      "ru": [
+        "Cloudflare Security Audit Skill",
+        "Cloudflare",
+        "отчёт о безопасности",
+        "отчёт о безопасности кода",
+        "замечания аудита",
+        "EH-000011",
+        "Разобрать отчёт о безопасности кода"
+      ],
+      "ro": [
+        "Cloudflare Security Audit Skill",
+        "Cloudflare",
+        "raport de securitate",
+        "raport de securitate a codului",
+        "constatări de audit",
+        "EH-000011",
+        "Cum citești un raport de securitate a codului"
+      ]
+    },
+    "art": {
+      "ru": "Металлический щит с янтарной галочкой стоит рядом с отчётом о проверке.",
+      "ro": "Un scut metalic cu o bifă portocalie stă lângă un raport de verificare.",
+      "en": "A metal shield with an amber check mark stands beside an audit report."
+    },
+    "imageTerms": {
+      "ru": [
+        "щит",
+        "отчёт"
+      ],
+      "ro": [
+        "scut",
+        "raport"
+      ],
+      "en": [
+        "shield",
+        "audit report"
+      ]
+    }
+  },
+  "fiora": {
+    "terms": {
+      "en": [
+        "Fiora",
+        "team chat",
+        "messenger",
+        "shift handover",
+        "private messages",
+        "EH-000012",
+        "Hand an order over to the next shift in chat"
+      ],
+      "ru": [
+        "Fiora",
+        "чат",
+        "мессенджер",
+        "передача смены",
+        "личные сообщения",
+        "EH-000012",
+        "Передать заказ следующей смене в чате"
+      ],
+      "ro": [
+        "Fiora",
+        "chat",
+        "mesagerie",
+        "predarea schimbului",
+        "mesaje private",
+        "EH-000012",
+        "Predă o comandă schimbului următor prin chat"
+      ]
+    },
+    "art": {
+      "ru": "Перед двумя объёмными значками сообщений стоят часы в стальной оправе.",
+      "ro": "Un ceas cu ramă de oțel stă în fața a două bule de dialog.",
+      "en": "A steel-rimmed clock stands in front of two speech bubbles."
+    },
+    "imageTerms": {
+      "ru": [
+        "часы",
+        "диалог"
+      ],
+      "ro": [
+        "ceas",
+        "dialog"
+      ],
+      "en": [
+        "clock",
+        "speech bubbles"
+      ]
+    }
+  },
+  "moneyprinterturbo": {
+    "terms": {
+      "en": [
+        "MoneyPrinterTurbo",
+        "vertical video",
+        "reels",
+        "voiceover",
+        "automatic subtitles for reels",
+        "editing",
+        "EH-000017",
+        "Plan a short video for a café"
+      ],
+      "ru": [
+        "MoneyPrinterTurbo",
+        "вертикальный ролик",
+        "рилс",
+        "озвучка",
+        "автосубтитры для рилс",
+        "монтаж",
+        "EH-000017",
+        "Спланировать короткий ролик для кофейни"
+      ],
+      "ro": [
+        "MoneyPrinterTurbo",
+        "clip vertical",
+        "reels",
+        "voce",
+        "subtitrări automate pentru clipuri",
+        "montaj",
+        "EH-000017",
+        "Planifică un clip scurt pentru o cafenea"
+      ]
+    },
+    "art": {
+      "ru": "Киноплёнка огибает стакан кофе рядом с кинохлопушкой.",
+      "ro": "O fâșie de peliculă înconjoară un pahar de cafea lângă o clachetă de film.",
+      "en": "A filmstrip curls around a coffee cup beside a clapperboard."
+    },
+    "imageTerms": {
+      "ru": [
+        "кофе",
+        "киноплёнка"
+      ],
+      "ro": [
+        "cafea",
+        "peliculă"
+      ],
+      "en": [
+        "coffee",
+        "filmstrip"
+      ]
+    }
+  },
+  "weaponized-curiosity": {
+    "terms": {
+      "en": [
+        "Weaponized Curiosity",
+        "compare plans",
+        "pricing",
+        "research",
+        "source verification",
+        "EH-000018",
+        "Compare plans against a requirement"
+      ],
+      "ru": [
+        "Weaponized Curiosity",
+        "сравнение тарифов",
+        "стоимость",
+        "исследование",
+        "проверка источников",
+        "EH-000018",
+        "Сравнить тарифы по условиям"
+      ],
+      "ro": [
+        "Weaponized Curiosity",
+        "compararea ofertelor",
+        "tarife",
+        "cercetare",
+        "verificarea surselor",
+        "EH-000018",
+        "Compară ofertele după condițiile incluse"
+      ]
+    },
+    "art": {
+      "ru": "На двух чашах весов лежат стопки карточек с синими и янтарными краями.",
+      "ro": "Pe cele două talere ale balanței sunt cartonașe cu margini albastre și portocalii.",
+      "en": "Two stacks of cards with blue and amber edges sit on opposite pans of a balance scale."
+    },
+    "imageTerms": {
+      "ru": [
+        "весы",
+        "карточки"
+      ],
+      "ro": [
+        "balanță",
+        "cartonașe"
+      ],
+      "en": [
+        "balance scale",
+        "cards"
+      ]
+    }
+  },
+  "talkto": {
+    "terms": {
+      "en": [
+        "TalkTo",
+        "agent chat",
+        "file exchange",
+        "design review",
+        "MCP agent messaging",
+        "EH-000019",
+        "Hand off a design for review"
+      ],
+      "ru": [
+        "TalkTo",
+        "чат агентов",
+        "обмен файлами",
+        "проверка макета",
+        "обмен сообщениями через MCP",
+        "EH-000019",
+        "Передать макет на проверку"
+      ],
+      "ro": [
+        "TalkTo",
+        "chat între agenți",
+        "schimb de fișiere",
+        "verificarea machetei",
+        "mesaje între agenți prin MCP",
+        "EH-000019",
+        "Trimite o machetă la verificare"
+      ]
+    },
+    "art": {
+      "ru": "Между двумя серебристыми устройствами стоит прозрачный слайд с горным пейзажем.",
+      "ro": "Un diapozitiv cu un peisaj montan leagă două dispozitive argintii.",
+      "en": "A transparent slide showing a mountain landscape bridges two silver devices."
+    },
+    "imageTerms": {
+      "ru": [
+        "слайд",
+        "горы"
+      ],
+      "ro": [
+        "diapozitiv",
+        "munți"
+      ],
+      "en": [
+        "slide",
+        "mountains"
+      ]
+    }
+  },
+  "elmo": {
+    "terms": {
+      "en": [
+        "Elmo",
+        "brand monitoring",
+        "AI citations",
+        "visibility",
+        "AEO",
+        "GEO",
+        "EH-000020",
+        "Measure brand mentions in AI answers"
+      ],
+      "ru": [
+        "Elmo",
+        "мониторинг бренда",
+        "цитирование ИИ",
+        "доля упоминаний",
+        "AEO",
+        "GEO",
+        "EH-000020",
+        "Посчитать упоминания бренда в ответах ИИ"
+      ],
+      "ro": [
+        "Elmo",
+        "monitorizarea mărcii",
+        "citări AI",
+        "vizibilitate",
+        "AEO",
+        "GEO",
+        "EH-000020",
+        "Calculează vizibilitatea mărcii în răspunsuri"
+      ]
+    },
+    "art": {
+      "ru": "Лупа увеличивает бордовый знак, который повторяется на нескольких сообщениях.",
+      "ro": "O lupă mărește simbolul vișiniu care apare în mai multe mesaje.",
+      "en": "A magnifying glass enlarges a burgundy symbol repeated across several messages."
+    },
+    "imageTerms": {
+      "ru": [
+        "лупа",
+        "символ"
+      ],
+      "ro": [
+        "lupă",
+        "simbol"
+      ],
+      "en": [
+        "magnifying glass",
+        "symbol"
+      ]
+    }
+  },
+  "opencodereview": {
+    "terms": {
+      "en": [
+        "OpenCodeReview",
+        "Git diff",
+        "code review",
+        "discount threshold",
+        "boundary case",
+        "EH-000021",
+        "Review a change to a discount rule"
+      ],
+      "ru": [
+        "OpenCodeReview",
+        "Git diff",
+        "ревью кода",
+        "порог скидки",
+        "граничный случай",
+        "EH-000021",
+        "Проверить изменение правила скидки"
+      ],
+      "ro": [
+        "OpenCodeReview",
+        "Git diff",
+        "revizuirea codului",
+        "pragul reducerii",
+        "caz la limită",
+        "EH-000021",
+        "Verifică o modificare a regulii de reducere"
+      ]
+    },
+    "art": {
+      "ru": "Штангенциркуль у края стеклянных пластин со строками кода. Одна строка выделена зелёным.",
+      "ro": "Un șubler măsoară plăci de sticlă cu linii de cod. O linie e marcată cu verde.",
+      "en": "Calipers measure glass plates with lines of code. One line is highlighted in green."
+    },
+    "imageTerms": {
+      "ru": [
+        "штангенциркуль",
+        "строки кода"
+      ],
+      "ro": [
+        "șubler",
+        "linii de cod"
+      ],
+      "en": [
+        "calipers",
+        "lines of code"
+      ]
+    }
+  },
+  "shadcn-ui": {
+    "terms": {
+      "en": [
+        "shadcn/ui",
+        "shadcn",
+        "UI components",
+        "appointment form",
+        "form validation",
+        "EH-000032",
+        "Build a service booking form"
+      ],
+      "ru": [
+        "shadcn/ui",
+        "shadcn",
+        "UI-компоненты",
+        "форма записи",
+        "проверка полей",
+        "EH-000032",
+        "Собрать форму записи на услугу"
+      ],
+      "ro": [
+        "shadcn/ui",
+        "shadcn",
+        "componente UI",
+        "formular de programare",
+        "validarea câmpurilor",
+        "EH-000032",
+        "Creează un formular de programare"
+      ]
+    },
+    "art": {
+      "ru": "Белое поле ввода, переключатель и синяя кнопка приподняты над панелью с пазами.",
+      "ro": "Un câmp alb, un comutator și un buton albastru plutesc deasupra locașurilor din panou.",
+      "en": "A white input field, a switch and a blue button hover above matching slots in a panel."
+    },
+    "imageTerms": {
+      "ru": [
+        "переключатель",
+        "синяя кнопка"
+      ],
+      "ro": [
+        "comutator",
+        "buton albastru"
+      ],
+      "en": [
+        "switch",
+        "blue button"
+      ]
+    }
+  },
+  "crawl4ai": {
+    "terms": {
+      "en": [
+        "Crawl4AI",
+        "price extraction",
+        "product catalog",
+        "HTML",
+        "Markdown",
+        "web scraping",
+        "EH-000033",
+        "Collect prices from a catalog page"
+      ],
+      "ru": [
+        "Crawl4AI",
+        "сбор цен",
+        "каталог товаров",
+        "HTML",
+        "Markdown",
+        "парсинг",
+        "EH-000033",
+        "Собрать цены со страницы каталога"
+      ],
+      "ro": [
+        "Crawl4AI",
+        "colectarea prețurilor",
+        "catalog de produse",
+        "HTML",
+        "Markdown",
+        "extragere de date",
+        "EH-000033",
+        "Colectează prețurile dintr-un catalog"
+      ]
+    },
+    "art": {
+      "ru": "Две настольные лампы стоят на белых карточках товаров с бирюзовыми ценниками.",
+      "ro": "Două lămpi de birou stau pe fișe de produs albe cu etichete de preț turcoaz.",
+      "en": "Two desk lamps sit on white product cards with turquoise price tags."
+    },
+    "imageTerms": {
+      "ru": [
+        "лампы",
+        "ценники"
+      ],
+      "ro": [
+        "lămpi",
+        "etichete de preț"
+      ],
+      "en": [
+        "desk lamps",
+        "price tags"
+      ]
+    }
+  },
+  "gemini-api-cli": {
+    "terms": {
+      "en": [
+        "Gemini API CLI",
+        "PDF summary",
+        "file analysis",
+        "Gemini CLI",
+        "order report",
+        "EH-000058",
+        "Summarize a PDF report"
+      ],
+      "ru": [
+        "Gemini API CLI",
+        "сводка PDF",
+        "анализ файлов",
+        "Gemini CLI",
+        "отчёт о заказах",
+        "EH-000058",
+        "Составить сводку по отчёту в PDF"
+      ],
+      "ro": [
+        "Gemini API CLI",
+        "rezumat PDF",
+        "analiza fișierelor",
+        "Gemini CLI",
+        "raport de comenzi",
+        "EH-000058",
+        "Rezumă un raport PDF"
+      ]
+    },
+    "art": {
+      "ru": "Серебристый терминал принимает стопку листов и выдаёт короткую сводку с фиолетовой меткой.",
+      "ro": "Un terminal argintiu preia un teanc de foi și tipărește un scurt rezumat cu un marcaj violet.",
+      "en": "A silver terminal takes a stack of pages and prints a short summary with a violet tab."
+    },
+    "imageTerms": {
+      "ru": [
+        "терминал",
+        "сводка"
+      ],
+      "ro": [
+        "terminal",
+        "rezumat"
+      ],
+      "en": [
+        "terminal",
+        "summary"
+      ]
+    }
+  },
+  "longbanana": {
+    "terms": {
+      "en": [
+        "LongBanana",
+        "image benchmark",
+        "reference images",
+        "visual evaluation",
+        "image generation",
+        "EH-000085",
+        "Check the accuracy of a product image"
+      ],
+      "ru": [
+        "LongBanana",
+        "оценка изображений",
+        "референсы",
+        "сравнение с образцом",
+        "генерация картинок",
+        "EH-000085",
+        "Оценить точность изображения товара"
+      ],
+      "ro": [
+        "LongBanana",
+        "evaluarea imaginilor",
+        "imagini de referință",
+        "comparație vizuală",
+        "generare de imagini",
+        "EH-000085",
+        "Evaluează fidelitatea imaginii unui produs"
+      ]
+    },
+    "art": {
+      "ru": "На синей сумке застёжка в форме звезды, а на фотографии этой же сумки застёжка круглая.",
+      "ro": "Geanta albastră are o închizătoare în formă de stea. În fotografie, închizătoarea este rotundă.",
+      "en": "A blue handbag has a star-shaped clasp. In the product photo, the clasp is round."
+    },
+    "imageTerms": {
+      "ru": [
+        "сумка",
+        "застёжка"
+      ],
+      "ro": [
+        "geantă",
+        "închizătoare"
+      ],
+      "en": [
+        "handbag",
+        "clasp"
+      ]
+    }
   }
 }

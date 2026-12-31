@@ -179,6 +179,10 @@ console.log(`Generated ${inputs.length} pages in each of three languages and ind
 
 
 
+// Do not release unreviewed art. A preview still passes through all Guard R1 checks.
+const r3Options = process.argv.includes('--preview') ? ['--preview'] : [];
+execFileSync('python3',['-B','scripts/check-r3-art.py', ...r3Options],{stdio:'inherit'});
 // Finalize the three public homepages from the checked public index.
 execFileSync('python3',['-B','scripts/hub-redesign/publish_site.py'],{stdio:'inherit'});
+execFileSync('python3',['-B','scripts/check-r3-menu.py', ...r3Options],{stdio:'inherit'});
 execFileSync('python3',['-B','scripts/hub-redesign/check-release.py','--full'],{stdio:'inherit'});

@@ -23,3 +23,10 @@ jobs:
           else
             python3 -B scripts/hub-redesign/check-release.py --full
           fi
+      - name: Verify R3 illustrations, menu assets and recorded decisions
+        run: |
+          python3 -B scripts/check-r3-art.py --preview
+          python3 -B scripts/check-r3-menu.py --preview
+          python3 -B scripts/test-r3-art.py
+          python3 -B scripts/check-r3-art.py
+          python3 -B scripts/check-r3-menu.py

@@ -62,7 +62,9 @@ def localized(data,lang,files):
 <link rel="preload" as="font" type="font/woff" href="{loc}700Bold.woff" crossorigin>
 <link rel="preload" as="image" href="{loc}hero.webp">
 <link rel="stylesheet" href="{loc}style.css?v={files['style.css']}">
+<link rel="stylesheet" href="{loc}menu.css?v={files['menu.css']}">
 <script src="{loc}catalog.js?v={files['catalog.js']}" defer></script><script src="{loc}app.js?v={files['app.js']}" defer></script>
+<script src="{loc}menu.js?v={files['menu.js']}" defer></script>
 </head><body class="home">
 <a class="skip" href="#main">{skip}</a><header id="top"></header><main id="main" tabindex="-1"></main><footer></footer><nav id="dock"></nav><div id="msg" role="status"></div>
 <noscript><section class="wrap"><h1>EVECTUM Hub</h1><ul>{fallback}</ul></section></noscript>
@@ -86,7 +88,7 @@ data.logo=new URL('assets/hub-r2/brand.svg',url).href;
 window.EH_PUBLIC=data;})();
 """
  files={'catalog.js':digest(script.encode())}
- for k in ['style.css','app.js','hero.webp','brand.svg','400Regular.woff','700Bold.woff','OFL.txt']:
+ for k in ['style.css','app.js','menu.css','menu.js','hero.webp','brand.svg','400Regular.woff','700Bold.woff','OFL.txt']:
   files[k]=digest((target/k).read_bytes())
  outputs={target/'catalog.js':script}
  for lang in LANGS:

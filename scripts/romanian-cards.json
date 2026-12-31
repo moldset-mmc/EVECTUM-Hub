@@ -406,5 +406,89 @@
     "how": "O bibliotecă deschisă cu 682 de exerciții și modele 3D masculine și feminine. Rotește modelul, încetinește mișcarea, evidențiază mușchii și compară tehnica, fără înregistrări video.",
     "example": "Alege un exercițiu și un model. Integrează playerul cu fișierele necesare. Verifică redarea, viteza, evidențierea mușchilor și comparația cu o greșeală disponibilă. Rezultatul așteptat este un ecran 3D interactiv, nu un fișier video.",
     "tip": "Deschide demonstrația web originală înainte de a decide dacă testezi biblioteca."
+  },
+  "ga4-mcp": {
+    "lead": "Află unde se pierd cererile în GA4",
+    "how": "Asistentul AI citește rapoartele Google Analytics 4 și arată câte persoane au ajuns la fiecare etapă a formularului.",
+    "example": "Exemplu de lucru. Într-o săptămână, 200 de persoane au deschis pagina de programări a unui service auto, 80 au început formularul și 20 l-au trimis.",
+    "tip": "În secțiunea Tools din README, caută run_funnel_report pentru raportul pe etape. Verifică cerințele de acces din Setup instructions. Pentru analiză este suficient accesul de citire. Alege o singură perioadă și același grup de vizitatori. Enumeră evenimentele în ordinea completării formularului."
+  },
+  "telegram-drive": {
+    "lead": "Păstrează ambele versiuni ale unui fișier",
+    "how": "Păstrezi fișierele în Telegram și alegi ce faci cu fiecare copie când modifici același document în două locuri.",
+    "example": "Exemplu de lucru. În menu.pdf de pe computer s-a schimbat prețul ceaiului. În copia de pe canal s-a corectat ora micului dejun. Ambele modificări sunt necesare.",
+    "tip": "Găsește secțiunea First-time setup din README și verifică datele necesare pentru autentificare. În secțiunea Folder Sync, compară opțiunile Keep Local, Keep Remote și Keep Both. Consultă regulile pentru conflicte din SYNC_GUIDE.md. Pregătește o copie de rezervă independentă."
+  },
+  "inkworks": {
+    "lead": "Explică în 3D cei patru timpi ai motorului",
+    "how": "Ajută un agent AI să creeze o schemă interactivă a unui mecanism, cu etichete, redare lentă și graficul ciclului.",
+    "example": "Exemplu de lucru. Un mecanic îi explică unui client cum funcționează un motor în patru timpi. Pentru claritate, urmăresc un singur piston pe durata unui ciclu.",
+    "tip": "În secțiunea What it makes, compară modelul compact figure cu planșa detaliată sheet. În secțiunea How it works, caută engine.js și vezi cum sunt definite piesele și fazele. Alege sheet pentru explicația pas cu pas. Cere etichete pentru piese și un grafic al ciclului."
+  },
+  "cloudflare-audit": {
+    "lead": "Cum citești un raport de securitate a codului",
+    "how": "Vezi ce observații despre cod a verificat încă un evaluator și ce întrebări au rămas pentru responsabilul proiectului.",
+    "example": "Exemplu de lucru. Un redactor a primit două observații despre un site fictiv. La A, al doilea evaluator a confirmat concluzia. La B, lipsește răspunsul responsabilului.",
+    "tip": "Citește în secțiunea For humans ce conține raportul. Identifică în exemplu observația inițială și opinia separată a evaluatorului. Pregătește două coloane, „Ce s-a confirmat” și „Ce mai trebuie clarificat”."
+  },
+  "fiora": {
+    "lead": "Predă o comandă schimbului următor prin chat",
+    "how": "Un chat pe serverul propriu ajută echipa să discute comenzi în grup, să clarifice detalii în privat și să trimită fișiere.",
+    "example": "Exemplu de lucru. Tura de zi predă turei de seară comanda nr. 42 pentru șase scaune. Patru sunt deja ambalate. Celelalte două trebuie ambalate până la ora 19.",
+    "tip": "În README, caută secțiunea Features și verifică tipurile de mesaje disponibile. În secțiunea Install, compară variantele de găzduire din codul sursă și prin Docker. Caută MongoDB și Redis în docker-compose.yaml. Stabilește cine va gestiona actualizările și copiile de rezervă."
+  },
+  "moneyprinterturbo": {
+    "lead": "Planifică un clip scurt pentru o cafenea",
+    "how": "Creează un clip pornind de la o temă sau un scenariu, alege cadrele și adaugă voce, muzică și subtitrări.",
+    "example": "Exemplu de lucru. O cafenea dorește un clip vertical de 15 secunde. Are trei filmări proprii de câte cinci secunde cu fațada, o ceașcă de espresso și un croasant proaspăt.",
+    "tip": "În README-en.md, caută exemple de videoclipuri verticale și alege formatul pentru telefon. În imaginea interfeței WebUI, identifică setările pentru scenariu, materiale video și voce. În secțiunea Voiceover, Subtitles, and Background Music, compară metodele de creare a subtitrărilor."
+  },
+  "weaponized-curiosity": {
+    "lead": "Compară ofertele după condițiile incluse",
+    "how": "Compari ofertele, verifici ce spun sursele și vezi ce informații îți mai trebuie ca să alegi.",
+    "example": "Exemplu de lucru. Un studio are cinci angajați. Planul A costă 30 de euro pe lună pentru șase locuri, iar B costă 25 de euro pentru patru. Condițiile pentru locuri suplimentare nu sunt cunoscute.",
+    "tip": "Deschide în README secțiunea When to pick a mode și caută modul Quick. Definește condiția obligatorie și limitele comparației. Pentru analiză fără experimente, indică experiments=0. Folosește doar textul de mai jos."
+  },
+  "talkto": {
+    "lead": "Trimite o machetă la verificare",
+    "how": "Oamenii și agenții AI își trimit mesaje și fișiere pe același server.",
+    "example": "Exemplu de lucru. Autorul îi trimite redactorului macheta poster-v2.pdf. Pe ea scrie „Ziua studioului”, dar lipsește data. Cerința indică 18 mai.",
+    "tip": "Citește în README secțiunea What it does despre canale și fișiere. În Isolation and access, află cine poate vedea conversațiile. Verifică în When agents wake cum află destinatarul că a primit un mesaj."
+  },
+  "elmo": {
+    "lead": "Calculează vizibilitatea mărcii în răspunsuri",
+    "how": "Vezi cât de des apare marca în răspunsurile AI și ce site-uri citează asistenții.",
+    "example": "Exemplu de lucru. La o întrebare despre ateliere, primul răspuns menționează Noro și include un link către site-ul său. Al doilea dă doar numele Noro. Al treilea indică altă marcă.",
+    "tip": "Deschide în README secțiunea What Elmo Tracks și compară indicatorii Visibility și Citations. În How Elmo Measures AI Visibility, caută definiția indicatorului de vizibilitate. Pregătește un tabel cu coloane separate pentru numele mărcii și linkul către site-ul ei."
+  },
+  "opencodereview": {
+    "lead": "Verifică o modificare a regulii de reducere",
+    "how": "Analizează modificările din Git și propune observații la anumite linii de cod. Dezvoltatorul le verifică.",
+    "example": "Exemplu de lucru. Reducerea se aplică de la 500 de lei inclusiv. Pe linia 12, condiția „cel puțin 500” a fost înlocuită cu „peste 500”.",
+    "tip": "În README, deschide How to Use și verifică cerințele din Prerequisites. În secțiunea Agent Skills, compară modurile de lucru și identifică modelul care primește codul în fiecare caz. Notează regula comercială și schimbarea exactă de pe o singură linie. Folosește un exemplu fictiv."
+  },
+  "shadcn-ui": {
+    "lead": "Creează un formular de programare",
+    "how": "Poți combina componente gata de adaptat, modifica aspectul formularului și scrie explicații pentru fiecare câmp.",
+    "example": "Exemplu de lucru. Pregătește un formular de programare la un service auto. Serviciile sunt diagnoza și schimbul de ulei. Sunt disponibile orele 10 și 14. Clientul a ales diagnoza, dar a omis ora.",
+    "tip": "În secțiunea Components, deschide Field și găsește exemplul cu FieldLabel și FieldError. În Select, compară lista înainte și după alegerea unei opțiuni. Deschide Button și alege stilul pentru acțiunea principală a formularului."
+  },
+  "crawl4ai": {
+    "lead": "Colectează prețurile dintr-un catalog",
+    "how": "Cu Crawl4AI, creat de UncleCode, extragi text și câmpuri din paginile de pe care ai voie să colectezi date.",
+    "example": "Exemplu de lucru. Pagina de exercițiu prezintă două lămpi de birou. Modelul Luma costă 450 de lei, iar prețul modelului Arc lipsește. Include ambele produse în comparație.",
+    "tip": "În README, deschide Run Crawl4AI yourself și compară opțiunea locală cu serviciul în cloud. În Features, caută JsonCssExtractionStrategy. Vezi cum se selectează blocul repetitiv și câmpurile din interior. Schițează structura unei înregistrări. Decide cum vei marca valorile lipsă."
+  },
+  "gemini-api-cli": {
+    "lead": "Rezumă un raport PDF",
+    "how": "Din linia de comandă îi poți pune lui Gemini întrebări despre fișiere. Cererea ajunge la un serviciu în cloud prin API.",
+    "example": "Exemplu de lucru. Un raport PDF fictiv are două rânduri. Luni s-au primit 12 comenzi, dintre care una a fost anulată. Marți s-au primit 18 comenzi, dintre care 3 au fost anulate. Câte au rămas?",
+    "tip": "În README, găsește secțiunea What you can do și rândul Analysis and transcription. În Quick start, caută exemplul cu report.pdf. După -i apare numele fișierului, urmat de întrebare. Formulează întrebarea pentru datele din exercițiu. Opțiunea --dry-run permite verificarea solicitării fără trimitere. Modelul nu generează un răspuns în acest mod."
+  },
+  "longbanana": {
+    "lead": "Evaluează fidelitatea imaginii unui produs",
+    "how": "Cu LongBanana verifici cât de bine reproduc modelele într-o singură imagine detalii din mai multe imagini de referință.",
+    "example": "Exemplu de lucru. Exercițiu simplificat pentru un catalog. Conform exemplelor, geanta trebuie să fie albastră, cu două mânere și o stea pe buzunar. În imagine geanta e albastră, mânerele sunt parțial ascunse, iar pe buzunar apare un cerc.",
+    "tip": "În README, deschide Benchmark și vezi cum este formulată o sarcină cu mai multe imagini de referință. În Scoring, identifică cele trei punctaje. Nepotrivirea primește 0 puncte, incertitudinea 1, iar potrivirea 2. În Datasets, compară open_v1 și open_v1p5. Folosește aceeași versiune a setului și aceeași metodă de evaluare pentru toate modelele comparate."
   }
 }

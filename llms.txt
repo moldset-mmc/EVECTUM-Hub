@@ -36,8 +36,8 @@ Example for 3 in Russian — EVECTUM Hub — каталог программ и 
 
 For free text, solve the specific task directly. If the user asks for an explanation, comparison or draft, provide it now. For an ambiguous request, give the most useful conditional answer. If no tool fits, say what is missing and give a practical fallback. Never send private details or files to a search service.
 
-Public catalog of 68 tools and 11 collections. Languages: EN, RU, RO.
-Catalog fingerprint 42af0904b906b0e2 (first 16 characters of the published JSON SHA-256).
+Public catalog of 82 tools and 11 collections. Languages: EN, RU, RO.
+Catalog fingerprint 6ed45f737b1a9626 (first 16 characters of the published JSON SHA-256).
 
 ### Find the best match
 
@@ -135,19 +135,33 @@ Use the current directory. If the end marker is missing, the list may be incompl
 - [Sculta](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/sculta/) · EH-000076 — Build a 3D model from measurements · 3D geometry engine for agents · documented
 - [DeskDive](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/deskdive/) · EH-000077 — Understand how AI could use a computer screen · AI desktop control · experimental
 - [TalktoFit 3D Exercises](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/prototyping/talktofit/) · EH-000088 — Bring 3D exercise animations into your app · 3D exercise animation library · documented
+- [Google Analytics MCP Server](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/ga4-mcp/) · EH-000003 — Find where booking requests drop off in GA4 · GA4 reporting via MCP · documented
+- [Telegram Drive](https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/telegram-drive/) · EH-000006 — Keep both versions of a file · File sync with Telegram · documented
+- [Inkworks Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/inkworks/) · EH-000008 — Explain a four-stroke engine in 3D · Interactive 3D diagrams · documented
+- [Cloudflare Security Audit Skill](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/cloudflare-audit/) · EH-000011 — Read a code security report · Code security reports · documented
+- [Fiora](https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/fiora/) · EH-000012 — Hand an order over to the next shift in chat · Self-hosted team chat · documented
+- [MoneyPrinterTurbo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/moneyprinterturbo/) · EH-000017 — Plan a short video for a café · Short video production · documented
+- [Weaponized Curiosity](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/implementation-methods/weaponized-curiosity/) · EH-000018 — Compare plans against a requirement · Research and comparison · documented
+- [TalkTo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/talkto/) · EH-000019 — Hand off a design for review · Team messaging for AI agents · documented
+- [Elmo](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/elmo/) · EH-000020 — Measure brand mentions in AI answers · Brand visibility in AI answers · documented
+- [OpenCodeReview](https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/opencodereview/) · EH-000021 — Review a change to a discount rule · Review of Git changes · documented
+- [shadcn/ui](https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/shadcn-ui/) · EH-000032 — Build a service booking form · Adaptable interface components · documented
+- [Crawl4AI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/data/web-extraction/crawl4ai/) · EH-000033 — Collect prices from a catalog page · Web data extraction · documented
+- [Gemini API CLI](https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/gemini-api-cli/) · EH-000058 — Summarize a PDF report · Gemini from the command line · documented
+- [LongBanana](https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/longbanana/) · EH-000085 — Check the accuracy of a product image · Image fidelity benchmark · documented
 
 ## Collections
 
-- [Development](https://moldset-mmc.github.io/EVECTUM-Hub/topics/development/) — 21 tools.
-- [AI assistants & skills](https://moldset-mmc.github.io/EVECTUM-Hub/topics/agents/) — 45 tools.
-- [Design & UI](https://moldset-mmc.github.io/EVECTUM-Hub/topics/design/) — 16 tools.
-- [Automation](https://moldset-mmc.github.io/EVECTUM-Hub/topics/automation/) — 3 tools.
-- [Knowledge & memory](https://moldset-mmc.github.io/EVECTUM-Hub/topics/knowledge/) — 5 tools.
-- [Security & privacy](https://moldset-mmc.github.io/EVECTUM-Hub/topics/security/) — 5 tools.
-- [MCP & connections](https://moldset-mmc.github.io/EVECTUM-Hub/topics/mcp/) — 9 tools.
-- [Media & creative](https://moldset-mmc.github.io/EVECTUM-Hub/topics/media/) — 14 tools.
-- [Data & analytics](https://moldset-mmc.github.io/EVECTUM-Hub/topics/data/) — 6 tools.
-- [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 2 tools.
-- [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 5 tools.
+- [Development](https://moldset-mmc.github.io/EVECTUM-Hub/topics/development/) — 29 tools.
+- [AI assistants & skills](https://moldset-mmc.github.io/EVECTUM-Hub/topics/agents/) — 55 tools.
+- [Design & UI](https://moldset-mmc.github.io/EVECTUM-Hub/topics/design/) — 18 tools.
+- [Automation](https://moldset-mmc.github.io/EVECTUM-Hub/topics/automation/) — 10 tools.
+- [Knowledge & memory](https://moldset-mmc.github.io/EVECTUM-Hub/topics/knowledge/) — 8 tools.
+- [Security & privacy](https://moldset-mmc.github.io/EVECTUM-Hub/topics/security/) — 7 tools.
+- [MCP & connections](https://moldset-mmc.github.io/EVECTUM-Hub/topics/mcp/) — 13 tools.
+- [Media & creative](https://moldset-mmc.github.io/EVECTUM-Hub/topics/media/) — 18 tools.
+- [Data & analytics](https://moldset-mmc.github.io/EVECTUM-Hub/topics/data/) — 10 tools.
+- [Infrastructure](https://moldset-mmc.github.io/EVECTUM-Hub/topics/infrastructure/) — 4 tools.
+- [Applications](https://moldset-mmc.github.io/EVECTUM-Hub/topics/applications/) — 7 tools.
 
-End of EVECTUM Hub catalog · 68 tools · 42af0904b906b0e2
+End of EVECTUM Hub catalog · 82 tools · 6ed45f737b1a9626

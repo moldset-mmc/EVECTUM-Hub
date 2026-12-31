@@ -2,6 +2,12 @@
 
 Read [PRODUCT.md](./PRODUCT.md), [DESIGN.md](./DESIGN.md), [MAINTENANCE-RU.md](./MAINTENANCE-RU.md) and `catalog.public.json` before changing the site. The owner accepted the R3 task flow published in [40aeb25f](https://github.com/moldset-mmc/EVECTUM-Hub/commit/40aeb25fedf97cb67a03cb9d267699598c8fbd21). Use that release as a visual and functional reference. Start work from the current branch and preserve newer approved additions.
 
+## Apply R3 without waiting for a reminder
+
+Keep the language selector closed on load, including in previews. Respect the owner’s choice of language and preserve the typed query. R3 is the standing requirement for every Hub change, including artwork and open menus. Changing the design standard requires explicit owner approval. Read [the visual acceptance criteria](./DESIGN.md#r3-visual-acceptance) and [project settings](./r3-art-policy.json) before importing content. Reuse verified facts from older drafts. Create each cover to match an approved Hub illustration. An old cover resized or converted to WebP still needs replacement.
+
+Run [the artwork check](./scripts/check-r3-art.py) with `--preview`. Show every new card beside its approved reference in the interactive iPhone preview. Open both cards and test the expanded language menu in RU, RO and EN. Keep pending work under review. Before release, run the check again without the flag. Technical results cannot grant visual approval or permission to publish.
+
 ## Protect the user journey
 
 1. The first screen offers task entry, a primary action and three examples. Keep the featured shelf and collections below it. Preserve English at the root, Russian at `ru/` and Romanian at `ro/`.

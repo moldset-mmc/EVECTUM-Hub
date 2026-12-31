@@ -106,7 +106,16 @@ for lang in langs:
     if 'id="ev-try-script"' not in manual or 'id="installation"' not in manual:
         raise ValueError('Missing original E-Voice guide for ' + lang)
     footer = re.search(r'<footer class="ev-publisher">[\s\S]*?</footer>', manual).group()
-    page.with_name('guide.html').write_text(manual, encoding='utf-8')
+    # An unrelated catalog addition changes the data.js cache key. Keep the
+    # locked E-Voice guide only when this is the sole difference. Guard R1
+    # still checks the complete bytes of the final guide against r3-lock.
+    target = page.with_name('guide.html')
+    if target.is_file():
+        prior = load(target)
+        key = r'(?<=/assets/platinum/data\.js\?v=)[0-9a-f]{12}(?=")'
+        if re.sub(key, '', prior) == re.sub(key, '', manual):
+            manual = prior
+    target.write_text(manual, encoding='utf-8')
     assets = '../' * route.count('/') + 'assets/'
     css = load(here / 'editions.css').replace('__ASSET__',assets)
     script = load(here / 'editions.js')

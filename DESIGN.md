@@ -2,6 +2,16 @@
 
 The accepted [R3 release](https://github.com/moldset-mmc/EVECTUM-Hub/commit/40aeb25fedf97cb67a03cb9d267699598c8fbd21) defines the homepages and their in-page views. Platinum defines the existing directory, collection pages and full guides. Keep the same product IDs, artwork and attribution across both. All three languages share the layouts.
 
+## R3 visual acceptance
+
+R3 is mandatory for additions and imports unless the owner explicitly changes the standard. It covers the artwork, the surrounding interface and controls in use. Preserve existing approved covers. Apply these checks to every new or replaced illustration.
+
+1. **Choose a reference first.** Look at a related approved card in the current Hub. [E-Voice](./docs/assets/platinum/e-voice-768.webp) and [Impeccable](./docs/assets/platinum/impeccable-768.webp) show the material and lighting range. Keep the subject specific to the new tool's task.
+2. **Compose the cover.** Use a tangible object or small still life on a pale neutral surface, soft directional light, believable contact shadows, brushed metal, glass or matte white material and a restrained color accent. Keep the focal point clear at all four crops below. Exclude flat legacy diagrams, interface screenshots and embedded titles. Reformatting an earlier illustration cannot establish visual continuity.
+3. **Compare in context.** Show each approved card and its new counterpart together at equal size in a clickable iPhone preview. Open both, check thumbnails and guides, and match descriptions to the artwork in RU, RO and EN. Check all new entries, even when the same template renders them.
+4. **Language menu.** Keep it closed at startup and on reload. Expand only when the user activates the language control. The proposed R3 tray shows the three full language names in one row, below the header and clear of the page title. Stack options if larger text needs more space. Check the closed control, open panel, current language, keyboard focus, selection and dismissal. Use R3 type, surfaces, spacing and focus colors. Keep all choices on screen with 44 × 44 CSS pixel targets. Support touch, Escape and keyboard navigation. Retain a native fallback.
+5. **Record the decision.** Keep reference pairs, file hashes and review status in [project settings](./r3-art-policy.json). Run [the artwork check](./scripts/check-r3-art.py) with `--preview` while work is under review and without it before release. Have the owner judge the rendered result. Recheck changed artwork before marking it approved. Obtain separate permission to publish.
+
 ## R3 homepages and in-page views
 
 The site root, `ru/` and `ro/` use the shared [stylesheet](./docs/assets/hub-r2/style.css) and [application](./docs/assets/hub-r2/app.js). The folder name predates R3. A catalog addition uses the existing card, stack row and guide templates. It should need no new colors, page-specific CSS, navigation or motion.

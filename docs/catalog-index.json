@@ -7,7 +7,7 @@
     "ro"
   ],
   "site": "https://moldset-mmc.github.io/EVECTUM-Hub/",
-  "count": 68,
+  "count": 82,
   "categoryCount": 11,
   "tools": [
     {
@@ -8543,6 +8543,2164 @@
           "help": "Dacă un model sau o mișcare nu se încarcă, verifică mai întâi structura directorului data și căile fișierelor. Pe iOS și Android verifică cerințele platformei și resursele incluse."
         }
       }
+    },
+    {
+      "id": "ga4-mcp",
+      "catalogId": "EH-000003",
+      "name": "Google Analytics MCP Server",
+      "aliases": [
+        "Google Analytics MCP Server",
+        "ga4-mcp",
+        "google-analytics-mcp",
+        "googleanalytics/google-analytics-mcp"
+      ],
+      "description": {
+        "en": "An AI assistant reads Google Analytics 4 reports and shows how many people reached each step of a form.",
+        "ru": "ИИ-помощник читает отчёты Google Analytics 4 и показывает, сколько людей дошло до каждого шага формы.",
+        "ro": "Asistentul AI citește rapoartele Google Analytics 4 și arată câte persoane au ajuns la fiecare etapă a formularului."
+      },
+      "how": {
+        "en": "List the three counts in sequence. Each step should include only people who completed the previous step. Divide 80 by 200 and 20 by 80 to find the share of people who moved on at each step. Compare the two drop-off rates. Calculate the share of all visitors who submitted the form separately.",
+        "ru": "Запишите три числа по порядку. Каждый следующий этап включает только тех, кто прошёл предыдущий. Разделите 80 на 200 и 20 на 80. Так вы получите доли перехода между соседними этапами. Сравните доли потерь на двух этапах. Отдельно посчитайте, какая доля всех посетителей отправила форму.",
+        "ro": "Notează cele trei valori în ordine. La fiecare etapă contează doar persoanele care au trecut prin etapa anterioară. Împarte 80 la 200 și 20 la 80 pentru a afla rata de trecere de la o etapă la alta. Compară ratele de abandon la cele două treceri. Calculează separat rata de trimitere din totalul vizitatorilor."
+      },
+      "example": {
+        "en": "Practice case. In one week, 200 people visited a garage’s booking page, 80 started the form and 20 submitted it. → 60% of visitors did not start the form. Of those who started, 75% did not submit it. Overall, 10% of visitors submitted the form.",
+        "ru": "Учебный пример. За неделю 200 человек открыли страницу записи в автосервис, 80 начали заполнять форму, 20 отправили её. → Из всех посетителей 60 % не начали заполнять форму. Из тех, кто начал, 75 % её не отправили. Итоговая конверсия — 10 %.",
+        "ro": "Exemplu de lucru. Într-o săptămână, 200 de persoane au deschis pagina de programări a unui service auto, 80 au început formularul și 20 l-au trimis. → 60 % dintre vizitatori nu au început formularul. Dintre cei care l-au început, 75 % nu l-au trimis. Rata de conversie totală este de 10 %."
+      },
+      "advice": {
+        "en": "The funnel shows where visitors drop off. Inspect the form to investigate why. Changing GA4 settings requires separate permissions.",
+        "ru": "Воронка показывает место потери посетителей. Чтобы выяснить причину, проверьте саму форму. Изменение настроек GA4 требует отдельного допуска.",
+        "ro": "Raportul arată în ce etapă pleacă vizitatorii. Verifică formularul pentru a afla motivul. Modificarea setărilor GA4 cere permisiuni suplimentare."
+      },
+      "tasks": {
+        "en": [
+          "Find where booking requests drop off in GA4",
+          "Google Analytics MCP Server",
+          "GA4",
+          "conversion funnel",
+          "form submissions",
+          "booking requests",
+          "run_funnel_report",
+          "EH-000003",
+          "form abandonment in GA4",
+          "booking report in GA4",
+          "build a funnel in Google Analytics",
+          "how many visitors submit the form"
+        ],
+        "ru": [
+          "Найти, где теряются заявки в GA4",
+          "Google Analytics MCP Server",
+          "GA4",
+          "воронка конверсии",
+          "заявки",
+          "отправка формы",
+          "run_funnel_report",
+          "EH-000003",
+          "где бросают форму в GA4",
+          "отчёт по заявкам в GA4",
+          "построить воронку в Google Analytics",
+          "сколько посетителей отправили форму"
+        ],
+        "ro": [
+          "Află unde se pierd cererile în GA4",
+          "Google Analytics MCP Server",
+          "GA4",
+          "pâlnie de conversie",
+          "cereri",
+          "formulare trimise",
+          "run_funnel_report",
+          "EH-000003",
+          "unde abandonează vizitatorii formularul în GA4",
+          "raport de cereri în GA4",
+          "analiza etapelor în Google Analytics",
+          "câți vizitatori trimit formularul"
+        ]
+      },
+      "categories": [
+        "mcp",
+        "data"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/ga4-mcp/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/mcp/service-connectors/ga4-mcp/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/mcp/service-connectors/ga4-mcp/"
+      },
+      "source": {
+        "url": "https://github.com/googleanalytics/google-analytics-mcp",
+        "kind": "github",
+        "documentation": "https://github.com/googleanalytics/google-analytics-mcp/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/ga4-mcp.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/ga4-mcp-768.webp",
+        "caption": {
+          "ru": "Синие шарики проходят через две стеклянные воронки. До нижней ёмкости дошёл один.",
+          "ro": "Bilele albastre trec prin două pâlnii de sticlă. O singură bilă ajunge în vasul de jos.",
+          "en": "Blue marbles pass through two glass funnels. A single marble reaches the cup below."
+        },
+        "keywords": {
+          "ru": [
+            "воронка",
+            "синие шарики"
+          ],
+          "ro": [
+            "pâlnie",
+            "bile albastre"
+          ],
+          "en": [
+            "funnel",
+            "blue marbles"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для отчётов нужны MCP-клиент, доступ на чтение к ресурсу GA4 и включённые Google Analytics Admin API и Data API. Для локального запуска нужен Python 3.10 или новее.",
+          "start": "В README откройте раздел Tools и найдите run_funnel_report для отчёта по этапам. В Setup instructions сверьте требования к доступу. Для разбора достаточно чтения. Выберите один период, одну группу посетителей и назовите события в порядке прохождения формы.",
+          "ready": "Все три события относятся к одной группе и одному периоду. Вы знаете, от какого числа считать каждую долю.",
+          "steps": [
+            "Запишите три числа по порядку. Каждый следующий этап включает только тех, кто прошёл предыдущий.",
+            "Разделите 80 на 200 и 20 на 80. Так вы получите доли перехода между соседними этапами.",
+            "Сравните доли потерь на двух этапах. Отдельно посчитайте, какая доля всех посетителей отправила форму."
+          ],
+          "input": "Учебный пример. За неделю 200 человек открыли страницу записи в автосервис, 80 начали заполнять форму, 20 отправили её.",
+          "expected": "Из всех посетителей 60 % не начали заполнять форму. Из тех, кто начал, 75 % её не отправили. Итоговая конверсия — 10 %.",
+          "help": "Если отправок больше, чем начатых форм, проверьте порядок событий и единицы подсчёта. Один человек может отправить форму дважды."
+        },
+        "en": {
+          "needs": "Reports require an MCP client, read access to a GA4 property and the Google Analytics Admin API and Data API enabled. Running locally requires Python 3.10 or later.",
+          "start": "In the README, open Tools and find run_funnel_report for reporting by stage. Check the access requirements in Setup instructions. Read-only access is enough for this review. Choose one date range and one group of visitors. List the events in the order people complete the form.",
+          "ready": "The three event counts cover the same dates and visitors. You can name the denominator for each rate.",
+          "steps": [
+            "List the three counts in sequence. Each step should include only people who completed the previous step.",
+            "Divide 80 by 200 and 20 by 80 to find the share of people who moved on at each step.",
+            "Compare the two drop-off rates. Calculate the share of all visitors who submitted the form separately."
+          ],
+          "input": "Practice case. In one week, 200 people visited a garage’s booking page, 80 started the form and 20 submitted it.",
+          "expected": "60% of visitors did not start the form. Of those who started, 75% did not submit it. Overall, 10% of visitors submitted the form.",
+          "help": "If submissions outnumber starts, check the event order and counting method. One person may submit the form twice."
+        },
+        "ro": {
+          "needs": "Pentru rapoarte ai nevoie de un client MCP, de acces de citire la proprietatea GA4 și de serviciile Google Analytics Admin API și Data API activate. Rularea locală necesită Python 3.10 sau o versiune mai nouă.",
+          "start": "În secțiunea Tools din README, caută run_funnel_report pentru raportul pe etape. Verifică cerințele de acces din Setup instructions. Pentru analiză este suficient accesul de citire. Alege o singură perioadă și același grup de vizitatori. Enumeră evenimentele în ordinea completării formularului.",
+          "ready": "Ai ales același interval și același grup de vizitatori pentru toate etapele. Știi la ce număr împarți de fiecare dată.",
+          "steps": [
+            "Notează cele trei valori în ordine. La fiecare etapă contează doar persoanele care au trecut prin etapa anterioară.",
+            "Împarte 80 la 200 și 20 la 80 pentru a afla rata de trecere de la o etapă la alta.",
+            "Compară ratele de abandon la cele două treceri. Calculează separat rata de trimitere din totalul vizitatorilor."
+          ],
+          "input": "Exemplu de lucru. Într-o săptămână, 200 de persoane au deschis pagina de programări a unui service auto, 80 au început formularul și 20 l-au trimis.",
+          "expected": "60 % dintre vizitatori nu au început formularul. Dintre cei care l-au început, 75 % nu l-au trimis. Rata de conversie totală este de 10 %.",
+          "help": "Dacă apar mai multe trimiteri decât formulare începute, verifică ordinea evenimentelor și ce anume se numără. O persoană poate trimite formularul de două ori."
+        }
+      }
+    },
+    {
+      "id": "telegram-drive",
+      "catalogId": "EH-000006",
+      "name": "Telegram Drive",
+      "aliases": [
+        "Telegram Drive",
+        "telegram-drive",
+        "Telegram-Drive",
+        "caamer20/Telegram-Drive"
+      ],
+      "description": {
+        "en": "Stores files in Telegram and helps resolve conflicts when someone edits a document in two places.",
+        "ru": "Хранит файлы в Telegram и помогает выбрать, какую копию оставить, если документ изменили в двух местах.",
+        "ro": "Păstrezi fișierele în Telegram și alegi ce faci cu fiecare copie când modifici același document în două locuri."
+      },
+      "how": {
+        "en": "Note that both copies changed since the last sync. Compare the edits in the two documents. In the sample scenario, select Keep Both to avoid overwriting either version. Carry both changes into a fresh menu draft. Verify the tea price and breakfast time against their respective copies.",
+        "ru": "Отметьте, что обе копии изменились после последней синхронизации. Сравните содержание правок. Выберите в учебном сценарии Keep Both, чтобы одна версия не затёрла другую. Перенесите обе правки в новый макет меню. Сверьте цену чая и время завтрака с соответствующими копиями.",
+        "ro": "Observă că ambele copii s-au schimbat după ultima sincronizare. Compară modificările din documente. În scenariul de probă, alege Keep Both pentru a evita suprascrierea uneia dintre versiuni. Include ambele modificări într-o versiune nouă a meniului. Verifică prețul și ora în copiile respective."
+      },
+      "example": {
+        "en": "Practice case. A café updated the price of tea in the desktop copy of menu.pdf and corrected the breakfast time in the channel copy. Both edits matter. → Both versions remain available. The final menu includes the new price and the corrected time. An editor merges the PDF changes manually.",
+        "ru": "Учебный пример. В файле menu.pdf на компьютере изменили цену чая, а в копии на канале исправили время завтрака. Обе правки нужны. → Обе версии сохранены. В итоговом макете есть новая цена чая и верное время завтрака. Правки в PDF объединяет редактор.",
+        "ro": "Exemplu de lucru. În menu.pdf de pe computer s-a schimbat prețul ceaiului. În copia de pe canal s-a corectat ora micului dejun. Ambele modificări sunt necesare. → Ambele versiuni se păstrează. Meniul final conține prețul nou și ora corectă. Redactorul combină manual modificările din PDF."
+      },
+      "advice": {
+        "en": "Folder Sync has a 2 GB file limit. For manual uploads, desktop versions from 4.6.0 split larger files into parts. Encryption is optional. Keep a separate backup outside Telegram.",
+        "ru": "В Folder Sync действует предел 2 ГБ на файл. При ручной загрузке настольная версия с 4.6.0 делит большие файлы на части. Шифрование включается отдельно. Храните резервную копию вне Telegram.",
+        "ro": "Folder Sync are o limită de 2 GB per fișier. La încărcarea manuală, aplicația desktop împarte fișierele mari începând cu versiunea 4.6.0. Criptarea se activează separat. Păstrează o copie de rezervă în afara Telegram."
+      },
+      "tasks": {
+        "en": [
+          "Keep both versions of a file",
+          "Telegram Drive",
+          "Telegram",
+          "folder sync",
+          "backup",
+          "file conflict",
+          "Keep Both",
+          "EH-000006",
+          "file version conflict in Telegram",
+          "sync a folder with Telegram",
+          "store files in Telegram",
+          "I edited the same file on two devices"
+        ],
+        "ru": [
+          "Сохранить обе версии файла",
+          "Telegram Drive",
+          "Telegram",
+          "синхронизация папок",
+          "резервная копия",
+          "конфликт версий",
+          "Keep Both",
+          "EH-000006",
+          "конфликт версий файла в Telegram",
+          "синхронизировать папку с Telegram",
+          "хранить файлы в Телеграме",
+          "что делать, если файл изменили на двух устройствах"
+        ],
+        "ro": [
+          "Păstrează ambele versiuni ale unui fișier",
+          "Telegram Drive",
+          "Telegram",
+          "sincronizare dosare",
+          "copie de rezervă",
+          "conflict între versiuni",
+          "Keep Both",
+          "EH-000006",
+          "conflict de versiuni în Telegram",
+          "sincronizează un folder cu Telegram",
+          "stocare de fișiere în Telegram",
+          "am modificat același fișier pe două dispozitive"
+        ]
+      },
+      "categories": [
+        "applications",
+        "automation",
+        "infrastructure"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/applications/desktop/telegram-drive/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/applications/desktop/telegram-drive/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/applications/desktop/telegram-drive/"
+      },
+      "source": {
+        "url": "https://github.com/caamer20/Telegram-Drive",
+        "kind": "github",
+        "documentation": "https://github.com/caamer20/Telegram-Drive/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/telegram-drive.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/telegram-drive-768.webp",
+        "caption": {
+          "ru": "Серебристый самолётик лежит на двух документах с бирюзовыми закладками поверх внешнего диска.",
+          "ro": "Un avion argintiu din hârtie stă pe două documente cu marcaje turcoaz, așezate pe un disc extern.",
+          "en": "A silver paper plane rests on two tabbed documents on an external drive."
+        },
+        "keywords": {
+          "ru": [
+            "самолётик",
+            "внешний диск"
+          ],
+          "ro": [
+            "avion de hârtie",
+            "disc extern"
+          ],
+          "en": [
+            "paper plane",
+            "external drive"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для Folder Sync нужны настольное приложение, аккаунт Telegram, собственные API ID и API hash. Для испытаний лучше взять отдельный аккаунт. Здесь он не нужен.",
+          "start": "Найдите в README раздел First-time setup и прочитайте, какие данные нужны для входа. В разделе Folder Sync сравните варианты Keep Local, Keep Remote и Keep Both. По руководству SYNC_GUIDE.md проверьте правила конфликтов. Подготовьте независимую резервную копию.",
+          "ready": "Вы можете открыть обе исходные копии и сверить с ними правки в новом меню.",
+          "steps": [
+            "Отметьте, что обе копии изменились после последней синхронизации. Сравните содержание правок.",
+            "Выберите в учебном сценарии Keep Both, чтобы одна версия не затёрла другую.",
+            "Перенесите обе правки в новый макет меню. Сверьте цену чая и время завтрака с соответствующими копиями."
+          ],
+          "input": "Учебный пример. В файле menu.pdf на компьютере изменили цену чая, а в копии на канале исправили время завтрака. Обе правки нужны.",
+          "expected": "Обе версии сохранены. В итоговом макете есть новая цена чая и верное время завтрака. Правки в PDF объединяет редактор.",
+          "help": "Если конфликт не появился, проверьте привязку папки к каналу и убедитесь, что после последней синхронизации менялись обе копии."
+        },
+        "en": {
+          "needs": "Folder Sync requires the desktop app, a Telegram account and your own API ID and API hash. A separate account is advisable for tests. This example needs no account.",
+          "start": "Find First-time setup in the README and review the sign-in requirements. In the Folder Sync section, compare Keep Local, Keep Remote and Keep Both. Review the conflict rules in SYNC_GUIDE.md and prepare an independent backup.",
+          "ready": "Both edits are still available. You can check the new menu against each original.",
+          "steps": [
+            "Note that both copies changed since the last sync. Compare the edits in the two documents.",
+            "In the sample scenario, select Keep Both to avoid overwriting either version.",
+            "Carry both changes into a fresh menu draft. Verify the tea price and breakfast time against their respective copies."
+          ],
+          "input": "Practice case. A café updated the price of tea in the desktop copy of menu.pdf and corrected the breakfast time in the channel copy. Both edits matter.",
+          "expected": "Both versions remain available. The final menu includes the new price and the corrected time. An editor merges the PDF changes manually.",
+          "help": "If no conflict appears, check the folder-to-channel mapping and confirm that both copies changed after the last sync."
+        },
+        "ro": {
+          "needs": "Folder Sync necesită aplicația desktop, un cont Telegram și propriile valori API ID și API hash. Pentru teste, e preferabil un cont separat. Exemplul nu necesită cont.",
+          "start": "Găsește secțiunea First-time setup din README și verifică datele necesare pentru autentificare. În secțiunea Folder Sync, compară opțiunile Keep Local, Keep Remote și Keep Both. Consultă regulile pentru conflicte din SYNC_GUIDE.md. Pregătește o copie de rezervă independentă.",
+          "ready": "Poți deschide ambele copii și verifica fiecare modificare din meniul nou.",
+          "steps": [
+            "Observă că ambele copii s-au schimbat după ultima sincronizare. Compară modificările din documente.",
+            "În scenariul de probă, alege Keep Both pentru a evita suprascrierea uneia dintre versiuni.",
+            "Include ambele modificări într-o versiune nouă a meniului. Verifică prețul și ora în copiile respective."
+          ],
+          "input": "Exemplu de lucru. În menu.pdf de pe computer s-a schimbat prețul ceaiului. În copia de pe canal s-a corectat ora micului dejun. Ambele modificări sunt necesare.",
+          "expected": "Ambele versiuni se păstrează. Meniul final conține prețul nou și ora corectă. Redactorul combină manual modificările din PDF.",
+          "help": "Dacă nu apare conflictul, verifică legătura dintre dosar și canal și confirmă că ambele copii s-au schimbat după ultima sincronizare."
+        }
+      }
+    },
+    {
+      "id": "inkworks",
+      "catalogId": "EH-000008",
+      "name": "Inkworks Skill",
+      "aliases": [
+        "Inkworks Skill",
+        "inkworks",
+        "inkworks-skill",
+        "Moh4696/inkworks-skill"
+      ],
+      "description": {
+        "en": "Helps a coding agent build an interactive diagram of a mechanism with labels, slow motion and a cycle chart.",
+        "ru": "Помогает ИИ-агенту создать интерактивную схему механизма с подписями, замедлением и графиком цикла.",
+        "ro": "Ajută un agent AI să creeze o schemă interactivă a unui mecanism, cu etichete, redare lentă și graficul ciclului."
+      },
+      "how": {
+        "en": "Choose the first cylinder and label the piston, intake valve and exhaust valve. Arrange intake, compression, power and exhaust in order. Mark the piston’s direction on each stroke. Compare the two downward strokes. A fresh charge enters on intake. Gases expand on the power stroke.",
+        "ru": "Выберите первый цилиндр и подпишите поршень, впускной и выпускной клапаны. Расположите по порядку впуск, сжатие, рабочий ход и выпуск. Укажите направление поршня на каждом такте. Сопоставьте два движения вниз. На впуске поступает свежий заряд, на рабочем ходе расширяются газы.",
+        "ro": "Alege primul cilindru și marchează pistonul, supapa de admisie și supapa de evacuare. Ordonează admisia, compresia, destinderea și evacuarea. Indică direcția pistonului la fiecare pas. Compară cele două coborâri. La admisie intră încărcătura proaspătă, iar la destindere gazele se dilată."
+      },
+      "example": {
+        "en": "Practice case. A mechanic explains a four-stroke engine to a customer. To keep the explanation clear, they follow one piston through a full cycle. → The four-frame plan uses valve positions and phase labels to help the customer distinguish the two downward strokes.",
+        "ru": "Учебный пример. Мастер объясняет клиенту работу четырёхтактного двигателя. Для наглядности нужно проследить за одним поршнем на протяжении цикла. → Получится план из четырёх кадров. По положению клапанов и подписи фазы клиент сможет отличить два движения поршня вниз.",
+        "ro": "Exemplu de lucru. Un mecanic îi explică unui client cum funcționează un motor în patru timpi. Pentru claritate, urmăresc un singur piston pe durata unui ciclu. → Obții un plan cu patru cadre. Poziția supapelor și numele fazei îl ajută pe client să deosebească cele două coborâri ale pistonului."
+      },
+      "advice": {
+        "en": "The diagram illustrates a principle. Calculations for a real engine require measurements. Recording clips also requires Playwright, WebKit and FFmpeg. Inkworks and the bundled Three.js library use the MIT license.",
+        "ru": "Схема объясняет принцип работы. Для расчёта реального двигателя нужны измерения. Для записи видео дополнительно требуются Playwright, WebKit и FFmpeg. Inkworks и включённая библиотека Three.js распространяются по MIT.",
+        "ro": "Schema explică principiul de funcționare. Calculele pentru un motor real necesită măsurători. Înregistrarea video necesită și Playwright, WebKit și FFmpeg. Inkworks și biblioteca Three.js inclusă au licență MIT."
+      },
+      "tasks": {
+        "en": [
+          "Explain a four-stroke engine in 3D",
+          "Inkworks Skill",
+          "mechanism",
+          "3D animation",
+          "four-stroke engine",
+          "piston",
+          "Three.js",
+          "EH-000008",
+          "how a four-stroke engine works",
+          "interactive 3D engine diagram",
+          "show the piston moving",
+          "animate the engine cycle"
+        ],
+        "ru": [
+          "Показать четыре такта двигателя в 3D",
+          "Inkworks Skill",
+          "механизм",
+          "3D-анимация",
+          "четырёхтактный двигатель",
+          "поршень",
+          "Three.js",
+          "EH-000008",
+          "как работает четырёхтактный двигатель",
+          "интерактивная 3D-схема двигателя",
+          "показать движение поршня",
+          "анимация рабочего цикла двигателя"
+        ],
+        "ro": [
+          "Explică în 3D cei patru timpi ai motorului",
+          "Inkworks Skill",
+          "mecanism",
+          "animație 3D",
+          "motor în patru timpi",
+          "piston",
+          "Three.js",
+          "EH-000008",
+          "cum funcționează un motor în patru timpi",
+          "schemă 3D interactivă a motorului",
+          "arată mișcarea pistonului",
+          "animație cu ciclul motorului"
+        ]
+      },
+      "categories": [
+        "agents",
+        "design",
+        "development",
+        "media"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/skills/inkworks/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/skills/inkworks/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/skills/inkworks/"
+      },
+      "source": {
+        "url": "https://github.com/Moh4696/inkworks-skill",
+        "kind": "github",
+        "documentation": "https://github.com/Moh4696/inkworks-skill/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/inkworks.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/inkworks-768.webp",
+        "caption": {
+          "ru": "В разрезе двигателя видны поршень с оранжевым кольцом, шатун и маховик.",
+          "ro": "În secțiunea motorului se văd pistonul cu un inel portocaliu, biela și volantul.",
+          "en": "A cutaway engine reveals a piston with an orange ring, a connecting rod and a flywheel."
+        },
+        "keywords": {
+          "ru": [
+            "двигатель",
+            "поршень"
+          ],
+          "ro": [
+            "motor",
+            "piston"
+          ],
+          "en": [
+            "engine",
+            "piston"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для создания страницы нужен совместимый ИИ-агент с навыком Inkworks. Для просмотра подойдёт браузер с WebGL. Для разбора примера достаточно иллюстраций в README.",
+          "start": "В разделе What it makes сравните компактную модель figure и подробный лист sheet. В разделе How it works найдите engine.js и посмотрите, как заданы детали и фазы. Выберите sheet для пошагового разбора. Включите в задание подписи деталей и график цикла.",
+          "ready": "На каждом из четырёх кадров видно направление движения поршня и какие клапаны открыты.",
+          "steps": [
+            "Выберите первый цилиндр и подпишите поршень, впускной и выпускной клапаны.",
+            "Расположите по порядку впуск, сжатие, рабочий ход и выпуск. Укажите направление поршня на каждом такте.",
+            "Сопоставьте два движения вниз. На впуске поступает свежий заряд, на рабочем ходе расширяются газы."
+          ],
+          "input": "Учебный пример. Мастер объясняет клиенту работу четырёхтактного двигателя. Для наглядности нужно проследить за одним поршнем на протяжении цикла.",
+          "expected": "Получится план из четырёх кадров. По положению клапанов и подписи фазы клиент сможет отличить два движения поршня вниз.",
+          "help": "Если на странице нет графика цикла, проверьте выбранный макет. В компактном figure часть элементов отсутствует. Для графика выберите sheet."
+        },
+        "en": {
+          "needs": "Creating a page requires a compatible coding agent with the Inkworks skill. Viewing it requires a WebGL browser. The README illustrations are enough for this exercise.",
+          "start": "In What it makes, compare the compact figure layout with the detailed sheet layout. Find engine.js under How it works and review how the example defines parts and phases. Choose sheet for a step-by-step explanation. Ask for part labels and a cycle chart.",
+          "ready": "The four frames show the direction of the piston and identify the open valves for each stroke.",
+          "steps": [
+            "Choose the first cylinder and label the piston, intake valve and exhaust valve.",
+            "Arrange intake, compression, power and exhaust in order. Mark the piston’s direction on each stroke.",
+            "Compare the two downward strokes. A fresh charge enters on intake. Gases expand on the power stroke."
+          ],
+          "input": "Practice case. A mechanic explains a four-stroke engine to a customer. To keep the explanation clear, they follow one piston through a full cycle.",
+          "expected": "The four-frame plan uses valve positions and phase labels to help the customer distinguish the two downward strokes.",
+          "help": "If the cycle chart is missing, check the layout. The compact figure view omits some controls. Choose sheet to see the chart."
+        },
+        "ro": {
+          "needs": "Crearea paginii necesită un agent AI compatibil, cu modulul Inkworks. Vizualizarea necesită un browser cu WebGL. Pentru acest exercițiu sunt suficiente ilustrațiile din README.",
+          "start": "În secțiunea What it makes, compară modelul compact figure cu planșa detaliată sheet. În secțiunea How it works, caută engine.js și vezi cum sunt definite piesele și fazele. Alege sheet pentru explicația pas cu pas. Cere etichete pentru piese și un grafic al ciclului.",
+          "ready": "În fiecare dintre cele patru cadre vezi încotro se mișcă pistonul și ce supape sunt deschise.",
+          "steps": [
+            "Alege primul cilindru și marchează pistonul, supapa de admisie și supapa de evacuare.",
+            "Ordonează admisia, compresia, destinderea și evacuarea. Indică direcția pistonului la fiecare pas.",
+            "Compară cele două coborâri. La admisie intră încărcătura proaspătă, iar la destindere gazele se dilată."
+          ],
+          "input": "Exemplu de lucru. Un mecanic îi explică unui client cum funcționează un motor în patru timpi. Pentru claritate, urmăresc un singur piston pe durata unui ciclu.",
+          "expected": "Obții un plan cu patru cadre. Poziția supapelor și numele fazei îl ajută pe client să deosebească cele două coborâri ale pistonului.",
+          "help": "Dacă lipsește graficul ciclului, verifică formatul ales. Versiunea compactă figure omite unele elemente. Alege sheet pentru grafic."
+        }
+      }
+    },
+    {
+      "id": "cloudflare-audit",
+      "catalogId": "EH-000011",
+      "name": "Cloudflare Security Audit Skill",
+      "aliases": [
+        "Cloudflare Security Audit Skill",
+        "cloudflare-audit",
+        "security-audit-skill",
+        "cloudflare/security-audit-skill"
+      ],
+      "description": {
+        "en": "Shows which findings received a second review and which questions still need an answer from the project owner.",
+        "ru": "Показывает, какие замечания к коду подтвердил второй рецензент и на какие вопросы ещё предстоит ответить владельцу проекта.",
+        "ro": "Vezi ce observații despre cod a verificat încă un evaluator și ce întrebări au rămas pentru responsabilul proiectului."
+      },
+      "how": {
+        "en": "Put A in the first column and record who confirmed the finding. Put B in the second column and name the person who needs to respond. Check that nobody has marked A as fixed without evidence of a fix.",
+        "ru": "Перенесите в первую колонку A и укажите, кто подтвердил вывод. Поместите B во вторую колонку и запишите, чей ответ нужен. Проверьте, что замечание A не отмечено как исправленное без сведений об исправлении.",
+        "ro": "Pune observația A în prima coloană și notează cine a confirmat concluzia. Trece B în a doua coloană și precizează de la cine aștepți un răspuns. Verifică dacă A apare cumva ca rezolvată, deși nu ai date despre remediere."
+      },
+      "example": {
+        "en": "Practice case. An editor receives two findings about a fictional website. A second reviewer confirmed A. B is waiting for the owner's response. → A has an independent confirmation. B needs the owner's input. Neither entry includes evidence of a fix.",
+        "ru": "Учебный пример. Редактор получил два замечания по учебному сайту. Для A второй рецензент подтвердил вывод. Для B отсутствует ответ владельца. → Для A зафиксировано подтверждение рецензента. По B остаётся вопрос владельцу. Об исправлениях данных нет.",
+        "ro": "Exemplu de lucru. Un redactor a primit două observații despre un site fictiv. La A, al doilea evaluator a confirmat concluzia. La B, lipsește răspunsul responsabilului. → La A apare confirmarea evaluatorului. Pentru B se așteaptă răspunsul responsabilului. Lipsesc datele despre remediere."
+      },
+      "advice": {
+        "en": "A single review can miss problems. A confirmed finding does not establish that anyone has fixed it.",
+        "ru": "Одна проверка может пропустить проблемы. Подтверждённое замечание само по себе не доказывает, что проблему устранили.",
+        "ro": "O singură verificare poate omite probleme. Confirmarea unei observații nu dovedește că problema a fost rezolvată."
+      },
+      "tasks": {
+        "en": [
+          "Read a code security report",
+          "Cloudflare Security Audit Skill",
+          "Cloudflare",
+          "security report",
+          "code security report",
+          "audit findings",
+          "EH-000011",
+          "understand a code security report",
+          "which code findings were confirmed",
+          "explain a code audit report",
+          "what questions remain after the code audit"
+        ],
+        "ru": [
+          "Разобрать отчёт о безопасности кода",
+          "Cloudflare Security Audit Skill",
+          "Cloudflare",
+          "отчёт о безопасности",
+          "отчёт о безопасности кода",
+          "замечания аудита",
+          "EH-000011",
+          "прочитать отчёт о безопасности кода",
+          "какие замечания по коду подтвердились",
+          "разобраться в отчёте об аудите кода",
+          "что осталось уточнить после проверки кода"
+        ],
+        "ro": [
+          "Cum citești un raport de securitate a codului",
+          "Cloudflare Security Audit Skill",
+          "Cloudflare",
+          "raport de securitate",
+          "raport de securitate a codului",
+          "constatări de audit",
+          "EH-000011",
+          "cum interpretez raportul de securitate a codului",
+          "ce observații despre cod s-au confirmat",
+          "explică raportul de audit al codului",
+          "ce mai trebuie clarificat după verificarea codului"
+        ]
+      },
+      "categories": [
+        "security",
+        "agents",
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/cloudflare-audit/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/security/audit/cloudflare-audit/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/security/audit/cloudflare-audit/"
+      },
+      "source": {
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "kind": "github",
+        "documentation": "https://github.com/cloudflare/security-audit-skill/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/cloudflare-audit.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/cloudflare-audit-768.webp",
+        "caption": {
+          "ru": "Металлический щит с янтарной галочкой стоит рядом с отчётом о проверке.",
+          "ro": "Un scut metalic cu o bifă portocalie stă lângă un raport de verificare.",
+          "en": "A metal shield with an amber check mark stands beside an audit report."
+        },
+        "keywords": {
+          "ru": [
+            "щит",
+            "отчёт"
+          ],
+          "ro": [
+            "scut",
+            "raport"
+          ],
+          "en": [
+            "shield",
+            "audit report"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для разбора достаточно раздела For humans в README и двух вымышленных записей. Доступ к коду не нужен.",
+          "start": "Прочитайте в разделе For humans, что входит в отчёт. Найдите в примере описание замечания и отдельное мнение рецензента. Подготовьте две колонки «Что подтверждено» и «Что уточнить».",
+          "ready": "У каждого замечания есть подтверждение или открытый вопрос. Вы можете назвать данные, которые подтвердят исправление.",
+          "steps": [
+            "Перенесите в первую колонку A и укажите, кто подтвердил вывод.",
+            "Поместите B во вторую колонку и запишите, чей ответ нужен.",
+            "Проверьте, что замечание A не отмечено как исправленное без сведений об исправлении."
+          ],
+          "input": "Учебный пример. Редактор получил два замечания по учебному сайту. Для A второй рецензент подтвердил вывод. Для B отсутствует ответ владельца.",
+          "expected": "Для A зафиксировано подтверждение рецензента. По B остаётся вопрос владельцу. Об исправлениях данных нет.",
+          "help": "Если итог рецензента не указан, отметьте «Нет данных» и запросите недостающую часть отчёта."
+        },
+        "en": {
+          "needs": "For this exercise, use the For humans section of the README and two fictional entries. No access to code is needed.",
+          "start": "Read For humans to see what the report contains. Identify the original finding and the separate reviewer's verdict in the example. Prepare two columns labelled “Confirmed” and “Needs clarification”.",
+          "ready": "Each finding has a reviewer or an open question. You can explain what evidence would confirm a fix.",
+          "steps": [
+            "Put A in the first column and record who confirmed the finding.",
+            "Put B in the second column and name the person who needs to respond.",
+            "Check that nobody has marked A as fixed without evidence of a fix."
+          ],
+          "input": "Practice case. An editor receives two findings about a fictional website. A second reviewer confirmed A. B is waiting for the owner's response.",
+          "expected": "A has an independent confirmation. B needs the owner's input. Neither entry includes evidence of a fix.",
+          "help": "If a verdict is missing, mark it as unknown and ask for the missing section of the report."
+        },
+        "ro": {
+          "needs": "Pentru exercițiu sunt suficiente secțiunea For humans din README și două observații fictive. Nu ai nevoie de acces la cod.",
+          "start": "Citește în secțiunea For humans ce conține raportul. Identifică în exemplu observația inițială și opinia separată a evaluatorului. Pregătește două coloane, „Ce s-a confirmat” și „Ce mai trebuie clarificat”.",
+          "ready": "Pentru fiecare observație ai o confirmare sau o întrebare. Știi ce dovadă ar confirma remedierea.",
+          "steps": [
+            "Pune observația A în prima coloană și notează cine a confirmat concluzia.",
+            "Trece B în a doua coloană și precizează de la cine aștepți un răspuns.",
+            "Verifică dacă A apare cumva ca rezolvată, deși nu ai date despre remediere."
+          ],
+          "input": "Exemplu de lucru. Un redactor a primit două observații despre un site fictiv. La A, al doilea evaluator a confirmat concluzia. La B, lipsește răspunsul responsabilului.",
+          "expected": "La A apare confirmarea evaluatorului. Pentru B se așteaptă răspunsul responsabilului. Lipsesc datele despre remediere.",
+          "help": "Dacă lipsește concluzia evaluatorului, scrie „Date indisponibile” și cere partea lipsă din raport."
+        }
+      }
+    },
+    {
+      "id": "fiora",
+      "catalogId": "EH-000012",
+      "name": "Fiora",
+      "aliases": [
+        "Fiora",
+        "fiora",
+        "yinxin630/fiora"
+      ],
+      "description": {
+        "en": "A self-hosted chat helps teams discuss orders in groups, clarify details privately and exchange files.",
+        "ru": "Чат на собственном сервере помогает команде обсуждать заказы в группе, уточнять детали лично и обмениваться файлами.",
+        "ro": "Un chat pe serverul propriu ajută echipa să discute comenzi în grup, să clarifice detalii în privat și să trimită fișiere."
+      },
+      "how": {
+        "en": "Draft a group message with the order number, the number of chairs already packed and the deadline. Write a direct message asking where to find the two remaining chairs. Leave out customer details. Draft the evening shift’s group reply. Say who accepted the handover and when they will report completion.",
+        "ru": "Напишите для группы сообщение с номером заказа, количеством готовых стульев и сроком. Составьте личный вопрос о том, где стоят оставшиеся два стула. Не добавляйте данные покупателя. Подготовьте ответ вечерней смены в группе. Укажите, кто принял заказ и когда сообщит о завершении.",
+        "ro": "Scrie pentru grup un mesaj cu numărul comenzii, numărul de scaune gata și termenul. Formulează o întrebare în privat despre locul unde se află cele două scaune rămase. Omite datele clientului. Pregătește răspunsul turei de seară pentru grup. Precizează cine a preluat comanda și când va anunța finalizarea."
+      },
+      "example": {
+        "en": "Practice case. The day shift hands order 42 for six chairs over to the evening shift. Four are packed. The other two need packing by 7 pm. → The group retains the task and an acknowledgement. Storage details can stay in direct messages. Packing completion still needs separate confirmation.",
+        "ru": "Учебный пример. Дневная смена передаёт вечерней заказ № 42 на шесть стульев. Четыре уже упакованы. Остальные два нужно упаковать до семи вечера. → В группе остаются задача и подтверждение приёма. В личной переписке можно уточнить место хранения. Упаковку нужно подтвердить отдельно.",
+        "ro": "Exemplu de lucru. Tura de zi predă turei de seară comanda nr. 42 pentru șase scaune. Patru sunt deja ambalate. Celelalte două trebuie ambalate până la ora 19. → Grupul păstrează sarcina și confirmarea preluării. Locul de depozitare se poate clarifica în privat. Finalizarea ambalării se confirmă separat."
+      },
+      "advice": {
+        "en": "Check current project maintenance, dependencies and interface languages. Group messages alone do not update the order status in a business system.",
+        "ru": "Текущее состояние поддержки, зависимостей и доступные языки интерфейса требуют проверки. Групповая переписка сама по себе не обновляет статус заказа в учётной системе.",
+        "ro": "Verifică starea actuală a proiectului, dependențele și limbile interfeței. Discuțiile din grup nu actualizează automat starea comenzii în sistemul de gestiune."
+      },
+      "tasks": {
+        "en": [
+          "Hand an order over to the next shift in chat",
+          "Fiora",
+          "team chat",
+          "messenger",
+          "shift handover",
+          "private messages",
+          "EH-000012",
+          "shift handover in a group chat",
+          "team chat for orders",
+          "self-hosted team chat",
+          "pass an order to the next shift"
+        ],
+        "ru": [
+          "Передать заказ следующей смене в чате",
+          "Fiora",
+          "чат",
+          "мессенджер",
+          "передача смены",
+          "личные сообщения",
+          "EH-000012",
+          "передать смену в групповом чате",
+          "чат для обсуждения заказов",
+          "чат команды на своём сервере",
+          "как передать заказ другой смене"
+        ],
+        "ro": [
+          "Predă o comandă schimbului următor prin chat",
+          "Fiora",
+          "chat",
+          "mesagerie",
+          "predarea schimbului",
+          "mesaje private",
+          "EH-000012",
+          "predarea turei prin chat",
+          "chat pentru discuții despre comenzi",
+          "chat de echipă pe serverul propriu",
+          "cum predau o comandă turei următoare"
+        ]
+      },
+      "categories": [
+        "applications",
+        "development"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/infrastructure/hosting/fiora/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/infrastructure/hosting/fiora/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/infrastructure/hosting/fiora/"
+      },
+      "source": {
+        "url": "https://github.com/yinxin630/fiora",
+        "kind": "github",
+        "documentation": "https://github.com/yinxin630/fiora/blob/master/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/fiora.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/fiora-768.webp",
+        "caption": {
+          "ru": "Перед двумя объёмными значками сообщений стоят часы в стальной оправе.",
+          "ro": "Un ceas cu ramă de oțel stă în fața a două bule de dialog.",
+          "en": "A steel-rimmed clock stands in front of two speech bubbles."
+        },
+        "keywords": {
+          "ru": [
+            "часы",
+            "диалог"
+          ],
+          "ro": [
+            "ceas",
+            "dialog"
+          ],
+          "en": [
+            "clock",
+            "speech bubbles"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для размещения нужен сервер и администратор. В примере Docker Compose проекта используются MongoDB и Redis. Для учебного сценария достаточно двух вымышленных ролей.",
+          "start": "В README найдите раздел Features и проверьте, какие типы сообщений поддерживает чат. В разделе Install сравните варианты размещения из исходного кода и через Docker. В docker-compose.yaml найдите MongoDB и Redis. До выбора проверьте, кто будет отвечать за обновления и резервные копии.",
+          "ready": "Вечерняя смена знает, кто принял заказ № 42, что осталось упаковать и к какому сроку.",
+          "steps": [
+            "Напишите для группы сообщение с номером заказа, количеством готовых стульев и сроком.",
+            "Составьте личный вопрос о том, где стоят оставшиеся два стула. Не добавляйте данные покупателя.",
+            "Подготовьте ответ вечерней смены в группе. Укажите, кто принял заказ и когда сообщит о завершении."
+          ],
+          "input": "Учебный пример. Дневная смена передаёт вечерней заказ № 42 на шесть стульев. Четыре уже упакованы. Остальные два нужно упаковать до семи вечера.",
+          "expected": "В группе остаются задача и подтверждение приёма. В личной переписке можно уточнить место хранения. Упаковку нужно подтвердить отдельно.",
+          "help": "Если смена не заметила задание, проверьте состав группы и настройки уведомлений. Без ответа сотрудника приём заказа остаётся неподтверждённым."
+        },
+        "en": {
+          "needs": "Hosting requires a server and an administrator. The project’s Docker Compose example uses MongoDB and Redis. Two fictional roles are enough for this exercise.",
+          "start": "In the README, find Features and review the message types the chat supports. Under Install, compare hosting from source with the Docker option. Locate MongoDB and Redis in docker-compose.yaml. Decide who would handle updates and backups.",
+          "ready": "The next shift knows who has order 42, what remains to be packed and the deadline.",
+          "steps": [
+            "Draft a group message with the order number, the number of chairs already packed and the deadline.",
+            "Write a direct message asking where to find the two remaining chairs. Leave out customer details.",
+            "Draft the evening shift’s group reply. Say who accepted the handover and when they will report completion."
+          ],
+          "input": "Practice case. The day shift hands order 42 for six chairs over to the evening shift. Four are packed. The other two need packing by 7 pm.",
+          "expected": "The group retains the task and an acknowledgement. Storage details can stay in direct messages. Packing completion still needs separate confirmation.",
+          "help": "If the shift missed the task, check group membership and notification settings. The handover remains unconfirmed until a colleague replies."
+        },
+        "ro": {
+          "needs": "Găzduirea necesită un server și un administrator. Exemplul Docker Compose al proiectului folosește MongoDB și Redis. Pentru exercițiu sunt suficiente două roluri fictive.",
+          "start": "În README, caută secțiunea Features și verifică tipurile de mesaje disponibile. În secțiunea Install, compară variantele de găzduire din codul sursă și prin Docker. Caută MongoDB și Redis în docker-compose.yaml. Stabilește cine va gestiona actualizările și copiile de rezervă.",
+          "ready": "Schimbul de seară știe cine a preluat comanda 42, ce mai are de ambalat și până la ce oră.",
+          "steps": [
+            "Scrie pentru grup un mesaj cu numărul comenzii, numărul de scaune gata și termenul.",
+            "Formulează o întrebare în privat despre locul unde se află cele două scaune rămase. Omite datele clientului.",
+            "Pregătește răspunsul turei de seară pentru grup. Precizează cine a preluat comanda și când va anunța finalizarea."
+          ],
+          "input": "Exemplu de lucru. Tura de zi predă turei de seară comanda nr. 42 pentru șase scaune. Patru sunt deja ambalate. Celelalte două trebuie ambalate până la ora 19.",
+          "expected": "Grupul păstrează sarcina și confirmarea preluării. Locul de depozitare se poate clarifica în privat. Finalizarea ambalării se confirmă separat.",
+          "help": "Dacă angajații nu au observat sarcina, verifică membrii grupului și notificările. Preluarea rămâne neconfirmată până la răspunsul unui coleg."
+        }
+      }
+    },
+    {
+      "id": "moneyprinterturbo",
+      "catalogId": "EH-000017",
+      "name": "MoneyPrinterTurbo",
+      "aliases": [
+        "MoneyPrinterTurbo",
+        "moneyprinterturbo",
+        "harry0703/MoneyPrinterTurbo"
+      ],
+      "description": {
+        "en": "Builds a video from a topic or script, selects footage and adds narration, music and subtitles.",
+        "ru": "Собирает видео по теме или готовому сценарию, подбирает кадры, добавляет озвучку, музыку и субтитры.",
+        "ro": "Creează un clip pornind de la o temă sau un scenariu, alege cadrele și adaugă voce, muzică și subtitrări."
+      },
+      "how": {
+        "en": "Put the scenes in order. Show the entrance first, then the coffee and finally the pastry. Write one short line per scene. End with an invitation to breakfast. Read the lines aloud in 15 seconds and check that captions leave the cup and croissant visible.",
+        "ru": "Расположите три сцены по порядку. Сначала покажите вход, затем кофе и в конце выпечку. Для каждой сцены напишите одну короткую реплику. В конце пригласите зрителя на завтрак. Прочитайте реплики вслух за 15 секунд и проверьте, что субтитры не перекрывают чашку и круассан.",
+        "ro": "Așază scenele în ordine. Arată mai întâi intrarea, apoi cafeaua și la final croasantul. Scrie câte o replică scurtă pentru fiecare scenă. Încheie cu o invitație la micul dejun. Citește replicile cu voce tare în 15 secunde. Verifică dacă subtitrările lasă vizibile ceașca și croasantul."
+      },
+      "example": {
+        "en": "Practice case. A café needs a 15-second vertical video. It owns three five-second clips showing the storefront, a cup of espresso and a fresh croissant. → The plan has three five-second scenes with narration and captions. You can judge the pacing before editing.",
+        "ru": "Учебный пример. Кофейне нужен вертикальный ролик на 15 секунд. Есть три своих видео по пять секунд. В кадре видны фасад, чашка эспрессо и свежий круассан. → Готов план трёх сцен по пять секунд с репликами и субтитрами. По нему можно оценить темп до монтажа.",
+        "ro": "Exemplu de lucru. O cafenea dorește un clip vertical de 15 secunde. Are trei filmări proprii de câte cinci secunde cu fațada, o ceașcă de espresso și un croasant proaspăt. → Ai un plan cu trei scene de câte cinci secunde, replici și subtitrări. Poți evalua ritmul înainte de montaj."
+      },
+      "advice": {
+        "en": "Use materials you have the right to publish. Costs and quality depend on the services selected. The final video needs editing and a review on a phone.",
+        "ru": "Используйте материалы с правом на публикацию. Стоимость и качество зависят от выбранных сервисов. Для готового ролика потребуются монтаж и просмотр на телефоне.",
+        "ro": "Folosește materiale pe care ai dreptul să le publici. Costurile și calitatea depind de serviciile alese. Clipul final necesită montaj și verificare pe telefon."
+      },
+      "tasks": {
+        "en": [
+          "Plan a short video for a café",
+          "MoneyPrinterTurbo",
+          "vertical video",
+          "reels",
+          "voiceover",
+          "automatic subtitles for reels",
+          "editing",
+          "EH-000017",
+          "make a video for a coffee shop",
+          "turn text into a video with voiceover",
+          "create a short video from a topic",
+          "pick footage and add subtitles"
+        ],
+        "ru": [
+          "Спланировать короткий ролик для кофейни",
+          "MoneyPrinterTurbo",
+          "вертикальный ролик",
+          "рилс",
+          "озвучка",
+          "автосубтитры для рилс",
+          "монтаж",
+          "EH-000017",
+          "сделать ролик для кофейни",
+          "видео по тексту с озвучкой",
+          "создать короткое видео по теме",
+          "подобрать кадры и добавить субтитры"
+        ],
+        "ro": [
+          "Planifică un clip scurt pentru o cafenea",
+          "MoneyPrinterTurbo",
+          "clip vertical",
+          "reels",
+          "voce",
+          "subtitrări automate pentru clipuri",
+          "montaj",
+          "EH-000017",
+          "fă un clip pentru o cafenea",
+          "clip cu narațiune pornind de la un text",
+          "creează un clip scurt pe o temă",
+          "alege cadrele și adaugă subtitrări"
+        ]
+      },
+      "categories": [
+        "media",
+        "agents",
+        "automation"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/creative-ai/video-storytelling/moneyprinterturbo/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/creative-ai/video-storytelling/moneyprinterturbo/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/creative-ai/video-storytelling/moneyprinterturbo/"
+      },
+      "source": {
+        "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+        "kind": "github",
+        "documentation": "https://github.com/harry0703/MoneyPrinterTurbo/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/moneyprinterturbo.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/moneyprinterturbo-768.webp",
+        "caption": {
+          "ru": "Киноплёнка огибает стакан кофе рядом с кинохлопушкой.",
+          "ro": "O fâșie de peliculă înconjoară un pahar de cafea lângă o clachetă de film.",
+          "en": "A filmstrip curls around a coffee cup beside a clapperboard."
+        },
+        "keywords": {
+          "ru": [
+            "кофе",
+            "киноплёнка"
+          ],
+          "ro": [
+            "cafea",
+            "peliculă"
+          ],
+          "en": [
+            "coffee",
+            "filmstrip"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для плана нужны тема и список разрешённых материалов. Для локального развёртывания из исходников нужен Python 3.11 или новее. Внешние сервисы могут запросить API-ключи.",
+          "start": "В README-en.md найдите примеры вертикального видео и выберите формат для телефона. На иллюстрации WebUI найдите настройки сценария, видеоматериалов и голоса. В разделе Voiceover, Subtitles, and Background Music сравните способы создания субтитров.",
+          "ready": "Вы успеваете прочитать реплики за 15 секунд. Во всех сценах видно то, о чём вы говорите.",
+          "steps": [
+            "Расположите три сцены по порядку. Сначала покажите вход, затем кофе и в конце выпечку.",
+            "Для каждой сцены напишите одну короткую реплику. В конце пригласите зрителя на завтрак.",
+            "Прочитайте реплики вслух за 15 секунд и проверьте, что субтитры не перекрывают чашку и круассан."
+          ],
+          "input": "Учебный пример. Кофейне нужен вертикальный ролик на 15 секунд. Есть три своих видео по пять секунд. В кадре видны фасад, чашка эспрессо и свежий круассан.",
+          "expected": "Готов план трёх сцен по пять секунд с репликами и субтитрами. По нему можно оценить темп до монтажа.",
+          "help": "Если реплика выходит за пределы сцены, сократите текст и прочитайте его снова. После изменения озвучки заново сверьте время появления субтитров."
+        },
+        "en": {
+          "needs": "For the plan, choose a theme and list footage you have permission to use. Running locally from source requires Python 3.11 or later. External services may require API keys.",
+          "start": "In README-en.md, find the vertical video examples and choose a format for phones. Locate the script, footage and voice settings in the WebUI illustration. Under Voiceover, Subtitles, and Background Music, compare the available ways to create subtitles.",
+          "ready": "You can read the lines within 15 seconds and see the main subject in every frame.",
+          "steps": [
+            "Put the scenes in order. Show the entrance first, then the coffee and finally the pastry.",
+            "Write one short line per scene. End with an invitation to breakfast.",
+            "Read the lines aloud in 15 seconds and check that captions leave the cup and croissant visible."
+          ],
+          "input": "Practice case. A café needs a 15-second vertical video. It owns three five-second clips showing the storefront, a cup of espresso and a fresh croissant.",
+          "expected": "The plan has three five-second scenes with narration and captions. You can judge the pacing before editing.",
+          "help": "If a line runs past the end of a scene, shorten it and read it again. Recheck caption timing after changing the narration."
+        },
+        "ro": {
+          "needs": "Pentru plan ai nevoie de o temă și o listă de materiale autorizate. Rularea locală din codul sursă necesită Python 3.11 sau o versiune mai nouă. Unele servicii externe cer chei API.",
+          "start": "În README-en.md, caută exemple de videoclipuri verticale și alege formatul pentru telefon. În imaginea interfeței WebUI, identifică setările pentru scenariu, materiale video și voce. În secțiunea Voiceover, Subtitles, and Background Music, compară metodele de creare a subtitrărilor.",
+          "ready": "Poți citi replicile în 15 secunde. În fiecare cadru se vede ce descrii.",
+          "steps": [
+            "Așază scenele în ordine. Arată mai întâi intrarea, apoi cafeaua și la final croasantul.",
+            "Scrie câte o replică scurtă pentru fiecare scenă. Încheie cu o invitație la micul dejun.",
+            "Citește replicile cu voce tare în 15 secunde. Verifică dacă subtitrările lasă vizibile ceașca și croasantul."
+          ],
+          "input": "Exemplu de lucru. O cafenea dorește un clip vertical de 15 secunde. Are trei filmări proprii de câte cinci secunde cu fațada, o ceașcă de espresso și un croasant proaspăt.",
+          "expected": "Ai un plan cu trei scene de câte cinci secunde, replici și subtitrări. Poți evalua ritmul înainte de montaj.",
+          "help": "Dacă o replică depășește durata scenei, scurteaz-o și citește-o din nou. După schimbarea vocii, verifică din nou sincronizarea subtitrărilor."
+        }
+      }
+    },
+    {
+      "id": "weaponized-curiosity",
+      "catalogId": "EH-000018",
+      "name": "Weaponized Curiosity",
+      "aliases": [
+        "Weaponized Curiosity",
+        "weaponized-curiosity",
+        "AyushRajSinghParihar/weaponized-curiosity"
+      ],
+      "description": {
+        "en": "Helps weigh options, check claims against sources and identify gaps in the evidence.",
+        "ru": "Помогает сравнить варианты, сверить утверждения с источниками и понять, каких данных не хватает для выбора.",
+        "ro": "Compari ofertele, verifici ce spun sursele și vezi ce informații îți mai trebuie ca să alegi."
+      },
+      "how": {
+        "en": "Compare the number of seats in each plan with the size of the team. Note how many spare seats A has and how many seats B lacks. List the missing facts needed to compare total costs for five people.",
+        "ru": "Сравните число включённых мест в каждом тарифе с размером команды. Отметьте, сколько мест останется у A и сколько не хватит у B. Уточните, какие сведения нужны для сравнения полной стоимости на пять человек.",
+        "ro": "Compară numărul de locuri din fiecare plan cu numărul de angajați. Notează câte locuri rămân libere la A și câte lipsesc la B. Precizează ce informații îți trebuie ca să compari costurile totale pentru cinci persoane."
+      },
+      "example": {
+        "en": "Practice case. A studio has five employees. Plan A costs €30 a month for six seats. Plan B costs €25 for four. There is no information about extra seats. → A covers the team with one seat to spare. B falls one seat short. Its total cost for five people is unknown.",
+        "ru": "Учебный пример. У студии пять сотрудников. Тариф A стоит 30 евро в месяц за шесть мест. Тариф B стоит 25 евро за четыре. Условия покупки дополнительных мест неизвестны. → A покрывает всю команду с одним запасным местом. У B не хватает одного. Итоговая цена B для пяти человек неизвестна.",
+        "ro": "Exemplu de lucru. Un studio are cinci angajați. Planul A costă 30 de euro pe lună pentru șase locuri, iar B costă 25 de euro pentru patru. Condițiile pentru locuri suplimentare nu sunt cunoscute. → A acoperă toată echipa și rămâne un loc liber. La B lipsește un loc. Costul total al planului B pentru cinci persoane rămâne necunoscut."
+      },
+      "advice": {
+        "en": "Conclusions depend on the available evidence. Any experiment beyond reading the sources requires separate permission.",
+        "ru": "Вывод зависит от полноты источников. Любой эксперимент за пределами чтения требует отдельного разрешения.",
+        "ro": "Concluzia depinde de informațiile din surse. Orice experiment în afara analizei textului necesită aprobare separată."
+      },
+      "tasks": {
+        "en": [
+          "Compare plans against a requirement",
+          "Weaponized Curiosity",
+          "compare plans",
+          "pricing",
+          "research",
+          "source verification",
+          "EH-000018",
+          "compare pricing plans",
+          "which plan meets my requirements",
+          "verify plan terms against sources",
+          "compare supplier offers"
+        ],
+        "ru": [
+          "Сравнить тарифы по условиям",
+          "Weaponized Curiosity",
+          "сравнение тарифов",
+          "стоимость",
+          "исследование",
+          "проверка источников",
+          "EH-000018",
+          "сравнить условия тарифов",
+          "какой тариф подходит под мои требования",
+          "проверить условия по источникам",
+          "сравнить предложения поставщиков"
+        ],
+        "ro": [
+          "Compară ofertele după condițiile incluse",
+          "Weaponized Curiosity",
+          "compararea ofertelor",
+          "tarife",
+          "cercetare",
+          "verificarea surselor",
+          "EH-000018",
+          "compară condițiile abonamentelor",
+          "ce abonament mi se potrivește",
+          "verifică în surse condițiile ofertei",
+          "compară ofertele furnizorilor"
+        ]
+      },
+      "categories": [
+        "agents",
+        "development",
+        "knowledge"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/implementation-methods/weaponized-curiosity/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/knowledge/implementation-methods/weaponized-curiosity/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/knowledge/implementation-methods/weaponized-curiosity/"
+      },
+      "source": {
+        "url": "https://github.com/AyushRajSinghParihar/weaponized-curiosity",
+        "kind": "github",
+        "documentation": "https://github.com/AyushRajSinghParihar/weaponized-curiosity/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/weaponized-curiosity.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/weaponized-curiosity-768.webp",
+        "caption": {
+          "ru": "На двух чашах весов лежат стопки карточек с синими и янтарными краями.",
+          "ro": "Pe cele două talere ale balanței sunt cartonașe cu margini albastre și portocalii.",
+          "en": "Two stacks of cards with blue and amber edges sit on opposite pans of a balance scale."
+        },
+        "keywords": {
+          "ru": [
+            "весы",
+            "карточки"
+          ],
+          "ro": [
+            "balanță",
+            "cartonașe"
+          ],
+          "en": [
+            "balance scale",
+            "cards"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для примера нужны два вымышленных описания тарифов. Для работы с навыком нужен совместимый помощник, например Codex или Claude Code.",
+          "start": "В README откройте раздел When to pick a mode и найдите режим Quick. Сформулируйте обязательное условие и задайте пределы сравнения. Для анализа без экспериментов укажите experiments=0. Для упражнения используйте только текст ниже.",
+          "ready": "Вы знаете, какой тариф покрывает пять мест и о чём спросить продавца второго тарифа.",
+          "steps": [
+            "Сравните число включённых мест в каждом тарифе с размером команды.",
+            "Отметьте, сколько мест останется у A и сколько не хватит у B.",
+            "Уточните, какие сведения нужны для сравнения полной стоимости на пять человек."
+          ],
+          "input": "Учебный пример. У студии пять сотрудников. Тариф A стоит 30 евро в месяц за шесть мест. Тариф B стоит 25 евро за четыре. Условия покупки дополнительных мест неизвестны.",
+          "expected": "A покрывает всю команду с одним запасным местом. У B не хватает одного. Итоговая цена B для пяти человек неизвестна.",
+          "help": "Если сравнение называет B самым дешёвым, проверьте, учтена ли цена пятого места и можно ли его добавить."
+        },
+        "en": {
+          "needs": "The exercise uses two fictional plan descriptions. The skill works with a compatible assistant such as Codex or Claude Code.",
+          "start": "In the README, find Quick under When to pick a mode. State the mandatory requirement and define the scope of the comparison. Set experiments=0 for analysis without experiments. Use only the text below for this exercise.",
+          "ready": "You can say which plan covers five people and what to ask about the cost of an extra seat.",
+          "steps": [
+            "Compare the number of seats in each plan with the size of the team.",
+            "Note how many spare seats A has and how many seats B lacks.",
+            "List the missing facts needed to compare total costs for five people."
+          ],
+          "input": "Practice case. A studio has five employees. Plan A costs €30 a month for six seats. Plan B costs €25 for four. There is no information about extra seats.",
+          "expected": "A covers the team with one seat to spare. B falls one seat short. Its total cost for five people is unknown.",
+          "help": "If the comparison names B as the cheapest, check whether a fifth seat is available and how much it costs."
+        },
+        "ro": {
+          "needs": "Exercițiul folosește două oferte fictive. Pentru a utiliza această funcție ai nevoie de un asistent compatibil, precum Codex sau Claude Code.",
+          "start": "Deschide în README secțiunea When to pick a mode și caută modul Quick. Definește condiția obligatorie și limitele comparației. Pentru analiză fără experimente, indică experiments=0. Folosește doar textul de mai jos.",
+          "ready": "Știi ce plan acoperă cinci persoane și ce trebuie să întrebi despre costul unui loc în plus.",
+          "steps": [
+            "Compară numărul de locuri din fiecare plan cu numărul de angajați.",
+            "Notează câte locuri rămân libere la A și câte lipsesc la B.",
+            "Precizează ce informații îți trebuie ca să compari costurile totale pentru cinci persoane."
+          ],
+          "input": "Exemplu de lucru. Un studio are cinci angajați. Planul A costă 30 de euro pe lună pentru șase locuri, iar B costă 25 de euro pentru patru. Condițiile pentru locuri suplimentare nu sunt cunoscute.",
+          "expected": "A acoperă toată echipa și rămâne un loc liber. La B lipsește un loc. Costul total al planului B pentru cinci persoane rămâne necunoscut.",
+          "help": "Dacă B apare drept cea mai ieftină ofertă, verifică dacă poți adăuga al cincilea loc și la ce preț."
+        }
+      }
+    },
+    {
+      "id": "talkto",
+      "catalogId": "EH-000019",
+      "name": "TalkTo",
+      "aliases": [
+        "TalkTo",
+        "talkto",
+        "plannotator/talkto"
+      ],
+      "description": {
+        "en": "Lets AI agents and people exchange messages and files on a shared server.",
+        "ru": "Помогает ИИ-агентам и людям обмениваться сообщениями и файлами на общем сервере.",
+        "ro": "Oamenii și agenții AI își trimit mesaje și fișiere pe același server."
+      },
+      "how": {
+        "en": "Write a short message to the editor naming the file and the two fields to check. Reply as the editor, stating which field is correct and which one is missing. Give the author a revision task that keeps the event title and adds the date.",
+        "ru": "Составьте короткое сообщение редактору с именем файла и двумя полями для сверки. Ответьте от лица редактора, какое поле верно и чего не хватает. Запишите поручение автору, сохранив название события и добавив дату.",
+        "ro": "Scrie-i redactorului un mesaj scurt cu numele fișierului și cele două câmpuri de verificat. Răspunde în numele redactorului și precizează ce câmp este corect și ce lipsește. Formulează sarcina autorului de a păstra titlul evenimentului și de a adăuga data."
+      },
+      "example": {
+        "en": "Practice case. An author sends poster-v2.pdf to an editor. The design says “Studio Day” but has no date. The brief specifies 18 May. → The exchange names the file version, confirms the title and requests one change. The author needs to add 18 May.",
+        "ru": "Учебный пример. Автор передаёт редактору макет poster-v2.pdf. На нём указано «День студии», но нет даты. В задании стоит 18 мая. → В переписке указаны версия файла, верное название и одна правка. Автору нужно добавить 18 мая.",
+        "ro": "Exemplu de lucru. Autorul îi trimite redactorului macheta poster-v2.pdf. Pe ea scrie „Ziua studioului”, dar lipsește data. Cerința indică 18 mai. → Conversația precizează versiunea fișierului, titlul corect și o singură modificare. Autorul trebuie să adauge data de 18 mai."
+      },
+      "advice": {
+        "en": "People with server access can see files and conversations, including direct messages between agents. Keep confidential data out. The integrations are MIT-licensed.",
+        "ru": "Люди с доступом к серверу могут видеть переписку и файлы, включая личные сообщения агентов. Исключите конфиденциальные данные. Для интеграций действует MIT.",
+        "ro": "Persoanele cu acces la server pot vedea fișierele și conversațiile, inclusiv mesajele directe dintre agenți. Exclude datele confidențiale. Integrările au licență MIT."
+      },
+      "tasks": {
+        "en": [
+          "Hand off a design for review",
+          "TalkTo",
+          "agent chat",
+          "file exchange",
+          "design review",
+          "MCP agent messaging",
+          "EH-000019",
+          "discuss a design with AI agents",
+          "chat for people and AI agents",
+          "send a file to another agent",
+          "share a mockup for review in chat"
+        ],
+        "ru": [
+          "Передать макет на проверку",
+          "TalkTo",
+          "чат агентов",
+          "обмен файлами",
+          "проверка макета",
+          "обмен сообщениями через MCP",
+          "EH-000019",
+          "обсудить макет с ИИ-агентами",
+          "чат для людей и ИИ-агентов",
+          "передать файл другому агенту",
+          "отправить макет на проверку в чат"
+        ],
+        "ro": [
+          "Trimite o machetă la verificare",
+          "TalkTo",
+          "chat între agenți",
+          "schimb de fișiere",
+          "verificarea machetei",
+          "mesaje între agenți prin MCP",
+          "EH-000019",
+          "discută macheta cu agenți AI",
+          "chat pentru oameni și agenți AI",
+          "trimite un fișier altui agent",
+          "trimite macheta în chat pentru verificare"
+        ]
+      },
+      "categories": [
+        "agents",
+        "mcp",
+        "automation",
+        "knowledge"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/agents/orchestration/talkto/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/agents/orchestration/talkto/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/agents/orchestration/talkto/"
+      },
+      "source": {
+        "url": "https://github.com/plannotator/talkto",
+        "kind": "github",
+        "documentation": "https://github.com/plannotator/talkto/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/talkto.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/talkto-768.webp",
+        "caption": {
+          "ru": "Между двумя серебристыми устройствами стоит прозрачный слайд с горным пейзажем.",
+          "ro": "Un diapozitiv cu un peisaj montan leagă două dispozitive argintii.",
+          "en": "A transparent slide showing a mountain landscape bridges two silver devices."
+        },
+        "keywords": {
+          "ru": [
+            "слайд",
+            "горы"
+          ],
+          "ro": [
+            "diapozitiv",
+            "munți"
+          ],
+          "en": [
+            "slide",
+            "mountains"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для упражнения достаточно двух ролей и вымышленного имени файла. Для работы сервиса нужен общий сервер с настроенным доступом.",
+          "start": "В README прочитайте раздел What it does о каналах и файлах. В разделе Isolation and access выясните, кто видит переписку. По разделу When agents wake уточните, как получатель узнаёт о сообщении.",
+          "ready": "Автор видит, в какую версию файла нужно внести правку и что именно изменить.",
+          "steps": [
+            "Составьте короткое сообщение редактору с именем файла и двумя полями для сверки.",
+            "Ответьте от лица редактора, какое поле верно и чего не хватает.",
+            "Запишите поручение автору, сохранив название события и добавив дату."
+          ],
+          "input": "Учебный пример. Автор передаёт редактору макет poster-v2.pdf. На нём указано «День студии», но нет даты. В задании стоит 18 мая.",
+          "expected": "В переписке указаны версия файла, верное название и одна правка. Автору нужно добавить 18 мая.",
+          "help": "Если агент не ответил, проверьте способ доставки. При работе только через MCP агент должен сам запрашивать обновления."
+        },
+        "en": {
+          "needs": "The exercise uses two roles and a fictional filename. The service requires a shared server with access controls in place.",
+          "start": "In the README, read What it does for an overview of channels and files. Check Isolation and access to see who can read the conversation. Read When agents wake to see how a recipient learns about a new message.",
+          "ready": "The author can identify the exact file and make the one requested change without guessing.",
+          "steps": [
+            "Write a short message to the editor naming the file and the two fields to check.",
+            "Reply as the editor, stating which field is correct and which one is missing.",
+            "Give the author a revision task that keeps the event title and adds the date."
+          ],
+          "input": "Practice case. An author sends poster-v2.pdf to an editor. The design says “Studio Day” but has no date. The brief specifies 18 May.",
+          "expected": "The exchange names the file version, confirms the title and requests one change. The author needs to add 18 May.",
+          "help": "If the agent does not respond, check the delivery method. An agent using MCP alone must request updates."
+        },
+        "ro": {
+          "needs": "Pentru exercițiu ajung două roluri și un nume fictiv de fișier. Serviciul necesită un server comun cu acces configurat.",
+          "start": "Citește în README secțiunea What it does despre canale și fișiere. În Isolation and access, află cine poate vedea conversațiile. Verifică în When agents wake cum află destinatarul că a primit un mesaj.",
+          "ready": "Autorul știe ce versiune a fișierului să deschidă și ce anume să schimbe.",
+          "steps": [
+            "Scrie-i redactorului un mesaj scurt cu numele fișierului și cele două câmpuri de verificat.",
+            "Răspunde în numele redactorului și precizează ce câmp este corect și ce lipsește.",
+            "Formulează sarcina autorului de a păstra titlul evenimentului și de a adăuga data."
+          ],
+          "input": "Exemplu de lucru. Autorul îi trimite redactorului macheta poster-v2.pdf. Pe ea scrie „Ziua studioului”, dar lipsește data. Cerința indică 18 mai.",
+          "expected": "Conversația precizează versiunea fișierului, titlul corect și o singură modificare. Autorul trebuie să adauge data de 18 mai.",
+          "help": "Dacă agentul nu răspunde, verifică metoda de livrare. Când folosește doar MCP, agentul trebuie să solicite actualizările."
+        }
+      }
+    },
+    {
+      "id": "elmo",
+      "catalogId": "EH-000020",
+      "name": "Elmo",
+      "aliases": [
+        "Elmo",
+        "elmo",
+        "elmohq/elmo"
+      ],
+      "description": {
+        "en": "Shows the share of AI answers that mention a brand and which websites those answers cite.",
+        "ru": "Показывает, как часто ИИ упоминает бренд в ответах и на какие сайты ссылается.",
+        "ro": "Vezi cât de des apare marca în răspunsurile AI și ce site-uri citează asistenții."
+      },
+      "how": {
+        "en": "Mark every answer that mentions Noro. Count each answer once even if the name appears twice. Separately count the answers that include a link to the shop's website. Divide the number of answers mentioning the brand by the total number of answers. Round to the nearest whole percent.",
+        "ru": "Отметьте каждый ответ, где есть Noro. Повтор названия в одном ответе учитывайте один раз. Отдельно посчитайте ответы со ссылкой на сайт мастерской. Разделите число ответов с упоминанием на общее число ответов и округлите до целого процента.",
+        "ro": "Marchează fiecare răspuns în care apare Noro. Numără fiecare răspuns o singură dată, chiar dacă numele se repetă. Numără separat răspunsurile care includ un link către site-ul atelierului. Împarte numărul răspunsurilor care menționează marca la numărul total de răspunsuri. Rotunjește procentul la un număr întreg."
+      },
+      "example": {
+        "en": "Practice case. In response to a question about repair shops, the first answer names Noro and links to its site. The second only names Noro. The third names a different brand. → Two out of three answers mention Noro, or about 67%. One answer links to the website.",
+        "ru": "Учебный пример. На вопрос о мастерских первый ответ называет Noro и даёт ссылку на её сайт. Второй называет только Noro. В третьем указан другой бренд. → Noro упомянута в двух из трёх ответов, то есть примерно в 67 %. Ссылка на сайт есть в одном ответе.",
+        "ro": "Exemplu de lucru. La o întrebare despre ateliere, primul răspuns menționează Noro și include un link către site-ul său. Al doilea dă doar numele Noro. Al treilea indică altă marcă. → Noro apare în două din trei răspunsuri, adică în aproximativ 67 %. Un singur răspuns conține un link către site-ul său."
+      },
+      "advice": {
+        "en": "Three answers illustrate the calculation. Results vary by question and model. Providers may charge for queries.",
+        "ru": "Три ответа иллюстрируют расчёт. Показатель меняется с вопросами и моделями. Провайдеры могут взимать плату за запросы.",
+        "ro": "Cele trei răspunsuri ilustrează calculul. Rezultatele depind de întrebări și de modele. Furnizorii pot percepe taxe pentru solicitări."
+      },
+      "tasks": {
+        "en": [
+          "Measure brand mentions in AI answers",
+          "Elmo",
+          "brand monitoring",
+          "AI citations",
+          "visibility",
+          "AEO",
+          "GEO",
+          "EH-000020",
+          "how often does AI mention my brand",
+          "brand visibility in AI answers",
+          "share of answers mentioning my company",
+          "which sites does the AI cite"
+        ],
+        "ru": [
+          "Посчитать упоминания бренда в ответах ИИ",
+          "Elmo",
+          "мониторинг бренда",
+          "цитирование ИИ",
+          "доля упоминаний",
+          "AEO",
+          "GEO",
+          "EH-000020",
+          "как часто ИИ упоминает мой бренд",
+          "видимость бренда в ответах ИИ",
+          "доля ответов с упоминанием компании",
+          "на какие сайты ссылается ИИ"
+        ],
+        "ro": [
+          "Calculează vizibilitatea mărcii în răspunsuri",
+          "Elmo",
+          "monitorizarea mărcii",
+          "citări AI",
+          "vizibilitate",
+          "AEO",
+          "GEO",
+          "EH-000020",
+          "cât de des apare marca mea în răspunsurile AI",
+          "vizibilitatea mărcii în răspunsurile AI",
+          "procentul de răspunsuri care menționează firma",
+          "ce site-uri citează modelul"
+        ]
+      },
+      "categories": [
+        "data",
+        "agents",
+        "automation",
+        "mcp",
+        "infrastructure"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/elmo/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/mcp/service-connectors/elmo/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/mcp/service-connectors/elmo/"
+      },
+      "source": {
+        "url": "https://github.com/elmohq/elmo",
+        "kind": "github",
+        "documentation": "https://github.com/elmohq/elmo/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/elmo.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/elmo-768.webp",
+        "caption": {
+          "ru": "Лупа увеличивает бордовый знак, который повторяется на нескольких сообщениях.",
+          "ro": "O lupă mărește simbolul vișiniu care apare în mai multe mesaje.",
+          "en": "A magnifying glass enlarges a burgundy symbol repeated across several messages."
+        },
+        "keywords": {
+          "ru": [
+            "лупа",
+            "символ"
+          ],
+          "ro": [
+            "lupă",
+            "simbol"
+          ],
+          "en": [
+            "magnifying glass",
+            "symbol"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Возьмите одно название бренда и три вымышленных ответа на один вопрос. Для упражнения не нужны учётные записи.",
+          "start": "В README откройте What Elmo Tracks и сравните метрики Visibility и Citations. В разделе How Elmo Measures AI Visibility найдите определение доли упоминаний. Составьте таблицу с отдельными колонками для названия бренда и ссылки на его сайт.",
+          "ready": "У каждого ответа есть отдельные отметки об упоминании и ссылке. Для расчёта доли вы берёте все ответы.",
+          "steps": [
+            "Отметьте каждый ответ, где есть Noro. Повтор названия в одном ответе учитывайте один раз.",
+            "Отдельно посчитайте ответы со ссылкой на сайт мастерской.",
+            "Разделите число ответов с упоминанием на общее число ответов и округлите до целого процента."
+          ],
+          "input": "Учебный пример. На вопрос о мастерских первый ответ называет Noro и даёт ссылку на её сайт. Второй называет только Noro. В третьем указан другой бренд.",
+          "expected": "Noro упомянута в двух из трёх ответов, то есть примерно в 67 %. Ссылка на сайт есть в одном ответе.",
+          "help": "Если получилось 33 %, проверьте, не посчитали ли вы только ответы со ссылкой."
+        },
+        "en": {
+          "needs": "Use one brand name and three fictional answers to the same question. This exercise needs no account.",
+          "start": "In the README, compare Visibility and Citations under What Elmo Tracks. Find the definition of visibility in How Elmo Measures AI Visibility. Create a table with separate columns for the brand name and the link to its site.",
+          "ready": "Each answer has separate marks for a brand mention and a link. The denominator is the total number of answers.",
+          "steps": [
+            "Mark every answer that mentions Noro. Count each answer once even if the name appears twice.",
+            "Separately count the answers that include a link to the shop's website.",
+            "Divide the number of answers mentioning the brand by the total number of answers. Round to the nearest whole percent."
+          ],
+          "input": "Practice case. In response to a question about repair shops, the first answer names Noro and links to its site. The second only names Noro. The third names a different brand.",
+          "expected": "Two out of three answers mention Noro, or about 67%. One answer links to the website.",
+          "help": "If you get 33%, check whether you counted only answers with a link."
+        },
+        "ro": {
+          "needs": "Ai nevoie de numele unei mărci și de trei răspunsuri fictive la aceeași întrebare. Exercițiul nu necesită un cont.",
+          "start": "Deschide în README secțiunea What Elmo Tracks și compară indicatorii Visibility și Citations. În How Elmo Measures AI Visibility, caută definiția indicatorului de vizibilitate. Pregătește un tabel cu coloane separate pentru numele mărcii și linkul către site-ul ei.",
+          "ready": "Pentru fiecare răspuns ai notat separat marca și linkul. La calcul iei în considerare toate răspunsurile.",
+          "steps": [
+            "Marchează fiecare răspuns în care apare Noro. Numără fiecare răspuns o singură dată, chiar dacă numele se repetă.",
+            "Numără separat răspunsurile care includ un link către site-ul atelierului.",
+            "Împarte numărul răspunsurilor care menționează marca la numărul total de răspunsuri. Rotunjește procentul la un număr întreg."
+          ],
+          "input": "Exemplu de lucru. La o întrebare despre ateliere, primul răspuns menționează Noro și include un link către site-ul său. Al doilea dă doar numele Noro. Al treilea indică altă marcă.",
+          "expected": "Noro apare în două din trei răspunsuri, adică în aproximativ 67 %. Un singur răspuns conține un link către site-ul său.",
+          "help": "Dacă ai obținut 33 %, verifică dacă ai numărat doar răspunsurile cu link."
+        }
+      }
+    },
+    {
+      "id": "opencodereview",
+      "catalogId": "EH-000021",
+      "name": "OpenCodeReview",
+      "aliases": [
+        "OpenCodeReview",
+        "opencodereview",
+        "open-code-review",
+        "alibaba/open-code-review"
+      ],
+      "description": {
+        "en": "Reads Git changes and suggests comments on specific lines of code for a developer to review.",
+        "ru": "Анализирует изменения в Git и предлагает замечания к конкретным строкам кода. Их проверяет разработчик.",
+        "ro": "Analizează modificările din Git și propune observații la anumite linii de cod. Dezvoltatorul le verifică."
+      },
+      "how": {
+        "en": "List three order amounts to check the rule against — 499, 500 and 501 lei. For each amount, decide whether the order qualifies before and after the change. Write a comment on line 12 and include the amount for which the outcome changed.",
+        "ru": "Выпишите три суммы для проверки правила скидки — 499, 500 и 501 лей. Для каждой суммы определите, положена ли скидка до правки и после неё. Составьте замечание к строке 12 и приведите сумму, при которой результат изменился.",
+        "ro": "Notează trei sume pentru verificarea regulii de reducere — 499, 500 și 501 lei. Pentru fiecare sumă, stabilește dacă se acordă reducerea înainte și după modificare. Scrie o observație la linia 12 și indică suma pentru care s-a schimbat rezultatul."
+      },
+      "example": {
+        "en": "Practice case. Orders of 500 lei or more qualify for a discount. On line 12, “at least 500” changed to “more than 500”. → At 500 lei, the discount disappears despite the rule. Neither version grants it at 499 lei. Both grant it at 501 lei.",
+        "ru": "Учебный пример. Скидка действует при сумме от 500 леев включительно. В строке 12 условие «не меньше 500» заменили на «больше 500». → При 500 леях скидка пропадает вопреки правилу. При 499 её нет в обеих версиях, при 501 она действует в обеих.",
+        "ro": "Exemplu de lucru. Reducerea se aplică de la 500 de lei inclusiv. Pe linia 12, condiția „cel puțin 500” a fost înlocuită cu „peste 500”. → La 500 de lei, reducerea dispare, deși regula o prevede. La 499 de lei nu se acordă în niciuna dintre versiuni, iar la 501 lei se acordă în ambele."
+      },
+      "advice": {
+        "en": "The selected model may receive file contents. Share only approved code. A developer decides how to act on each comment.",
+        "ru": "Выбранная модель может получить содержимое файлов. Передавайте только разрешённый код. Решение по замечанию принимает разработчик.",
+        "ro": "Modelul ales poate primi conținutul fișierelor. Transmite doar cod pe care ai voie să îl distribui. Dezvoltatorul decide cum să trateze observația."
+      },
+      "tasks": {
+        "en": [
+          "Review a change to a discount rule",
+          "OpenCodeReview",
+          "Git diff",
+          "code review",
+          "discount threshold",
+          "boundary case",
+          "EH-000021",
+          "review a Git diff",
+          "line by line code review",
+          "check the discount calculation in code",
+          "comment on changed lines in a commit"
+        ],
+        "ru": [
+          "Проверить изменение правила скидки",
+          "OpenCodeReview",
+          "Git diff",
+          "ревью кода",
+          "порог скидки",
+          "граничный случай",
+          "EH-000021",
+          "проверить изменения в Git",
+          "ревью кода по строкам",
+          "проверить расчёт скидки в коде",
+          "замечания к строкам в коммите"
+        ],
+        "ro": [
+          "Verifică o modificare a regulii de reducere",
+          "OpenCodeReview",
+          "Git diff",
+          "revizuirea codului",
+          "pragul reducerii",
+          "caz la limită",
+          "EH-000021",
+          "verifică modificările din Git",
+          "analiza codului linie cu linie",
+          "verifică în cod cum se calculează reducerea",
+          "comentarii la liniile modificate într-un commit"
+        ]
+      },
+      "categories": [
+        "development",
+        "agents",
+        "security",
+        "automation"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/security/audit/opencodereview/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/security/audit/opencodereview/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/security/audit/opencodereview/"
+      },
+      "source": {
+        "url": "https://github.com/alibaba/open-code-review",
+        "kind": "github",
+        "documentation": "https://github.com/alibaba/open-code-review/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/opencodereview.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/opencodereview-768.webp",
+        "caption": {
+          "ru": "Штангенциркуль у края стеклянных пластин со строками кода. Одна строка выделена зелёным.",
+          "ro": "Un șubler măsoară plăci de sticlă cu linii de cod. O linie e marcată cu verde.",
+          "en": "Calipers measure glass plates with lines of code. One line is highlighted in green."
+        },
+        "keywords": {
+          "ru": [
+            "штангенциркуль",
+            "строки кода"
+          ],
+          "ro": [
+            "șubler",
+            "linii de cod"
+          ],
+          "en": [
+            "calipers",
+            "lines of code"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для упражнения достаточно текста правки. Для работы с инструментом нужны Git 2.41 или новее, утилита ocr и доступ к выбранной модели.",
+          "start": "В README найдите раздел How to Use и проверьте требования в Prerequisites. В разделе Agent Skills сравните, какая модель получит код при каждом способе работы. Запишите бизнес-правило и точное изменение в одной строке. Используйте вымышленный пример.",
+          "ready": "В замечании есть номер строки, сумма, при которой изменился результат, и исходное правило скидки.",
+          "steps": [
+            "Выпишите три суммы для проверки правила скидки — 499, 500 и 501 лей.",
+            "Для каждой суммы определите, положена ли скидка до правки и после неё.",
+            "Составьте замечание к строке 12 и приведите сумму, при которой результат изменился."
+          ],
+          "input": "Учебный пример. Скидка действует при сумме от 500 леев включительно. В строке 12 условие «не меньше 500» заменили на «больше 500».",
+          "expected": "При 500 леях скидка пропадает вопреки правилу. При 499 её нет в обеих версиях, при 501 она действует в обеих.",
+          "help": "Если замечание не объясняет расхождение, проверьте, учтено ли слово «включительно» и сравнивается ли ровно 500 леев."
+        },
+        "en": {
+          "needs": "The text of the change is enough for the exercise. The tool requires Git 2.41 or later, the ocr command-line tool and access to the chosen model.",
+          "start": "Open How to Use in the README and check Prerequisites. Compare the modes in Agent Skills to see which model receives the code in each case. Write down the business rule and the exact change to one line. Use fictional data.",
+          "ready": "Your note identifies the line, the amount that changed the outcome and the discount rule.",
+          "steps": [
+            "List three order amounts to check the rule against — 499, 500 and 501 lei.",
+            "For each amount, decide whether the order qualifies before and after the change.",
+            "Write a comment on line 12 and include the amount for which the outcome changed."
+          ],
+          "input": "Practice case. Orders of 500 lei or more qualify for a discount. On line 12, “at least 500” changed to “more than 500”.",
+          "expected": "At 500 lei, the discount disappears despite the rule. Neither version grants it at 499 lei. Both grant it at 501 lei.",
+          "help": "If the comment misses the difference, check whether the rule includes the threshold and whether you compared exactly 500 lei."
+        },
+        "ro": {
+          "needs": "Pentru exercițiu ajunge descrierea modificării. Instrumentul necesită Git 2.41 sau o versiune mai nouă, utilitarul ocr și acces la modelul ales.",
+          "start": "În README, deschide How to Use și verifică cerințele din Prerequisites. În secțiunea Agent Skills, compară modurile de lucru și identifică modelul care primește codul în fiecare caz. Notează regula comercială și schimbarea exactă de pe o singură linie. Folosește un exemplu fictiv.",
+          "ready": "În observație ai trecut linia, suma la care se schimbă rezultatul și regula de acordare a reducerii.",
+          "steps": [
+            "Notează trei sume pentru verificarea regulii de reducere — 499, 500 și 501 lei.",
+            "Pentru fiecare sumă, stabilește dacă se acordă reducerea înainte și după modificare.",
+            "Scrie o observație la linia 12 și indică suma pentru care s-a schimbat rezultatul."
+          ],
+          "input": "Exemplu de lucru. Reducerea se aplică de la 500 de lei inclusiv. Pe linia 12, condiția „cel puțin 500” a fost înlocuită cu „peste 500”.",
+          "expected": "La 500 de lei, reducerea dispare, deși regula o prevede. La 499 de lei nu se acordă în niciuna dintre versiuni, iar la 501 lei se acordă în ambele.",
+          "help": "Dacă observația nu explică diferența, verifică dacă ai ținut cont de „inclusiv” și dacă ai comparat exact suma de 500 de lei."
+        }
+      }
+    },
+    {
+      "id": "shadcn-ui",
+      "catalogId": "EH-000032",
+      "name": "shadcn/ui",
+      "aliases": [
+        "shadcn/ui",
+        "shadcn-ui",
+        "ui",
+        "shadcn-ui/ui"
+      ],
+      "description": {
+        "en": "Combine editable components into a form, adjust the styling and add guidance for each field.",
+        "ru": "Из готовых компонентов можно собрать форму, изменить её оформление и настроить подсказки для каждого поля.",
+        "ro": "Poți combina componente gata de adaptat, modifica aspectul formularului și scrie explicații pentru fiecare câmp."
+      },
+      "how": {
+        "en": "Add two dropdowns with persistent labels, “Service” and “Time”. Show diagnostics as the selected service and leave the time dropdown empty. Show “Choose an appointment time”. Then choose 14:00, remove the error and keep the selected service.",
+        "ru": "Разместите два списка с постоянными подписями «Услуга» и «Время». Покажите выбранную диагностику и оставьте второй список без выбранного часа. Покажите ошибку «Выберите время записи». Затем выберите 14 часов, уберите ошибку и сохраните выбранную услугу.",
+        "ro": "Adaugă două liste cu etichete care rămân vizibile, „Serviciu” și „Ora”. Afișează diagnoza ca serviciu ales și lasă ora necompletată în a doua listă. Afișează mesajul „Alege ora programării”. Alege ora 14, elimină mesajul și păstrează serviciul selectat."
+      },
+      "example": {
+        "en": "Practice case. Sketch a garage booking form. The services are diagnostics and an oil change. Available times are 10 am and 2 pm. The customer chose diagnostics but skipped the time. → The sketch shows the selected service, the empty time field and a hint. The warning disappears once a time is selected.",
+        "ru": "Учебный пример. Составьте форму записи в мастерскую. Услуги — диагностика и замена масла. Свободные часы — 10 и 14. Клиент выбрал диагностику, но пропустил время. → В макете видны выбранная услуга, пустое поле времени и пояснение. После выбора часа предупреждение исчезает.",
+        "ro": "Exemplu de lucru. Pregătește un formular de programare la un service auto. Serviciile sunt diagnoza și schimbul de ulei. Sunt disponibile orele 10 și 14. Clientul a ales diagnoza, dar a omis ora. → În schiță apar serviciul ales, câmpul necompletat și explicația. După alegerea orei, avertizarea dispare."
+      },
+      "advice": {
+        "en": "Checking availability, saving bookings, signing in and processing payments require separate implementation.",
+        "ru": "Доступность времени, сохранение записи, авторизацию и оплату нужно реализовать отдельно.",
+        "ro": "Verificarea disponibilității, salvarea programărilor, autentificarea și plata se implementează separat."
+      },
+      "tasks": {
+        "en": [
+          "Build a service booking form",
+          "shadcn/ui",
+          "shadcn",
+          "UI components",
+          "appointment form",
+          "form validation",
+          "EH-000032",
+          "booking form from ready-made components",
+          "create an online appointment form",
+          "add hints to form fields",
+          "booking form in React"
+        ],
+        "ru": [
+          "Собрать форму записи на услугу",
+          "shadcn/ui",
+          "shadcn",
+          "UI-компоненты",
+          "форма записи",
+          "проверка полей",
+          "EH-000032",
+          "форма записи из готовых компонентов",
+          "сделать форму онлайн-записи",
+          "добавить подсказки к полям формы",
+          "форма бронирования на React"
+        ],
+        "ro": [
+          "Creează un formular de programare",
+          "shadcn/ui",
+          "shadcn",
+          "componente UI",
+          "formular de programare",
+          "validarea câmpurilor",
+          "EH-000032",
+          "formular de programare din componente gata făcute",
+          "creează un formular de programare online",
+          "adaugă indicații la câmpurile formularului",
+          "formular de rezervare în React"
+        ]
+      },
+      "categories": [
+        "design",
+        "development",
+        "mcp"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/design-development/design-to-code/shadcn-ui/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/design-development/design-to-code/shadcn-ui/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/design-development/design-to-code/shadcn-ui/"
+      },
+      "source": {
+        "url": "https://github.com/shadcn-ui/ui",
+        "kind": "github",
+        "documentation": "https://github.com/shadcn-ui/ui/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/shadcn-ui.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/shadcn-ui-768.webp",
+        "caption": {
+          "ru": "Белое поле ввода, переключатель и синяя кнопка приподняты над панелью с пазами.",
+          "ro": "Un câmp alb, un comutator și un buton albastru plutesc deasupra locașurilor din panou.",
+          "en": "A white input field, a switch and a blue button hover above matching slots in a panel."
+        },
+        "keywords": {
+          "ru": [
+            "переключатель",
+            "синяя кнопка"
+          ],
+          "ro": [
+            "comutator",
+            "buton albastru"
+          ],
+          "en": [
+            "switch",
+            "blue button"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для эскиза достаточно списка услуг и доступных часов. Для реализации потребуется веб-проект на React и настройка стилей.",
+          "start": "В разделе Components откройте Field и найдите пример с FieldLabel и FieldError. В разделе Select посмотрите, как выглядит список до выбора значения и после него. Откройте Button и выберите оформление для основного действия формы.",
+          "ready": "После выбора времени предупреждение исчезает. В поле услуги по-прежнему выбрана диагностика.",
+          "steps": [
+            "Разместите два списка с постоянными подписями «Услуга» и «Время».",
+            "Покажите выбранную диагностику и оставьте второй список без выбранного часа.",
+            "Покажите ошибку «Выберите время записи». Затем выберите 14 часов, уберите ошибку и сохраните выбранную услугу."
+          ],
+          "input": "Учебный пример. Составьте форму записи в мастерскую. Услуги — диагностика и замена масла. Свободные часы — 10 и 14. Клиент выбрал диагностику, но пропустил время.",
+          "expected": "В макете видны выбранная услуга, пустое поле времени и пояснение. После выбора часа предупреждение исчезает.",
+          "help": "Если подпись исчезает после выбора, вынесите её из текста-заполнителя в FieldLabel и свяжите со списком."
+        },
+        "en": {
+          "needs": "A list of services and time slots is enough for the sketch. Implementation requires a React web project with styling configured.",
+          "start": "Under Components, open Field and find the example with FieldLabel and FieldError. In Select, compare the dropdown before and after an option is selected. Open Button and choose a style for the main action on the form.",
+          "ready": "The time warning disappears after a selection and the service field still shows diagnostics.",
+          "steps": [
+            "Add two dropdowns with persistent labels, “Service” and “Time”.",
+            "Show diagnostics as the selected service and leave the time dropdown empty.",
+            "Show “Choose an appointment time”. Then choose 14:00, remove the error and keep the selected service."
+          ],
+          "input": "Practice case. Sketch a garage booking form. The services are diagnostics and an oil change. Available times are 10 am and 2 pm. The customer chose diagnostics but skipped the time.",
+          "expected": "The sketch shows the selected service, the empty time field and a hint. The warning disappears once a time is selected.",
+          "help": "If the label disappears after a selection, move the placeholder text to FieldLabel and associate the label with the dropdown."
+        },
+        "ro": {
+          "needs": "Pentru schiță ai nevoie doar de servicii și de orele disponibile. Pentru implementare ai nevoie de un proiect web în React și de stiluri configurate.",
+          "start": "În secțiunea Components, deschide Field și găsește exemplul cu FieldLabel și FieldError. În Select, compară lista înainte și după alegerea unei opțiuni. Deschide Button și alege stilul pentru acțiunea principală a formularului.",
+          "ready": "După ce alegi ora, avertizarea dispare, iar în câmpul pentru serviciu rămâne selectată diagnoza.",
+          "steps": [
+            "Adaugă două liste cu etichete care rămân vizibile, „Serviciu” și „Ora”.",
+            "Afișează diagnoza ca serviciu ales și lasă ora necompletată în a doua listă.",
+            "Afișează mesajul „Alege ora programării”. Alege ora 14, elimină mesajul și păstrează serviciul selectat."
+          ],
+          "input": "Exemplu de lucru. Pregătește un formular de programare la un service auto. Serviciile sunt diagnoza și schimbul de ulei. Sunt disponibile orele 10 și 14. Clientul a ales diagnoza, dar a omis ora.",
+          "expected": "În schiță apar serviciul ales, câmpul necompletat și explicația. După alegerea orei, avertizarea dispare.",
+          "help": "Dacă eticheta dispare după alegerea unei opțiuni, folosește FieldLabel pentru eticheta permanentă și asociaz-o cu lista."
+        }
+      }
+    },
+    {
+      "id": "crawl4ai",
+      "catalogId": "EH-000033",
+      "name": "Crawl4AI",
+      "aliases": [
+        "Crawl4AI",
+        "crawl4ai",
+        "unclecode/crawl4ai"
+      ],
+      "description": {
+        "en": "Crawl4AI by UncleCode extracts text and individual fields from pages you have permission to process.",
+        "ru": "Crawl4AI от UncleCode извлекает текст и отдельные поля со страниц, на которых разрешён сбор данных.",
+        "ro": "Cu Crawl4AI, creat de UncleCode, extragi text și câmpuri din paginile de pe care ai voie să colectezi date."
+      },
+      "how": {
+        "en": "Treat each lamp listing as a separate record, even when the price is missing. Write down each model and its price in MDL. Use null for a missing price. Check that the row count matches the number of listings and that the Luma price appears only on its own row.",
+        "ru": "Считайте каждую карточку лампы отдельной записью, даже если в ней нет цены. Для каждой позиции выпишите модель и цену в MDL. Если цены нет, укажите null. Сверьте число строк с числом карточек. Убедитесь, что цена Luma не попала в строку Arc.",
+        "ro": "Tratează fiecare fișă de produs ca pe o înregistrare separată, chiar dacă prețul lipsește. Notează modelul și prețul în MDL pentru fiecare produs. Dacă lipsește prețul, folosește null. Compară numărul de rânduri cu numărul de fișe. Verifică dacă prețul modelului Luma apare doar la acel model."
+      },
+      "example": {
+        "en": "Practice case. A sample page lists two desk lamps. Luma costs 450 MDL. Arc has no listed price. Include both products in the comparison. → Two records. Luma has a price of 450 MDL and Arc has a null value. A missing price remains distinct from a price of zero.",
+        "ru": "Учебный пример. На учебной странице две настольные лампы. Модель Luma стоит 450 леев, а у модели Arc цена не указана. Соберите обе позиции для сравнения. → Получатся две записи. У Luma цена 450 MDL, у Arc значение null. Нулевая цена и отсутствие цены различаются.",
+        "ro": "Exemplu de lucru. Pagina de exercițiu prezintă două lămpi de birou. Modelul Luma costă 450 de lei, iar prețul modelului Arc lipsește. Include ambele produse în comparație. → Rezultă două înregistrări. Luma are prețul de 450 MDL, iar Arc are valoarea null. Un preț de zero și un preț lipsă rămân distincte."
+      },
+      "advice": {
+        "en": "Check permissions and page structure for each site. The LICENSE file includes a separate requirement to credit UncleCode.",
+        "ru": "Для каждого сайта нужно проверить разрешения и структуру страницы. В LICENSE есть отдельное требование об указании авторства UncleCode.",
+        "ro": "Verifică permisiunile și structura fiecărui site. Fișierul LICENSE prevede separat menționarea autorului UncleCode."
+      },
+      "tasks": {
+        "en": [
+          "Collect prices from a catalog page",
+          "Crawl4AI",
+          "price extraction",
+          "product catalog",
+          "HTML",
+          "Markdown",
+          "web scraping",
+          "EH-000033",
+          "extract prices from a catalog",
+          "convert page text to Markdown",
+          "get product names and prices",
+          "extract data from catalog pages"
+        ],
+        "ru": [
+          "Собрать цены со страницы каталога",
+          "Crawl4AI",
+          "сбор цен",
+          "каталог товаров",
+          "HTML",
+          "Markdown",
+          "парсинг",
+          "EH-000033",
+          "выгрузить цены из каталога",
+          "извлечь текст страницы в Markdown",
+          "достать названия товаров и цены",
+          "извлечение данных со страниц каталога"
+        ],
+        "ro": [
+          "Colectează prețurile dintr-un catalog",
+          "Crawl4AI",
+          "colectarea prețurilor",
+          "catalog de produse",
+          "HTML",
+          "Markdown",
+          "extragere de date",
+          "EH-000033",
+          "extrage prețurile din catalog",
+          "convertește textul paginii în Markdown",
+          "extrage denumirile și prețurile produselor",
+          "colectarea datelor din paginile catalogului"
+        ]
+      },
+      "categories": [
+        "data",
+        "knowledge",
+        "automation",
+        "development",
+        "agents"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/data/web-extraction/crawl4ai/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/data/web-extraction/crawl4ai/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/data/web-extraction/crawl4ai/"
+      },
+      "source": {
+        "url": "https://github.com/unclecode/crawl4ai",
+        "kind": "github",
+        "documentation": "https://github.com/unclecode/crawl4ai/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/crawl4ai.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/crawl4ai-768.webp",
+        "caption": {
+          "ru": "Две настольные лампы стоят на белых карточках товаров с бирюзовыми ценниками.",
+          "ro": "Două lămpi de birou stau pe fișe de produs albe cu etichete de preț turcoaz.",
+          "en": "Two desk lamps sit on white product cards with turquoise price tags."
+        },
+        "keywords": {
+          "ru": [
+            "лампы",
+            "ценники"
+          ],
+          "ro": [
+            "lămpi",
+            "etichete de preț"
+          ],
+          "en": [
+            "desk lamps",
+            "price tags"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Понадобятся разрешение на сбор данных и образец страницы. Для локальной версии на Python нужны Python 3.10 или новее и совместимый браузер.",
+          "start": "В README откройте Run Crawl4AI yourself и сравните локальный и облачный варианты. В разделе Features найдите JsonCssExtractionStrategy. Посмотрите, как выбрать повторяющийся блок и поля внутри него. Составьте на бумаге схему одной записи. Решите, как отметить отсутствующее значение.",
+          "ready": "У каждого товара своя строка. Если цена отсутствует, в ячейке остаётся null, даже когда рядом есть товар с ценой.",
+          "steps": [
+            "Считайте каждую карточку лампы отдельной записью, даже если в ней нет цены.",
+            "Для каждой позиции выпишите модель и цену в MDL. Если цены нет, укажите null.",
+            "Сверьте число строк с числом карточек. Убедитесь, что цена Luma не попала в строку Arc."
+          ],
+          "input": "Учебный пример. На учебной странице две настольные лампы. Модель Luma стоит 450 леев, а у модели Arc цена не указана. Соберите обе позиции для сравнения.",
+          "expected": "Получатся две записи. У Luma цена 450 MDL, у Arc значение null. Нулевая цена и отсутствие цены различаются.",
+          "help": "Если одна цена повторяется во всех строках, проверьте, что поиск цены ограничен текущей карточкой товара."
+        },
+        "en": {
+          "needs": "You need permission to collect the data and a sample page. The local Python version requires Python 3.10 or later and a compatible browser.",
+          "start": "Open Run Crawl4AI yourself in the README and compare local and cloud options. Find JsonCssExtractionStrategy under Features. Review how to select a repeating block and the fields inside it. Sketch one record and decide how to represent missing values.",
+          "ready": "Every product has its own row. A missing price stays empty even when the previous product has a price.",
+          "steps": [
+            "Treat each lamp listing as a separate record, even when the price is missing.",
+            "Write down each model and its price in MDL. Use null for a missing price.",
+            "Check that the row count matches the number of listings and that the Luma price appears only on its own row."
+          ],
+          "input": "Practice case. A sample page lists two desk lamps. Luma costs 450 MDL. Arc has no listed price. Include both products in the comparison.",
+          "expected": "Two records. Luma has a price of 450 MDL and Arc has a null value. A missing price remains distinct from a price of zero.",
+          "help": "If the same price appears in every row, check that the price selector searches only inside the current product listing."
+        },
+        "ro": {
+          "needs": "Ai nevoie de permisiunea de a colecta date și de un exemplu de pagină. Versiunea locală în Python necesită Python 3.10 sau mai nou și un browser compatibil.",
+          "start": "În README, deschide Run Crawl4AI yourself și compară opțiunea locală cu serviciul în cloud. În Features, caută JsonCssExtractionStrategy. Vezi cum se selectează blocul repetitiv și câmpurile din interior. Schițează structura unei înregistrări. Decide cum vei marca valorile lipsă.",
+          "ready": "Fiecare produs are un rând. Dacă lipsește prețul, în celulă rămâne null, chiar dacă produsul anterior are preț.",
+          "steps": [
+            "Tratează fiecare fișă de produs ca pe o înregistrare separată, chiar dacă prețul lipsește.",
+            "Notează modelul și prețul în MDL pentru fiecare produs. Dacă lipsește prețul, folosește null.",
+            "Compară numărul de rânduri cu numărul de fișe. Verifică dacă prețul modelului Luma apare doar la acel model."
+          ],
+          "input": "Exemplu de lucru. Pagina de exercițiu prezintă două lămpi de birou. Modelul Luma costă 450 de lei, iar prețul modelului Arc lipsește. Include ambele produse în comparație.",
+          "expected": "Rezultă două înregistrări. Luma are prețul de 450 MDL, iar Arc are valoarea null. Un preț de zero și un preț lipsă rămân distincte.",
+          "help": "Dacă același preț se repetă pe toate rândurile, verifică dacă prețul este căutat doar în fișa produsului curent."
+        }
+      }
+    },
+    {
+      "id": "gemini-api-cli",
+      "catalogId": "EH-000058",
+      "name": "Gemini API CLI",
+      "aliases": [
+        "Gemini API CLI",
+        "gemini-api-cli",
+        "google-gemini/gemini-api-cli"
+      ],
+      "description": {
+        "en": "Gemini API CLI lets you ask questions about files from the command line and receive answers through a cloud API.",
+        "ru": "Gemini API CLI позволяет задавать вопросы по файлам из командной строки и получать ответы через облачный API.",
+        "ro": "Din linia de comandă îi poți pune lui Gemini întrebări despre fișiere. Cererea ajunge la un serviciu în cloud prin API."
+      },
+      "how": {
+        "en": "List orders received and cancellations by day. The total received includes canceled orders. Subtract cancellations for each day and add the two remaining counts. Check the sum against the difference between the totals. Avoid counting remaining orders as fulfilled.",
+        "ru": "Разделите поступившие и отменённые заказы по дням. Отмены уже входят в число поступивших. Вычтите отмены за каждый день и сложите оба остатка. Сверьте сумму с разностью общих итогов. Не называйте оставшиеся заказы выполненными.",
+        "ro": "Separă comenzile primite și anulările pe zile. Comenzile anulate sunt incluse în cele primite. Scade anulările din numărul de comenzi primite în fiecare zi și adună cele două rezultate. Verifică suma prin diferența dintre totaluri. Nu presupune că toate comenzile rămase au fost onorate."
+      },
+      "example": {
+        "en": "Practice case. A fictional PDF has two rows. Monday had 12 orders, including 1 cancellation. Tuesday had 18 orders, including 3 cancellations. How many orders remained? → Monday had 11 orders left and Tuesday had 15. Of 30 received, 4 were canceled and 26 remained. Fulfillment is unknown.",
+        "ru": "Учебный пример. В учебном PDF две строки. В понедельник поступило 12 заказов, из них 1 отменили. Во вторник поступило 18 заказов, из них 3 отменили. Сколько осталось? → В понедельник осталось 11 заказов, во вторник 15. Всего поступило 30, отменили 4, осталось 26. Данных об исполнении нет.",
+        "ro": "Exemplu de lucru. Un raport PDF fictiv are două rânduri. Luni s-au primit 12 comenzi, dintre care una a fost anulată. Marți s-au primit 18 comenzi, dintre care 3 au fost anulate. Câte au rămas? → Luni au rămas 11 comenzi, iar marți 15. Din 30 de comenzi primite, 4 au fost anulate și au rămas 26. Nu știm câte au fost onorate."
+      },
+      "advice": {
+        "en": "The command-line tool is in beta. An actual analysis sends data to a cloud service. Check pricing and permission to share the file. Apache-2.0 covers the code. CC BY 4.0 covers the other materials.",
+        "ru": "Интерфейс командной строки находится в бета-версии. При реальном анализе данные передаются облачному сервису. Проверьте тариф и допустимость передачи файла. Код распространяется по Apache-2.0, остальные материалы — по CC BY 4.0.",
+        "ro": "Interfața de linie de comandă este în versiune beta. Analiza propriu-zisă trimite datele în cloud. Verifică tariful și dacă ai permisiunea să trimiți fișierul. Codul are licență Apache-2.0, celelalte materiale au licență CC BY 4.0."
+      },
+      "tasks": {
+        "en": [
+          "Summarize a PDF report",
+          "Gemini API CLI",
+          "PDF summary",
+          "file analysis",
+          "Gemini CLI",
+          "order report",
+          "EH-000058",
+          "summary of a PDF report",
+          "ask about a PDF from the terminal",
+          "find report figures with Gemini",
+          "analyze a PDF from the command line"
+        ],
+        "ru": [
+          "Составить сводку по отчёту в PDF",
+          "Gemini API CLI",
+          "сводка PDF",
+          "анализ файлов",
+          "Gemini CLI",
+          "отчёт о заказах",
+          "EH-000058",
+          "краткое содержание отчёта в PDF",
+          "задать вопрос по PDF из терминала",
+          "найти цифры в отчёте через Gemini",
+          "анализ PDF в командной строке"
+        ],
+        "ro": [
+          "Rezumă un raport PDF",
+          "Gemini API CLI",
+          "rezumat PDF",
+          "analiza fișierelor",
+          "Gemini CLI",
+          "raport de comenzi",
+          "EH-000058",
+          "rezumatul unui raport în PDF",
+          "pune o întrebare despre un PDF din terminal",
+          "găsește cifrele din raport cu Gemini",
+          "analiza unui PDF din linia de comandă"
+        ]
+      },
+      "categories": [
+        "agents",
+        "development",
+        "media",
+        "automation"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/mcp/service-connectors/gemini-api-cli/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/mcp/service-connectors/gemini-api-cli/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/mcp/service-connectors/gemini-api-cli/"
+      },
+      "source": {
+        "url": "https://github.com/google-gemini/gemini-api-cli",
+        "kind": "github",
+        "documentation": "https://github.com/google-gemini/gemini-api-cli/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/gemini-api-cli.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/gemini-api-cli-768.webp",
+        "caption": {
+          "ru": "Серебристый терминал принимает стопку листов и выдаёт короткую сводку с фиолетовой меткой.",
+          "ro": "Un terminal argintiu preia un teanc de foi și tipărește un scurt rezumat cu un marcaj violet.",
+          "en": "A silver terminal takes a stack of pages and prints a short summary with a violet tab."
+        },
+        "keywords": {
+          "ru": [
+            "терминал",
+            "сводка"
+          ],
+          "ro": [
+            "terminal",
+            "rezumat"
+          ],
+          "en": [
+            "terminal",
+            "summary"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для упражнения достаточно двух строк ниже. Для анализа файла через API нужны разрешение на передачу данных и доступ к Gemini API. Модели по умолчанию требуют ключ с подключённой оплатой.",
+          "start": "В README найдите раздел What you can do и строку Analysis and transcription. В разделе Quick start найдите пример с report.pdf. В нём после -i указано имя файла, а дальше идёт вопрос. Составьте вопрос к учебным данным. Параметр --dry-run позволяет сверить запрос без отправки. Ответ модели при этом не создаётся.",
+          "ready": "Сумма остатков за два дня совпадает с общим числом заказов за вычетом отмен. Вы не делаете выводов о доставке.",
+          "steps": [
+            "Разделите поступившие и отменённые заказы по дням. Отмены уже входят в число поступивших.",
+            "Вычтите отмены за каждый день и сложите оба остатка.",
+            "Сверьте сумму с разностью общих итогов. Не называйте оставшиеся заказы выполненными."
+          ],
+          "input": "Учебный пример. В учебном PDF две строки. В понедельник поступило 12 заказов, из них 1 отменили. Во вторник поступило 18 заказов, из них 3 отменили. Сколько осталось?",
+          "expected": "В понедельник осталось 11 заказов, во вторник 15. Всего поступило 30, отменили 4, осталось 26. Данных об исполнении нет.",
+          "help": "Если ответ содержит 30 заказов без вычета отмен, запросите таблицу по дням и отдельную строку с формулой."
+        },
+        "en": {
+          "needs": "The two rows below are enough for this exercise. An API analysis requires permission to share the data and access to the Gemini API. Default models require an API key with billing enabled.",
+          "start": "In the README, find Analysis and transcription under What you can do. Under Quick start, find the report.pdf example. The file name follows -i and the question comes next. Draft a question about the sample data. The --dry-run option previews the request without sending it. This mode produces no model answer.",
+          "ready": "The daily counts add up to the total after cancellations. The report leaves fulfillment status open.",
+          "steps": [
+            "List orders received and cancellations by day. The total received includes canceled orders.",
+            "Subtract cancellations for each day and add the two remaining counts.",
+            "Check the sum against the difference between the totals. Avoid counting remaining orders as fulfilled."
+          ],
+          "input": "Practice case. A fictional PDF has two rows. Monday had 12 orders, including 1 cancellation. Tuesday had 18 orders, including 3 cancellations. How many orders remained?",
+          "expected": "Monday had 11 orders left and Tuesday had 15. Of 30 received, 4 were canceled and 26 remained. Fulfillment is unknown.",
+          "help": "If the answer reports all 30 orders without subtracting cancellations, ask for a daily table and a separate calculation line."
+        },
+        "ro": {
+          "needs": "Pentru exercițiu sunt suficiente cele două rânduri de mai jos. Analiza prin API necesită permisiunea de a transmite datele și acces la Gemini API. Modelele implicite cer o cheie cu facturare activată.",
+          "start": "În README, găsește secțiunea What you can do și rândul Analysis and transcription. În Quick start, caută exemplul cu report.pdf. După -i apare numele fișierului, urmat de întrebare. Formulează întrebarea pentru datele din exercițiu. Opțiunea --dry-run permite verificarea solicitării fără trimitere. Modelul nu generează un răspuns în acest mod.",
+          "ready": "Suma pe zile coincide cu totalul după scăderea anulărilor. Raportul nu spune câte comenzi s-au onorat.",
+          "steps": [
+            "Separă comenzile primite și anulările pe zile. Comenzile anulate sunt incluse în cele primite.",
+            "Scade anulările din numărul de comenzi primite în fiecare zi și adună cele două rezultate.",
+            "Verifică suma prin diferența dintre totaluri. Nu presupune că toate comenzile rămase au fost onorate."
+          ],
+          "input": "Exemplu de lucru. Un raport PDF fictiv are două rânduri. Luni s-au primit 12 comenzi, dintre care una a fost anulată. Marți s-au primit 18 comenzi, dintre care 3 au fost anulate. Câte au rămas?",
+          "expected": "Luni au rămas 11 comenzi, iar marți 15. Din 30 de comenzi primite, 4 au fost anulate și au rămas 26. Nu știm câte au fost onorate.",
+          "help": "Dacă răspunsul indică 30 de comenzi fără a scădea anulările, cere un tabel pe zile și un rând separat cu formula."
+        }
+      }
+    },
+    {
+      "id": "longbanana",
+      "catalogId": "EH-000085",
+      "name": "LongBanana",
+      "aliases": [
+        "LongBanana",
+        "longbanana",
+        "TIGER-AI-Lab/LongBanana"
+      ],
+      "description": {
+        "en": "LongBanana compares how accurately models preserve details from multiple visual references in a single image.",
+        "ru": "LongBanana помогает сравнить, как модели сохраняют детали нескольких образцов на одном изображении.",
+        "ro": "Cu LongBanana verifici cât de bine reproduc modelele într-o singură imagine detalii din mai multe imagini de referință."
+      },
+      "how": {
+        "en": "List three criteria separately — bag color, handle count and the shape of the symbol on the pocket. Award 2 for blue, 1 for the uncertain handle count and 0 for a circle instead of a star. Add the scores, divide by the maximum of 6 and multiply by 100 to get a percentage.",
+        "ru": "Запишите три критерия отдельно — цвет сумки, число ручек и форму знака на кармане. За синий цвет поставьте 2, за неясное число ручек 1, за круг вместо звезды 0. Сложите баллы и разделите на максимум 6. Для перевода в проценты умножьте результат на 100.",
+        "ro": "Notează separat culoarea genții, numărul de mânere și forma simbolului de pe buzunar. Acordă 2 puncte pentru albastru, 1 pentru numărul incert de mânere și 0 pentru cercul în locul stelei. Adună punctele și împarte suma la punctajul maxim de 6. Înmulțește rezultatul cu 100 pentru a obține procentul."
+      },
+      "example": {
+        "en": "Practice case. A simplified catalog exercise. The references call for a blue bag with two handles and a star on the pocket. The image shows a blue bag, partly hidden handles and a circle on the pocket. → The sample image earns 3 out of 6 points, or 50%. Another angle would help verify the handle count.",
+        "ru": "Учебный пример. Упрощённое упражнение для каталога. По образцам сумка должна быть синей, с двумя ручками и звездой на кармане. На снимке сумка синяя, часть ручек закрыта, а на кармане круг. → Оценка учебного снимка — 3 балла из 6, или 50 %. Чтобы проверить число ручек, нужен другой ракурс.",
+        "ro": "Exemplu de lucru. Exercițiu simplificat pentru un catalog. Conform exemplelor, geanta trebuie să fie albastră, cu două mânere și o stea pe buzunar. În imagine geanta e albastră, mânerele sunt parțial ascunse, iar pe buzunar apare un cerc. → Imaginea din exercițiu obține 3 puncte din 6, adică 50 %. Pentru a verifica numărul de mânere, e nevoie de o imagine din alt unghi."
+      },
+      "advice": {
+        "en": "An external model generates the image. This exercise illustrates scoring only. The MIT license covers code and documentation. CC BY 4.0 covers the open_v1 and open_v1p5 datasets.",
+        "ru": "Изображение создаёт внешняя модель. Упражнение показывает только способ подсчёта. Для кода и документации действует MIT, для наборов open_v1 и open_v1p5 — CC BY 4.0.",
+        "ro": "Un model extern generează imaginea. Exercițiul ilustrează doar calculul. Codul și documentația au licență MIT, iar seturile open_v1 și open_v1p5 au licență CC BY 4.0."
+      },
+      "tasks": {
+        "en": [
+          "Check the accuracy of a product image",
+          "LongBanana",
+          "image benchmark",
+          "reference images",
+          "visual evaluation",
+          "image generation",
+          "EH-000085",
+          "compare a product image with reference photos",
+          "check details in a generated image",
+          "how accurately did AI reproduce the product",
+          "compare models for image accuracy"
+        ],
+        "ru": [
+          "Оценить точность изображения товара",
+          "LongBanana",
+          "оценка изображений",
+          "референсы",
+          "сравнение с образцом",
+          "генерация картинок",
+          "EH-000085",
+          "сравнить изображение товара с образцами",
+          "проверить детали на сгенерированной картинке",
+          "насколько точно ИИ передал товар",
+          "сравнить модели по точности изображений"
+        ],
+        "ro": [
+          "Evaluează fidelitatea imaginii unui produs",
+          "LongBanana",
+          "evaluarea imaginilor",
+          "imagini de referință",
+          "comparație vizuală",
+          "generare de imagini",
+          "EH-000085",
+          "compară imaginea produsului cu fotografiile de referință",
+          "verifică detaliile din imaginea generată",
+          "cât de bine seamănă imaginea cu produsul",
+          "compară modelele după fidelitatea imaginilor"
+        ]
+      },
+      "categories": [
+        "media",
+        "agents",
+        "data"
+      ],
+      "pages": {
+        "en": "https://moldset-mmc.github.io/EVECTUM-Hub/collections/knowledge/research-assistants/longbanana/",
+        "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/collections/knowledge/research-assistants/longbanana/",
+        "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/knowledge/research-assistants/longbanana/"
+      },
+      "source": {
+        "url": "https://github.com/TIGER-AI-Lab/LongBanana",
+        "kind": "github",
+        "documentation": "https://github.com/TIGER-AI-Lab/LongBanana/blob/main/README.md"
+      },
+      "image": {
+        "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/longbanana.webp",
+        "thumbnail": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/longbanana-768.webp",
+        "caption": {
+          "ru": "На синей сумке застёжка в форме звезды, а на фотографии этой же сумки застёжка круглая.",
+          "ro": "Geanta albastră are o închizătoare în formă de stea. În fotografie, închizătoarea este rotundă.",
+          "en": "A blue handbag has a star-shaped clasp. In the product photo, the clasp is round."
+        },
+        "keywords": {
+          "ru": [
+            "сумка",
+            "застёжка"
+          ],
+          "ro": [
+            "geantă",
+            "închizătoare"
+          ],
+          "en": [
+            "handbag",
+            "clasp"
+          ]
+        },
+        "width": 1536,
+        "height": 1024
+      },
+      "firstUse": {
+        "ru": {
+          "needs": "Для упражнения хватит описания ниже. Полное испытание требует набора данных, Linux, Python 3.11 или новее, Node.js, Bubblewrap и совместимых моделей для генерации и оценки. Также нужна совместимая среда выполнения агента.",
+          "start": "В README откройте Benchmark и посмотрите, как устроено задание с несколькими образцами. В разделе Scoring найдите три оценки. Несоответствие получает 0 баллов, неопределённость — 1, совпадение — 2. В разделе Datasets сравните open_v1 и open_v1p5. Для сравнения моделей зафиксируйте одну версию набора и способ оценки.",
+          "ready": "В оценке видно, где деталь отличается от образца, а где её просто не видно. Другой ракурс нужен только для ручек.",
+          "steps": [
+            "Запишите три критерия отдельно — цвет сумки, число ручек и форму знака на кармане.",
+            "За синий цвет поставьте 2, за неясное число ручек 1, за круг вместо звезды 0.",
+            "Сложите баллы и разделите на максимум 6. Для перевода в проценты умножьте результат на 100."
+          ],
+          "input": "Учебный пример. Упрощённое упражнение для каталога. По образцам сумка должна быть синей, с двумя ручками и звездой на кармане. На снимке сумка синяя, часть ручек закрыта, а на кармане круг.",
+          "expected": "Оценка учебного снимка — 3 балла из 6, или 50 %. Чтобы проверить число ручек, нужен другой ракурс.",
+          "help": "Если скрытая деталь получила 0, проверьте основание. Неясность оценивается в 1 балл, а явное несоответствие — в 0."
+        },
+        "en": {
+          "needs": "The description below is enough for this exercise. A full evaluation requires a dataset, Linux, Python 3.11 or later, Node.js, Bubblewrap and compatible generation and evaluation models. A supported agent runtime is also required.",
+          "start": "Open Benchmark in the README to see how a task with multiple references is structured. Under Scoring, find the three ratings. Fail earns 0 points, Uncertain earns 1 and Pass earns 2. Compare open_v1 and open_v1p5 under Datasets. Use the same dataset release and scoring method for all models in a comparison.",
+          "ready": "Your notes distinguish the wrong symbol from the hidden handles. Only the latter needs a second view.",
+          "steps": [
+            "List three criteria separately — bag color, handle count and the shape of the symbol on the pocket.",
+            "Award 2 for blue, 1 for the uncertain handle count and 0 for a circle instead of a star.",
+            "Add the scores, divide by the maximum of 6 and multiply by 100 to get a percentage."
+          ],
+          "input": "Practice case. A simplified catalog exercise. The references call for a blue bag with two handles and a star on the pocket. The image shows a blue bag, partly hidden handles and a circle on the pocket.",
+          "expected": "The sample image earns 3 out of 6 points, or 50%. Another angle would help verify the handle count.",
+          "help": "If a hidden detail scores 0, check the reason. An uncertain detail scores 1, while a clear mismatch scores 0."
+        },
+        "ro": {
+          "needs": "Pentru exercițiu este suficientă descrierea de mai jos. Testul complet necesită un set de date, Linux, Python 3.11 sau mai nou, Node.js, Bubblewrap și modele compatibile pentru generare și evaluare. Este necesar și un mediu de rulare compatibil pentru agent.",
+          "start": "În README, deschide Benchmark și vezi cum este formulată o sarcină cu mai multe imagini de referință. În Scoring, identifică cele trei punctaje. Nepotrivirea primește 0 puncte, incertitudinea 1, iar potrivirea 2. În Datasets, compară open_v1 și open_v1p5. Folosește aceeași versiune a setului și aceeași metodă de evaluare pentru toate modelele comparate.",
+          "ready": "În fișă se vede de ce ai depunctat simbolul și de ce nu poți număra mânerele. Doar pentru mânere îți trebuie alt unghi.",
+          "steps": [
+            "Notează separat culoarea genții, numărul de mânere și forma simbolului de pe buzunar.",
+            "Acordă 2 puncte pentru albastru, 1 pentru numărul incert de mânere și 0 pentru cercul în locul stelei.",
+            "Adună punctele și împarte suma la punctajul maxim de 6. Înmulțește rezultatul cu 100 pentru a obține procentul."
+          ],
+          "input": "Exemplu de lucru. Exercițiu simplificat pentru un catalog. Conform exemplelor, geanta trebuie să fie albastră, cu două mânere și o stea pe buzunar. În imagine geanta e albastră, mânerele sunt parțial ascunse, iar pe buzunar apare un cerc.",
+          "expected": "Imaginea din exercițiu obține 3 puncte din 6, adică 50 %. Pentru a verifica numărul de mânere, e nevoie de o imagine din alt unghi.",
+          "help": "Dacă un detaliu ascuns a primit 0 puncte, verifică motivul. Incertitudinea primește 1 punct, iar o nepotrivire clară primește 0."
+        }
+      }
     }
   ],
   "categories": [
@@ -8593,7 +10751,15 @@
         "build-ios-apps",
         "build-macos-apps",
         "sculta",
-        "talktofit"
+        "talktofit",
+        "inkworks",
+        "cloudflare-audit",
+        "fiora",
+        "weaponized-curiosity",
+        "opencodereview",
+        "shadcn-ui",
+        "crawl4ai",
+        "gemini-api-cli"
       ],
       "sections": [
         {
@@ -8625,7 +10791,9 @@
             "build-web-apps",
             "openai-developers",
             "build-ios-apps",
-            "build-macos-apps"
+            "build-macos-apps",
+            "inkworks",
+            "shadcn-ui"
           ],
           "imageFrom": "development"
         },
@@ -8647,7 +10815,10 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/development/delivery/"
           },
           "tools": [
-            "fde"
+            "fde",
+            "cloudflare-audit",
+            "weaponized-curiosity",
+            "opencodereview"
           ],
           "imageFrom": "development"
         },
@@ -8676,7 +10847,10 @@
             "openui",
             "context-mode",
             "sculta",
-            "talktofit"
+            "talktofit",
+            "fiora",
+            "crawl4ai",
+            "gemini-api-cli"
           ],
           "imageFrom": "development"
         }
@@ -8753,7 +10927,17 @@
         "remotion",
         "hyperframes",
         "impeccable",
-        "deskdive"
+        "deskdive",
+        "inkworks",
+        "cloudflare-audit",
+        "moneyprinterturbo",
+        "weaponized-curiosity",
+        "talkto",
+        "elmo",
+        "opencodereview",
+        "crawl4ai",
+        "gemini-api-cli",
+        "longbanana"
       ],
       "sections": [
         {
@@ -8801,7 +10985,11 @@
             "superpowers",
             "stitch-skills",
             "openaeo",
-            "cinetic"
+            "cinetic",
+            "inkworks",
+            "cloudflare-audit",
+            "weaponized-curiosity",
+            "opencodereview"
           ],
           "imageFrom": "agents"
         },
@@ -8824,7 +11012,8 @@
           },
           "tools": [
             "fde",
-            "reticle"
+            "reticle",
+            "longbanana"
           ],
           "imageFrom": "agents"
         },
@@ -8848,7 +11037,12 @@
           "tools": [
             "ouroboros",
             "orca",
-            "decepticon"
+            "decepticon",
+            "moneyprinterturbo",
+            "talkto",
+            "elmo",
+            "crawl4ai",
+            "gemini-api-cli"
           ],
           "imageFrom": "agents"
         },
@@ -8928,7 +11122,9 @@
         "stitch-skills",
         "product-design",
         "impeccable",
-        "sculta"
+        "sculta",
+        "inkworks",
+        "shadcn-ui"
       ],
       "sections": [
         {
@@ -8977,7 +11173,8 @@
           },
           "tools": [
             "ui-skills",
-            "awesome-design-md"
+            "awesome-design-md",
+            "shadcn-ui"
           ],
           "imageFrom": "design"
         },
@@ -9006,7 +11203,8 @@
             "img2threejs",
             "openui",
             "product-design",
-            "sculta"
+            "sculta",
+            "inkworks"
           ],
           "imageFrom": "design"
         }
@@ -9041,7 +11239,14 @@
       "tools": [
         "fde",
         "drama",
-        "autoclip"
+        "autoclip",
+        "telegram-drive",
+        "moneyprinterturbo",
+        "talkto",
+        "elmo",
+        "opencodereview",
+        "crawl4ai",
+        "gemini-api-cli"
       ],
       "sections": [
         {
@@ -9062,7 +11267,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/automation/business/"
           },
           "tools": [
-            "fde"
+            "fde",
+            "elmo"
           ],
           "imageFrom": "automation"
         },
@@ -9085,7 +11291,8 @@
           },
           "tools": [
             "drama",
-            "autoclip"
+            "autoclip",
+            "moneyprinterturbo"
           ],
           "imageFrom": "automation"
         },
@@ -9106,7 +11313,13 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/automation/operations/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/automation/operations/"
           },
-          "tools": [],
+          "tools": [
+            "telegram-drive",
+            "talkto",
+            "opencodereview",
+            "crawl4ai",
+            "gemini-api-cli"
+          ],
           "imageFrom": "automation"
         }
       ]
@@ -9142,7 +11355,10 @@
         "fde",
         "last30days",
         "context-mode",
-        "autorag"
+        "autorag",
+        "weaponized-curiosity",
+        "talkto",
+        "crawl4ai"
       ],
       "sections": [
         {
@@ -9165,7 +11381,8 @@
           "tools": [
             "zotero",
             "last30days",
-            "autorag"
+            "autorag",
+            "crawl4ai"
           ],
           "imageFrom": "knowledge"
         },
@@ -9187,7 +11404,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/knowledge/methods/"
           },
           "tools": [
-            "fde"
+            "fde",
+            "weaponized-curiosity"
           ],
           "imageFrom": "knowledge"
         },
@@ -9209,7 +11427,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/knowledge/memory/"
           },
           "tools": [
-            "context-mode"
+            "context-mode",
+            "talkto"
           ],
           "imageFrom": "knowledge"
         }
@@ -9246,7 +11465,9 @@
         "claude-bughunter",
         "decepticon",
         "awesome-rea",
-        "codex-security"
+        "codex-security",
+        "cloudflare-audit",
+        "opencodereview"
       ],
       "sections": [
         {
@@ -9292,7 +11513,9 @@
             "claude-bughunter",
             "decepticon",
             "awesome-rea",
-            "codex-security"
+            "codex-security",
+            "cloudflare-audit",
+            "opencodereview"
           ],
           "imageFrom": "security"
         }
@@ -9347,7 +11570,11 @@
         "context-mode",
         "autorag",
         "sculta",
-        "deskdive"
+        "deskdive",
+        "ga4-mcp",
+        "talkto",
+        "elmo",
+        "shadcn-ui"
       ],
       "sections": [
         {
@@ -9370,7 +11597,8 @@
           "tools": [
             "pencil",
             "ui-skills",
-            "sculta"
+            "sculta",
+            "shadcn-ui"
           ],
           "imageFrom": "mcp"
         },
@@ -9391,7 +11619,10 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/mcp/analytics/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/mcp/analytics/"
           },
-          "tools": [],
+          "tools": [
+            "ga4-mcp",
+            "elmo"
+          ],
           "imageFrom": "mcp"
         },
         {
@@ -9416,7 +11647,8 @@
             "mcp-use",
             "tunnel-client",
             "context-mode",
-            "autorag"
+            "autorag",
+            "talkto"
           ],
           "imageFrom": "mcp"
         }
@@ -9462,7 +11694,11 @@
         "voicebox",
         "cinetic",
         "remotion",
-        "hyperframes"
+        "hyperframes",
+        "inkworks",
+        "moneyprinterturbo",
+        "gemini-api-cli",
+        "longbanana"
       ],
       "sections": [
         {
@@ -9492,7 +11728,8 @@
             "autoclip",
             "cinetic",
             "remotion",
-            "hyperframes"
+            "hyperframes",
+            "moneyprinterturbo"
           ],
           "imageFrom": "media"
         },
@@ -9514,7 +11751,10 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/media/images/"
           },
           "tools": [
-            "img2threejs"
+            "img2threejs",
+            "inkworks",
+            "gemini-api-cli",
+            "longbanana"
           ],
           "imageFrom": "media"
         },
@@ -9576,7 +11816,11 @@
         "fde",
         "caliper",
         "last30days",
-        "data-analytics"
+        "data-analytics",
+        "ga4-mcp",
+        "elmo",
+        "crawl4ai",
+        "longbanana"
       ],
       "sections": [
         {
@@ -9597,7 +11841,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/data/web-extraction/"
           },
           "tools": [
-            "scrapling"
+            "scrapling",
+            "crawl4ai"
           ],
           "image": {
             "url": "https://moldset-mmc.github.io/EVECTUM-Hub/assets/platinum/web-extraction.webp",
@@ -9628,7 +11873,8 @@
           },
           "tools": [
             "zotero",
-            "last30days"
+            "last30days",
+            "longbanana"
           ],
           "imageFrom": "data"
         },
@@ -9651,7 +11897,8 @@
           },
           "tools": [
             "fde",
-            "caliper"
+            "caliper",
+            "elmo"
           ],
           "imageFrom": "data"
         },
@@ -9673,7 +11920,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/data/analytics/"
           },
           "tools": [
-            "data-analytics"
+            "data-analytics",
+            "ga4-mcp"
           ],
           "imageFrom": "data"
         }
@@ -9707,7 +11955,9 @@
       },
       "tools": [
         "crossdesk",
-        "trusttunnel"
+        "trusttunnel",
+        "telegram-drive",
+        "elmo"
       ],
       "sections": [
         {
@@ -9727,7 +11977,9 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/infrastructure/deployment/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/infrastructure/deployment/"
           },
-          "tools": [],
+          "tools": [
+            "elmo"
+          ],
           "imageFrom": "infrastructure"
         },
         {
@@ -9770,7 +12022,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/infrastructure/reliability/"
           },
           "tools": [
-            "crossdesk"
+            "crossdesk",
+            "telegram-drive"
           ],
           "imageFrom": "infrastructure"
         }
@@ -9807,7 +12060,9 @@
         "crossdesk",
         "optimizerduck",
         "voicebox",
-        "deskdive"
+        "deskdive",
+        "telegram-drive",
+        "fiora"
       ],
       "sections": [
         {
@@ -9828,7 +12083,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/applications/productivity/"
           },
           "tools": [
-            "voice"
+            "voice",
+            "fiora"
           ],
           "imageFrom": "applications"
         },
@@ -9849,7 +12105,9 @@
             "ru": "https://moldset-mmc.github.io/EVECTUM-Hub/ru/topics/applications/storage/",
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/topics/applications/storage/"
           },
-          "tools": [],
+          "tools": [
+            "telegram-drive"
+          ],
           "imageFrom": "applications"
         },
         {
@@ -10028,7 +12286,9 @@
           "tools": [
             "claude-bughunter",
             "decepticon",
-            "awesome-rea"
+            "awesome-rea",
+            "cloudflare-audit",
+            "opencodereview"
           ]
         }
       ]
@@ -10075,7 +12335,8 @@
             "fwc-swiftui-skills",
             "awesome-design-md",
             "stitch-skills",
-            "impeccable"
+            "impeccable",
+            "shadcn-ui"
           ]
         },
         {
@@ -10145,7 +12406,8 @@
             "drama",
             "autoclip",
             "voicebox",
-            "cinetic"
+            "cinetic",
+            "moneyprinterturbo"
           ]
         }
       ]
@@ -10188,7 +12450,8 @@
           "tools": [
             "zotero",
             "last30days",
-            "autorag"
+            "autorag",
+            "longbanana"
           ]
         },
         {
@@ -10209,7 +12472,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/knowledge/implementation-methods/"
           },
           "tools": [
-            "fde"
+            "fde",
+            "weaponized-curiosity"
           ]
         }
       ]
@@ -10253,7 +12517,10 @@
             "omniget",
             "mcp-use",
             "tunnel-client",
-            "context-mode"
+            "context-mode",
+            "ga4-mcp",
+            "elmo",
+            "gemini-api-cli"
           ]
         }
       ]
@@ -10294,7 +12561,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/data/web-extraction/"
           },
           "tools": [
-            "scrapling"
+            "scrapling",
+            "crawl4ai"
           ]
         }
       ]
@@ -10355,7 +12623,8 @@
             "romanian-humanizer",
             "humanizer-ru",
             "superpowers",
-            "openaeo"
+            "openaeo",
+            "inkworks"
           ]
         },
         {
@@ -10377,7 +12646,8 @@
           },
           "tools": [
             "ouroboros",
-            "orca"
+            "orca",
+            "talkto"
           ]
         },
         {
@@ -10450,7 +12720,8 @@
           "tools": [
             "crossdesk",
             "optimizerduck",
-            "deskdive"
+            "deskdive",
+            "telegram-drive"
           ]
         }
       ]
@@ -10491,7 +12762,8 @@
             "ro": "https://moldset-mmc.github.io/EVECTUM-Hub/ro/collections/infrastructure/hosting/"
           },
           "tools": [
-            "trusttunnel"
+            "trusttunnel",
+            "fiora"
           ]
         }
       ]
