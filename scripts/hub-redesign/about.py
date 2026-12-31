@@ -48,9 +48,14 @@ COPY = {
 def about_page(original, lang):
     title, intro, start, steps, evidence, proof, local, privacy, action = COPY[lang]
     parts = ''.join('<li>' + html.escape(step) + '</li>' for step in steps)
+    card_label = {'ru': 'Открыть визитку EVECTUM Hub',
+                  'ro': 'Deschide cartea de vizită EVECTUM Hub',
+                  'en': 'Open the EVECTUM Hub card'}[lang]
+    card_path = '../card/' if lang == 'en' else '../../card/'
     article = (f'<h1>{title}</h1><p>{intro}</p></header><article class="prose">'
                f'<h2>{start}</h2><ol>{parts}</ol><h2>{evidence}</h2><p>{proof}</p>'
-               f'<h2>{local}</h2><p>{privacy}</p><a class="primary" href="../">{action}')
+               f'<h2>{local}</h2><p>{privacy}</p>'
+               f'<p><a href="{card_path}">{card_label}</a></p><a class="primary" href="../">{action}')
     out, count = re.subn(r'<h1>.*?<a class="primary"[^>]*>[^<]*(?=<svg)', lambda m: article,
                          original, flags=re.S)
     out, meta = re.subn(r'(<meta (?:name="description"|property="og:description") content=")[^"]*',

@@ -124,7 +124,9 @@ page("about/",u.approach,u.aboutText,ctx=>`<div class="wrap">${crumb(ctx,[[u.app
 }
 put(".nojekyll","");
 put("robots.txt",`User-agent: *\nAllow: /\nSitemap: ${d.base}sitemap.xml\n`);
-put("sitemap.xml",`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map(r=>`<url><loc>${esc(d.base+r.path)}</loc></url>`).join("")}</urlset>`);
+// The standalone card has one URL for all three interface languages.
+const sitemapPaths = new Set([...routes.map(r => r.path), "card/"]);
+put("sitemap.xml",`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${[...sitemapPaths].map(path=>`<url><loc>${esc(d.base+path)}</loc></url>`).join("")}</urlset>`);
 put("404.html",`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | EVECTUM Hub</title><link rel="stylesheet" href="/EVECTUM-Hub/assets/style.css"></head><body><main class="wrap page-head"><h1>Page not found.</h1><p>This collection or tool may have moved.</p><a class="primary" href="/EVECTUM-Hub/">Return to EVECTUM Hub</a><p>Страница не найдена. <a href="/EVECTUM-Hub/ru/">Открыть каталог на русском.</a></p></main>${publisherFooter('en',d.base)}</body></html>`);
 return {files,routes,all:all.map(i=>i.route)};
 }
